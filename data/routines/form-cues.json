@@ -1,0 +1,87 @@
+{
+  "about": "Claves de postura y un error común por ejercicio de la rutina semanal, escritas para la app de entrenamiento. Son orientaciones generales de técnica, no consejo médico.",
+  "blocks": {
+    "pecho-1": [
+      {"cues": ["Codo pegado al costado", "Gira solo el antebrazo hacia afuera", "Movimiento lento y sin peso alto"], "avoid": "Separar el codo del cuerpo para ganar recorrido."},
+      {"cues": ["Banco a 30-45 grados", "Escápulas juntas y abajo", "Baja hasta la línea del pecho"], "avoid": "Rebotar la mancuerna en el pecho o arquear de más la espalda."},
+      {"cues": ["Codos un poco flexionados y fijos", "Junta las manos frente al pecho", "Pecho alto, sin encorvarte"], "avoid": "Convertirlo en un press doblando los codos."},
+      {"cues": ["Espalda y cabeza apoyadas en el suelo", "Codos suaves, como abrazando un barril", "Baja hasta que los codos toquen el suelo"], "avoid": "Soltar el peso de golpe al llegar abajo."},
+      {"cues": ["Cuerpo en línea de cabeza a talones", "Codos a unos 45 grados del cuerpo", "Baja profundo y controlado"], "avoid": "Dejar caer la cadera o subir la cola."},
+      {"cues": ["Torso un poco inclinado hacia delante", "Hombros lejos de las orejas", "Baja hasta que el brazo quede paralelo al suelo"], "avoid": "Bajar tanto que los hombros se van hacia delante y duelen."}
+    ],
+    "pecho-2": [
+      {"cues": ["Brazos estirados a la altura del pecho", "Separa la banda juntando escápulas", "Regresa despacio"], "avoid": "Subir los hombros hacia las orejas."},
+      {"cues": ["Pies firmes y escápulas juntas", "Mancuernas bajan a los lados del pecho", "Sube sin chocar las mancuernas"], "avoid": "Abrir los codos a 90 grados, que carga el hombro."},
+      {"cues": ["Poleas arriba, manos bajan hacia la cadera", "Codos un poco flexionados y fijos", "Aprieta el pecho abajo un segundo"], "avoid": "Mover el tronco para ayudarte."},
+      {"cues": ["Banco a 30-45 grados", "Empuja hacia arriba y un poco adentro", "Baja controlado hasta el pecho"], "avoid": "Perder el apoyo de la espalda en el banco."},
+      {"cues": ["Baja todo, sube a la mitad, baja y sube completo", "Hombros abajo y atrás", "Ritmo controlado"], "avoid": "Hacer el medio recorrido con rebote."},
+      {"cues": ["Manos un poco más abiertas que los hombros", "Abdomen y glúteos apretados", "Pecho cerca del suelo"], "avoid": "Hacer repeticiones a medias al llegar al fallo."}
+    ],
+    "triceps-1": [
+      {"cues": ["Codos pegados al costado", "Extiende hasta bloquear el codo", "Sube solo hasta 90 grados"], "avoid": "Mover los codos hacia delante y usar el hombro."},
+      {"cues": ["Codos apuntando al techo y quietos", "Baja las mancuernas junto a la cabeza", "Sube estirando los codos"], "avoid": "Abrir los codos hacia los lados."},
+      {"cues": ["Torso casi paralelo al suelo", "Brazo pegado al cuerpo, codo fijo", "Estira hasta atrás y aprieta"], "avoid": "Balancear el brazo para lanzar el peso."},
+      {"cues": ["Manos a la altura del pecho", "Empuja llevando el pecho arriba como cobra", "Usa los tríceps, no la espalda baja"], "avoid": "Hundir la zona lumbar para subir."}
+    ],
+    "triceps-2": [
+      {"cues": ["Codos apuntando al techo", "Baja la barra hacia la frente o cuello", "Sube extendiendo los codos"], "avoid": "Dejar que los codos se abran mucho."},
+      {"cues": ["De pie inclinado, brazos arriba con la polea", "Empuja hacia abajo y adelante estirando el codo", "Tronco quieto"], "avoid": "Doblar la cintura para mover el peso."},
+      {"cues": ["Cruza los cables frente a ti", "Extiende hacia abajo y afuera", "Codos fijos al costado"], "avoid": "Usar el hombro en vez del tríceps."},
+      {"cues": ["Manos en el borde del banco, dedos al frente", "Espalda cerca del banco", "Baja hasta 90 grados de codo"], "avoid": "Bajar demasiado y forzar el hombro."}
+    ],
+    "espalda-1": [
+      {"cues": ["Brazos estirados en la barra", "Baja solo las escápulas, sin doblar codos", "Pausa abajo un segundo"], "avoid": "Convertirlo en un jalón normal doblando los brazos."},
+      {"cues": ["Pecho alto, espalda recta", "Lleva los codos abiertos hacia atrás", "Junta escápulas al final"], "avoid": "Balancear el tronco hacia atrás."},
+      {"cues": ["Pecho hacia la barra", "Lleva los codos hacia las costillas", "Sube controlado hasta estirar"], "avoid": "Echarte muy atrás para mover el peso."},
+      {"cues": ["Brazos casi rectos", "Baja la barra hasta los muslos", "Siente el dorsal, no el tríceps"], "avoid": "Doblar los codos y hacer un pushdown."},
+      {"cues": ["Espalda apoyada en el banco", "Brazos casi rectos detrás de la cabeza", "Sube hasta encima del pecho"], "avoid": "Bajar más de lo que el hombro permite sin dolor."},
+      {"cues": ["Agarre un poco más ancho que los hombros", "Pecho hacia la barra", "Baja completo hasta estirar"], "avoid": "Patalear o balancearte para subir."}
+    ],
+    "espalda-2": [
+      {"cues": ["Polea a la altura de la cara", "Tira separando las manos hacia las orejas", "Codos altos"], "avoid": "Usar peso alto y tirar con la espalda baja."},
+      {"cues": ["Espalda recta, cadera atrás", "Lleva la barra al ombligo", "Codos cerca del cuerpo"], "avoid": "Redondear la espalda o levantar el tronco en cada repetición."},
+      {"cues": ["Pecho alto", "Codos hacia abajo y afuera", "Barra a la parte alta del pecho"], "avoid": "Llevar la barra detrás de la nuca."},
+      {"cues": ["Tronco inclinado y espalda recta", "Codos altos y abiertos", "Aprieta la parte alta de la espalda"], "avoid": "Encoger los hombros hacia las orejas."},
+      {"cues": ["Un brazo a la vez, tronco firme", "Codo alto hacia atrás", "Regresa despacio"], "avoid": "Girar el tronco para ayudarte."},
+      {"cues": ["Cuerpo recto como una plancha", "Pecho hacia la barra", "Baja hasta estirar los brazos"], "avoid": "Dejar caer la cadera."}
+    ],
+    "biceps-1": [
+      {"cues": ["Codos pegados al costado", "Sube sin mover los hombros", "Baja despacio"], "avoid": "Balancear el cuerpo para subir la barra."},
+      {"cues": ["Sube la mancuerna hacia el hombro contrario", "Codo fijo", "Palma mirando hacia adentro"], "avoid": "Subir el codo hacia delante."},
+      {"cues": ["Codos van hacia atrás mientras subes", "Manos pegadas al cuerpo", "Estira bien abajo"], "avoid": "Llevar los codos hacia delante."},
+      {"cues": ["Agarre supino cerrado", "Lleva el pecho a la barra", "Pausa y baja lento"], "avoid": "Soltar el peso de golpe al subir."}
+    ],
+    "biceps-2": [
+      {"cues": ["Palmas hacia ti", "Sube el pecho a la barra", "Al final cuelga y baja lo más lento posible"], "avoid": "Soltarte de golpe al bajar."},
+      {"cues": ["Pecho apoyado en el banco inclinado", "Brazos colgando vertical", "Sube sin mover el codo"], "avoid": "Levantar el pecho del banco."},
+      {"cues": ["De pie, codos al costado", "Gira la palma hacia arriba al subir", "Baja completo"], "avoid": "Echar la cadera hacia delante."},
+      {"cues": ["Banco a 45-60 grados", "Brazos colgando detrás del cuerpo", "Sube sin adelantar el codo"], "avoid": "Separar la cabeza y los hombros del banco."}
+    ],
+    "piernas-1": [
+      {"cues": ["Tronco apoyado en el banco", "Sube las piernas con los glúteos", "Sin arquear de más la espalda"], "avoid": "Lanzar las piernas con impulso."},
+      {"cues": ["Barra pegada a las piernas", "Espalda recta, pecho alto", "Empuja el suelo con los pies"], "avoid": "Redondear la espalda baja al levantar."},
+      {"cues": ["Codos altos, barra sobre los hombros", "Tronco erguido", "Baja con rodillas en línea con los pies"], "avoid": "Dejar caer los codos y que el tronco se vaya adelante."},
+      {"cues": ["Paso largo hacia atrás", "Rodilla de atrás baja cerca del suelo", "Peso en el talón de delante"], "avoid": "Que la rodilla de delante se vaya hacia adentro."},
+      {"cues": ["Rodillas alineadas con el eje de la máquina", "Baja el peso más lento de lo que lo subes", "Cadera quieta"], "avoid": "Levantar la cadera del asiento."},
+      {"cues": ["Sube lo más alto posible", "Pausa arriba un segundo", "Baja hasta estirar el gemelo"], "avoid": "Rebotar en la parte de abajo."}
+    ],
+    "piernas-2": [
+      {"cues": ["Banda tensa sobre la cabeza", "Brazos atrás de las orejas", "Baja con el pecho alto"], "avoid": "Dejar que los brazos se vayan adelante."},
+      {"cues": ["Pies a la anchura de los hombros", "Rodillas en línea con los pies", "Baja al menos hasta paralelo"], "avoid": "Que los talones se levanten del suelo."},
+      {"cues": ["Espalda alta apoyada en el banco", "Mentón hacia el pecho", "Aprieta glúteos arriba"], "avoid": "Arquear la espalda baja en vez de usar la cadera."},
+      {"cues": ["Banda detrás de las rodillas", "Espinillas verticales", "Siéntate hacia atrás con el tronco erguido"], "avoid": "Dejar que las rodillas se vayan adelante."},
+      {"cues": ["Rodillas apoyadas, cuerpo recto", "Baja lo más lento posible", "Ayúdate con las manos al subir si hace falta"], "avoid": "Doblar la cadera para que sea más fácil."},
+      {"cues": ["Peso sobre las rodillas", "Sube alto y pausa", "Baja hasta estirar"], "avoid": "Hacer recorridos cortos y rápidos."}
+    ],
+    "hombros-1": [
+      {"cues": ["Abdomen y glúteos apretados", "Sube la mancuerna en línea con la oreja", "Sin arquear la espalda"], "avoid": "Inclinarte hacia el lado contrario para empujar."},
+      {"cues": ["Codos un poco flexionados", "Sube hasta la altura de los hombros", "Lidera con los codos"], "avoid": "Encoger los hombros o balancear el cuerpo."},
+      {"cues": ["Tronco inclinado y espalda recta", "Codos abiertos hacia los lados", "Aprieta la parte de atrás del hombro"], "avoid": "Tirar con los bíceps doblando mucho el brazo."}
+    ],
+    "hombros-2": [
+      {"cues": ["Un impulso pequeño para subir", "Baja muy despacio", "Sostente con la otra mano"], "avoid": "Que el impulso haga todo el trabajo."},
+      {"cues": ["Pecho apoyado en banco inclinado", "Brazos casi rectos", "Sube hasta la altura de los ojos"], "avoid": "Levantar el pecho del banco."},
+      {"cues": ["Polea a la altura de la cara", "Separa las manos hacia las orejas", "Codos altos"], "avoid": "Usar demasiado peso y echarte atrás."}
+    ]
+  }
+}
