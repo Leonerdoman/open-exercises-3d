@@ -1,0 +1,295 @@
+{
+ "id": "gw-open-book",
+ "name": {
+  "en": "Open Book",
+  "es": "Libro abierto",
+  "fr": "Livre ouvert",
+  "de": "Offenes Buch",
+  "it": "Libro aperto",
+  "pt": "Livro aberto"
+ },
+ "steps": {
+  "en": [
+   "Bend your hips and knees, one knee on top of the other.",
+   "Reach your arms out in front of your chest, palms together.",
+   "Open the top arm in an arc behind you and follow it with your eyes.",
+   "Take one breath with your chest open and your knees together.",
+   "Come back slowly. Do them all, then change sides."
+  ],
+  "es": [
+   "Dobla la cadera y las rodillas, una encima de la otra.",
+   "Estira los brazos delante del pecho, con las palmas juntas.",
+   "Abre el brazo de arriba en arco hacia atrás y síguelo con la mirada.",
+   "Respira una vez con el pecho abierto, sin despegar las rodillas.",
+   "Vuelve despacio. Haz todas y cambia de lado."
+  ],
+  "fr": [
+   "Plie les hanches et les genoux, un genou sur l'autre.",
+   "Tends les bras devant la poitrine, paumes jointes.",
+   "Ouvre le bras du dessus en arc vers l'arrière et suis-le du regard.",
+   "Prends une respiration, la poitrine ouverte et les genoux joints.",
+   "Reviens lentement. Fais toutes les répétitions, puis change de côté."
+  ],
+  "de": [
+   "Beuge Hüften und Knie und lege ein Knie auf das andere.",
+   "Strecke die Arme vor der Brust aus, die Handflächen zusammen.",
+   "Öffne den oberen Arm im Bogen nach hinten und folge ihm mit dem Blick.",
+   "Nimm einen Atemzug mit offener Brust und geschlossenen Knien.",
+   "Komm langsam zurück. Mache alle Wiederholungen, dann wechsle die Seite."
+  ],
+  "it": [
+   "Piega anche e ginocchia, un ginocchio sull'altro.",
+   "Allunga le braccia davanti al petto con i palmi uniti.",
+   "Apri il braccio di sopra ad arco verso dietro e seguilo con lo sguardo.",
+   "Fai un respiro con il petto aperto e le ginocchia unite.",
+   "Torna lentamente. Fai tutte le ripetizioni, poi cambia lato."
+  ],
+  "pt": [
+   "Dobre o quadril e os joelhos, um joelho sobre o outro.",
+   "Estenda os braços à frente do peito, com as palmas juntas.",
+   "Abra o braço de cima em arco para trás e acompanhe com o olhar.",
+   "Respire uma vez com o peito aberto e os joelhos juntos.",
+   "Volte devagar. Faça todas as repetições e troque de lado."
+  ]
+ },
+ "description": {
+  "en": "On your side, the top arm opens in an arc to the floor behind you and the knees do not move.",
+  "es": "Tumbado de lado, el brazo de arriba se abre en arco hacia el suelo de detrás y las rodillas no se mueven."
+ },
+ "guide": {
+  "es": {
+   "setup": "Túmbate de lado en una esterilla, con un cojín bajo la cabeza si te hace falta.",
+   "feel": "Un estiramiento suave en el pecho y en la parte alta de la espalda.",
+   "mistakes": [
+    "Separar o girar las rodillas",
+    "Forzar el brazo hasta el suelo",
+    "Moverte deprisa"
+   ],
+   "safety": "El brazo no tiene que tocar el suelo. Para antes de que duela el hombro."
+  },
+  "en": {
+   "setup": "Lie on your side on a mat, with a cushion under your head if you need one.",
+   "feel": "A gentle stretch in your chest and upper back.",
+   "mistakes": [
+    "Letting your knees part or turn",
+    "Forcing the arm down to the floor",
+    "Moving fast"
+   ],
+   "safety": "The arm does not have to touch the floor. Stop before your shoulder hurts."
+  }
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "rotation"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-1868",
+  "wger-1861"
+ ],
+ "alternatives": [
+  "wger-1861",
+  "wger-1868"
+ ],
+ "images": {
+  "width": 614,
+  "height": 526,
+  "thumb": "images/gw-open-book/thumb.webp",
+  "card": "images/gw-open-book/card.webp",
+  "start": "images/gw-open-book/start.webp",
+  "end": "images/gw-open-book/end.webp",
+  "between": [
+   "images/gw-open-book/between-1.webp",
+   "images/gw-open-book/between-2.webp",
+   "images/gw-open-book/between-3.webp",
+   "images/gw-open-book/between-4.webp",
+   "images/gw-open-book/between-5.webp"
+  ],
+  "animation": "images/gw-open-book/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-open-book",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

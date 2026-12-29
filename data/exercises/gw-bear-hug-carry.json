@@ -1,0 +1,350 @@
+{
+ "id": "gw-bear-hug-carry",
+ "name": {
+  "en": "Bear Hug Plate Carry",
+  "es": "Paseo abrazando un disco",
+  "fr": "Marche en serrant un disque contre soi",
+  "de": "Bear Hug Carry mit Hantelscheibe",
+  "it": "Camminata abbracciando un disco",
+  "pt": "Caminhada abraçando uma anilha"
+ },
+ "steps": {
+  "en": [
+   "Pick the plate up from a bench, with your legs bent and your back straight.",
+   "Hug it to your chest with your forearms and keep your fingers loose.",
+   "Stand tall, with your ribs over your hips.",
+   "Walk with short steps and keep breathing.",
+   "Put the plate back on the bench by bending your legs."
+  ],
+  "es": [
+   "Coge el disco desde un banco, con las piernas dobladas y la espalda recta.",
+   "Abrázalo contra el pecho con los antebrazos y deja los dedos sueltos.",
+   "Ponte recto, con las costillas sobre la cadera.",
+   "Camina con pasos cortos y sigue respirando.",
+   "Deja el disco en el banco doblando las piernas."
+  ],
+  "fr": [
+   "Prends le disque sur un banc, les jambes pliées et le dos droit.",
+   "Serre-le contre la poitrine avec les avant-bras et garde les doigts relâchés.",
+   "Tiens-toi droit, les côtes au-dessus des hanches.",
+   "Marche à petits pas et continue de respirer.",
+   "Repose le disque sur le banc en pliant les jambes."
+  ],
+  "de": [
+   "Nimm die Scheibe von einer Bank, die Beine gebeugt und der Rücken gerade.",
+   "Drücke sie mit den Unterarmen an die Brust und lass die Finger locker.",
+   "Steh aufrecht, die Rippen über der Hüfte.",
+   "Gehe mit kurzen Schritten und atme weiter.",
+   "Lege die Scheibe mit gebeugten Beinen zurück auf die Bank."
+  ],
+  "it": [
+   "Prendi il disco da una panca, con le gambe piegate e la schiena dritta.",
+   "Stringilo al petto con gli avambracci e tieni le dita morbide.",
+   "Stai dritto, con le costole sopra le anche.",
+   "Cammina a passi corti e continua a respirare.",
+   "Rimetti il disco sulla panca piegando le gambe."
+  ],
+  "pt": [
+   "Pegue a anilha de um banco, com as pernas dobradas e as costas retas.",
+   "Abrace-a contra o peito com os antebraços e deixe os dedos soltos.",
+   "Fique ereto, com as costelas sobre o quadril.",
+   "Ande com passos curtos e continue respirando.",
+   "Devolva a anilha ao banco dobrando as pernas."
+  ]
+ },
+ "description": {
+  "en": "Walking with a plate hugged to the chest. The forearms hold it, not the fingers.",
+  "es": "Caminar con un disco abrazado al pecho. Lo sujetan los antebrazos y no los dedos."
+ },
+ "guide": {
+  "es": {
+   "setup": "Elige un disco ligero para empezar y busca un pasillo libre.",
+   "feel": "En la espalda, el abdomen y los brazos.",
+   "mistakes": [
+    "Echar el tronco hacia atrás",
+    "Sujetar el disco con los dedos",
+    "Aguantar la respiración"
+   ],
+   "safety": "Mira por dónde pisas y deja el disco antes de perder la postura."
+  },
+  "en": {
+   "setup": "Choose a light plate to start with and find a clear lane.",
+   "feel": "In your back, your abs and your arms.",
+   "mistakes": [
+    "Leaning your trunk back",
+    "Holding the plate with your fingers",
+    "Holding your breath"
+   ],
+   "safety": "Watch where you step and put the plate down before you lose your posture."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "traps",
+   "biceps",
+   "abs",
+   "glutes",
+   "obliques",
+   "shoulders",
+   "calves",
+   "chest"
+  ],
+  "groups": {
+   "abs": 0.4,
+   "biceps": 0.5,
+   "calves": 0.3,
+   "chest": 0.3,
+   "glutes": 0.4,
+   "lower_back": 1,
+   "obliques": 0.4,
+   "shoulders": 0.4,
+   "traps": 0.6
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "transversospinales": 0.7,
+   "rhomboids": 0.6,
+   "traps_middle": 0.6,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "delt_front": 0.4,
+   "external_oblique": 0.4,
+   "glute_med": 0.4,
+   "internal_oblique": 0.4,
+   "quadratus_lumborum": 0.4,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "transversus_abdominis": 0.4,
+   "gastrocnemius": 0.3,
+   "glute_max": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "soleus": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "lower_back"
+   ],
+   "secondary": [
+    "upper_back",
+    "biceps",
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "plate"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "carry"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-31",
+  "wger-458"
+ ],
+ "alternatives": [
+  "wger-458",
+  "wger-580"
+ ],
+ "images": {
+  "width": 480,
+  "height": 601,
+  "thumb": "images/gw-bear-hug-carry/thumb.webp",
+  "card": "images/gw-bear-hug-carry/card.webp",
+  "start": "images/gw-bear-hug-carry/start.webp",
+  "end": "images/gw-bear-hug-carry/end.webp",
+  "between": [
+   "images/gw-bear-hug-carry/between-1.webp",
+   "images/gw-bear-hug-carry/between-2.webp",
+   "images/gw-bear-hug-carry/between-3.webp",
+   "images/gw-bear-hug-carry/between-4.webp",
+   "images/gw-bear-hug-carry/between-5.webp"
+  ],
+  "back": [
+   "images/gw-bear-hug-carry/back-1.webp",
+   "images/gw-bear-hug-carry/back-2.webp",
+   "images/gw-bear-hug-carry/back-3.webp",
+   "images/gw-bear-hug-carry/back-4.webp",
+   "images/gw-bear-hug-carry/back-5.webp"
+  ],
+  "cycle": 1.15,
+  "animation": "images/gw-bear-hug-carry/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-bear-hug-carry",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

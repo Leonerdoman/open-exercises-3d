@@ -1,0 +1,330 @@
+{
+ "id": "gw-neutral-pulldown-upright",
+ "name": {
+  "en": "Neutral-Grip Lat Pulldown, Upright",
+  "es": "Jalón al pecho con agarre neutro",
+  "fr": "Tirage vertical en prise neutre, buste droit",
+  "de": "Latzug mit neutralem Griff, aufrecht",
+  "it": "Lat machine presa neutra, busto eretto",
+  "pt": "Puxada com pegada neutra, tronco ereto"
+ },
+ "steps": {
+  "en": [
+   "Sit upright, with your thighs under the pad and your feet on the floor.",
+   "Hold with your palms facing each other and your arms straight.",
+   "Breathe out and bring your elbows down, close to your body.",
+   "Bring the handle to your upper chest without moving your trunk.",
+   "Breathe in and let it rise slowly until your arms are straight."
+  ],
+  "es": [
+   "Siéntate erguido, con los muslos bajo el rodillo y los pies en el suelo.",
+   "Agarra con las palmas enfrentadas y los brazos estirados.",
+   "Suelta el aire y lleva los codos hacia abajo, cerca del cuerpo.",
+   "Acerca el agarre a la parte alta del pecho sin mover el tronco.",
+   "Coge aire y sube despacio hasta estirar los brazos."
+  ],
+  "fr": [
+   "Assieds-toi droit, les cuisses sous le coussin et les pieds au sol.",
+   "Tiens la poignée paumes face à face, les bras tendus.",
+   "Expire et descends les coudes près du corps.",
+   "Amène la poignée vers le haut de la poitrine sans bouger le buste.",
+   "Inspire et laisse remonter lentement jusqu'à ce que les bras soient tendus."
+  ],
+  "de": [
+   "Setze dich aufrecht hin, die Oberschenkel unter dem Polster und die Füße am Boden.",
+   "Greife mit zueinander zeigenden Handflächen und gestreckten Armen.",
+   "Atme aus und führe die Ellbogen nah am Körper nach unten.",
+   "Ziehe den Griff zur oberen Brust, ohne den Oberkörper zu bewegen.",
+   "Atme ein und lass ihn langsam hoch, bis die Arme gestreckt sind."
+  ],
+  "it": [
+   "Siediti eretto, con le cosce sotto il cuscino e i piedi a terra.",
+   "Impugna con i palmi uno di fronte all'altro e le braccia tese.",
+   "Espira e porta i gomiti in basso, vicino al corpo.",
+   "Avvicina la maniglia alla parte alta del petto senza muovere il busto.",
+   "Inspira e lascia risalire lentamente finché le braccia sono tese."
+  ],
+  "pt": [
+   "Sente-se ereto, com as coxas sob o apoio e os pés no chão.",
+   "Segure com as palmas voltadas uma para a outra e os braços estendidos.",
+   "Expire e leve os cotovelos para baixo, perto do corpo.",
+   "Aproxime o puxador da parte alta do peito sem mover o tronco.",
+   "Inspire e deixe subir devagar até os braços ficarem estendidos."
+  ]
+ },
+ "description": {
+  "en": "Pulldown with the palms facing each other and the trunk upright, with no swing back.",
+  "es": "Jalón con las palmas enfrentadas y el tronco erguido, sin balanceo hacia atrás."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un agarre de triángulo o paralelo en la polea alta. Ajusta el rodillo para fijar los muslos.",
+   "feel": "En los lados de la espalda y un poco en los bíceps.",
+   "mistakes": [
+    "Balancearte hacia atrás para tirar",
+    "Encoger los hombros",
+    "Dejar subir el peso de golpe"
+   ],
+   "safety": "Si tienes que balancearte, baja el peso."
+  },
+  "en": {
+   "setup": "Attach a triangle or parallel handle to the high pulley. Set the pad to hold your thighs.",
+   "feel": "In the sides of your back and a little in your biceps.",
+   "mistakes": [
+    "Swinging back to pull",
+    "Shrugging your shoulders",
+    "Letting the weight shoot up"
+   ],
+   "safety": "If you have to swing, use less weight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "traps",
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "biceps": 0.6,
+   "chest": 0.3,
+   "forearms": 0.6,
+   "lats": 1,
+   "shoulders": 0.3,
+   "traps": 0.5
+  },
+  "shares": {
+   "latissimus": 1,
+   "teres_major": 0.8,
+   "biceps_brachii": 0.6,
+   "brachialis": 0.6,
+   "brachioradialis": 0.6,
+   "rhomboids": 0.5,
+   "traps_lower": 0.5,
+   "finger_flexors": 0.4,
+   "delt_rear": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "traps_middle": 0.3,
+   "hand": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back",
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": "lat_pulldown",
+ "region": [
+  "back",
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "neutral-grip pull"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1136",
+  "wger-695",
+  "wger-158"
+ ],
+ "alternatives": [
+  "wger-1136",
+  "wger-695",
+  "wger-1696"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/gw-neutral-pulldown-upright/thumb.webp",
+  "card": "images/gw-neutral-pulldown-upright/card.webp",
+  "start": "images/gw-neutral-pulldown-upright/start.webp",
+  "end": "images/gw-neutral-pulldown-upright/end.webp",
+  "between": [
+   "images/gw-neutral-pulldown-upright/between-1.webp",
+   "images/gw-neutral-pulldown-upright/between-2.webp",
+   "images/gw-neutral-pulldown-upright/between-3.webp",
+   "images/gw-neutral-pulldown-upright/between-4.webp",
+   "images/gw-neutral-pulldown-upright/between-5.webp"
+  ],
+  "animation": "images/gw-neutral-pulldown-upright/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-neutral-pulldown-upright",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

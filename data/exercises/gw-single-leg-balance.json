@@ -1,0 +1,305 @@
+{
+ "id": "gw-single-leg-balance",
+ "name": {
+  "en": "Single-Leg Balance",
+  "es": "Equilibrio a una pierna",
+  "fr": "Équilibre sur une jambe",
+  "de": "Einbeinstand",
+  "it": "Equilibrio su una gamba",
+  "pt": "Equilíbrio em uma perna"
+ },
+ "steps": {
+  "en": [
+   "Stand tall, with one hand near the support.",
+   "Move your weight onto one leg, with a soft knee.",
+   "Raise the other knee in front of you.",
+   "Look at a fixed point and hold while you breathe.",
+   "Lower your foot with control and change legs."
+  ],
+  "es": [
+   "Ponte erguido, con una mano cerca del apoyo.",
+   "Pasa el peso a una pierna, con la rodilla suelta.",
+   "Sube la otra rodilla delante de ti.",
+   "Mira un punto fijo y aguanta mientras respiras.",
+   "Baja el pie con control y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens-toi droit, une main près de l'appui.",
+   "Passe ton poids sur une jambe, le genou souple.",
+   "Lève l'autre genou devant toi.",
+   "Regarde un point fixe et tiens en respirant.",
+   "Repose le pied en contrôlant et change de jambe."
+  ],
+  "de": [
+   "Steh aufrecht, eine Hand nah an der Stütze.",
+   "Verlagere dein Gewicht auf ein Bein, das Knie bleibt locker.",
+   "Hebe das andere Knie vor dir an.",
+   "Schau auf einen festen Punkt, halte und atme dabei.",
+   "Setze den Fuß kontrolliert ab und wechsle das Bein."
+  ],
+  "it": [
+   "Stai eretto, con una mano vicino all'appoggio.",
+   "Sposta il peso su una gamba, con il ginocchio morbido.",
+   "Solleva l'altro ginocchio davanti a te.",
+   "Guarda un punto fisso e tieni mentre respiri.",
+   "Abbassa il piede con controllo e cambia gamba."
+  ],
+  "pt": [
+   "Fique ereto, com uma mão perto do apoio.",
+   "Passe o peso para uma perna, com o joelho solto.",
+   "Suba o outro joelho à sua frente.",
+   "Olhe para um ponto fixo e segure enquanto respira.",
+   "Desça o pé com controle e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Keeping your balance on one leg, with the other knee up.",
+  "es": "Mantener el equilibrio sobre una pierna, con la otra rodilla arriba."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ponte junto a una pared, una encimera o una silla firme.",
+   "feel": "En el pie y el tobillo que trabajan para no caerte, y en el lado de la cadera.",
+   "mistakes": [
+    "Bloquear la rodilla",
+    "Dejar caer un lado de la cadera",
+    "Mirar al suelo"
+   ],
+   "safety": "Apóyate con los dedos si hace falta y suéltate poco a poco."
+  },
+  "en": {
+   "setup": "Stand next to a wall, a worktop or a firm chair.",
+   "feel": "In your foot and ankle, which work to keep you up, and in the side of your hip.",
+   "mistakes": [
+    "Locking your knee",
+    "Letting one side of your hips drop",
+    "Looking at the floor"
+   ],
+   "safety": "Use your fingertips on the support if you need to, and let go little by little."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "glutes"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "groups": {
+   "calves": 0.5,
+   "glutes": 0.5,
+   "quads": 0.2
+  },
+  "shares": {
+   "fibularis": 0.5,
+   "foot": 0.5,
+   "glute_med": 0.5,
+   "deep_calf": 0.4,
+   "soleus": 0.4,
+   "tibialis_anterior": 0.4,
+   "glute_min": 0.3,
+   "iliopsoas": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": [
+    "calves",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "single-leg balance"
+ },
+ "one_side": true,
+ "hold": true,
+ "similar": [
+  "gw-running-man-hold",
+  "wger-2006"
+ ],
+ "alternatives": [
+  "gw-running-man-hold"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/gw-single-leg-balance/thumb.webp",
+  "card": "images/gw-single-leg-balance/card.webp",
+  "still": "images/gw-single-leg-balance/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-balance",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "id": "gw-dead-bug-heel-slide",
+ "name": {
+  "en": "Dead Bug Heel Slide",
+  "es": "Dead bug con talón deslizado",
+  "fr": "Dead bug avec glissement du talon",
+  "de": "Dead Bug mit gleitender Ferse",
+  "it": "Dead bug con scivolamento del tallone",
+  "pt": "Dead bug com deslizamento do calcanhar"
+ },
+ "steps": {
+  "en": [
+   "Lift one leg with the hip and the knee at right angles. The other foot stays on the floor.",
+   "Reach to the ceiling with the arm opposite the lifted leg.",
+   "Press your lower back gently into the floor.",
+   "Breathe out and slide the heel until the leg is almost straight.",
+   "Breathe in and come back slowly. Do them all, then change sides."
+  ],
+  "es": [
+   "Levanta una pierna con la cadera y la rodilla en ángulo recto. El otro pie queda en el suelo.",
+   "Estira hacia el techo el brazo contrario a la pierna levantada.",
+   "Pega con suavidad la zona lumbar al suelo.",
+   "Suelta el aire y desliza el talón hasta casi estirar la pierna.",
+   "Coge aire y vuelve despacio. Haz todas y cambia de lado."
+  ],
+  "fr": [
+   "Lève une jambe, la hanche et le genou à angle droit. L'autre pied reste au sol.",
+   "Tends vers le plafond le bras opposé à la jambe levée.",
+   "Appuie doucement le bas du dos contre le sol.",
+   "Expire et fais glisser le talon jusqu'à ce que la jambe soit presque tendue.",
+   "Inspire et reviens lentement. Fais toutes les répétitions, puis change de côté."
+  ],
+  "de": [
+   "Hebe ein Bein an, Hüfte und Knie im rechten Winkel. Der andere Fuß bleibt am Boden.",
+   "Strecke den Arm der Gegenseite zur Decke.",
+   "Drücke den unteren Rücken sanft in den Boden.",
+   "Atme aus und lass die Ferse gleiten, bis das Bein fast gestreckt ist.",
+   "Atme ein und komm langsam zurück. Mache alle Wiederholungen, dann wechsle die Seite."
+  ],
+  "it": [
+   "Solleva una gamba con anca e ginocchio ad angolo retto. L'altro piede resta a terra.",
+   "Allunga verso il soffitto il braccio opposto alla gamba sollevata.",
+   "Premi delicatamente la zona lombare sul pavimento.",
+   "Espira e fai scivolare il tallone finché la gamba è quasi tesa.",
+   "Inspira e torna lentamente. Fai tutte le ripetizioni, poi cambia lato."
+  ],
+  "pt": [
+   "Levante uma perna com o quadril e o joelho em ângulo reto. O outro pé fica no chão.",
+   "Estenda para o teto o braço oposto à perna levantada.",
+   "Pressione de leve a lombar contra o chão.",
+   "Expire e deslize o calcanhar até a perna ficar quase estendida.",
+   "Inspire e volte devagar. Faça todas as repetições e troque de lado."
+  ]
+ },
+ "description": {
+  "en": "Abdominal control on your back: one leg stays up and the other heel slides along the floor while the back stays down.",
+  "es": "Control del abdomen boca arriba: una pierna se queda en alto y el otro talón se desliza por el suelo sin que la espalda se despegue."
+ },
+ "guide": {
+  "es": {
+   "setup": "Túmbate boca arriba en una esterilla. Un suelo liso o un calcetín ayudan a que el talón se deslice.",
+   "feel": "En el abdomen, por delante y a los lados.",
+   "mistakes": [
+    "Despegar la zona lumbar del suelo",
+    "Mover la pierna que está en alto",
+    "Aguantar la respiración"
+   ],
+   "safety": "Desliza el talón solo hasta donde la espalda siga pegada al suelo."
+  },
+  "en": {
+   "setup": "Lie on your back on a mat. A smooth floor or a sock helps the heel to slide.",
+   "feel": "In your abs, at the front and the sides.",
+   "mistakes": [
+    "Letting your lower back leave the floor",
+    "Moving the leg that is up",
+    "Holding your breath"
+   ],
+   "safety": "Slide the heel only as far as your back stays on the floor."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "quads"
+  ],
+  "groups": {
+   "abs": 0.6,
+   "obliques": 0.5,
+   "quads": 0.4
+  },
+  "shares": {
+   "transversus_abdominis": 0.6,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "rectus_lower": 0.5,
+   "rectus_upper": 0.5,
+   "iliopsoas": 0.4,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "dead bug"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-1572",
+  "everkinetic-122"
+ ],
+ "alternatives": [
+  "wger-1572",
+  "wger-458",
+  "gw-breathing-360"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/gw-dead-bug-heel-slide/thumb.webp",
+  "card": "images/gw-dead-bug-heel-slide/card.webp",
+  "start": "images/gw-dead-bug-heel-slide/start.webp",
+  "end": "images/gw-dead-bug-heel-slide/end.webp",
+  "between": [
+   "images/gw-dead-bug-heel-slide/between-1.webp",
+   "images/gw-dead-bug-heel-slide/between-2.webp",
+   "images/gw-dead-bug-heel-slide/between-3.webp",
+   "images/gw-dead-bug-heel-slide/between-4.webp",
+   "images/gw-dead-bug-heel-slide/between-5.webp"
+  ],
+  "animation": "images/gw-dead-bug-heel-slide/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-dead-bug-heel-slide",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

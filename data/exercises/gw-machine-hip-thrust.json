@@ -1,0 +1,332 @@
+{
+ "id": "gw-machine-hip-thrust",
+ "name": {
+  "en": "Machine Hip Thrust",
+  "es": "Hip thrust en máquina",
+  "fr": "Hip thrust à la machine",
+  "de": "Hip Thrust an der Maschine",
+  "it": "Hip thrust alla macchina",
+  "pt": "Hip thrust na máquina"
+ },
+ "steps": {
+  "en": [
+   "Rest your upper back on the pad with your feet flat, hip-width apart.",
+   "Hold the handles and look forward.",
+   "Breathe out and push through your heels to raise your hips.",
+   "Stop when shoulders, hips and knees are in line and squeeze your glutes.",
+   "Breathe in and lower slowly."
+  ],
+  "es": [
+   "Apoya la parte alta de la espalda en el respaldo y los pies planos, a la anchura de la cadera.",
+   "Coge las asas y mira al frente.",
+   "Suelta el aire y empuja con los talones para subir la cadera.",
+   "Para cuando hombros, cadera y rodillas estén en línea y aprieta los glúteos.",
+   "Coge aire y baja despacio."
+  ],
+  "fr": [
+   "Appuie le haut du dos sur le coussin, les pieds à plat, écartés de la largeur des hanches.",
+   "Tiens les poignées et regarde devant toi.",
+   "Expire et pousse dans les talons pour monter les hanches.",
+   "Arrête-toi quand les épaules, les hanches et les genoux sont alignés et contracte les fessiers.",
+   "Inspire et redescends lentement."
+  ],
+  "de": [
+   "Lehne den oberen Rücken an das Polster, die Füße flach und hüftbreit.",
+   "Halte die Griffe fest und schau nach vorn.",
+   "Atme aus und drücke durch die Fersen, um die Hüfte zu heben.",
+   "Stoppe, wenn Schultern, Hüfte und Knie eine Linie bilden, und spanne den Po an.",
+   "Atme ein und senke langsam ab."
+  ],
+  "it": [
+   "Appoggia la parte alta della schiena sul cuscino, con i piedi piatti alla larghezza delle anche.",
+   "Tieni le maniglie e guarda avanti.",
+   "Espira e spingi con i talloni per sollevare le anche.",
+   "Fermati quando spalle, anche e ginocchia sono in linea e contrai i glutei.",
+   "Inspira e scendi lentamente."
+  ],
+  "pt": [
+   "Apoie a parte alta das costas no encosto, com os pés planos na largura do quadril.",
+   "Segure os apoios e olhe para a frente.",
+   "Expire e empurre com os calcanhares para subir o quadril.",
+   "Pare quando ombros, quadril e joelhos estiverem alinhados e contraia os glúteos.",
+   "Inspire e desça devagar."
+  ]
+ },
+ "description": {
+  "en": "Glute machine: upper back on a low pad, a pad across the hips, and the hips rise until the body is in line.",
+  "es": "Máquina de glúteo: la parte alta de la espalda en un apoyo bajo, una almohadilla sobre la cadera y la cadera sube hasta quedar en línea."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta la almohadilla para que quede en el pliegue de la cadera. Empieza con poco peso.",
+   "feel": "En los glúteos y algo en la parte de atrás de los muslos.",
+   "mistakes": [
+    "Arquear la zona lumbar arriba",
+    "Dejar que las rodillas se junten",
+    "Rebotar abajo"
+   ],
+   "safety": "Suelta el seguro solo cuando la almohadilla esté bien colocada, y vuelve a ponerlo antes de levantarte."
+  },
+  "en": {
+   "setup": "Set the pad so it sits in the fold of your hips. Start with a light weight.",
+   "feel": "In your glutes and a little in the back of your thighs.",
+   "mistakes": [
+    "Arching your lower back at the top",
+    "Letting your knees fall in",
+    "Bouncing at the bottom"
+   ],
+   "safety": "Release the safety only when the pad is in place, and put it back before you get up."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "adductors": 0.5,
+   "glutes": 1,
+   "hamstrings": 0.5,
+   "lower_back": 0.4,
+   "quads": 0.4
+  },
+  "shares": {
+   "glute_max": 1,
+   "adductor_magnus": 0.5,
+   "biceps_femoris": 0.5,
+   "glute_med": 0.5,
+   "erector_spinae": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "vastus_intermedius": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4,
+   "glute_min": 0.3,
+   "transversospinales": 0.3,
+   "rectus_femoris": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "quads"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hip_thrust",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hip thrust"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1642",
+  "wger-265"
+ ],
+ "alternatives": [
+  "wger-1642",
+  "wger-1131",
+  "everkinetic-453",
+  "wger-265"
+ ],
+ "images": {
+  "width": 618,
+  "height": 575,
+  "thumb": "images/gw-machine-hip-thrust/thumb.webp",
+  "card": "images/gw-machine-hip-thrust/card.webp",
+  "start": "images/gw-machine-hip-thrust/start.webp",
+  "end": "images/gw-machine-hip-thrust/end.webp",
+  "between": [
+   "images/gw-machine-hip-thrust/between-1.webp",
+   "images/gw-machine-hip-thrust/between-2.webp",
+   "images/gw-machine-hip-thrust/between-3.webp",
+   "images/gw-machine-hip-thrust/between-4.webp",
+   "images/gw-machine-hip-thrust/between-5.webp"
+  ],
+  "animation": "images/gw-machine-hip-thrust/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-machine-hip-thrust",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

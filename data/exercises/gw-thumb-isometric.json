@@ -1,0 +1,288 @@
+{
+ "id": "gw-thumb-isometric",
+ "name": {
+  "en": "Isometric Thumb Extension",
+  "es": "Isométrico de pulgar",
+  "fr": "Extension isométrique du pouce",
+  "de": "Isometrische Daumenstreckung",
+  "it": "Estensione isometrica del pollice",
+  "pt": "Extensão isométrica do polegar"
+ },
+ "steps": {
+  "en": [
+   "Hold your thumb with the other hand, without squeezing.",
+   "Push up with the thumb, and do not let it move with the other hand.",
+   "Start gently and build the push little by little.",
+   "Hold while you breathe, then let go slowly."
+  ],
+  "es": [
+   "Sujeta el pulgar con la otra mano, sin apretar.",
+   "Empuja con el pulgar hacia arriba, y con la otra mano no dejes que se mueva.",
+   "Empieza flojo y sube la fuerza poco a poco.",
+   "Aguanta mientras respiras y afloja despacio."
+  ],
+  "fr": [
+   "Tiens ton pouce avec l'autre main, sans serrer.",
+   "Pousse le pouce vers le haut et empêche-le de bouger avec l'autre main.",
+   "Commence doucement et augmente la poussée peu à peu.",
+   "Tiens en respirant, puis relâche lentement."
+  ],
+  "de": [
+   "Halte den Daumen mit der anderen Hand, ohne zu quetschen.",
+   "Drücke den Daumen nach oben und lass ihn mit der anderen Hand nicht nachgeben.",
+   "Beginne sanft und steigere den Druck nach und nach.",
+   "Halte und atme dabei weiter, dann löse langsam."
+  ],
+  "it": [
+   "Tieni il pollice con l'altra mano, senza stringere.",
+   "Spingi il pollice verso l'alto e con l'altra mano non lasciarlo muovere.",
+   "Comincia piano e aumenta la spinta poco a poco.",
+   "Tieni mentre respiri, poi rilascia lentamente."
+  ],
+  "pt": [
+   "Segure o polegar com a outra mão, sem apertar.",
+   "Empurre o polegar para cima e não deixe que ele se mova com a outra mão.",
+   "Comece de leve e aumente a força aos poucos.",
+   "Segure enquanto respira e solte devagar."
+  ]
+ },
+ "description": {
+  "en": "The thumb pushes up against the other hand and nothing moves.",
+  "es": "El pulgar empuja hacia arriba contra la otra mano y nada se mueve."
+ },
+ "guide": {
+  "es": {
+   "setup": "Siéntate con el antebrazo apoyado en una mesa, la muñeca recta y el pulgar hacia arriba.",
+   "feel": "En la base del pulgar y en el lado del antebrazo, sin dolor.",
+   "mistakes": [
+    "Doblar la muñeca",
+    "Empujar de golpe",
+    "Aguantar la respiración"
+   ],
+   "safety": "Empuja solo con una fuerza que no duela."
+  },
+  "en": {
+   "setup": "Sit with your forearm on a table, your wrist straight and your thumb up.",
+   "feel": "At the base of your thumb and along the side of the forearm, without pain.",
+   "mistakes": [
+    "Bending your wrist",
+    "Pushing suddenly",
+    "Holding your breath"
+   ],
+   "safety": "Push only as hard as does not hurt."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "forearms": 0.5
+  },
+  "shares": {
+   "finger_extensors": 0.5,
+   "hand": 0.5,
+   "wrist_extensors": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "forearms"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "isometric hold"
+ },
+ "one_side": true,
+ "hold": true,
+ "similar": [
+  "gw-band-radial-deviation"
+ ],
+ "alternatives": [
+  "gw-band-radial-deviation"
+ ],
+ "images": {
+  "width": 544,
+  "height": 363,
+  "thumb": "images/gw-thumb-isometric/thumb.webp",
+  "card": "images/gw-thumb-isometric/card.webp",
+  "still": "images/gw-thumb-isometric/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-thumb-isometric",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

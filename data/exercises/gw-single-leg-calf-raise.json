@@ -1,0 +1,312 @@
+{
+ "id": "gw-single-leg-calf-raise",
+ "name": {
+  "en": "Single-Leg Calf Raise on a Step",
+  "es": "Elevación de gemelo a una pierna en escalón",
+  "fr": "Extension mollet sur une jambe, sur une marche",
+  "de": "Einbeiniges Wadenheben auf einer Stufe",
+  "it": "Calf raise su una gamba su un gradino",
+  "pt": "Elevação de panturrilha com uma perna no degrau"
+ },
+ "steps": {
+  "en": [
+   "Put the front of one foot on the edge and one hand on the wall.",
+   "Lift the other foot and keep your knee almost straight.",
+   "Lower your heel slowly below the edge.",
+   "Rise as high as you can, without your ankle rolling to one side.",
+   "Hold for a second. Do them all, then change legs."
+  ],
+  "es": [
+   "Apoya la parte de delante de un pie en el borde y una mano en la pared.",
+   "Levanta el otro pie y mantén la rodilla casi recta.",
+   "Baja el talón despacio por debajo del borde.",
+   "Sube todo lo que puedas, sin que el tobillo se vaya a un lado.",
+   "Aguanta un segundo. Haz todas y cambia de pierna."
+  ],
+  "fr": [
+   "Pose l'avant d'un pied sur le bord et une main sur le mur.",
+   "Lève l'autre pied et garde le genou presque tendu.",
+   "Descends lentement le talon sous le niveau du bord.",
+   "Monte aussi haut que possible, sans que la cheville parte sur le côté.",
+   "Tiens une seconde. Fais toutes les répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Stelle den vorderen Teil eines Fußes auf die Kante und eine Hand an die Wand.",
+   "Hebe den anderen Fuß und halte das Knie fast gestreckt.",
+   "Senke die Ferse langsam unter die Kante.",
+   "Drücke dich so hoch wie möglich, ohne dass der Knöchel zur Seite kippt.",
+   "Halte eine Sekunde. Mache alle Wiederholungen, dann wechsle das Bein."
+  ],
+  "it": [
+   "Metti l'avampiede di un piede sul bordo e una mano sul muro.",
+   "Solleva l'altro piede e tieni il ginocchio quasi dritto.",
+   "Abbassa lentamente il tallone sotto il bordo.",
+   "Sali più in alto che puoi, senza che la caviglia ceda di lato.",
+   "Tieni un secondo. Fai tutte le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Apoie a parte da frente de um pé na borda e uma mão na parede.",
+   "Levante o outro pé e mantenha o joelho quase estendido.",
+   "Desça o calcanhar devagar abaixo da borda.",
+   "Suba o máximo que puder, sem deixar o tornozelo virar para o lado.",
+   "Segure um segundo. Faça todas as repetições e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Standing on the ball of one foot on the edge of a step, the heel goes from below the edge to full height.",
+  "es": "De pie sobre la punta de un pie en el borde de un escalón, el talón va de debajo del borde hasta arriba del todo."
+ },
+ "guide": {
+  "es": {
+   "setup": "Usa un escalón firme junto a una pared o una barandilla.",
+   "feel": "En la pantorrilla de la pierna apoyada.",
+   "mistakes": [
+    "Rebotar abajo",
+    "Quedarte a medio recorrido",
+    "Doblar la rodilla para ayudarte"
+   ],
+   "safety": "Ten siempre una mano en un apoyo. Empieza con las dos piernas si una es demasiado."
+  },
+  "en": {
+   "setup": "Use a firm step next to a wall or a rail.",
+   "feel": "In the calf of the standing leg.",
+   "mistakes": [
+    "Bouncing at the bottom",
+    "Stopping halfway",
+    "Bending your knee to help"
+   ],
+   "safety": "Always keep one hand on a support. Start with both legs if one is too much."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "groups": {
+   "calves": 1,
+   "glutes": 0.2
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.5,
+   "fibularis": 0.5,
+   "foot": 0.4,
+   "plantaris": 0.4,
+   "glute_med": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-1243",
+  "everkinetic-1027"
+ ],
+ "alternatives": [
+  "wger-1243",
+  "everkinetic-1034",
+  "wger-622"
+ ],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/gw-single-leg-calf-raise/thumb.webp",
+  "card": "images/gw-single-leg-calf-raise/card.webp",
+  "start": "images/gw-single-leg-calf-raise/start.webp",
+  "end": "images/gw-single-leg-calf-raise/end.webp",
+  "between": [
+   "images/gw-single-leg-calf-raise/between-1.webp",
+   "images/gw-single-leg-calf-raise/between-2.webp",
+   "images/gw-single-leg-calf-raise/between-3.webp",
+   "images/gw-single-leg-calf-raise/between-4.webp",
+   "images/gw-single-leg-calf-raise/between-5.webp"
+  ],
+  "animation": "images/gw-single-leg-calf-raise/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-calf-raise",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

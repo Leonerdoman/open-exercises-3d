@@ -1,0 +1,319 @@
+{
+ "id": "gw-machine-shoulder-press-neutral",
+ "name": {
+  "en": "Machine Shoulder Press, Neutral Grip",
+  "es": "Press de hombros en máquina con agarre neutro",
+  "fr": "Développé épaules à la machine, prise neutre",
+  "de": "Schulterdrücken an der Maschine, neutraler Griff",
+  "it": "Shoulder press alla macchina, presa neutra",
+  "pt": "Desenvolvimento na máquina com pegada neutra"
+ },
+ "steps": {
+  "en": [
+   "Sit with your lower back on the pad and your feet firm.",
+   "Hold the vertical handles with your palms facing each other.",
+   "Keep your wrists straight over the forearms and your elbows a little forward.",
+   "Breathe out and press until your arms are almost straight.",
+   "Breathe in and lower slowly to shoulder height."
+  ],
+  "es": [
+   "Siéntate con la zona lumbar en el respaldo y los pies firmes.",
+   "Agarra las asas verticales con las palmas enfrentadas.",
+   "Pon las muñecas rectas, encima del antebrazo, y los codos un poco hacia delante.",
+   "Suelta el aire y empuja hasta casi estirar los brazos.",
+   "Coge aire y baja despacio hasta la altura de los hombros."
+  ],
+  "fr": [
+   "Assieds-toi, le bas du dos contre le dossier et les pieds bien stables.",
+   "Tiens les poignées verticales, paumes face à face.",
+   "Garde les poignets droits au-dessus des avant-bras et les coudes un peu en avant.",
+   "Expire et pousse jusqu'à ce que les bras soient presque tendus.",
+   "Inspire et redescends lentement à la hauteur des épaules."
+  ],
+  "de": [
+   "Setze dich mit dem unteren Rücken ans Polster und stelle die Füße fest auf.",
+   "Greife die senkrechten Griffe, die Handflächen zeigen zueinander.",
+   "Halte die Handgelenke gerade über den Unterarmen und die Ellbogen leicht vorn.",
+   "Atme aus und drücke, bis die Arme fast gestreckt sind.",
+   "Atme ein und senke langsam auf Schulterhöhe ab."
+  ],
+  "it": [
+   "Siediti con la zona lombare sullo schienale e i piedi ben fermi.",
+   "Impugna le maniglie verticali con i palmi uno di fronte all'altro.",
+   "Tieni i polsi dritti sopra gli avambracci e i gomiti un po' in avanti.",
+   "Espira e spingi finché le braccia sono quasi tese.",
+   "Inspira e scendi lentamente all'altezza delle spalle."
+  ],
+  "pt": [
+   "Sente-se com a lombar no encosto e os pés firmes.",
+   "Segure as alças verticais com as palmas voltadas uma para a outra.",
+   "Mantenha os pulsos retos sobre os antebraços e os cotovelos um pouco à frente.",
+   "Expire e empurre até os braços ficarem quase estendidos.",
+   "Inspire e desça devagar até a altura dos ombros."
+  ]
+ },
+ "description": {
+  "en": "Machine shoulder press with the vertical handles: palms facing each other and wrists straight.",
+  "es": "Press de hombro en máquina con las asas verticales: palmas enfrentadas y muñecas rectas."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el asiento para que las asas verticales queden a la altura de los hombros.",
+   "feel": "En la parte de delante de los hombros y en el tríceps.",
+   "mistakes": [
+    "Doblar las muñecas hacia atrás",
+    "Despegar la zona lumbar del respaldo",
+    "Bajar de golpe"
+   ],
+   "safety": "Usa un peso que no te obligue a arquear la espalda."
+  },
+  "en": {
+   "setup": "Set the seat so the vertical handles are at shoulder height.",
+   "feel": "In the front of your shoulders and in your triceps.",
+   "mistakes": [
+    "Bending your wrists back",
+    "Letting your lower back leave the pad",
+    "Dropping the weight on the way down"
+   ],
+   "safety": "Use a weight that does not make you arch your back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.3,
+   "triceps": 0.5
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.5,
+   "triceps_medial": 0.5,
+   "supraspinatus": 0.4,
+   "triceps_long": 0.357,
+   "traps_upper": 0.3,
+   "anconeus": 0.214,
+   "delt_rear": 0.2,
+   "traps_lower": 0.18
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "shoulder_press",
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "seated overhead press"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-543",
+  "wger-567"
+ ],
+ "alternatives": [
+  "wger-543",
+  "wger-567",
+  "everkinetic-137"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/gw-machine-shoulder-press-neutral/thumb.webp",
+  "card": "images/gw-machine-shoulder-press-neutral/card.webp",
+  "start": "images/gw-machine-shoulder-press-neutral/start.webp",
+  "end": "images/gw-machine-shoulder-press-neutral/end.webp",
+  "between": [
+   "images/gw-machine-shoulder-press-neutral/between-1.webp",
+   "images/gw-machine-shoulder-press-neutral/between-2.webp",
+   "images/gw-machine-shoulder-press-neutral/between-3.webp",
+   "images/gw-machine-shoulder-press-neutral/between-4.webp",
+   "images/gw-machine-shoulder-press-neutral/between-5.webp"
+  ],
+  "animation": "images/gw-machine-shoulder-press-neutral/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-machine-shoulder-press-neutral",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

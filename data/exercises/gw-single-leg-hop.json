@@ -1,0 +1,314 @@
+{
+ "id": "gw-single-leg-hop",
+ "name": {
+  "en": "Single-Leg Hop in Place",
+  "es": "Saltos a una pierna en el sitio",
+  "fr": "Sauts sur une jambe sur place",
+  "de": "Einbeinige Sprünge auf der Stelle",
+  "it": "Saltelli su una gamba sul posto",
+  "pt": "Saltos em uma perna no lugar"
+ },
+ "steps": {
+  "en": [
+   "Stand on one foot, with the knee slightly bent.",
+   "Take a small jump by pushing with your ankle.",
+   "Land softly on the same spot, with your knee in line with your foot.",
+   "Repeat at a steady rhythm. Do them all, then change legs."
+  ],
+  "es": [
+   "Ponte sobre un pie, con la rodilla un poco doblada.",
+   "Da un salto pequeño empujando con el tobillo.",
+   "Cae suave en el mismo sitio, con la rodilla en línea con el pie.",
+   "Repite con un ritmo constante. Haz todos y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens-toi sur un pied, le genou un peu plié.",
+   "Fais un petit saut en poussant avec la cheville.",
+   "Pose-toi en douceur au même endroit, le genou dans l'axe du pied.",
+   "Répète à un rythme régulier. Fais toutes les répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Steh auf einem Fuß, das Knie leicht gebeugt.",
+   "Mache einen kleinen Sprung und drücke dich aus dem Fußgelenk ab.",
+   "Lande weich auf derselben Stelle, das Knie in einer Linie mit dem Fuß.",
+   "Wiederhole in gleichmäßigem Rhythmus. Mache alle Wiederholungen, dann wechsle das Bein."
+  ],
+  "it": [
+   "Stai su un piede, con il ginocchio un po' piegato.",
+   "Fai un piccolo salto spingendo con la caviglia.",
+   "Atterra piano nello stesso punto, con il ginocchio in linea con il piede.",
+   "Ripeti con un ritmo costante. Fai tutte le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Fique em um pé, com o joelho um pouco dobrado.",
+   "Dê um pequeno salto empurrando com o tornozelo.",
+   "Pouse suave no mesmo lugar, com o joelho alinhado com o pé.",
+   "Repita em ritmo constante. Faça todas as repetições e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Small jumps on one foot, on the spot.",
+  "es": "Saltos pequeños sobre un pie, sin moverse del sitio."
+ },
+ "guide": {
+  "es": {
+   "setup": "Calienta antes. Usa un suelo firme y ten una pared cerca.",
+   "feel": "En la pantorrilla y en el pie.",
+   "mistakes": [
+    "Saltar demasiado alto",
+    "Caer con la rodilla recta",
+    "Dejar que la rodilla vaya hacia dentro"
+   ],
+   "safety": "Haz pocos al principio. Para si duele el pie, el tobillo o la rodilla."
+  },
+  "en": {
+   "setup": "Warm up first. Use a firm floor and keep a wall close.",
+   "feel": "In your calf and your foot.",
+   "mistakes": [
+    "Jumping too high",
+    "Landing with a straight knee",
+    "Letting your knee fall in"
+   ],
+   "safety": "Do only a few at first. Stop if your foot, ankle or knee hurts."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "calves": 1,
+   "glutes": 0.5,
+   "quads": 0.4
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.9,
+   "fibularis": 0.5,
+   "foot": 0.5,
+   "glute_med": 0.5,
+   "deep_calf": 0.4,
+   "vastus_intermedius": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4,
+   "glute_max": 0.3,
+   "tibialis_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "quads",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hop"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "gw-bounds",
+  "wger-2006"
+ ],
+ "alternatives": [
+  "wger-2006",
+  "gw-single-leg-calf-raise"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/gw-single-leg-hop/thumb.webp",
+  "card": "images/gw-single-leg-hop/card.webp",
+  "start": "images/gw-single-leg-hop/start.webp",
+  "end": "images/gw-single-leg-hop/end.webp",
+  "between": [
+   "images/gw-single-leg-hop/between-1.webp",
+   "images/gw-single-leg-hop/between-2.webp",
+   "images/gw-single-leg-hop/between-3.webp",
+   "images/gw-single-leg-hop/between-4.webp",
+   "images/gw-single-leg-hop/between-5.webp"
+  ],
+  "animation": "images/gw-single-leg-hop/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-hop",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

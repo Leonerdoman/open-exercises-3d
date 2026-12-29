@@ -1,0 +1,317 @@
+{
+ "id": "gw-rock-back-fists",
+ "name": {
+  "en": "Quadruped Rock Back on Fists",
+  "es": "Balanceo atrás en cuadrupedia sobre los puños",
+  "fr": "Bascule arrière à quatre pattes sur les poings",
+  "de": "Zurückschieben im Vierfüßlerstand auf den Fäusten",
+  "it": "Spinta indietro in quadrupedia sui pugni",
+  "pt": "Balanço para trás em quatro apoios sobre os punhos"
+ },
+ "steps": {
+  "en": [
+   "Put your fists under your shoulders and your knees under your hips.",
+   "Keep your wrists straight, in line with the forearms.",
+   "Make your back long and look at the floor.",
+   "Move your hips back to your heels without rounding your back.",
+   "Stop where your back starts to bend and come back slowly."
+  ],
+  "es": [
+   "Apoya los puños bajo los hombros y las rodillas bajo la cadera.",
+   "Mantén las muñecas rectas, en línea con el antebrazo.",
+   "Alarga la espalda y mira al suelo.",
+   "Lleva la cadera hacia los talones sin redondear la espalda.",
+   "Para donde la espalda empiece a doblarse y vuelve despacio."
+  ],
+  "fr": [
+   "Place les poings sous les épaules et les genoux sous les hanches.",
+   "Garde les poignets droits, dans l'axe des avant-bras.",
+   "Allonge le dos et regarde le sol.",
+   "Recule les hanches vers les talons sans arrondir le dos.",
+   "Arrête-toi quand le dos commence à plier et reviens lentement."
+  ],
+  "de": [
+   "Stelle die Fäuste unter die Schultern und die Knie unter die Hüften.",
+   "Halte die Handgelenke gerade, in einer Linie mit den Unterarmen.",
+   "Mache den Rücken lang und schau zum Boden.",
+   "Schiebe die Hüfte zu den Fersen, ohne den Rücken rund zu machen.",
+   "Stoppe, wenn sich der Rücken zu beugen beginnt, und komm langsam zurück."
+  ],
+  "it": [
+   "Metti i pugni sotto le spalle e le ginocchia sotto le anche.",
+   "Tieni i polsi dritti, in linea con gli avambracci.",
+   "Allunga la schiena e guarda il pavimento.",
+   "Porta le anche verso i talloni senza curvare la schiena.",
+   "Fermati quando la schiena comincia a piegarsi e torna lentamente."
+  ],
+  "pt": [
+   "Apoie os punhos sob os ombros e os joelhos sob o quadril.",
+   "Mantenha os pulsos retos, alinhados com os antebraços.",
+   "Alongue as costas e olhe para o chão.",
+   "Leve o quadril para os calcanhares sem arredondar as costas.",
+   "Pare quando as costas começarem a dobrar e volte devagar."
+  ]
+ },
+ "description": {
+  "en": "On hands and knees, on your fists, the hips go back to the heels with a long back and straight wrists.",
+  "es": "A cuatro apoyos sobre los puños, la cadera va hacia los talones con la espalda larga y las muñecas rectas."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon una esterilla blanda bajo las rodillas y los puños.",
+   "feel": "Un estiramiento suave en la cadera y a los lados de la espalda.",
+   "mistakes": [
+    "Redondear la zona lumbar para llegar más atrás",
+    "Doblar las muñecas",
+    "Hundir los hombros"
+   ],
+   "safety": "Muévete sin dolor en las rodillas ni en las manos. Llega solo hasta donde sea cómodo."
+  },
+  "en": {
+   "setup": "Put a soft mat under your knees and fists.",
+   "feel": "A gentle stretch in your hips and along the sides of your back.",
+   "mistakes": [
+    "Rounding your lower back to go further",
+    "Bending your wrists",
+    "Letting your shoulders sink"
+   ],
+   "safety": "Move without pain in your knees or hands. Go only as far as is comfortable."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "abs",
+   "forearms",
+   "lower_back",
+   "triceps"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "chest": 0.3,
+   "forearms": 0.2,
+   "lower_back": 0.2,
+   "triceps": 0.2
+  },
+  "shares": {
+   "serratus_anterior": 0.3,
+   "erector_spinae": 0.2,
+   "transversus_abdominis": 0.2,
+   "triceps_long": 0.2,
+   "wrist_extensors": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": [
+    "lower_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "rock back"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1002",
+  "everkinetic-122"
+ ],
+ "alternatives": [
+  "wger-1002"
+ ],
+ "images": {
+  "width": 616,
+  "height": 411,
+  "thumb": "images/gw-rock-back-fists/thumb.webp",
+  "card": "images/gw-rock-back-fists/card.webp",
+  "start": "images/gw-rock-back-fists/start.webp",
+  "end": "images/gw-rock-back-fists/end.webp",
+  "between": [
+   "images/gw-rock-back-fists/between-1.webp",
+   "images/gw-rock-back-fists/between-2.webp",
+   "images/gw-rock-back-fists/between-3.webp",
+   "images/gw-rock-back-fists/between-4.webp",
+   "images/gw-rock-back-fists/between-5.webp"
+  ],
+  "animation": "images/gw-rock-back-fists/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-rock-back-fists",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

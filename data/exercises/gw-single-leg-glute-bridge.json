@@ -1,0 +1,335 @@
+{
+ "id": "gw-single-leg-glute-bridge",
+ "name": {
+  "en": "Single-Leg Glute Bridge",
+  "es": "Puente de glúteos a una pierna",
+  "fr": "Pont fessier sur une jambe",
+  "de": "Einbeinige Glute Bridge",
+  "it": "Ponte per i glutei su una gamba",
+  "pt": "Ponte de glúteos com uma perna"
+ },
+ "steps": {
+  "en": [
+   "Keep one foot on the floor and stretch the other leg, with your thighs level.",
+   "Breathe out, push through your heel and raise your hips.",
+   "Stop when shoulders, hip and knee make one line.",
+   "Keep your hips level for a second.",
+   "Breathe in and lower slowly. Do them all, then change legs."
+  ],
+  "es": [
+   "Deja un pie en el suelo y estira la otra pierna, con los muslos a la misma altura.",
+   "Suelta el aire, empuja con el talón y sube la cadera.",
+   "Para cuando hombros, cadera y rodilla formen una línea.",
+   "Mantén la cadera nivelada un segundo.",
+   "Coge aire y baja despacio. Haz todas y cambia de pierna."
+  ],
+  "fr": [
+   "Garde un pied au sol et tends l'autre jambe, les cuisses à la même hauteur.",
+   "Expire, pousse dans le talon et monte les hanches.",
+   "Arrête-toi quand les épaules, la hanche et le genou forment une ligne.",
+   "Garde les hanches de niveau pendant une seconde.",
+   "Inspire et redescends lentement. Fais toutes les répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Lass einen Fuß am Boden und strecke das andere Bein, die Oberschenkel auf gleicher Höhe.",
+   "Atme aus, drücke durch die Ferse und hebe die Hüfte.",
+   "Stoppe, wenn Schultern, Hüfte und Knie eine Linie bilden.",
+   "Halte die Hüfte eine Sekunde lang waagerecht.",
+   "Atme ein und senke langsam ab. Mache alle Wiederholungen, dann wechsle das Bein."
+  ],
+  "it": [
+   "Tieni un piede a terra e stendi l'altra gamba, con le cosce alla stessa altezza.",
+   "Espira, spingi con il tallone e solleva le anche.",
+   "Fermati quando spalle, anca e ginocchio formano una linea.",
+   "Tieni le anche in piano per un secondo.",
+   "Inspira e scendi lentamente. Fai tutte le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Deixe um pé no chão e estenda a outra perna, com as coxas na mesma altura.",
+   "Expire, empurre com o calcanhar e suba o quadril.",
+   "Pare quando ombros, quadril e joelho formarem uma linha.",
+   "Mantenha o quadril nivelado por um segundo.",
+   "Inspire e desça devagar. Faça todas as repetições e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "A bridge on the floor with one foot down and the other leg straight, in line with the thigh.",
+  "es": "Puente en el suelo con un solo pie apoyado y la otra pierna recta, en línea con el muslo."
+ },
+ "guide": {
+  "es": {
+   "setup": "Túmbate boca arriba en una esterilla, con las rodillas dobladas y los pies cerca de los glúteos.",
+   "feel": "En el glúteo de la pierna apoyada y algo en la parte de atrás del muslo.",
+   "mistakes": [
+    "Dejar caer un lado de la cadera",
+    "Arquear la zona lumbar arriba",
+    "Empujar con la punta del pie"
+   ],
+   "safety": "Si notas un calambre detrás del muslo, acerca el pie a los glúteos o usa las dos piernas."
+  },
+  "en": {
+   "setup": "Lie on your back on a mat, with your knees bent and your feet near your glutes.",
+   "feel": "In the glute of the leg on the floor and a little in the back of the thigh.",
+   "mistakes": [
+    "Letting one side of your hips drop",
+    "Arching your lower back at the top",
+    "Pushing through your toes"
+   ],
+   "safety": "If the back of your thigh cramps, bring the foot closer to your glutes or use both legs."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back",
+   "obliques",
+   "quads",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "adductors": 0.5,
+   "glutes": 1,
+   "hamstrings": 0.6,
+   "lower_back": 0.4,
+   "obliques": 0.3,
+   "quads": 0.3
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.6,
+   "glute_med": 0.6,
+   "adductor_magnus": 0.5,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "erector_spinae": 0.4,
+   "glute_min": 0.4,
+   "external_oblique": 0.3,
+   "hip_rotators": 0.3,
+   "internal_oblique": 0.3,
+   "transversospinales": 0.3,
+   "vastus_intermedius": 0.3,
+   "vastus_lateralis": 0.3,
+   "vastus_medialis": 0.3,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute bridge"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-265",
+  "everkinetic-447"
+ ],
+ "alternatives": [
+  "wger-265",
+  "everkinetic-447",
+  "gw-machine-hip-thrust"
+ ],
+ "images": {
+  "width": 619,
+  "height": 412,
+  "thumb": "images/gw-single-leg-glute-bridge/thumb.webp",
+  "card": "images/gw-single-leg-glute-bridge/card.webp",
+  "start": "images/gw-single-leg-glute-bridge/start.webp",
+  "end": "images/gw-single-leg-glute-bridge/end.webp",
+  "between": [
+   "images/gw-single-leg-glute-bridge/between-1.webp",
+   "images/gw-single-leg-glute-bridge/between-2.webp",
+   "images/gw-single-leg-glute-bridge/between-3.webp",
+   "images/gw-single-leg-glute-bridge/between-4.webp",
+   "images/gw-single-leg-glute-bridge/between-5.webp"
+  ],
+  "animation": "images/gw-single-leg-glute-bridge/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-glute-bridge",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

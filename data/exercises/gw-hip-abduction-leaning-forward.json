@@ -1,0 +1,307 @@
+{
+ "id": "gw-hip-abduction-leaning-forward",
+ "name": {
+  "en": "Machine Hip Abduction, Leaning Forward",
+  "es": "Abductores en máquina con el tronco hacia delante",
+  "fr": "Abduction de hanche à la machine, buste penché en avant",
+  "de": "Hüftabduktion an der Maschine, vorgebeugt",
+  "it": "Abduzione dell'anca alla macchina, busto in avanti",
+  "pt": "Abdução de quadril na máquina, tronco à frente"
+ },
+ "steps": {
+  "en": [
+   "Sit with your feet on the rests and hold the handles.",
+   "Lean your trunk a little forward from the hips, with a straight back.",
+   "Breathe out and push the pads apart with your knees.",
+   "Hold for a second without moving your trunk.",
+   "Breathe in and come back slowly."
+  ],
+  "es": [
+   "Siéntate con los pies en los apoyos y coge las asas.",
+   "Inclina el tronco un poco hacia delante desde la cadera, con la espalda recta.",
+   "Suelta el aire y separa las rodillas empujando las almohadillas.",
+   "Aguanta un segundo sin mover el tronco.",
+   "Coge aire y vuelve despacio."
+  ],
+  "fr": [
+   "Assieds-toi, les pieds sur les appuis, et tiens les poignées.",
+   "Penche un peu le buste vers l'avant depuis les hanches, le dos droit.",
+   "Expire et écarte les coussins avec les genoux.",
+   "Tiens une seconde sans bouger le buste.",
+   "Inspire et reviens lentement."
+  ],
+  "de": [
+   "Setze dich mit den Füßen auf die Stützen und halte die Griffe fest.",
+   "Beuge den Oberkörper aus der Hüfte leicht nach vorn, der Rücken bleibt gerade.",
+   "Atme aus und drücke die Polster mit den Knien auseinander.",
+   "Halte eine Sekunde, ohne den Oberkörper zu bewegen.",
+   "Atme ein und komm langsam zurück."
+  ],
+  "it": [
+   "Siediti con i piedi sugli appoggi e tieni le maniglie.",
+   "Inclina un po' il busto in avanti dalle anche, con la schiena dritta.",
+   "Espira e spingi i cuscini verso l'esterno con le ginocchia.",
+   "Tieni un secondo senza muovere il busto.",
+   "Inspira e torna lentamente."
+  ],
+  "pt": [
+   "Sente-se com os pés nos apoios e segure as alças.",
+   "Incline um pouco o tronco para a frente a partir do quadril, com as costas retas.",
+   "Expire e afaste as almofadas com os joelhos.",
+   "Segure um segundo sem mover o tronco.",
+   "Inspire e volte devagar."
+  ]
+ },
+ "description": {
+  "en": "The hip abduction machine with the trunk leaning a little forward, off the backrest.",
+  "es": "La máquina de abductores con el tronco un poco inclinado hacia delante, separado del respaldo."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el recorrido para empezar con las rodillas juntas y pon las almohadillas por fuera de los muslos.",
+   "feel": "En los glúteos, por el lado y por arriba.",
+   "mistakes": [
+    "Redondear la espalda al inclinarte",
+    "Balancear el tronco",
+    "Dejar que las placas choquen"
+   ],
+   "safety": "Inclínate solo hasta donde la espalda siga recta."
+  },
+  "en": {
+   "setup": "Set the range so you start with your knees together, and put the pads outside your thighs.",
+   "feel": "In your glutes, at the side and the top.",
+   "mistakes": [
+    "Rounding your back as you lean",
+    "Rocking your trunk",
+    "Letting the plates bang"
+   ],
+   "safety": "Lean only as far as your back stays straight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [],
+  "groups": {
+   "glutes": 1
+  },
+  "shares": {
+   "glute_med": 1,
+   "glute_min": 0.8,
+   "glute_max": 0.7,
+   "hip_rotators": 0.5,
+   "tfl": 0.5
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hip_abductor",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip abduction"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1748",
+  "everkinetic-905"
+ ],
+ "alternatives": [
+  "wger-1748",
+  "everkinetic-905",
+  "gw-side-lying-hip-abduction"
+ ],
+ "images": {
+  "width": 497,
+  "height": 606,
+  "thumb": "images/gw-hip-abduction-leaning-forward/thumb.webp",
+  "card": "images/gw-hip-abduction-leaning-forward/card.webp",
+  "start": "images/gw-hip-abduction-leaning-forward/start.webp",
+  "end": "images/gw-hip-abduction-leaning-forward/end.webp",
+  "between": [
+   "images/gw-hip-abduction-leaning-forward/between-1.webp",
+   "images/gw-hip-abduction-leaning-forward/between-2.webp",
+   "images/gw-hip-abduction-leaning-forward/between-3.webp",
+   "images/gw-hip-abduction-leaning-forward/between-4.webp",
+   "images/gw-hip-abduction-leaning-forward/between-5.webp"
+  ],
+  "animation": "images/gw-hip-abduction-leaning-forward/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-hip-abduction-leaning-forward",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

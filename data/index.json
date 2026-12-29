@@ -1,9 +1,9 @@
 {
  "name": "open-exercises-3d",
- "version": "1.0.0",
+ "version": "1.1.0",
  "license": "CC-BY-SA-4.0",
  "url": "https://github.com/yupipi93/open-exercises-3d",
- "count": 522,
+ "count": 548,
  "languages": [
   "en",
   "es",
@@ -40,19 +40,19 @@
   "en": {
    "name": {
     "source": 522,
-    "project": 0,
+    "project": 26,
     "machine": 0,
     "community": 0
    },
    "steps": {
     "source": 100,
-    "project": 90,
+    "project": 116,
     "machine": 328,
     "community": 0
    },
    "description": {
     "source": 511,
-    "project": 0,
+    "project": 26,
     "machine": 0,
     "community": 0
    }
@@ -60,19 +60,19 @@
   "es": {
    "name": {
     "source": 250,
-    "project": 54,
+    "project": 80,
     "machine": 218,
     "community": 0
    },
    "steps": {
     "source": 100,
-    "project": 90,
+    "project": 116,
     "machine": 328,
     "community": 0
    },
    "description": {
     "source": 245,
-    "project": 0,
+    "project": 26,
     "machine": 0,
     "community": 0
    }
@@ -81,13 +81,13 @@
    "name": {
     "source": 218,
     "project": 0,
-    "machine": 304,
+    "machine": 330,
     "community": 0
    },
    "steps": {
     "source": 100,
     "project": 0,
-    "machine": 418,
+    "machine": 444,
     "community": 0
    },
    "description": {
@@ -101,13 +101,13 @@
    "name": {
     "source": 228,
     "project": 0,
-    "machine": 294,
+    "machine": 320,
     "community": 0
    },
    "steps": {
     "source": 0,
     "project": 0,
-    "machine": 518,
+    "machine": 544,
     "community": 0
    },
    "description": {
@@ -121,13 +121,13 @@
    "name": {
     "source": 65,
     "project": 0,
-    "machine": 457,
+    "machine": 483,
     "community": 0
    },
    "steps": {
     "source": 100,
     "project": 0,
-    "machine": 418,
+    "machine": 444,
     "community": 0
    },
    "description": {
@@ -141,13 +141,13 @@
    "name": {
     "source": 29,
     "project": 0,
-    "machine": 493,
+    "machine": 519,
     "community": 0
    },
    "steps": {
     "source": 0,
     "project": 0,
-    "machine": 518,
+    "machine": 544,
     "community": 0
    },
    "description": {
@@ -479,8 +479,8 @@
   }
  },
  "pictures": {
-  "exercises_with_pictures": 520,
-  "animations": 491
+  "exercises_with_pictures": 546,
+  "animations": 513
  },
  "without_steps": [
   "wger-1022",
@@ -718,6 +718,32 @@
   "everkinetic-1045",
   "everkinetic-1047",
   "everkinetic-1048",
+  "gw-band-clamshell",
+  "gw-band-radial-deviation",
+  "gw-bear-hug-carry",
+  "gw-bounds",
+  "gw-breathing-360",
+  "gw-brisk-walk",
+  "gw-cable-face-pull",
+  "gw-dead-bug-heel-slide",
+  "gw-hip-abduction-leaning-forward",
+  "gw-jog",
+  "gw-jog-in-place",
+  "gw-low-step-up",
+  "gw-machine-hip-thrust",
+  "gw-machine-shoulder-press-neutral",
+  "gw-neutral-pulldown-upright",
+  "gw-open-book",
+  "gw-rock-back-fists",
+  "gw-running-man-hold",
+  "gw-side-lying-hip-abduction",
+  "gw-single-leg-balance",
+  "gw-single-leg-calf-raise",
+  "gw-single-leg-glute-bridge",
+  "gw-single-leg-hop",
+  "gw-single-leg-sit-to-stand",
+  "gw-spanish-squat-hold",
+  "gw-thumb-isometric",
   "wger-12",
   "wger-31",
   "wger-41",

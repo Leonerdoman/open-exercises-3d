@@ -11,9 +11,15 @@ FULL = ['en', 'es', 'fr', 'de', 'it', 'pt']
 STATUS = ('source', 'project', 'machine', 'community')
 
 
+def order(i):
+    """wger-N and everkinetic-N by their number, then gw-<name> by name"""
+    head, rest = i.split('-', 1)
+    return (head, int(rest) if rest.isdigit() else 0, rest)
+
+
 def load():
     folder = os.path.join(ROOT, 'data', 'exercises')
-    ids = sorted((f[:-5] for f in os.listdir(folder) if f.endswith('.json')), key=lambda i: (i.split('-')[0], int(i.split('-')[1])))
+    ids = sorted((f[:-5] for f in os.listdir(folder) if f.endswith('.json')), key=order)
     return [json.load(open(os.path.join(folder, i + '.json'), encoding='utf-8')) for i in ids]
 
 

@@ -1,0 +1,313 @@
+{
+ "id": "gw-running-man-hold",
+ "name": {
+  "en": "Running Man Hold",
+  "es": "Postura de carrera a una pierna",
+  "fr": "Posture du coureur sur une jambe",
+  "de": "Läuferstand auf einem Bein",
+  "it": "Posizione del corridore su una gamba",
+  "pt": "Posição de corrida em uma perna"
+ },
+ "steps": {
+  "en": [
+   "Stand on one leg, with the knee just slightly bent.",
+   "Raise the other knee to hip height, or a little lower.",
+   "Bring forward the arm opposite the raised knee, with the elbow bent.",
+   "Hold still with your hips level and breathe.",
+   "Lower with control and change legs."
+  ],
+  "es": [
+   "Ponte sobre una pierna, con la rodilla apenas doblada.",
+   "Sube la otra rodilla hasta la altura de la cadera, o algo menos.",
+   "Lleva delante el brazo contrario a la rodilla que sube, con el codo doblado.",
+   "Aguanta quieto con la cadera nivelada y respira.",
+   "Baja con control y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens-toi sur une jambe, le genou à peine plié.",
+   "Monte l'autre genou à hauteur de hanche, ou un peu plus bas.",
+   "Avance le bras opposé au genou levé, le coude plié.",
+   "Reste immobile, les hanches de niveau, et respire.",
+   "Redescends en contrôlant et change de jambe."
+  ],
+  "de": [
+   "Steh auf einem Bein, das Knie nur leicht gebeugt.",
+   "Hebe das andere Knie auf Hüfthöhe oder etwas tiefer.",
+   "Führe den Arm der Gegenseite mit gebeugtem Ellbogen nach vorn.",
+   "Halte still, die Hüfte waagerecht, und atme.",
+   "Senke kontrolliert ab und wechsle das Bein."
+  ],
+  "it": [
+   "Stai su una gamba, con il ginocchio appena piegato.",
+   "Solleva l'altro ginocchio all'altezza dell'anca, o un po' meno.",
+   "Porta avanti il braccio opposto al ginocchio sollevato, con il gomito piegato.",
+   "Resta fermo con le anche in piano e respira.",
+   "Scendi con controllo e cambia gamba."
+  ],
+  "pt": [
+   "Fique em uma perna, com o joelho levemente dobrado.",
+   "Suba o outro joelho até a altura do quadril, ou um pouco menos.",
+   "Leve à frente o braço oposto ao joelho levantado, com o cotovelo dobrado.",
+   "Fique parado com o quadril nivelado e respire.",
+   "Desça com controle e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Still on one leg in a running position: the other knee up and the opposite arm forward.",
+  "es": "Quieto sobre una pierna en la postura de correr: la otra rodilla arriba y el brazo contrario delante."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ponte cerca de una pared por si pierdes el equilibrio.",
+   "feel": "En el lado de la cadera, el pie y el tobillo de la pierna apoyada.",
+   "mistakes": [
+    "Dejar caer un lado de la cadera",
+    "Bloquear la rodilla",
+    "Inclinar el tronco"
+   ],
+   "safety": "Ten siempre un apoyo al alcance de la mano."
+  },
+  "en": {
+   "setup": "Stand near a wall in case you lose your balance.",
+   "feel": "In the side of the hip, the foot and the ankle of the standing leg.",
+   "mistakes": [
+    "Letting one side of your hips drop",
+    "Locking your knee",
+    "Leaning your trunk"
+   ],
+   "safety": "Always keep a support within reach."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "calves",
+   "quads",
+   "obliques"
+  ],
+  "groups": {
+   "calves": 0.5,
+   "glutes": 0.6,
+   "obliques": 0.2,
+   "quads": 0.4
+  },
+  "shares": {
+   "glute_med": 0.6,
+   "fibularis": 0.5,
+   "foot": 0.5,
+   "deep_calf": 0.4,
+   "glute_min": 0.4,
+   "iliopsoas": 0.4,
+   "soleus": 0.4,
+   "tibialis_anterior": 0.4,
+   "external_oblique": 0.2,
+   "vastus_intermedius": 0.2,
+   "vastus_lateralis": 0.2,
+   "vastus_medialis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "calves"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "single-leg balance"
+ },
+ "one_side": true,
+ "hold": true,
+ "similar": [
+  "gw-single-leg-balance",
+  "wger-2006"
+ ],
+ "alternatives": [
+  "gw-single-leg-balance",
+  "wger-2006"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/gw-running-man-hold/thumb.webp",
+  "card": "images/gw-running-man-hold/card.webp",
+  "still": "images/gw-running-man-hold/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-running-man-hold",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

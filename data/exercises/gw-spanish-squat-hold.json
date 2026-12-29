@@ -1,0 +1,313 @@
+{
+ "id": "gw-spanish-squat-hold",
+ "name": {
+  "en": "Spanish Squat Hold",
+  "es": "Sentadilla española isométrica",
+  "fr": "Squat espagnol isométrique",
+  "de": "Spanische Kniebeuge, gehalten",
+  "it": "Squat spagnolo isometrico",
+  "pt": "Agachamento espanhol isométrico"
+ },
+ "steps": {
+  "en": [
+   "Put the band just behind your knees and walk back until it pulls.",
+   "Set your feet hip-width apart.",
+   "Move your hips back and down, with your trunk upright and your shins vertical.",
+   "Hold still and keep breathing.",
+   "Come up slowly and rest."
+  ],
+  "es": [
+   "Pon la goma justo detrás de las rodillas y camina hacia atrás hasta que tire.",
+   "Separa los pies a la anchura de la cadera.",
+   "Lleva la cadera atrás y abajo, con el tronco erguido y las espinillas verticales.",
+   "Aguanta sin moverte y sigue respirando.",
+   "Sube despacio y descansa."
+  ],
+  "fr": [
+   "Place l'élastique juste derrière les genoux et recule jusqu'à ce qu'il tire.",
+   "Écarte les pieds de la largeur des hanches.",
+   "Descends les hanches vers l'arrière, le buste droit et les tibias verticaux.",
+   "Reste immobile et continue de respirer.",
+   "Remonte lentement et repose-toi."
+  ],
+  "de": [
+   "Lege das Band direkt hinter die Knie und gehe zurück, bis es zieht.",
+   "Stelle die Füße hüftbreit auf.",
+   "Schiebe die Hüfte nach hinten und unten, Oberkörper aufrecht, Schienbeine senkrecht.",
+   "Halte still und atme weiter.",
+   "Komm langsam hoch und ruh dich aus."
+  ],
+  "it": [
+   "Metti l'elastico subito dietro le ginocchia e indietreggia finché tira.",
+   "Metti i piedi alla larghezza delle anche.",
+   "Porta le anche indietro e in basso, con il busto eretto e le tibie verticali.",
+   "Resta fermo e continua a respirare.",
+   "Risali lentamente e riposa."
+  ],
+  "pt": [
+   "Ponha o elástico logo atrás dos joelhos e ande para trás até ele puxar.",
+   "Afaste os pés na largura do quadril.",
+   "Leve o quadril para trás e para baixo, com o tronco ereto e as canelas verticais.",
+   "Fique parado e continue respirando.",
+   "Suba devagar e descanse."
+  ]
+ },
+ "description": {
+  "en": "A squat held with a thick band behind the knees, fixed in front. The shins stay vertical.",
+  "es": "Sentadilla aguantada con una goma gruesa detrás de las rodillas, sujeta delante. Las espinillas quedan verticales."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ata una goma gruesa a algo que no se mueva, a la altura de las rodillas, y mete las dos piernas.",
+   "feel": "En la parte de delante de los muslos.",
+   "mistakes": [
+    "Dejar que las rodillas vayan hacia delante",
+    "Inclinar el tronco",
+    "Aguantar la respiración"
+   ],
+   "safety": "Comprueba el anclaje y la goma antes de cargar tu peso. Baja menos si duele la rodilla."
+  },
+  "en": {
+   "setup": "Fix a thick band to something that cannot move, at knee height, and step in with both legs.",
+   "feel": "In the front of your thighs.",
+   "mistakes": [
+    "Letting your knees move forward",
+    "Leaning your trunk forward",
+    "Holding your breath"
+   ],
+   "safety": "Check the anchor and the band before you put your weight on them. Go less deep if your knee hurts."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back",
+   "abs",
+   "adductors"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "adductors": 0.2,
+   "glutes": 0.3,
+   "lower_back": 0.3,
+   "quads": 1
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "rectus_femoris": 0.5,
+   "erector_spinae": 0.3,
+   "glute_max": 0.3,
+   "adductor_magnus": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "transversospinales": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "spanish squat"
+ },
+ "one_side": false,
+ "hold": true,
+ "similar": [
+  "wger-1733",
+  "everkinetic-904"
+ ],
+ "alternatives": [
+  "wger-1733",
+  "wger-369"
+ ],
+ "images": {
+  "width": 616,
+  "height": 495,
+  "thumb": "images/gw-spanish-squat-hold/thumb.webp",
+  "card": "images/gw-spanish-squat-hold/card.webp",
+  "still": "images/gw-spanish-squat-hold/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-spanish-squat-hold",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

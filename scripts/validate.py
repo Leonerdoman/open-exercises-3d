@@ -15,9 +15,11 @@ sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 from build import FULL, load
 
 FIELDS = ('name', 'steps', 'description', 'aliases', 'notes', 'guide')
-SIDES = {  # left, right. "right angle", "rechtwinklig" and "barre droite" (a straight bar) are not.
+SIDES = {  # left, right. "right angle", "rechtwinklig", "rechter Winkel" and French "droit" for straight (a straight bar, back,
+    # trunk, body or line, "stand straight") are not. "poignet droit" stays a side: it can be either, so a text must not use it.
     'en': (r'\bleft\b', r'\bright\b(?![ -]angle)'), 'es': (r'\bizquierd', r'\bderech[oa]s?\b'),
-    'fr': (r'\bgauches?\b', r'(?<!barre )\bdroite?s?\b'), 'de': (r'\blink(?:e[nmrs]?|s)\b', r'\brecht(?:e[nmrs]?|s)\b'),
+    'fr': (r'\bgauches?\b', r'(?<!barre )(?<!dos )(?<!buste )(?<!tronc )(?<!corps )(?<!bien )(?<!toi )(?<!angle )(?<!ligne )(?<!poignets )\bdroite?s?\b'),
+    'de': (r'\blink(?:e[nmrs]?|s)\b', r'\brecht(?:e[nmrs]?|s)\b(?! Winkel)'),
     'it': (r'\bsinistr', r'\bdestr'), 'pt': (r'\besquerd', r'\bdireit')}
 LICENCE_OF = {'everkinetic': {'CC-BY-SA-4.0'}, 'exercises-dataset': {'MIT'}, 'gym-week': {'CC-BY-SA-4.0'},
               'open-exercises-3d': {'CC-BY-SA-4.0'}, 'community': {'CC-BY-SA-4.0'}, 'wger': {'CC-BY-SA-4.0', 'CC-BY-SA-3.0', 'CC0-1.0', 'CC-BY-4.0'}}
@@ -94,7 +96,7 @@ def check(r, ids):
 
 
 def pictures(im):
-    return [] if not im else [v for k in ('thumb', 'card', 'still', 'start', 'end', 'animation') if k in im for v in [im[k]]] + im.get('steps', []) + im.get('between', [])
+    return [] if not im else [v for k in ('thumb', 'card', 'still', 'start', 'end', 'animation') if k in im for v in [im[k]]] + im.get('steps', []) + im.get('between', []) + im.get('back', [])
 
 
 def webp(path):
@@ -123,6 +125,10 @@ def check_pictures(r, root=ROOT):
             bad.append(('picture', f"{r['id']}: {p} is missing or broken"))
         elif moving and (w[0] < 8 or w[1] != 0) or not moving and w[0] != 1:
             bad.append(('animation', f"{r['id']}: {p} has {w[0]} frames, loop {w[1]}"))
+    if bool(im.get('back')) != bool(im.get('cycle')) or im.get('back') and not im.get('between'):
+        bad.append(('cycle', f"{r['id']}: a round needs between, back and cycle together"))
+    if r.get('hold') and ('still' not in im or 'animation' in im):
+        bad.append(('hold', f"{r['id']}: a held position has one still picture and no animation"))
     return bad
 
 
@@ -201,18 +207,29 @@ def controls():
         ('numbers', digits), ('sides', swap), ('style', lambda r: r['steps']['de'].__setitem__(0, r['steps']['de'][0] + ' \u2014 ja')),
         ('muscles', lambda r: r['muscles']['primary'].append('neck')), ('muscles', lambda r: r['muscles']['secondary'].clear() or r['muscles']['groups'].update(neck=.1)),
         ('link', lambda r: r['similar'].append('wger-0')), ('picture', put('images', 'card', good['images']['card'].replace('card', 'cards'))),
-        ('animation', put('images', 'animation', good['images']['start'])), ('animation', put('images', 'card', good['images']['animation']))]
+        ('animation', put('images', 'animation', good['images']['start'])), ('animation', put('images', 'card', good['images']['animation'])),
+        ('cycle', put('images', 'cycle', 1.0)), ('hold', put('hold', True))]
+    # A movement that goes round, broken in its own ways: its way back missing, a frame of it missing, its time missing.
+    goround = next((r for r in ex if r['images'] and r['images'].get('back')), None)
+    if goround:
+        def lose(r): r['images']['back'][-1] = r['images']['back'][-1].replace('back-', 'backs-')
+        rounds = [('picture', lose), ('cycle', lambda r: r['images'].pop('cycle')), ('cycle', lambda r: r['images'].pop('between'))]
+    else:
+        rounds = []
     probe = lambda r: {c for c, _ in schema_errors([r]) + check(r, ids) + check_pictures(r)}
     if probe(good):
         print('the good record is not clean:', probe(good)); return 1
+    if goround and probe(goround):
+        print('the good round is not clean:', probe(goround)); return 1
     missed = 0
-    for code, harm in cases:
-        r = copy.deepcopy(good); harm(r)
+    for code, harm, base in [(c, h, good) for c, h in cases] + [(c, h, goround) for c, h in rounds]:
+        r = copy.deepcopy(base); harm(r)
         try: seen = probe(r)
         except KeyError as e: seen = {'schema'} if code == 'schema' else {f'KeyError {e}'}
         ok = code in seen; missed += not ok
         print('seen  ' if ok else 'MISSED', code)
-    print(f'{len(cases) - missed} of {len(cases)} faults seen, on {good["id"]}')
+    total = len(cases) + len(rounds)
+    print(f'{total - missed} of {total} faults seen, on {good["id"]}' + (f' and {goround["id"]}' if goround else ''))
     return 1 if missed else 0
 
 

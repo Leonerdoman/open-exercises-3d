@@ -1,0 +1,325 @@
+{
+ "id": "gw-brisk-walk",
+ "name": {
+  "en": "Brisk Walk",
+  "es": "Caminar rápido",
+  "fr": "Marche rapide",
+  "de": "Zügiges Gehen",
+  "it": "Camminata veloce",
+  "pt": "Caminhada rápida"
+ },
+ "steps": {
+  "en": [
+   "Walk tall, looking ahead with loose shoulders.",
+   "Bend your elbows and swing your arms forward and back.",
+   "Land on your heel and push off with your toes.",
+   "To go faster, take more steps, not longer ones."
+  ],
+  "es": [
+   "Camina erguido, con la mirada al frente y los hombros sueltos.",
+   "Dobla los codos y mueve los brazos adelante y atrás.",
+   "Apoya el talón y empuja con los dedos del pie.",
+   "Para ir más rápido, da más pasos y no pasos más largos."
+  ],
+  "fr": [
+   "Marche bien droit, le regard devant et les épaules relâchées.",
+   "Plie les coudes et balance les bras d'avant en arrière.",
+   "Pose le talon et pousse avec les orteils.",
+   "Pour aller plus vite, fais plus de pas, pas des pas plus longs."
+  ],
+  "de": [
+   "Gehe aufrecht, den Blick nach vorn und die Schultern locker.",
+   "Beuge die Ellbogen und schwinge die Arme vor und zurück.",
+   "Setze mit der Ferse auf und drücke dich mit den Zehen ab.",
+   "Um schneller zu werden, mache mehr Schritte, keine längeren."
+  ],
+  "it": [
+   "Cammina eretto, con lo sguardo avanti e le spalle sciolte.",
+   "Piega i gomiti e muovi le braccia avanti e indietro.",
+   "Appoggia il tallone e spingi con le dita del piede.",
+   "Per andare più veloce fai più passi, non passi più lunghi."
+  ],
+  "pt": [
+   "Ande ereto, olhando para a frente e com os ombros soltos.",
+   "Dobre os cotovelos e balance os braços para a frente e para trás.",
+   "Apoie o calcanhar e empurre com os dedos do pé.",
+   "Para ir mais rápido, dê mais passos, não passos mais longos."
+  ]
+ },
+ "description": {
+  "en": "Walking fast, with moving arms and a pace that lets you talk.",
+  "es": "Caminar deprisa, con los brazos en movimiento y un ritmo que deja hablar."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ponte un calzado cómodo y busca un camino llano.",
+   "feel": "El corazón y la respiración van más rápido, pero puedes hablar.",
+   "mistakes": [
+    "Mirar al suelo",
+    "Dar pasos demasiado largos",
+    "Cruzar los brazos por delante"
+   ],
+   "safety": "Empieza despacio unos minutos. Para si notas dolor en el pecho o mareo."
+  },
+  "en": {
+   "setup": "Wear comfortable shoes and find a flat path.",
+   "feel": "Your heart and breathing go faster, but you can talk.",
+   "mistakes": [
+    "Looking at the ground",
+    "Taking steps that are too long",
+    "Swinging your arms across your body"
+   ],
+   "safety": "Start slowly for a few minutes. Stop if you feel chest pain or dizzy."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "quads"
+  ],
+  "groups": {
+   "calves": 0.5,
+   "glutes": 0.4,
+   "hamstrings": 0.3,
+   "quads": 0.3
+  },
+  "shares": {
+   "soleus": 0.5,
+   "gastrocnemius": 0.4,
+   "glute_med": 0.4,
+   "biceps_femoris": 0.3,
+   "foot": 0.3,
+   "glute_max": 0.3,
+   "iliopsoas": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "tibialis_anterior": 0.3,
+   "vastus_intermedius": 0.2,
+   "vastus_lateralis": 0.2,
+   "vastus_medialis": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": [
+    "calves",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "walk"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-1615",
+  "gw-jog"
+ ],
+ "alternatives": [
+  "gw-jog",
+  "wger-1615",
+  "wger-1618"
+ ],
+ "images": {
+  "width": 473,
+  "height": 592,
+  "thumb": "images/gw-brisk-walk/thumb.webp",
+  "card": "images/gw-brisk-walk/card.webp",
+  "start": "images/gw-brisk-walk/start.webp",
+  "end": "images/gw-brisk-walk/end.webp",
+  "between": [
+   "images/gw-brisk-walk/between-1.webp",
+   "images/gw-brisk-walk/between-2.webp",
+   "images/gw-brisk-walk/between-3.webp",
+   "images/gw-brisk-walk/between-4.webp",
+   "images/gw-brisk-walk/between-5.webp"
+  ],
+  "back": [
+   "images/gw-brisk-walk/back-1.webp",
+   "images/gw-brisk-walk/back-2.webp",
+   "images/gw-brisk-walk/back-3.webp",
+   "images/gw-brisk-walk/back-4.webp",
+   "images/gw-brisk-walk/back-5.webp"
+  ],
+  "cycle": 1.0,
+  "animation": "images/gw-brisk-walk/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-brisk-walk",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

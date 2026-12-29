@@ -1,0 +1,312 @@
+{
+ "id": "gw-jog-in-place",
+ "name": {
+  "en": "Jog in Place",
+  "es": "Trote en el sitio",
+  "fr": "Course sur place",
+  "de": "Laufen auf der Stelle",
+  "it": "Corsa sul posto",
+  "pt": "Corrida no lugar"
+ },
+ "steps": {
+  "en": [
+   "Stand tall, with your feet hip-width apart.",
+   "Take short, quick steps without moving forward.",
+   "Land softly on the front of your foot.",
+   "Swing your arms forward and back and breathe at your own pace."
+  ],
+  "es": [
+   "Ponte erguido, con los pies a la anchura de la cadera.",
+   "Da pasos cortos y rápidos sin avanzar.",
+   "Apoya la parte de delante del pie, sin hacer ruido.",
+   "Mueve los brazos adelante y atrás y respira a tu ritmo."
+  ],
+  "fr": [
+   "Tiens-toi droit, les pieds écartés de la largeur des hanches.",
+   "Fais de petits pas rapides sans avancer.",
+   "Pose doucement l'avant du pied.",
+   "Balance les bras d'avant en arrière et respire à ton rythme."
+  ],
+  "de": [
+   "Steh aufrecht, die Füße hüftbreit.",
+   "Mache kurze, schnelle Schritte, ohne vorwärts zu kommen.",
+   "Setze sanft mit dem Vorfuß auf.",
+   "Schwinge die Arme vor und zurück und atme in deinem Rhythmus."
+  ],
+  "it": [
+   "Stai eretto, con i piedi alla larghezza delle anche.",
+   "Fai passi corti e veloci senza avanzare.",
+   "Appoggia piano l'avampiede.",
+   "Muovi le braccia avanti e indietro e respira al tuo ritmo."
+  ],
+  "pt": [
+   "Fique ereto, com os pés na largura do quadril.",
+   "Dê passos curtos e rápidos sem avançar.",
+   "Pouse de leve a parte da frente do pé.",
+   "Balance os braços para a frente e para trás e respire no seu ritmo."
+  ]
+ },
+ "description": {
+  "en": "Short quick steps on the spot: the feet hardly leave the floor.",
+  "es": "Pasos cortos y rápidos en el sitio: los pies casi no se separan del suelo."
+ },
+ "guide": {
+  "es": {
+   "setup": "Busca un suelo firme que no resbale y ponte zapatillas.",
+   "feel": "En las pantorrillas y en la respiración.",
+   "mistakes": [
+    "Pisar fuerte",
+    "Echar el tronco hacia atrás",
+    "Subir demasiado las rodillas"
+   ],
+   "safety": "Pisa suave y cambia a marcha en el sitio si el impacto molesta."
+  },
+  "en": {
+   "setup": "Find a firm floor that is not slippery and wear trainers.",
+   "feel": "In your calves and in your breathing.",
+   "mistakes": [
+    "Stamping your feet",
+    "Leaning back",
+    "Lifting your knees too high"
+   ],
+   "safety": "Land softly and march on the spot instead if the impact bothers you."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [
+   "quads",
+   "glutes"
+  ],
+  "groups": {
+   "calves": 0.6,
+   "glutes": 0.3,
+   "quads": 0.4
+  },
+  "shares": {
+   "gastrocnemius": 0.6,
+   "soleus": 0.6,
+   "foot": 0.4,
+   "iliopsoas": 0.4,
+   "glute_med": 0.3,
+   "rectus_femoris": 0.3,
+   "tibialis_anterior": 0.3,
+   "vastus_intermedius": 0.3,
+   "vastus_lateralis": 0.3,
+   "vastus_medialis": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": [
+    "calves",
+    "quads"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": "run in place"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-983",
+  "gw-jog"
+ ],
+ "alternatives": [
+  "wger-1953",
+  "wger-983",
+  "gw-brisk-walk"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/gw-jog-in-place/thumb.webp",
+  "card": "images/gw-jog-in-place/card.webp",
+  "start": "images/gw-jog-in-place/start.webp",
+  "end": "images/gw-jog-in-place/end.webp",
+  "between": [
+   "images/gw-jog-in-place/between-1.webp",
+   "images/gw-jog-in-place/between-2.webp",
+   "images/gw-jog-in-place/between-3.webp",
+   "images/gw-jog-in-place/between-4.webp",
+   "images/gw-jog-in-place/between-5.webp"
+  ],
+  "animation": "images/gw-jog-in-place/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-jog-in-place",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

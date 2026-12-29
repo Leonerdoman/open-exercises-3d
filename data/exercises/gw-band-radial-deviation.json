@@ -1,0 +1,301 @@
+{
+ "id": "gw-band-radial-deviation",
+ "name": {
+  "en": "Banded Radial Deviation",
+  "es": "Desviación radial con goma",
+  "fr": "Déviation radiale avec élastique",
+  "de": "Radialabduktion mit Band",
+  "it": "Deviazione radiale con elastico",
+  "pt": "Desvio radial com elástico"
+ },
+ "steps": {
+  "en": [
+   "Rest your forearm on the table, thumb up and wrist straight.",
+   "Raise your hand towards the thumb side, without moving the forearm.",
+   "Stop after a short movement.",
+   "Lower slowly until the wrist is straight. Do them all, then change hands."
+  ],
+  "es": [
+   "Apoya el antebrazo en la mesa, con el pulgar hacia arriba y la muñeca recta.",
+   "Sube la mano hacia el lado del pulgar, sin mover el antebrazo.",
+   "Para tras un recorrido corto.",
+   "Baja despacio hasta la muñeca recta. Haz todas y cambia de mano."
+  ],
+  "fr": [
+   "Pose l'avant-bras sur la table, pouce vers le haut et poignet dans l'axe de l'avant-bras.",
+   "Monte la main du côté du pouce, sans bouger l'avant-bras.",
+   "Arrête-toi après un petit mouvement.",
+   "Redescends lentement jusqu'à ce que le poignet soit de nouveau dans l'axe. Fais toutes les répétitions, puis change de main."
+  ],
+  "de": [
+   "Lege den Unterarm auf den Tisch, Daumen nach oben und Handgelenk gerade.",
+   "Hebe die Hand zur Daumenseite, ohne den Unterarm zu bewegen.",
+   "Stoppe nach einer kurzen Bewegung.",
+   "Senke langsam ab, bis das Handgelenk gerade ist. Mache alle Wiederholungen, dann wechsle die Hand."
+  ],
+  "it": [
+   "Appoggia l'avambraccio sul tavolo, pollice in alto e polso dritto.",
+   "Solleva la mano verso il lato del pollice senza muovere l'avambraccio.",
+   "Fermati dopo un movimento breve.",
+   "Scendi lentamente finché il polso è dritto. Fai tutte le ripetizioni, poi cambia mano."
+  ],
+  "pt": [
+   "Apoie o antebraço na mesa, com o polegar para cima e o pulso reto.",
+   "Suba a mão para o lado do polegar, sem mover o antebraço.",
+   "Pare depois de um movimento curto.",
+   "Desça devagar até o pulso ficar reto. Faça todas as repetições e troque de mão."
+  ]
+ },
+ "description": {
+  "en": "With the forearm on a table and the thumb up, the hand goes up against a band through a short range.",
+  "es": "Con el antebrazo en una mesa y el pulgar arriba, la mano sube contra una goma en un recorrido corto."
+ },
+ "guide": {
+  "es": {
+   "setup": "Siéntate junto a una mesa. Pisa un extremo de la goma y coge el otro con la mano fuera del borde.",
+   "feel": "En el lado del pulgar del antebrazo.",
+   "mistakes": [
+    "Levantar el antebrazo de la mesa",
+    "Girar la mano",
+    "Dejar que la goma tire de golpe"
+   ],
+   "safety": "Empieza con una goma muy suave y para si duele la muñeca o el pulgar."
+  },
+  "en": {
+   "setup": "Sit next to a table. Step on one end of the band and hold the other with your hand past the edge.",
+   "feel": "In the thumb side of your forearm.",
+   "mistakes": [
+    "Lifting the forearm off the table",
+    "Turning your hand",
+    "Letting the band pull you down"
+   ],
+   "safety": "Start with a very light band and stop if your wrist or thumb hurts."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "forearms": 0.8
+  },
+  "shares": {
+   "wrist_extensors": 0.8,
+   "wrist_flexors": 0.5,
+   "brachioradialis": 0.3,
+   "finger_extensors": 0.3,
+   "finger_flexors": 0.2,
+   "hand": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "forearms"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "radial deviation"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-51",
+  "gw-thumb-isometric"
+ ],
+ "alternatives": [
+  "gw-thumb-isometric",
+  "wger-51"
+ ],
+ "images": {
+  "width": 620,
+  "height": 527,
+  "thumb": "images/gw-band-radial-deviation/thumb.webp",
+  "card": "images/gw-band-radial-deviation/card.webp",
+  "start": "images/gw-band-radial-deviation/start.webp",
+  "end": "images/gw-band-radial-deviation/end.webp",
+  "between": [
+   "images/gw-band-radial-deviation/between-1.webp",
+   "images/gw-band-radial-deviation/between-2.webp",
+   "images/gw-band-radial-deviation/between-3.webp",
+   "images/gw-band-radial-deviation/between-4.webp",
+   "images/gw-band-radial-deviation/between-5.webp"
+  ],
+  "animation": "images/gw-band-radial-deviation/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-band-radial-deviation",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -26,6 +26,8 @@ By sending a change you publish your texts and pictures under CC BY-SA 4.0 and y
 ## Pictures and animations
 
 `scripts/make_animations.py` makes `animation.webp` from the still pictures of an exercise. It needs Pillow.
+A movement that goes round, like a stride, lists its way back in `images.back` and the seconds of one round in `images.cycle`;
+its animation then runs forward and never back the way it came. A held position has one picture, `still`, and `"hold": true`.
 
 ## Checks
 

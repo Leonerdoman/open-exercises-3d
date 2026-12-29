@@ -1,0 +1,300 @@
+{
+ "id": "gw-breathing-360",
+ "name": {
+  "en": "360 Breathing",
+  "es": "Respiración 360°",
+  "fr": "Respiration à 360°",
+  "de": "360-Grad-Atmung",
+  "it": "Respirazione a 360°",
+  "pt": "Respiração 360°"
+ },
+ "steps": {
+  "en": [
+   "Put one hand on your low ribs and let the other one rest.",
+   "Breathe in through your nose and feel the ribs open to the sides.",
+   "Keep your neck and shoulders quiet.",
+   "Breathe out slowly and let the ribs come down."
+  ],
+  "es": [
+   "Pon una mano en las costillas bajas y deja la otra relajada.",
+   "Coge aire por la nariz y nota cómo las costillas se abren hacia los lados.",
+   "Mantén quietos el cuello y los hombros.",
+   "Suelta el aire despacio y deja que las costillas bajen."
+  ],
+  "fr": [
+   "Pose une main sur les côtes basses et laisse l'autre au repos.",
+   "Inspire par le nez et sens les côtes s'ouvrir sur les côtés.",
+   "Garde le cou et les épaules tranquilles.",
+   "Expire lentement et laisse les côtes redescendre."
+  ],
+  "de": [
+   "Lege eine Hand auf die unteren Rippen und lass die andere locker liegen.",
+   "Atme durch die Nase ein und spüre, wie sich die Rippen zur Seite öffnen.",
+   "Halte Nacken und Schultern ruhig.",
+   "Atme langsam aus und lass die Rippen wieder sinken."
+  ],
+  "it": [
+   "Appoggia una mano sulle costole basse e lascia riposare l'altra.",
+   "Inspira dal naso e senti le costole aprirsi verso i lati.",
+   "Tieni fermi collo e spalle.",
+   "Espira lentamente e lascia scendere le costole."
+  ],
+  "pt": [
+   "Coloque uma mão nas costelas baixas e deixe a outra relaxada.",
+   "Inspire pelo nariz e sinta as costelas se abrirem para os lados.",
+   "Mantenha o pescoço e os ombros quietos.",
+   "Expire devagar e deixe as costelas descerem."
+  ]
+ },
+ "description": {
+  "en": "Quiet breathing on your back. As you breathe in, the low ribs open to the sides.",
+  "es": "Respiración tranquila tumbado boca arriba. Al coger aire, las costillas bajas se abren hacia los lados."
+ },
+ "guide": {
+  "es": {
+   "setup": "Túmbate boca arriba en una esterilla, con las rodillas dobladas y los pies en el suelo.",
+   "feel": "En las costillas bajas, que empujan la mano al coger aire.",
+   "mistakes": [
+    "Subir los hombros al coger aire",
+    "Arquear la zona lumbar",
+    "Respirar deprisa o forzar el aire"
+   ],
+   "safety": "Si te mareas, para y respira normal."
+  },
+  "en": {
+   "setup": "Lie on your back on a mat, with your knees bent and your feet on the floor.",
+   "feel": "In your low ribs, which push into your hand as you breathe in.",
+   "mistakes": [
+    "Lifting your shoulders as you breathe in",
+    "Arching your lower back",
+    "Breathing fast or forcing the air"
+   ],
+   "safety": "If you feel dizzy, stop and breathe normally."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "groups": {
+   "abs": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "transversus_abdominis": 0.3,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": [
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": "breathing"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "everkinetic-122"
+ ],
+ "alternatives": [
+  "everkinetic-122",
+  "gw-dead-bug-heel-slide"
+ ],
+ "images": {
+  "width": 617,
+  "height": 411,
+  "thumb": "images/gw-breathing-360/thumb.webp",
+  "card": "images/gw-breathing-360/card.webp",
+  "start": "images/gw-breathing-360/start.webp",
+  "end": "images/gw-breathing-360/end.webp",
+  "between": [
+   "images/gw-breathing-360/between-1.webp",
+   "images/gw-breathing-360/between-2.webp",
+   "images/gw-breathing-360/between-3.webp",
+   "images/gw-breathing-360/between-4.webp",
+   "images/gw-breathing-360/between-5.webp"
+  ],
+  "animation": "images/gw-breathing-360/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-breathing-360",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "id": "gw-band-clamshell",
+ "name": {
+  "en": "Banded Clamshell",
+  "es": "Almeja con goma",
+  "fr": "Coquillage avec élastique",
+  "de": "Muschelübung mit Band",
+  "it": "Conchiglia con elastico",
+  "pt": "Ostra com elástico"
+ },
+ "steps": {
+  "en": [
+   "Bend your knees and stack your feet, one on top of the other. Rest your head.",
+   "Put your top hand on your hip to feel that it does not turn.",
+   "With your feet together, open the top knee against the band.",
+   "Hold for a second and lower slowly. Do them all, then change sides."
+  ],
+  "es": [
+   "Dobla las rodillas y junta los pies, uno encima del otro. Apoya la cabeza.",
+   "Pon la mano de arriba en la cadera para notar que no gira.",
+   "Con los pies juntos, abre la rodilla de arriba contra la goma.",
+   "Aguanta un segundo y baja despacio. Haz todas y cambia de lado."
+  ],
+  "fr": [
+   "Plie les genoux et place les pieds l'un sur l'autre. Repose la tête.",
+   "Pose la main du dessus sur la hanche pour sentir qu'elle ne tourne pas.",
+   "Les pieds joints, ouvre le genou du dessus contre l'élastique.",
+   "Tiens une seconde et redescends lentement. Fais toutes les répétitions, puis change de côté."
+  ],
+  "de": [
+   "Beuge die Knie und lege die Füße aufeinander. Lege den Kopf ab.",
+   "Lege die obere Hand auf die Hüfte, um zu spüren, dass sie sich nicht dreht.",
+   "Lass die Füße zusammen und öffne das obere Knie gegen das Band.",
+   "Halte eine Sekunde und senke langsam ab. Mache alle Wiederholungen, dann wechsle die Seite."
+  ],
+  "it": [
+   "Piega le ginocchia e metti i piedi uno sull'altro. Appoggia la testa.",
+   "Metti la mano di sopra sull'anca per sentire che non ruota.",
+   "Con i piedi uniti, apri il ginocchio di sopra contro l'elastico.",
+   "Tieni un secondo e scendi lentamente. Fai tutte le ripetizioni, poi cambia lato."
+  ],
+  "pt": [
+   "Dobre os joelhos e coloque os pés um sobre o outro. Apoie a cabeça.",
+   "Ponha a mão de cima no quadril para sentir que ele não gira.",
+   "Com os pés juntos, abra o joelho de cima contra o elástico.",
+   "Segure um segundo e desça devagar. Faça todas as repetições e troque de lado."
+  ]
+ },
+ "description": {
+  "en": "On your side with a band above the knees, the top knee opens and the pelvis does not move.",
+  "es": "Tumbado de lado con una goma por encima de las rodillas, la rodilla de arriba se abre y la pelvis no se mueve."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ponte una goma corta por encima de las rodillas y túmbate de lado en una esterilla.",
+   "feel": "En el lado y la parte de atrás del glúteo de arriba.",
+   "mistakes": [
+    "Girar la cadera hacia atrás para subir más",
+    "Separar los pies",
+    "Dejar que la goma cierre la rodilla de golpe"
+   ],
+   "safety": "Usa una goma suave. Más apertura no sirve si la cadera gira."
+  },
+  "en": {
+   "setup": "Put a short band above your knees and lie on your side on a mat.",
+   "feel": "In the side and the back of your top glute.",
+   "mistakes": [
+    "Rolling your hip back to go higher",
+    "Letting your feet come apart",
+    "Letting the band snap the knee shut"
+   ],
+   "safety": "Use a light band. Opening further does not help if the hip turns."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [],
+  "groups": {
+   "glutes": 0.6
+  },
+  "shares": {
+   "hip_rotators": 0.6,
+   "glute_med": 0.5,
+   "glute_max": 0.4,
+   "glute_min": 0.4,
+   "tfl": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "band",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip abduction"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "gw-side-lying-hip-abduction",
+  "wger-1748"
+ ],
+ "alternatives": [
+  "gw-side-lying-hip-abduction",
+  "wger-1748",
+  "wger-1613"
+ ],
+ "images": {
+  "width": 616,
+  "height": 411,
+  "thumb": "images/gw-band-clamshell/thumb.webp",
+  "card": "images/gw-band-clamshell/card.webp",
+  "start": "images/gw-band-clamshell/start.webp",
+  "end": "images/gw-band-clamshell/end.webp",
+  "between": [
+   "images/gw-band-clamshell/between-1.webp",
+   "images/gw-band-clamshell/between-2.webp",
+   "images/gw-band-clamshell/between-3.webp",
+   "images/gw-band-clamshell/between-4.webp",
+   "images/gw-band-clamshell/between-5.webp"
+  ],
+  "animation": "images/gw-band-clamshell/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-band-clamshell",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

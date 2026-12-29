@@ -1,0 +1,335 @@
+{
+ "id": "gw-single-leg-sit-to-stand",
+ "name": {
+  "en": "Single-Leg Sit to Stand",
+  "es": "Sentarse y levantarse a una pierna",
+  "fr": "Assis-debout sur une jambe",
+  "de": "Einbeiniges Aufstehen vom Sitz",
+  "it": "Alzarsi e sedersi su una gamba",
+  "pt": "Sentar e levantar com uma perna"
+ },
+ "steps": {
+  "en": [
+   "Sit on the edge, with one foot on the floor under your knee.",
+   "Stretch the other leg in front and reach your arms forward.",
+   "Lean your trunk forward and push through the foot to stand up.",
+   "Keep your knee in line with your foot.",
+   "Sit down slowly, without dropping. Do them all, then change."
+  ],
+  "es": [
+   "Siéntate en el borde, con un pie en el suelo bajo la rodilla.",
+   "Estira la otra pierna delante y los brazos al frente.",
+   "Inclina el tronco hacia delante y empuja con el pie para levantarte.",
+   "Mantén la rodilla en línea con el pie.",
+   "Siéntate despacio, sin dejarte caer. Haz todas y cambia."
+  ],
+  "fr": [
+   "Assieds-toi au bord, un pied au sol sous le genou.",
+   "Tends l'autre jambe devant toi et les bras vers l'avant.",
+   "Penche le buste en avant et pousse dans le pied pour te lever.",
+   "Garde le genou dans l'axe du pied.",
+   "Assieds-toi lentement, sans te laisser tomber. Fais toutes les répétitions, puis change."
+  ],
+  "de": [
+   "Setze dich an die Kante, einen Fuß unter dem Knie am Boden.",
+   "Strecke das andere Bein und die Arme nach vorn.",
+   "Beuge den Oberkörper vor und drücke dich mit dem Fuß hoch.",
+   "Halte das Knie in einer Linie mit dem Fuß.",
+   "Setze dich langsam hin, ohne dich fallen zu lassen. Mache alle Wiederholungen, dann wechsle."
+  ],
+  "it": [
+   "Siediti sul bordo, con un piede a terra sotto il ginocchio.",
+   "Stendi l'altra gamba davanti a te e le braccia in avanti.",
+   "Inclina il busto in avanti e spingi con il piede per alzarti.",
+   "Tieni il ginocchio in linea con il piede.",
+   "Siediti lentamente, senza lasciarti cadere. Fai tutte le ripetizioni, poi cambia."
+  ],
+  "pt": [
+   "Sente-se na borda, com um pé no chão sob o joelho.",
+   "Estenda a outra perna à frente e os braços para a frente.",
+   "Incline o tronco para a frente e empurre com o pé para se levantar.",
+   "Mantenha o joelho alinhado com o pé.",
+   "Sente-se devagar, sem se deixar cair. Faça todas as repetições e troque."
+  ]
+ },
+ "description": {
+  "en": "Standing up from a bench and sitting down again with one foot on the floor and the other leg straight in front.",
+  "es": "Levantarse de un banco y volver a sentarse con un solo pie en el suelo y la otra pierna recta delante."
+ },
+ "guide": {
+  "es": {
+   "setup": "Usa un banco o una silla firme que no resbale. Cuanto más alto, más fácil.",
+   "feel": "En la parte de delante del muslo y en el glúteo.",
+   "mistakes": [
+    "Dejarte caer en el banco",
+    "Dejar que la rodilla vaya hacia dentro",
+    "Tomar impulso con el tronco"
+   ],
+   "safety": "Hazlo con una pared cerca. Usa un asiento más alto si no controlas la bajada."
+  },
+  "en": {
+   "setup": "Use a firm bench or chair that does not slide. The higher it is, the easier.",
+   "feel": "In the front of your thigh and in your glute.",
+   "mistakes": [
+    "Dropping onto the bench",
+    "Letting your knee fall in",
+    "Rocking your trunk to get up"
+   ],
+   "safety": "Do it near a wall. Use a higher seat if you cannot control the way down."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "calves",
+   "hamstrings",
+   "abs"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "adductors": 0.5,
+   "calves": 0.3,
+   "glutes": 0.8,
+   "hamstrings": 0.3,
+   "quads": 1
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.8,
+   "glute_med": 0.6,
+   "adductor_magnus": 0.5,
+   "rectus_femoris": 0.5,
+   "glute_min": 0.4,
+   "biceps_femoris": 0.3,
+   "fibularis": 0.3,
+   "foot": 0.3,
+   "iliopsoas": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3,
+   "tibialis_anterior": 0.3,
+   "gastrocnemius": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "sit to stand"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "wger-456",
+  "gw-low-step-up"
+ ],
+ "alternatives": [
+  "gw-low-step-up",
+  "wger-456",
+  "wger-981"
+ ],
+ "images": {
+  "width": 514,
+  "height": 612,
+  "thumb": "images/gw-single-leg-sit-to-stand/thumb.webp",
+  "card": "images/gw-single-leg-sit-to-stand/card.webp",
+  "start": "images/gw-single-leg-sit-to-stand/start.webp",
+  "end": "images/gw-single-leg-sit-to-stand/end.webp",
+  "between": [
+   "images/gw-single-leg-sit-to-stand/between-1.webp",
+   "images/gw-single-leg-sit-to-stand/between-2.webp",
+   "images/gw-single-leg-sit-to-stand/between-3.webp",
+   "images/gw-single-leg-sit-to-stand/between-4.webp",
+   "images/gw-single-leg-sit-to-stand/between-5.webp"
+  ],
+  "animation": "images/gw-single-leg-sit-to-stand/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-sit-to-stand",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

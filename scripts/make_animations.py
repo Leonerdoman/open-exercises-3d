@@ -3,7 +3,8 @@
 
     python3 scripts/make_animations.py [--extra DIR] [--jobs N] [--force] [id ...]
 
-With the positions in between, the movement is eased: slow at both ends. DIR may hold more positions, <id>.x0.png to
+With the positions in between, the movement is eased: slow at both ends. A movement that goes round (walking, running,
+a carry: "back" and "cycle" in the record) runs start, between, end, back and on to start, at the pace of "cycle". DIR may hold more positions, <id>.x0.png to
 <id>.x5.png, that fall between the published ones; with them a repetition has 13 positions, without them 7.
 Exercises with no positions in between (turns, circles, movements of three or four pictures) show each picture for a
 moment and fade to the next. Needs Pillow with WebP.
@@ -42,6 +43,11 @@ def frames(folder, im, extra, name):
     k = SIDE / max(ends[0].size)
     box = tuple(round(v * k) for v in ends[0].size)
     ends = [e.resize(box, Image.LANCZOS) for e in ends]
+    if im.get('back'):
+        # A movement that goes round (a stride) never goes back the way it came: start, the way out, end, the way back,
+        # and start again, every position for the same time, so one round lasts what "cycle" says.
+        way = [ends[0], *[size(p).resize(box, Image.LANCZOS) for p in im['between']], ends[1], *[size(p).resize(box, Image.LANCZOS) for p in im['back']]]
+        return way, [max(20, round(im['cycle'] * 1000 / len(way)))] * len(way)
     if im.get('between'):
         way = [ends[0], *[size(p).resize(box, Image.LANCZOS) for p in im['between']], ends[1]]
         more = [os.path.join(extra, f'{name}.x{j}.png') for j in range(len(way) - 1)] if extra else []

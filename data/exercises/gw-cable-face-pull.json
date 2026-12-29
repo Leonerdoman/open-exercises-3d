@@ -1,0 +1,322 @@
+{
+ "id": "gw-cable-face-pull",
+ "name": {
+  "en": "Cable Face Pull with Rope",
+  "es": "Face pull en polea con cuerda",
+  "fr": "Face pull à la poulie avec corde",
+  "de": "Face Pull am Kabelzug mit Seil",
+  "it": "Face pull al cavo con corda",
+  "pt": "Face pull na polia com corda"
+ },
+ "steps": {
+  "en": [
+   "Hold the ends of the rope and step back until your arms are straight.",
+   "Set your feet apart and keep your trunk still.",
+   "Breathe out and pull the rope to your face, with your elbows high and wide.",
+   "Move your hands apart beside your face and hold for a second.",
+   "Breathe in and come back slowly."
+  ],
+  "es": [
+   "Coge la cuerda por los extremos y da un paso atrás hasta estirar los brazos.",
+   "Separa los pies y mantén el tronco quieto.",
+   "Suelta el aire y tira de la cuerda hacia la cara, con los codos altos y abiertos.",
+   "Separa las manos a los lados de la cara y aguanta un segundo.",
+   "Coge aire y vuelve despacio."
+  ],
+  "fr": [
+   "Tiens la corde par les extrémités et recule jusqu'à avoir les bras tendus.",
+   "Écarte les pieds et garde le buste immobile.",
+   "Expire et tire la corde vers le visage, les coudes hauts et écartés.",
+   "Sépare les mains de chaque côté du visage et tiens une seconde.",
+   "Inspire et reviens lentement."
+  ],
+  "de": [
+   "Halte das Seil an den Enden und gehe zurück, bis die Arme gestreckt sind.",
+   "Stelle die Füße auseinander und halte den Oberkörper ruhig.",
+   "Atme aus und ziehe das Seil zum Gesicht, die Ellbogen hoch und weit außen.",
+   "Führe die Hände neben dem Gesicht auseinander und halte eine Sekunde.",
+   "Atme ein und komm langsam zurück."
+  ],
+  "it": [
+   "Tieni la corda per le estremità e indietreggia finché le braccia sono tese.",
+   "Divarica i piedi e tieni fermo il busto.",
+   "Espira e tira la corda verso il viso, con i gomiti alti e larghi.",
+   "Separa le mani ai lati del viso e tieni un secondo.",
+   "Inspira e torna lentamente."
+  ],
+  "pt": [
+   "Segure a corda pelas pontas e dê um passo atrás até estender os braços.",
+   "Afaste os pés e mantenha o tronco parado.",
+   "Expire e puxe a corda para o rosto, com os cotovelos altos e abertos.",
+   "Separe as mãos ao lado do rosto e segure um segundo.",
+   "Inspire e volte devagar."
+  ]
+ },
+ "description": {
+  "en": "Standing in front of the pulley, the rope comes to the face with the elbows high and the hands apart.",
+  "es": "De pie frente a la polea, la cuerda viene hacia la cara con los codos altos y las manos separadas."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea a la altura de la cara y engancha la cuerda. Usa poco peso.",
+   "feel": "En la parte de atrás de los hombros y entre los omóplatos.",
+   "mistakes": [
+    "Echarte hacia atrás para tirar",
+    "Bajar los codos",
+    "Usar demasiado peso"
+   ],
+   "safety": "Si notas un pellizco en el hombro, baja un poco los codos y el peso."
+  },
+  "en": {
+   "setup": "Set the pulley at face height and attach the rope. Use a light weight.",
+   "feel": "In the back of your shoulders and between your shoulder blades.",
+   "mistakes": [
+    "Leaning back to pull",
+    "Letting your elbows drop",
+    "Using too much weight"
+   ],
+   "safety": "If your shoulder pinches, lower your elbows a little and use less weight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps"
+  ],
+  "groups": {
+   "biceps": 0.3,
+   "shoulders": 1,
+   "traps": 0.8
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.8,
+   "traps_middle": 0.8,
+   "teres_minor": 0.7,
+   "rhomboids": 0.6,
+   "traps_lower": 0.5,
+   "traps_upper": 0.4,
+   "biceps_brachii": 0.3,
+   "brachialis": 0.3,
+   "delt_side": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "traps"
+   ],
+   "secondary": [
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders",
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "face pull"
+ },
+ "one_side": false,
+ "hold": false,
+ "similar": [
+  "wger-822",
+  "wger-1639",
+  "everkinetic-152"
+ ],
+ "alternatives": [
+  "wger-822",
+  "wger-1732",
+  "wger-487"
+ ],
+ "images": {
+  "width": 496,
+  "height": 620,
+  "thumb": "images/gw-cable-face-pull/thumb.webp",
+  "card": "images/gw-cable-face-pull/card.webp",
+  "start": "images/gw-cable-face-pull/start.webp",
+  "end": "images/gw-cable-face-pull/end.webp",
+  "between": [
+   "images/gw-cable-face-pull/between-1.webp",
+   "images/gw-cable-face-pull/between-2.webp",
+   "images/gw-cable-face-pull/between-3.webp",
+   "images/gw-cable-face-pull/between-4.webp",
+   "images/gw-cable-face-pull/between-5.webp"
+  ],
+  "animation": "images/gw-cable-face-pull/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-cable-face-pull",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}
