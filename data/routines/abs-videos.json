@@ -1,0 +1,784 @@
+{
+  "name": "Rutinas de abdomen de Leonardo (videos de ATHLEAN-X Español)",
+  "read_on": "2026-12-29",
+  "about": "Ejercicios y tiempos copiados como datos de las descripciones y capítulos públicos de cada video. Los videos, imágenes y miniaturas son del canal y no se copian: la app los muestra con el reproductor oficial de YouTube usando youtube_id.",
+  "match_quality": {
+    "exacta": "mismo ejercicio",
+    "parecida": "misma postura o patrón, con otra variante",
+    "dudosa": "probable, pero sin confirmar",
+    "sin": "no hay equivalente en el repo"
+  },
+  "levels": [
+    "principiante",
+    "intermedio",
+    "avanzado"
+  ],
+  "videos": [
+    {
+      "youtube_id": "evM8TM7SBHw",
+      "title": "Rutina Abdominal Intensa | 6 Minutos ¡HAZLO CONMIGO!",
+      "duration": "8:23",
+      "published": "2022-10-14",
+      "source": "descripción y capítulos del video",
+      "chapters_start_s": [
+        46,
+        114,
+        152,
+        255,
+        325,
+        397,
+        436
+      ],
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Elevaciones con las manos atrás",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1105",
+            "name_es": "Encogimiento de rodillas sentado",
+            "has_animation": true,
+            "note": "Sentado con las manos atrás, llevando las piernas al pecho."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Montañista ebrio",
+          "work_s": 30,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "El repo no tiene escaladores (mountain climbers). Base de postura más cercana: plancha frontal (wger-1307, sin animación)."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Planchas cruzando las rodillas",
+          "work_s": 60,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "Plancha llevando la rodilla al codo contrario. Base: plancha frontal (wger-1307)."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 30
+        },
+        {
+          "type": "exercise",
+          "name_es": "Elevación en V con tijeras",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-976",
+            "name_es": "Abdominales en V con Balón Medicinal",
+            "has_animation": true,
+            "note": "El repo la tiene con balón medicinal y sin tijera."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch de estrella de mar",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1041",
+            "name_es": "Crunch cruzado",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 30
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch circular (sentido horario)",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-167",
+            "name_es": "Abdominales",
+            "has_animation": true,
+            "note": "El repo solo tiene el crunch recto."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch circular (sentido antihorario)",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-167",
+            "name_es": "Abdominales",
+            "has_animation": true,
+            "note": "El repo solo tiene el crunch recto."
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/evM8TM7SBHw",
+      "summary": {
+        "exercises": 7,
+        "matched": 5,
+        "doubtful": 0,
+        "no_match": 2
+      }
+    },
+    {
+      "youtube_id": "vHggKSAslDs",
+      "title": "Intensa Rutina de Abdominales | 7 Minutos ¡HAZLO CONMIGO!",
+      "duration": "12:06",
+      "published": "2020-07-21",
+      "source": "descripción del video (sin capítulos)",
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Círculos abdominales sentado",
+          "work_s": 60,
+          "side": "izquierda",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1105",
+            "name_es": "Encogimiento de rodillas sentado",
+            "has_animation": true,
+            "note": "Misma postura sentada inclinada hacia atrás; el repo no tiene el círculo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Círculos abdominales sentado",
+          "work_s": 60,
+          "side": "derecha",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1105",
+            "name_es": "Encogimiento de rodillas sentado",
+            "has_animation": true,
+            "note": "Misma postura sentada inclinada hacia atrás; el repo no tiene el círculo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Montañés ebrio",
+          "work_s": 60,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "El repo no tiene escaladores (mountain climbers). Base de postura más cercana: plancha frontal (wger-1307, sin animación)."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 30
+        },
+        {
+          "type": "exercise",
+          "name_es": "Planchas marchando",
+          "work_s": 60,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "Base: plancha frontal (wger-1307, sin animación)."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Tijeras",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-235",
+            "name_es": "Patadas de Aleteo",
+            "has_animation": true,
+            "note": "Patadas de aleteo: mismo patrón de piernas alternas."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch de estrella de mar",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1041",
+            "name_es": "Crunch cruzado",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 30
+        },
+        {
+          "type": "exercise",
+          "name_es": "Pliegue ruso en V girando",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1193",
+            "name_es": "Abdominales rusas",
+            "has_animation": true
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/vHggKSAslDs",
+      "summary": {
+        "exercises": 7,
+        "matched": 5,
+        "doubtful": 0,
+        "no_match": 2
+      }
+    },
+    {
+      "youtube_id": "k4rqvFcT_OE",
+      "title": "7 Minutos Diarios Rutina Abdominal en Casa ¡OBTEN 6 PACK RAPIDO!",
+      "duration": "8:32",
+      "published": "2023-12-27",
+      "source": "descripción del video (sin capítulos)",
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Barrido en reversa de rana",
+          "work_s": 60,
+          "rest_after_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1039",
+            "name_es": "Elevación de cadera con rodillas flexionadas",
+            "has_animation": true,
+            "note": "Crunch inverso: subir la cadera desde el suelo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Impulsos de rodilla con caída de cadera",
+          "work_s": 60,
+          "rest_after_s": 30,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Abrazos de piernas en V hacia arriba",
+          "work_s": 60,
+          "rest_after_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-976",
+            "name_es": "Abdominales en V con Balón Medicinal",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Almadena",
+          "work_s": 60,
+          "rest_after_s": 30,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "Giro con golpe de mazo. Lo más parecido es el giro ruso (wger-1193), pero no es el mismo movimiento."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Rodillos",
+          "work_s": 60,
+          "rest_after_s": 30,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No pude saber el movimiento exacto solo con la descripción."
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/k4rqvFcT_OE",
+      "summary": {
+        "exercises": 5,
+        "matched": 2,
+        "doubtful": 0,
+        "no_match": 3
+      }
+    },
+    {
+      "youtube_id": "qEM0phxVuWI",
+      "title": "Rutina Abdominales 6 Pack | Solo 6 Minutos ¡HAZLO CONMIGO!",
+      "duration": "10:03",
+      "published": "2020-10-20",
+      "source": "descripción del video (sin capítulos)",
+      "levels_note": "Cada ejercicio se hace 20 s (principiante), 30 s (intermedio) o 40 s (avanzado). Después de algunos hay descanso extra. La descripción dice seis ejercicios pero lista siete. Tiene una opción avanzada con barra que no está detallada.",
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Halos abdominales",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 10,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "7 en reversa",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1039",
+            "name_es": "Elevación de cadera con rodillas flexionadas",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 20,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "Movimiento lateral",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "side": "izquierda",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "wger-576",
+            "name_es": "Crunch lateral",
+            "has_animation": true,
+            "note": "No está claro si es un crunch lateral."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 10,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "Movimiento lateral",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "side": "derecha",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "wger-576",
+            "name_es": "Crunch lateral",
+            "has_animation": true,
+            "note": "No está claro si es un crunch lateral."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 10,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "Saltos de oso",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 20,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "Toque de muslos alternado",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-167",
+            "name_es": "Abdominales",
+            "has_animation": true,
+            "note": "Crunch deslizando las manos por los muslos."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 10,
+          "note": "adicional"
+        },
+        {
+          "type": "exercise",
+          "name_es": "Elevaciones de poder",
+          "work_s_by_level": [
+            20,
+            30,
+            40
+          ],
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "wger-1479",
+            "name_es": "Abdominal con golpe de codo",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 10,
+          "note": "adicional"
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/qEM0phxVuWI",
+      "summary": {
+        "exercises": 7,
+        "matched": 2,
+        "doubtful": 3,
+        "no_match": 2
+      }
+    },
+    {
+      "youtube_id": "y8SeMPWfkKk",
+      "title": "Rápida Rutina Abdominal 5 Minutos ¡HAZLA CONMIGO!",
+      "duration": "7:11",
+      "published": "2024-03-21",
+      "source": "descripción del video (sin capítulos)",
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Talones al cielo",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1039",
+            "name_es": "Elevación de cadera con rodillas flexionadas",
+            "has_animation": true,
+            "note": "Subir la cadera con las piernas hacia el techo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Pistones giratorios",
+          "work_s": 30,
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "everkinetic-1036",
+            "name_es": "Bicicleta en el aire",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Duelo de relojes",
+          "work_s": 30,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "rest",
+          "rest_s": 30
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch estrellas de mar",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1041",
+            "name_es": "Crunch cruzado",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch canoa",
+          "work_s": 60,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1193",
+            "name_es": "Abdominales rusas",
+            "has_animation": true,
+            "note": "Sentado, girando el tronco a cada lado."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Planchas girando en T",
+          "work_s": 30,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-580",
+            "name_es": "Plancha de lado izquierdo",
+            "has_animation": false,
+            "note": "Plancha lateral; el repo no tiene animación de esta."
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/y8SeMPWfkKk",
+      "summary": {
+        "exercises": 6,
+        "matched": 4,
+        "doubtful": 1,
+        "no_match": 1
+      }
+    },
+    {
+      "youtube_id": "NR2Ca5Y9DIs",
+      "title": "La RUTINA ABDOMINAL Máxima para Principiantes ¡HAZLO CONMIGO!",
+      "duration": "7:54",
+      "published": "2022-04-21",
+      "source": "descripción del video (sin capítulos)",
+      "rounds_suggested": 2,
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Crunch inverso de mariposa",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1039",
+            "name_es": "Elevación de cadera con rodillas flexionadas",
+            "has_animation": true,
+            "note": "Crunch inverso con las rodillas abiertas."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Rodilla al codo opuesto",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-1041",
+            "name_es": "Crunch cruzado",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Plancha lateral con soporte",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "side": "derecha",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-580",
+            "name_es": "Plancha de lado izquierdo",
+            "has_animation": false,
+            "note": "Con apoyo de rodilla; el repo no tiene animación de esta."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Plancha lateral con soporte",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "side": "izquierda",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-580",
+            "name_es": "Plancha de lado izquierdo",
+            "has_animation": false,
+            "note": "Con apoyo de rodilla; el repo no tiene animación de esta."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Empujes de rodillas con manos atrás",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1105",
+            "name_es": "Encogimiento de rodillas sentado",
+            "has_animation": true,
+            "note": "En el video se hace una pierna a la vez."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Plancha con toque de dedos de los pies",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "everkinetic-1041",
+            "name_es": "Crunch cruzado",
+            "has_animation": true,
+            "note": "La descripción habla de tocar el pie contrario girando el tronco."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunch de rana",
+          "work_s": 45,
+          "rest_after_s": 15,
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-167",
+            "name_es": "Abdominales",
+            "has_animation": true,
+            "note": "Crunch con las plantas de los pies juntas."
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/NR2Ca5Y9DIs",
+      "summary": {
+        "exercises": 7,
+        "matched": 6,
+        "doubtful": 1,
+        "no_match": 0
+      }
+    },
+    {
+      "youtube_id": "4G665jk8-8A",
+      "title": "Rutina Rápida para ABDOMEN BAJO ¡7 Minutos!",
+      "duration": "8:26",
+      "published": "2020-08-07",
+      "source": "descripción del video (sin capítulos)",
+      "rounds_suggested": 2,
+      "rest_between_rounds_s": 60,
+      "levels_note": "Ejercicios A: 15 s + 15 s de descanso (principiante), 20 + 10 (intermedio), 25 + 5 (avanzado). Ejercicios B: 25 s + 5 s de descanso para todos. Se alternan A y B.",
+      "items": [
+        {
+          "type": "exercise",
+          "name_es": "Figuras en 8 (1A)",
+          "work_s_by_level": [
+            15,
+            20,
+            25
+          ],
+          "rest_s_by_level": [
+            15,
+            10,
+            5
+          ],
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Barrido inferior (1B)",
+          "work_s": 25,
+          "rest_after_s": 5,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No hay un equivalente en el repo."
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Elevaciones en V con bicicleta (2A)",
+          "work_s_by_level": [
+            15,
+            20,
+            25
+          ],
+          "rest_s_by_level": [
+            15,
+            10,
+            5
+          ],
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-1036",
+            "name_es": "Bicicleta en el aire",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Press al cielo (2B)",
+          "work_s": 25,
+          "rest_after_s": 5,
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "wger-167",
+            "name_es": "Abdominales",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Pliegue sentado de 3 formas (3A)",
+          "work_s_by_level": [
+            15,
+            20,
+            25
+          ],
+          "rest_s_by_level": [
+            15,
+            10,
+            5
+          ],
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1105",
+            "name_es": "Encogimiento de rodillas sentado",
+            "has_animation": true
+          }
+        },
+        {
+          "type": "exercise",
+          "name_es": "Crunches RAC (3B)",
+          "work_s": 25,
+          "rest_after_s": 5,
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No pude saber el movimiento solo con la descripción."
+          }
+        }
+      ],
+      "channel": "ATHLEAN-X Español",
+      "embed": "https://www.youtube-nocookie.com/embed/4G665jk8-8A",
+      "summary": {
+        "exercises": 6,
+        "matched": 2,
+        "doubtful": 1,
+        "no_match": 3
+      }
+    }
+  ]
+}
