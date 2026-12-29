@@ -1,0 +1,370 @@
+{
+ "id": "wger-1194",
+ "name": {
+  "en": "Pallof Press",
+  "es": "Pallof Press",
+  "fr": "Pallof press",
+  "de": "Pallof Press",
+  "it": "Pallof press",
+  "pt": "Pallof press"
+ },
+ "steps": {
+  "en": [
+   "Hold the handle with both hands against your chest, feet hip-width and knees slightly bent.",
+   "Tighten your abs and do not let yourself rotate.",
+   "Breathe out and press your arms straight forward, without twisting your torso.",
+   "Hold for 2 seconds.",
+   "Breathe in and bring the handle back to your chest slowly."
+  ],
+  "es": [
+   "Agarra el asa con las dos manos pegada al pecho, con los pies a la anchura de las caderas y las rodillas algo flexionadas.",
+   "Aprieta el abdomen y no te dejes girar.",
+   "Suelta el aire y estira los brazos al frente, sin girar el tronco.",
+   "Aguanta 2 segundos.",
+   "Coge aire y vuelve el asa al pecho despacio."
+  ],
+  "fr": [
+   "Tiens la poignée à deux mains contre la poitrine, les pieds à la largeur des hanches et les genoux légèrement fléchis.",
+   "Serre les abdominaux et ne te laisse pas tourner.",
+   "Expire et tends les bras vers l'avant, sans tourner le buste.",
+   "Maintiens 2 secondes.",
+   "Inspire et ramène lentement la poignée contre la poitrine."
+  ],
+  "de": [
+   "Halte den Griff mit beiden Händen an der Brust, die Füße hüftbreit auseinander und die Knie leicht gebeugt.",
+   "Spanne den Bauch an und lass dich nicht verdrehen.",
+   "Atme aus und drücke die Arme gerade nach vorn, ohne den Oberkörper zu verdrehen.",
+   "Halte 2 Sekunden lang.",
+   "Atme ein und führe den Griff langsam zurück zur Brust."
+  ],
+  "it": [
+   "Tieni la maniglia con entrambe le mani contro il petto, con i piedi alla larghezza dei fianchi e le ginocchia leggermente piegate.",
+   "Contrai gli addominali e non lasciarti ruotare.",
+   "Espira e spingi le braccia dritte in avanti, senza ruotare il busto.",
+   "Resta fermo per 2 secondi.",
+   "Inspira e riporta lentamente la maniglia al petto."
+  ],
+  "pt": [
+   "Segure o puxador com as duas mãos junto ao peito, com os pés na largura do quadril e os joelhos levemente dobrados.",
+   "Contraia o abdômen e não deixe o corpo girar.",
+   "Expire e estenda os braços retos para a frente, sem girar o tronco.",
+   "Segure por 2 segundos.",
+   "Inspire e traga o puxador de volta ao peito devagar."
+  ]
+ },
+ "description": {
+  "en": "The Pallof press is an anti-rotation exercise that trains the larger and smaller muscles around the spine to resist rotation.\nStand parallel to the cable machine or to the anchor point to the\nresistance band and clasp with the handle or band with both hands.\nMake sure your torso is front on and bring your hands to the center of your chest and slowly press out.\nSlowly return your hands to the chest and repeat.",
+  "es": "El Pallof press es un ejercicio antirrotación que entrena los músculos grandes y pequeños alrededor de la columna para resistir la rotación.\nColócate en paralelo a la máquina de poleas o al punto de anclaje de la\nbanda de resistencia y agarra el asa o la banda con ambas manos.\nAsegúrate de que tu torso quede de frente, lleva las manos al centro del pecho y empuja lentamente hacia fuera.\nVuelve lentamente las manos al pecho y repite.",
+  "fr": "Le Pallof press est un exercice anti-rotation qui entraîne les grands et petits muscles autour de la colonne vertébrale à résister à la rotation.\nTenez-vous parallèle à la machine à poulie ou au point d'ancrage de l'élastique et saisissez la poignée ou l'élastique à deux mains.\nAssurez-vous que votre torse est bien de face, amenez vos mains au centre de votre poitrine et poussez lentement vers l'avant.\nRamenez lentement vos mains vers la poitrine et répétez.",
+  "de": "Der Pallof Press ist eine Anti-Rotations-Übung, die die größeren und kleineren Muskeln rund um die Wirbelsäule trainiert, der Rotation zu widerstehen.\nStelle dich parallel zum Kabelzug oder zum Befestigungspunkt des\nWiderstandsbands und greife mit beiden Händen den Griff oder das Band.\nAchte darauf, dass dein Oberkörper nach vorne zeigt, führe die Hände zur Mitte deiner Brust und drücke sie langsam nach vorne aus.\nFühre die Hände langsam zur Brust zurück und wiederhole die Bewegung."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea a la altura del pecho con un asa. Colócate de lado a la máquina, a un paso.",
+   "feel": "Notarás el trabajo en el abdomen y los oblicuos, que evitan que gires.",
+   "mistakes": [
+    "Dejar que el cable gire el tronco",
+    "Encoger los hombros",
+    "Echar las caderas hacia delante"
+   ],
+   "safety": "Si el peso te gira, bájalo."
+  },
+  "en": {
+   "setup": "Set the pulley at chest height with a handle. Stand side-on to the machine, one step away.",
+   "feel": "You should feel it in your abs and obliques, which stop you from rotating.",
+   "mistakes": [
+    "Letting the cable twist your torso",
+    "Shrugging the shoulders",
+    "Pushing the hips forward"
+   ],
+   "safety": "If the weight twists you, lower it."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "chest",
+   "glutes",
+   "lower_back",
+   "shoulders",
+   "triceps"
+  ],
+  "groups": {
+   "obliques": 1,
+   "abs": 0.8,
+   "chest": 0.3,
+   "glutes": 0.3,
+   "lower_back": 0.3,
+   "shoulders": 0.2,
+   "triceps": 0.2
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "transversus_abdominis": 0.8,
+   "rectus_lower": 0.6,
+   "rectus_upper": 0.6,
+   "erector_spinae": 0.3,
+   "glute_med": 0.3,
+   "quadratus_lumborum": 0.3,
+   "serratus_anterior": 0.3,
+   "delt_front": 0.2,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2,
+   "triceps_lateral": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "glutes",
+    "obliques",
+    "abs",
+    "traps"
+   ],
+   "secondary": [
+    "chest",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core",
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pallof press"
+ },
+ "similar": [
+  "wger-1091",
+  "wger-458",
+  "wger-297",
+  "wger-235",
+  "wger-1479",
+  "wger-1089"
+ ],
+ "alternatives": [
+  "wger-957",
+  "wger-1916"
+ ],
+ "images": {
+  "width": 476,
+  "height": 596,
+  "thumb": "images/wger-1194/thumb.webp",
+  "card": "images/wger-1194/card.webp",
+  "start": "images/wger-1194/start.webp",
+  "end": "images/wger-1194/end.webp",
+  "between": [
+   "images/wger-1194/between-1.webp",
+   "images/wger-1194/between-2.webp",
+   "images/wger-1194/between-3.webp",
+   "images/wger-1194/between-4.webp",
+   "images/wger-1194/between-5.webp"
+  ],
+  "animation": "images/wger-1194/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1194",
+  "uuid": "e56f2970-e4c9-45eb-8e8c-52abb590e7a6",
+  "url": "https://wger.de/en/exercise/1194/view/",
+  "author": "prevail90 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "prevail90 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1194/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "prevail90 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1194/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "prevail90 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1194/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

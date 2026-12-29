@@ -1,0 +1,392 @@
+{
+ "id": "wger-394",
+ "name": {
+  "en": "Long-Pulley (low Row)",
+  "es": "Remo sentado",
+  "fr": "Tirage à la poulie basse (rowing bas)",
+  "de": "Long-Pulley",
+  "it": "Pulley basso",
+  "pt": "Remada baixa"
+ },
+ "steps": {
+  "en": [
+   "Sit with your feet on the supports, back straight and arms reaching toward the bar.",
+   "Hold the bar with a slightly wide grip.",
+   "Breathe out and pull the bar to your belly button, elbows close to your body.",
+   "Squeeze your shoulder blades together for a second.",
+   "Breathe in and straighten your arms slowly, without rounding your back."
+  ],
+  "es": [
+   "Siéntate con los pies en los apoyos, la espalda recta y los brazos estirados hacia la barra.",
+   "Agarra la barra con un agarre algo ancho.",
+   "Suelta el aire y tira de la barra hacia el ombligo, con los codos cerca del cuerpo.",
+   "Junta los omóplatos un segundo.",
+   "Coge aire y estira los brazos despacio, sin redondear la espalda."
+  ],
+  "fr": [
+   "Assieds-toi, les pieds sur les supports, le dos plat et les bras tendus vers la barre.",
+   "Saisis la barre avec une prise légèrement large.",
+   "Expire et tire la barre vers le nombril, les coudes près du corps.",
+   "Serre les omoplates l'une contre l'autre pendant une seconde.",
+   "Inspire et tends lentement les bras, sans arrondir le dos."
+  ],
+  "de": [
+   "Setz dich, die Füße stehen auf den Stützen, der Rücken ist gerade und die Arme sind zur Stange ausgestreckt.",
+   "Greife die Stange mit leicht weitem Griff.",
+   "Atme aus und ziehe die Stange zum Bauchnabel, die Ellbogen bleiben nah am Körper.",
+   "Drücke die Schulterblätter eine Sekunde lang zusammen.",
+   "Atme ein und strecke die Arme langsam, ohne den Rücken rund zu machen."
+  ],
+  "it": [
+   "Siediti con i piedi sugli appoggi, la schiena dritta e le braccia tese verso la barra.",
+   "Impugna la barra con una presa leggermente larga.",
+   "Espira e tira la barra verso l'ombelico, con i gomiti vicini al corpo.",
+   "Stringi le scapole per un secondo.",
+   "Inspira e distendi lentamente le braccia, senza arrotondare la schiena."
+  ],
+  "pt": [
+   "Sente-se com os pés sobre os apoios, as costas retas e os braços esticados em direção à barra.",
+   "Segure a barra com pegada levemente aberta.",
+   "Expire e puxe a barra até o umbigo, com os cotovelos junto ao corpo.",
+   "Aperte as escápulas uma contra a outra por um segundo.",
+   "Inspire e estique os braços devagar, sem arredondar as costas."
+  ]
+ },
+ "description": {
+  "en": "Sit down, put your feet on the supporting points and grab the bar with a wide grip. Pull the weight with a rapid movement towards your belly button, not upper. Keep your arms and elbows during the movement close to your body. Your shoulders are pulled together. Let the weight slowly down till your arms are completely stretched.",
+  "es": "Siéntate, apoya los pies en los puntos de apoyo y agarra la barra con un agarre amplio. Tire de la pesa con un movimiento rápido hacia el ombligo, no hacia arriba. Durante el movimiento, mantén los brazos y los codos pegados al cuerpo. Junta los hombros. Deja que el peso baje lentamente hasta que tus brazos estén completamente estirados.",
+  "fr": "Asseyez-vous, posez les pieds sur les cales d'appui et saisissez la barre avec une prise large. Tirez la charge d'un mouvement rapide vers votre nombril, et non plus haut. Pendant le mouvement, gardez les bras et les coudes près du corps. Vos épaules sont resserrées. Laissez redescendre la charge lentement jusqu'à ce que vos bras soient complètement tendus.",
+  "de": "Setze dich hin, stelle die Füße auf die Stützstellen ab und greife die Stange mit breitem Griff. Ziehe nun die Hände auf den Nabel, nicht höher. Dabei sollten die Arme nahe am Körper bleiben und die Schultern so weit wie möglich zusammengezogen werden. Lasse langsam und kontrolliert das Gewicht wieder nach vorne bis die Arme vollständig ausgestreckt sind.",
+  "it": "Sedersi, appoggiare i piedi sui punti di appoggio e afferrare la sbarra con una presa larga. Tirate il peso con un movimento rapido verso l'ombelico, non in alto. Durante il movimento, tenere le braccia e i gomiti vicini al corpo. Le spalle sono unite. Lasciare scendere lentamente il peso finché le braccia non sono completamente distese.",
+  "pt": "Sente-se, coloque os pés nos pontos de apoio e agarre a barra com uma pegada larga. Puxe o peso com um movimento rápido em direção ao umbigo, não para cima. Mantenha os braços e cotovelos durante o movimento próximos ao corpo. Seus ombros são puxados juntos. Deixe o peso cair lentamente até que seus braços estejam completamente esticados."
+ },
+ "notes": {
+  "de": [
+   "Brust raus",
+   "Zum Bauchnabel ziehen, nicht weiter oben"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Apoya los pies en los topes y siéntate con las rodillas algo flexionadas. Agarra la barra recta con las manos algo más anchas que los hombros.",
+   "feel": "Notarás el trabajo en la espalda, entre los omóplatos y en los dorsales.",
+   "mistakes": [
+    "Echar el cuerpo atrás al tirar",
+    "Tirar hacia el pecho en vez del ombligo",
+    "Soltar el peso de golpe"
+   ],
+   "safety": "Mantén la espalda recta; si se redondea, baja el peso."
+  },
+  "en": {
+   "setup": "Put your feet on the supports and sit with your knees slightly bent. Hold the straight bar with hands a little wider than shoulder width.",
+   "feel": "You should feel it in your back, between the shoulder blades and in your lats.",
+   "mistakes": [
+    "Leaning back as you pull",
+    "Pulling to your chest instead of the belly button",
+    "Letting the weight snap back"
+   ],
+   "safety": "Keep your back straight; if it rounds, lower the weight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "finger_flexors": 0.3,
+   "traps_upper": 0.3,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": "seated_row",
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "row"
+ },
+ "similar": [
+  "wger-1117",
+  "wger-1186",
+  "wger-695",
+  "wger-684",
+  "wger-1726",
+  "wger-1138",
+  "wger-1127"
+ ],
+ "alternatives": [
+  "wger-84",
+  "wger-83",
+  "wger-81",
+  "wger-475",
+  "wger-1695"
+ ],
+ "images": {
+  "width": 628,
+  "height": 496,
+  "thumb": "images/wger-394/thumb.webp",
+  "card": "images/wger-394/card.webp",
+  "start": "images/wger-394/start.webp",
+  "end": "images/wger-394/end.webp",
+  "between": [
+   "images/wger-394/between-1.webp",
+   "images/wger-394/between-2.webp",
+   "images/wger-394/between-3.webp",
+   "images/wger-394/between-4.webp",
+   "images/wger-394/between-5.webp"
+  ],
+  "animation": "images/wger-394/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "394",
+  "uuid": "a7e6c20a-6ddc-4401-9935-ace2d02e3995",
+  "url": "https://wger.de/en/exercise/394/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/394/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/394/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/394/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

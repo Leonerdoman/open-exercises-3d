@@ -1,0 +1,478 @@
+{
+ "id": "wger-999",
+ "name": {
+  "en": "Reverse lunges",
+  "es": "Arremetidas inversas",
+  "fr": "Fentes arrière",
+  "de": "Umgekehrte Ausfallschritte",
+  "it": "Affondi inversi",
+  "pt": "Lunge reverso",
+  "ar": "الطعنات العكسية",
+  "cs": "Výpady vzad",
+  "el": "Αντίστροφες προβολές ποδιών",
+  "he": "מכרעים הפוכים",
+  "hr": "Iskoraci unatrag",
+  "id": "Menekuk lutut terbalik",
+  "nl": "Omgekeerde lunges",
+  "tr": "Ters lunge hareketi",
+  "zh": "反向弓步"
+ },
+ "steps": {
+  "en": [
+   "Stand straight with your feet hip-width apart.",
+   "Step backward with one leg, far enough that it can bend comfortably to a 90 degree angle.",
+   "Slowly bend both knees to form 90 degree angles.",
+   "Return to the starting position, then repeat, alternating legs."
+  ],
+  "es": [
+   "Ponte de pie con la espalda recta y los pies a la anchura de las caderas.",
+   "Da un paso atrás con una pierna, lo bastante largo para que pueda flexionarse cómodamente hasta un ángulo de 90 grados.",
+   "Flexiona despacio ambas rodillas hasta formar ángulos de 90 grados.",
+   "Vuelve a la posición inicial y repite, alternando las piernas."
+  ],
+  "fr": [
+   "Tiens-toi debout, le corps aligné, pieds écartés à la largeur des hanches.",
+   "Fais un pas en arrière avec une jambe, assez grand pour qu'elle puisse se fléchir confortablement à un angle de 90 degrés.",
+   "Fléchis lentement les deux genoux pour former des angles de 90 degrés.",
+   "Reviens à la position de départ, puis recommence en alternant les jambes."
+  ],
+  "de": [
+   "Stelle dich aufrecht und hüftbreit hin.",
+   "Mache mit einem Bein einen Schritt nach hinten, weit genug, dass es sich bequem im 90-Grad-Winkel beugen kann.",
+   "Beuge langsam beide Knie, bis sie 90-Grad-Winkel bilden.",
+   "Kehre in die Ausgangsposition zurück und wiederhole, indem du die Beine abwechselst."
+  ],
+  "it": [
+   "Stai in piedi, in posizione eretta, con i piedi alla larghezza delle anche.",
+   "Fai un passo indietro con una gamba, abbastanza ampio da poterla flettere comodamente a un angolo di 90 gradi.",
+   "Fletti lentamente entrambe le ginocchia fino a formare angoli di 90 gradi.",
+   "Torna alla posizione di partenza, poi ripeti alternando le gambe."
+  ],
+  "pt": [
+   "Fique em pé, com o corpo alinhado e os pés na largura do quadril.",
+   "Dê um passo para trás com uma perna, longe o bastante para que ela possa flexionar confortavelmente até um ângulo de 90 graus.",
+   "Flexione devagar os dois joelhos até formar ângulos de 90 graus.",
+   "Volte à posição inicial e repita, alternando as pernas."
+  ]
+ },
+ "description": {
+  "en": "Starting position:\nStand straight, feet hip-width apart.\nSteps:\nStep backward with one leg so it can bend comfortably to a 90 degree angle.\nSlowly bend both knees to form 90 degree angles.\nReturn to the starting position.\nRepeat, alternating legs.",
+  "es": "Posición inicial:\nDe pie, con los pies separados a la altura de las caderas.\nPasos:\nDa un paso hacia atrás con una pierna para que pueda doblarse cómodamente hasta un ángulo de 90 grados.\nDoble lentamente ambas rodillas hasta formar un ángulo de 90 grados.\nVuelva a la posición inicial.\nRepita, alternando las piernas.",
+  "fr": "Position de départ :\nTenez-vous droit, les pieds écartés à la largeur des hanches.\nÉtapes :\nFaites un pas en arrière avec une jambe afin qu'elle puisse se fléchir confortablement à un angle de 90 degrés.\nFléchissez lentement les deux genoux pour former des angles de 90 degrés.\nRevenez à la position de départ.\nRépétez en alternant les jambes.",
+  "de": "Ausgangsposition:\nGerade stehen, Füße hüftbreit auseinander.\nSchritte:\nTreten Sie mit einem Bein nach hinten, so dass Sie es bequem bis zu einem Winkel von 90 Grad beugen können.\nBeugen Sie langsam beide Knie, um einen 90-Grad-Winkel zu bilden.\nKehren Sie in die Ausgangsposition zurück.\nWiederholen, dabei die Beine abwechseln.",
+  "it": "Posizione di partenza:\nStare dritti, piedi alla larghezza delle anche.\nPassi:\nFare un passo indietro con una gamba in modo che possa piegarsi comodamente a un angolo di 90 gradi.\nPiegare lentamente entrambe le ginocchia per formare un angolo di 90 gradi.\nTornare alla posizione di partenza.\nRipetere, alternando le gambe.",
+  "pt": "Posição inicial:\nFique de pé reto, com os pés afastados.\nPassos:\nDê um passo para trás com uma perna para que você possa dobrar-se confortavelmente a um ângulo de 90 graus.\nDobre lentamente ambos os joelhos para formar ângulos de 90 graus.\nRetorne para a posição inicial.\nRepita, alternando as pernas.",
+  "ar": "وضع البداية:\nالوقوف بشكل مستقيم ، والقدمين متباعدتين.\nالخطوات:\nخطوة للخلف بساق واحدة حتى تتمكن من الانحناء بشكل مريح بزاوية 90 درجة.\nثني الركبتين ببطء لتشكيل زاوية 90 درجة.\nالعودة إلى وضع البداية.\nكرر ، بالتناوب على الساقين.",
+  "cs": "Výchozí pozice:\nStoj rozkročný, chodidla na šířku boků.\nKroky:\nUdělejte krok vzad jednou nohou tak, abyste ji mohli pohodlně pokrčit do pravého úhlu.\nPomalu pokrčte obě kolena do úhlu 90 stupňů.\nVraťte se do výchozí polohy.\nOpakujte, střídejte nohy.",
+  "el": "Θέση εκκίνησης:\nΣταθείτε ίσια, με τα πόδια ανοιχτά στο πλάτος των γοφών.\nΒήματα:\nΚάντε ένα βήμα προς τα πίσω με το ένα πόδι, ώστε να μπορεί να λυγίσει άνετα σε γωνία 90 μοιρών.\nΛυγίστε αργά και τα δύο γόνατα ώστε να σχηματίσουν γωνία 90 μοιρών.\nΕπιστρέψτε στην αρχική θέση.\nΕπαναλάβετε, εναλλάσσοντας τα πόδια.",
+  "id": "Posisi awal:\nBerdiri tegak, kaki selebar pinggul.\nLangkah:\nLangkah mundur dengan satu kaki sehingga dapat menekuk dengan nyaman ke sudut 90 derajat.\nPerlahan tekuk kedua lutut untuk membentuk sudut 90 derajat.\nKembali ke posisi awal.\nUlangi, kaki bergantian.",
+  "nl": "Beginpositie:\nSta recht, voeten op heupbreedte uit elkaar.\nStappen:\nStap naar achteren met één been, zodat het comfortabel kan buigen tot een hoek van 90 graden.\nBuig langzaam beide knieën tot een hoek van 90 graden.\nKeer terug naar de uitgangspositie.\nHerhaal, afwisselend met de benen.",
+  "tr": "Başlangıç durumu:\nAyaklar kalça genişliğinde açık olacak şekilde düz durun.\nAdımlar:\n90 derecelik bir açıyla rahatça bükülebilmesi için tek ayakla geriye doğru adım atın.\n90 derecelik açılar oluşturmak için her iki dizinizi de yavaşça bükün.\nBaşlangıç durumuna geri dönün.\nBacakları dönüşümlü olarak tekrarlayın.",
+  "zh": "起始姿势：站直，双脚分开与臀部同宽。\n步骤：\n一条腿向后迈步，使膝盖能舒适地弯曲成90度角。\n慢慢弯曲双膝，双膝均成 90 度角。\n回到起始位置。\n换腿，重复。"
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "wger-984",
+  "wger-988",
+  "wger-2007"
+ ],
+ "alternatives": [
+  "wger-1706",
+  "wger-1642",
+  "wger-1651",
+  "wger-1640"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-999/thumb.webp",
+  "card": "images/wger-999/card.webp",
+  "start": "images/wger-999/start.webp",
+  "end": "images/wger-999/end.webp",
+  "between": [
+   "images/wger-999/between-1.webp",
+   "images/wger-999/between-2.webp",
+   "images/wger-999/between-3.webp",
+   "images/wger-999/between-4.webp",
+   "images/wger-999/between-5.webp"
+  ],
+  "animation": "images/wger-999/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "999",
+  "uuid": "616f9026-1a1d-4ed8-b068-cfbb81b6a000",
+  "url": "https://wger.de/en/exercise/999/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/999/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/999/view/"
+    }
+   }
+  }
+ }
+}

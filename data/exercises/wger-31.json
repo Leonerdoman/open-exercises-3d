@@ -1,0 +1,280 @@
+{
+ "id": "wger-31",
+ "name": {
+  "en": "Axe Hold",
+  "es": "Sostenimiento Lateral Isométrico",
+  "fr": "Maintien latéral isométrique",
+  "de": "Axe Hold",
+  "it": "Tenuta laterale isometrica",
+  "pt": "Sustentação lateral isométrica"
+ },
+ "steps": {
+  "en": [
+   "Stand holding a dumbbell in each hand.",
+   "Extend your arms out to the sides and hold them there for as long as you can.",
+   "Lower your arms with control when you can no longer hold the position."
+  ],
+  "es": [
+   "Colócate de pie con una mancuerna en cada mano.",
+   "Extiende los brazos hacia los lados y mantenlos así el mayor tiempo posible.",
+   "Baja los brazos con control cuando ya no puedas mantener la posición."
+  ],
+  "fr": [
+   "Tiens-toi debout avec un haltère dans chaque main.",
+   "Écarte les bras sur les côtés et maintiens-les ainsi le plus longtemps possible.",
+   "Redescends les bras avec contrôle quand tu ne peux plus tenir la position."
+  ],
+  "de": [
+   "Stell dich hin und halte in jeder Hand eine Kurzhantel.",
+   "Strecke die Arme seitlich aus und halte sie so lange wie möglich dort.",
+   "Senke die Arme kontrolliert ab, wenn du die Position nicht mehr halten kannst."
+  ],
+  "it": [
+   "Mettiti in piedi con un manubrio per mano.",
+   "Distendi le braccia ai lati e mantienile così il più a lungo possibile.",
+   "Abbassa le braccia con controllo quando non riesci più a mantenere la posizione."
+  ],
+  "pt": [
+   "Fique em pé com um halter em cada mão.",
+   "Estenda os braços para os lados e mantenha-os assim pelo maior tempo possível.",
+   "Abaixe os braços com controle quando não conseguir mais manter a posição."
+  ]
+ },
+ "description": {
+  "en": "Grab dumbbells and extend arms to side and hold as long as you can",
+  "es": "Toma un par de mancuernas, extiende los brazos hacia los lados y mantén la posición el mayor tiempo que puedas.",
+  "de": "Nehmen Sie die Hanteln und strecken Sie die Arme zur Seite. Halten Sie sie so lange wie möglich."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "forearms"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.4,
+   "forearms": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "supraspinatus": 0.75,
+   "delt_front": 0.5,
+   "traps_upper": 0.4,
+   "delt_rear": 0.375,
+   "finger_flexors": 0.3,
+   "wrist_extensors": 0.21,
+   "hand": 0.18,
+   "wrist_flexors": 0.15
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "axe hold"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 617,
+  "height": 613,
+  "thumb": "images/wger-31/thumb.webp",
+  "card": "images/wger-31/card.webp",
+  "still": "images/wger-31/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "31",
+  "uuid": "f2733700-aa5d-4df7-bc52-1876ab4fb479",
+  "url": "https://wger.de/en/exercise/31/view/",
+  "author": "GrosseHund (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "GrosseHund (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/31/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "GrosseHund (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/31/view/"
+    }
+   }
+  }
+ }
+}

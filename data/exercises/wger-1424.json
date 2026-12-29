@@ -1,0 +1,307 @@
+{
+ "id": "wger-1424",
+ "name": {
+  "en": "Biceps Curl Machine",
+  "es": "Curl de bíceps sentado",
+  "fr": "Machine à curl biceps",
+  "de": "Bizepscurl-Maschine",
+  "it": "Macchina per curl bicipiti",
+  "pt": "Máquina de rosca bíceps"
+ },
+ "steps": {
+  "en": [
+   "Sit on the machine with your back against the pad and adjust the seat so your arms line up with the handles or pads.",
+   "Grip the handles firmly and keep your elbows fixed in place.",
+   "Curl the handles upward by contracting your biceps.",
+   "Slowly lower the handles to the starting position, keeping control the whole way."
+  ],
+  "es": [
+   "Siéntate en la máquina con la espalda contra el respaldo y ajusta el asiento para que los brazos queden alineados con las asas o los apoyos.",
+   "Agarra las asas con firmeza y mantén los codos fijos en su sitio.",
+   "Sube las asas contrayendo los bíceps.",
+   "Baja las asas despacio hasta la posición inicial, con control en todo el recorrido."
+  ],
+  "fr": [
+   "Assieds-toi sur la machine, le dos contre le dossier, et règle le siège pour que tes bras soient alignés avec les poignées ou les appuis.",
+   "Saisis fermement les poignées et garde les coudes fixes.",
+   "Monte les poignées en contractant les biceps.",
+   "Redescends lentement les poignées à la position de départ en gardant le contrôle sur toute l'amplitude."
+  ],
+  "de": [
+   "Setz dich so an die Maschine, dass dein Rücken am Polster anliegt, und stelle den Sitz so ein, dass deine Arme auf Höhe der Griffe oder Polster liegen.",
+   "Greife die Griffe fest und halte die Ellbogen an ihrem Platz.",
+   "Führe die Griffe nach oben, indem du den Bizeps anspannst.",
+   "Senke die Griffe langsam zurück in die Ausgangsposition und behalte die Kontrolle über die ganze Bewegung."
+  ],
+  "it": [
+   "Siediti sulla macchina con la schiena contro lo schienale e regola il sedile in modo che le braccia siano allineate alle maniglie o ai supporti.",
+   "Impugna saldamente le maniglie e tieni i gomiti fermi al loro posto.",
+   "Solleva le maniglie contraendo i bicipiti.",
+   "Abbassa lentamente le maniglie fino alla posizione di partenza, mantenendo il controllo per tutto il movimento."
+  ],
+  "pt": [
+   "Sente-se na máquina com as costas apoiadas no encosto e ajuste o assento para que os braços fiquem alinhados com as alças ou os apoios.",
+   "Segure as alças com firmeza e mantenha os cotovelos fixos no lugar.",
+   "Suba as alças contraindo o bíceps.",
+   "Abaixe as alças devagar até a posição inicial, mantendo o controle durante todo o movimento."
+  ]
+ },
+ "description": {
+  "en": "The biceps curl machine is designed to isolate the biceps muscles and provide a controlled range of motion. Sit on the machine with your back against the pad and adjust the seat so your arms are aligned with the machine's handles or pads. Grip the handles firmly, keeping your elbows fixed in place, and curl the handles upward by contracting your biceps. Slowly lower the handles to the starting position, maintaining control throughout the movement.",
+  "es": "La máquina de curl de bíceps está diseñada para aislar los músculos del bíceps y proporcionar un rango de movimiento controlado. Siéntate en la máquina con la espalda apoyada en el respaldo y ajusta el asiento para que tus brazos estén alineados con las manijas o almohadillas de la máquina. Agarra las manijas con firmeza, manteniendo los codos fijos en su lugar, y levanta las manijas contrayendo los bíceps. Baja las manijas lentamente a la posición inicial, manteniendo el control durante todo el movimiento.",
+  "fr": "La machine à curl biceps est conçue pour isoler les muscles biceps et offrir une amplitude de mouvement contrôlée. Asseyez-vous sur la machine, le dos contre le dossier, et réglez le siège de sorte que vos bras soient alignés avec les poignées ou les coussinets de la machine. Saisissez fermement les poignées, en gardant les coudes fixes, et remontez les poignées en contractant vos biceps. Abaissez lentement les poignées vers la position de départ en gardant le contrôle tout au long du mouvement.",
+  "de": "Die Bizepscurl-Maschine ist darauf ausgelegt, die Bizepsmuskulatur zu isolieren und einen kontrollierten Bewegungsumfang zu ermöglichen. Setze dich an die Maschine, den Rücken gegen das Polster gelehnt, und stelle den Sitz so ein, dass deine Arme mit den Griffen oder Polstern der Maschine ausgerichtet sind. Greife die Griffe fest, halte deine Ellbogen fixiert und curle die Griffe nach oben, indem du deinen Bizeps anspannst. Senke die Griffe langsam in die Startposition ab und behalte während der gesamten Bewegung die Kontrolle."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "biceps_curl",
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-95",
+  "wger-2020",
+  "wger-958",
+  "wger-1448",
+  "wger-94",
+  "wger-92",
+  "wger-91",
+  "wger-2046"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 553,
+  "height": 609,
+  "thumb": "images/wger-1424/thumb.webp",
+  "card": "images/wger-1424/card.webp",
+  "start": "images/wger-1424/start.webp",
+  "end": "images/wger-1424/end.webp",
+  "between": [
+   "images/wger-1424/between-1.webp",
+   "images/wger-1424/between-2.webp",
+   "images/wger-1424/between-3.webp",
+   "images/wger-1424/between-4.webp",
+   "images/wger-1424/between-5.webp"
+  ],
+  "animation": "images/wger-1424/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1424",
+  "uuid": "e68f6d51-fe02-4175-b277-dec0c1521f36",
+  "url": "https://wger.de/en/exercise/1424/view/",
+  "author": "hpmbala (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1424/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1424/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "everkinetic-36",
+ "name": {
+  "en": "Static Neck Side Flexion",
+  "es": "Flexión lateral estática del cuello",
+  "fr": "Flexion latérale statique du cou",
+  "de": "Statische seitliche Nackenbeugung",
+  "it": "Flessione laterale statica del collo",
+  "pt": "Flexão lateral estática do pescoço"
+ },
+ "steps": {
+  "en": [
+   "Stand or sit with your head in a neutral position.",
+   "Place your left hand against the left side of your head, above your ear.",
+   "Push your head against your hand without moving your head.",
+   "Release, then repeat with your right hand on the right side of your head."
+  ],
+  "es": [
+   "De pie o sentado, con la cabeza en posición neutra.",
+   "Coloca la mano izquierda contra el lado izquierdo de la cabeza, por encima de la oreja.",
+   "Empuja la cabeza contra la mano sin mover la cabeza.",
+   "Suelta y repite con la mano derecha en el lado derecho de la cabeza."
+  ],
+  "fr": [
+   "Tiens-toi debout ou assis, la tête en position neutre.",
+   "Place la main gauche contre le côté gauche de la tête, au-dessus de l'oreille.",
+   "Pousse la tête contre ta main sans bouger la tête.",
+   "Relâche, puis recommence avec la main droite sur le côté droit de la tête."
+  ],
+  "de": [
+   "Stehe oder sitze mit dem Kopf in neutraler Position.",
+   "Lege die linke Hand an die linke Seite des Kopfes, über dem Ohr.",
+   "Drücke den Kopf gegen die Hand, ohne den Kopf zu bewegen.",
+   "Lass locker und wiederhole mit der rechten Hand an der rechten Seite des Kopfes."
+  ],
+  "it": [
+   "Stai in piedi o seduto con la testa in posizione neutra.",
+   "Appoggia la mano sinistra contro il lato sinistro della testa, sopra l'orecchio.",
+   "Spingi la testa contro la mano senza muovere la testa.",
+   "Rilascia, poi ripeti con la mano destra sul lato destro della testa."
+  ],
+  "pt": [
+   "Fique em pé ou sentado com a cabeça em posição neutra.",
+   "Coloque a mão esquerda contra o lado esquerdo da cabeça, acima da orelha.",
+   "Empurre a cabeça contra a mão sem mover a cabeça.",
+   "Relaxe e repita com a mão direita no lado direito da cabeça."
+  ]
+ },
+ "description": {
+  "en": "Stand or sit with your head in neutral position. Place your left hand against the left side of your head, above your ear. Push your head against your hand, without moving your head. Repeat with your right hand, right side of your head."
+ },
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [],
+  "groups": {
+   "traps": 1
+  },
+  "shares": {
+   "scalenes": 1,
+   "sternocleidomastoid": 1,
+   "splenius": 0.6,
+   "levator_scapulae": 0.5,
+   "traps_upper": 0.5
+  },
+  "source_tag": {
+   "primary": [
+    "neck"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "neck side flexion"
+ },
+ "similar": [
+  "everkinetic-33"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/everkinetic-36/thumb.webp",
+  "card": "images/everkinetic-36/card.webp",
+  "start": "images/everkinetic-36/start.webp",
+  "end": "images/everkinetic-36/end.webp",
+  "animation": "images/everkinetic-36/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "36",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

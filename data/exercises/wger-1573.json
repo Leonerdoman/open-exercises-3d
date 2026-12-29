@@ -1,0 +1,334 @@
+{
+ "id": "wger-1573",
+ "name": {
+  "en": "Ab wheel",
+  "es": "Rueda abdominal",
+  "fr": "Roue abdominale",
+  "de": "Bauchroller",
+  "it": "Ruota addominale",
+  "pt": "Roda abdominal"
+ },
+ "steps": {
+  "en": [
+   "Kneel on the floor with the ab wheel in front of you and hold the handles firmly.",
+   "Keeping your core tight, slowly roll the wheel forward, extending your body.",
+   "Pull the wheel back towards your knees, keeping tension in your core."
+  ],
+  "es": [
+   "Ponte de rodillas en el suelo con la rueda abdominal delante de ti y agarra firmemente las asas.",
+   "Con el abdomen firme, haz rodar la rueda hacia delante despacio, extendiendo el cuerpo.",
+   "Tira de la rueda de vuelta hacia las rodillas, manteniendo la tensión en el abdomen."
+  ],
+  "fr": [
+   "Mets-toi à genoux au sol avec la roue abdominale devant toi et tiens fermement les poignées.",
+   "Le tronc gainé, fais rouler lentement la roue vers l'avant en étirant ton corps.",
+   "Ramène la roue vers tes genoux en gardant la tension dans les abdominaux."
+  ],
+  "de": [
+   "Knie dich auf den Boden, den Bauchroller vor dir, und halte die Griffe fest.",
+   "Halte den Rumpf angespannt und rolle das Rad langsam nach vorn, dabei streckst du deinen Körper.",
+   "Ziehe das Rad zurück Richtung Knie und halte die Spannung im Rumpf."
+  ],
+  "it": [
+   "Inginocchiati a terra con la ruota addominale davanti a te e impugna saldamente le maniglie.",
+   "Tenendo il core contratto, fai rotolare lentamente la ruota in avanti, estendendo il corpo.",
+   "Riporta la ruota verso le ginocchia, mantenendo la tensione negli addominali."
+  ],
+  "pt": [
+   "Ajoelhe-se no chão com a roda abdominal à sua frente e segure firme as empunhaduras.",
+   "Com o abdômen contraído, role a roda devagar para a frente, estendendo o corpo.",
+   "Puxe a roda de volta em direção aos joelhos, mantendo a tensão no abdômen."
+  ]
+ },
+ "description": {
+  "en": "Starting Position: Kneel on the floor with the ab wheel in front of you.\nGrip the Wheel: Hold the handles firmly.\nRoll Out: Slowly roll the wheel forward, extending your body while keeping your core tight.\nReturn: Pull the wheel back towards your knees, maintaining tension in your core.",
+  "es": "Posición inicial: Arrodíllate en el suelo con la rueda abdominal frente a ti.\nAgarra la rueda: Sujeta los mangos con firmeza.\nDespliega: Rueda lentamente hacia delante, extendiendo el cuerpo mientras mantienes el core apretado.\nRegresa: Tira de la rueda de vuelta hacia las rodillas, manteniendo la tensión en el core.",
+  "fr": "Position de départ : Agenouillez-vous au sol avec la roue abdominale placée devant vous.\nSaisissez la roue : Tenez fermement les poignées.\nDéroulez : Faites rouler lentement la roue vers l'avant en tendant le corps tout en gardant les abdominaux contractés.\nRevenez : Ramenez la roue vers vos genoux en maintenant la tension dans les abdominaux.",
+  "de": "Ausgangsposition: Knie dich auf den Boden, mit dem Bauchroller vor dir.\nGreife den Roller: Halte die Griffe fest.\nAusrollen: Rolle den Roller langsam nach vorn und strecke deinen Körper aus, während du den Rumpf angespannt hältst.\nZurückkehren: Ziehe den Roller wieder zurück zu deinen Knien und halte die Spannung im Rumpf."
+ },
+ "aliases": {
+  "fr": [
+   "Roulette abdominale"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "lats",
+   "chest",
+   "shoulders",
+   "triceps",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.7,
+   "lats": 0.6,
+   "chest": 0.5,
+   "shoulders": 0.4,
+   "triceps": 0.4,
+   "quads": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.7,
+   "internal_oblique": 0.7,
+   "latissimus": 0.6,
+   "transversus_abdominis": 0.6,
+   "serratus_anterior": 0.5,
+   "delt_front": 0.4,
+   "teres_major": 0.4,
+   "triceps_long": 0.4,
+   "iliopsoas": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "rectus_femoris": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rollout"
+ },
+ "similar": [
+  "wger-580",
+  "wger-1105"
+ ],
+ "alternatives": [
+  "wger-978",
+  "wger-979"
+ ],
+ "images": {
+  "width": 619,
+  "height": 413,
+  "thumb": "images/wger-1573/thumb.webp",
+  "card": "images/wger-1573/card.webp",
+  "start": "images/wger-1573/start.webp",
+  "end": "images/wger-1573/end.webp",
+  "between": [
+   "images/wger-1573/between-1.webp",
+   "images/wger-1573/between-2.webp",
+   "images/wger-1573/between-3.webp",
+   "images/wger-1573/between-4.webp",
+   "images/wger-1573/between-5.webp"
+  ],
+  "animation": "images/wger-1573/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1573",
+  "uuid": "203a6fee-7436-4313-858f-c1e364136793",
+  "url": "https://wger.de/en/exercise/1573/view/",
+  "author": "lhegedus (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lhegedus (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1573/view/"
+    }
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "lhegedus (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1573/view/"
+   }
+  }
+ }
+}

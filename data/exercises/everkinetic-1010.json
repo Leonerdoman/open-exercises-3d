@@ -1,0 +1,323 @@
+{
+ "id": "everkinetic-1010",
+ "name": {
+  "en": "Bicep Curl with Deadlift with Barbell",
+  "es": "Curl de bíceps con peso muerto con barra",
+  "fr": "Curl biceps avec soulevé de terre à la barre",
+  "de": "Bizepscurl mit Kreuzheben mit Langhantel",
+  "it": "Curl bicipiti con stacco da terra con bilanciere",
+  "pt": "Rosca bíceps com levantamento terra com barra"
+ },
+ "steps": {
+  "en": [
+   "Grasp an EZ curl bar or barbell with your palms facing up. Stand with your feet shoulder-width apart, knees slightly bent and abs drawn in.",
+   "Extend your arms so the bar rests in front of your thighs.",
+   "Bending at the waist with a straight back, bring the bar down to just above the floor.",
+   "As you return to standing, bring the bar up and curl your arms, bringing your forearms to your biceps.",
+   "Return to the starting position and repeat. This is an advanced exercise."
+  ],
+  "es": [
+   "Agarra una barra Z o una barra recta con las palmas hacia arriba. Ponte de pie con los pies a la anchura de los hombros, las rodillas ligeramente flexionadas y el abdomen contraído.",
+   "Extiende los brazos de modo que la barra descanse delante de los muslos.",
+   "Inclínate desde la cintura con la espalda recta y baja la barra hasta justo por encima del suelo.",
+   "Al volver a ponerte de pie, sube la barra y flexiona los brazos, llevando los antebrazos hacia los bíceps.",
+   "Vuelve a la posición inicial y repite. Es un ejercicio avanzado."
+  ],
+  "fr": [
+   "Saisis une barre EZ ou une barre classique, paumes vers le haut. Tiens-toi debout, pieds écartés à la largeur des épaules, genoux légèrement fléchis et ventre rentré.",
+   "Tends les bras pour que la barre repose devant les cuisses.",
+   "En te penchant depuis la taille, le dos plat, descends la barre jusqu'à juste au-dessus du sol.",
+   "En revenant debout, monte la barre et fléchis les bras en amenant les avant-bras vers les biceps.",
+   "Reviens à la position de départ et recommence. C'est un exercice avancé."
+  ],
+  "de": [
+   "Greife eine SZ-Stange oder Langhantel im Untergriff, die Handflächen zeigen nach oben. Stelle dich schulterbreit hin, die Knie leicht gebeugt und der Bauch angespannt.",
+   "Strecke die Arme, sodass die Stange vor den Oberschenkeln ruht.",
+   "Beuge dich mit geradem Rücken aus der Taille nach vorn und senke die Stange bis knapp über den Boden.",
+   "Bringe die Stange beim Aufrichten nach oben und beuge die Arme, sodass die Unterarme zum Bizeps kommen.",
+   "Kehre in die Ausgangsposition zurück und wiederhole. Das ist eine fortgeschrittene Übung."
+  ],
+  "it": [
+   "Afferra un bilanciere EZ o un bilanciere dritto con i palmi rivolti verso l'alto. Stai in piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente flesse e l'addome in dentro.",
+   "Distendi le braccia in modo che il bilanciere riposi davanti alle cosce.",
+   "Piegandoti dalla vita con la schiena dritta, porta il bilanciere appena sopra il pavimento.",
+   "Mentre torni in piedi, solleva il bilanciere e fletti le braccia, portando gli avambracci verso i bicipiti.",
+   "Torna alla posizione di partenza e ripeti. È un esercizio avanzato."
+  ],
+  "pt": [
+   "Segure uma barra W ou barra reta com as palmas voltadas para cima. Fique em pé com os pés na largura dos ombros, os joelhos levemente flexionados e o abdômen contraído.",
+   "Estenda os braços de modo que a barra fique à frente das coxas.",
+   "Inclinando-se a partir da cintura com as costas retas, leve a barra até logo acima do chão.",
+   "Ao voltar a ficar em pé, suba a barra e flexione os braços, levando os antebraços em direção aos bíceps.",
+   "Volte à posição inicial e repita. É um exercício avançado."
+  ]
+ },
+ "description": {
+  "en": "This is an advanced exercise. This exercise combines a bicep curl with a deadlift. Grasp an EZ Curl or barbell with palms facing up. Standing with your feet shoulder width apart and your knees slightly bent, draw your abs in. Extend your arms so the bar rests in front of your thighs. Bending at the waist, bring the bar down to just above the floor. As you return to a standing position, bring the bar up and curl your arms bringing your forearms to your biceps. Return the starting position and repeat. Note: Performing this exercise in front of a mirror may help you spot and correct your form."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes",
+   "forearms",
+   "adductors",
+   "lower_back",
+   "traps",
+   "calves",
+   "lats"
+  ],
+  "groups": {
+   "biceps": 1,
+   "hamstrings": 0.6,
+   "glutes": 0.54,
+   "forearms": 0.5,
+   "adductors": 0.48,
+   "lower_back": 0.48,
+   "traps": 0.18,
+   "calves": 0.12,
+   "lats": 0.12
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.6,
+   "semitendinosus": 0.6,
+   "glute_max": 0.54,
+   "brachioradialis": 0.5,
+   "adductor_magnus": 0.48,
+   "erector_spinae": 0.48,
+   "transversospinales": 0.3,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.24,
+   "traps_upper": 0.18,
+   "gastrocnemius": 0.12,
+   "hand": 0.12,
+   "latissimus": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings",
+    "lower_back"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl+deadlift"
+ },
+ "similar": [
+  "everkinetic-995",
+  "everkinetic-989",
+  "everkinetic-976",
+  "everkinetic-972",
+  "everkinetic-965",
+  "everkinetic-1005",
+  "everkinetic-984",
+  "everkinetic-968"
+ ],
+ "alternatives": [
+  "everkinetic-1017",
+  "everkinetic-1014",
+  "everkinetic-1020",
+  "everkinetic-1018",
+  "everkinetic-1007",
+  "everkinetic-982"
+ ],
+ "images": {
+  "width": 526,
+  "height": 610,
+  "thumb": "images/everkinetic-1010/thumb.webp",
+  "card": "images/everkinetic-1010/card.webp",
+  "start": "images/everkinetic-1010/start.webp",
+  "end": "images/everkinetic-1010/end.webp",
+  "steps": [
+   "images/everkinetic-1010/step-1.webp"
+  ],
+  "animation": "images/everkinetic-1010/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1010",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

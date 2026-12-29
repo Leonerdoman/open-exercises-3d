@@ -1,0 +1,323 @@
+{
+ "id": "everkinetic-273",
+ "name": {
+  "en": "Flat Bench Cable Flys",
+  "es": "Aperturas polea en banco",
+  "fr": "Écartés à la poulie sur banc plat",
+  "de": "Fliegende am Kabelzug auf der Flachbank",
+  "it": "Croci ai cavi su panca piana",
+  "pt": "Crucifixo na polia no banco reto"
+ },
+ "steps": {
+  "en": [
+   "Lie on the bench with your feet firm on the floor and take a handle in each hand, palms up.",
+   "Start with your arms open to the sides and your elbows slightly bent.",
+   "Breathe out and bring your hands together over your chest in an arc.",
+   "Breathe in and open your arms slowly until you feel a chest stretch."
+  ],
+  "es": [
+   "Túmbate en el banco con los pies firmes en el suelo y agarra un asa con cada mano, con las palmas hacia arriba.",
+   "Empieza con los brazos abiertos a los lados y los codos algo flexionados.",
+   "Suelta el aire y junta las manos sobre el pecho en un arco.",
+   "Coge aire y abre los brazos despacio hasta notar el pecho estirado."
+  ],
+  "fr": [
+   "Allonge-toi sur le banc, les pieds bien posés au sol, et prends une poignée dans chaque main, paumes vers le haut.",
+   "Commence avec les bras ouverts sur les côtés et les coudes légèrement fléchis.",
+   "Expire et ramène les mains l'une vers l'autre au-dessus de la poitrine en arc de cercle.",
+   "Inspire et ouvre lentement les bras jusqu'à sentir un étirement des pectoraux."
+  ],
+  "de": [
+   "Lege dich auf die Bank, die Füße stehen fest auf dem Boden, und nimm in jede Hand einen Griff, die Handflächen zeigen nach oben.",
+   "Beginne mit zur Seite geöffneten Armen und leicht gebeugten Ellbogen.",
+   "Atme aus und führe die Hände in einem Bogen über der Brust zusammen.",
+   "Atme ein und öffne die Arme langsam, bis du eine Dehnung in der Brust spürst."
+  ],
+  "it": [
+   "Sdraiati sulla panca con i piedi saldi a terra e prendi una maniglia per mano, con i palmi rivolti verso l'alto.",
+   "Parti con le braccia aperte ai lati e i gomiti leggermente flessi.",
+   "Espira e porta le mani una verso l'altra sopra il petto, con un movimento ad arco.",
+   "Inspira e apri lentamente le braccia finché senti uno stiramento al petto."
+  ],
+  "pt": [
+   "Deite-se no banco com os pés firmes no chão e segure uma pegada em cada mão, com as palmas voltadas para cima.",
+   "Comece com os braços abertos para os lados e os cotovelos levemente flexionados.",
+   "Expire e junte as mãos acima do peito, em um arco.",
+   "Inspire e abra os braços devagar até sentir um alongamento no peito."
+  ]
+ },
+ "description": {
+  "en": "Steps\nLie on flat bench between two cable towers and your feet firmly on the ground. Grasp a pulley in each hand with your palms facing up. With a slight bend in your elbows, squeeze your chest and pull the cables together meeting in the middle of your chest. Hold for a moment and then slowly lower your hands back to starting position at bench height. Tip\nEnsure your back and hips stay in contact with the bench at all times during this exercise."
+ },
+ "guide": {
+  "es": {
+   "setup": "Coloca un banco plano entre las dos torres. Pon las poleas abajo con un asa en cada una, y elige poco peso.",
+   "feel": "En el pecho.",
+   "mistakes": [
+    "Doblar los codos y convertirlo en un press.",
+    "Bajar demasiado los brazos y forzar el hombro.",
+    "Usar demasiado peso."
+   ],
+   "safety": "No abras los brazos más allá de la línea de los hombros."
+  },
+  "en": {
+   "setup": "Place a flat bench between the two stacks. Set the pulleys low with a handle on each, and pick a light weight.",
+   "feel": "In your chest.",
+   "mistakes": [
+    "Bending your elbows and turning it into a press.",
+    "Dropping the arms too low and straining the shoulder.",
+    "Using too much weight."
+   ],
+   "safety": "Do not open your arms beyond shoulder line."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "cable",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "everkinetic-234",
+  "wger-323",
+  "wger-1296",
+  "wger-135",
+  "everkinetic-358",
+  "everkinetic-343",
+  "everkinetic-312"
+ ],
+ "alternatives": [
+  "everkinetic-299",
+  "everkinetic-260",
+  "wger-73",
+  "wger-538",
+  "wger-537"
+ ],
+ "images": {
+  "width": 604,
+  "height": 403,
+  "thumb": "images/everkinetic-273/thumb.webp",
+  "card": "images/everkinetic-273/card.webp",
+  "start": "images/everkinetic-273/start.webp",
+  "end": "images/everkinetic-273/end.webp",
+  "between": [
+   "images/everkinetic-273/between-1.webp",
+   "images/everkinetic-273/between-2.webp",
+   "images/everkinetic-273/between-3.webp",
+   "images/everkinetic-273/between-4.webp",
+   "images/everkinetic-273/between-5.webp"
+  ],
+  "animation": "images/everkinetic-273/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "273",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

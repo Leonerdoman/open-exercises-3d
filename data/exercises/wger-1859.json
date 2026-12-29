@@ -1,0 +1,270 @@
+{
+ "id": "wger-1859",
+ "name": {
+  "en": "Foam Roller Gluteus",
+  "es": "Foam roller Gluteo",
+  "fr": "Rouleau de massage fessiers",
+  "de": "Faszienrolle Gesäß",
+  "it": "Foam roller glutei",
+  "pt": "Rolo de espuma glúteos"
+ },
+ "steps": {
+  "en": [
+   "Sit on the foam roller so that it is under your glutes, with your hands on the floor behind you for support.",
+   "Slowly slide back and forth over your glutes.",
+   "Breathe steadily and keep the movement slow and controlled."
+  ],
+  "es": [
+   "Siéntate sobre el foam roller con él bajo los glúteos y las manos en el suelo detrás de ti como apoyo.",
+   "Desliza el cuerpo despacio hacia delante y hacia atrás sobre los glúteos.",
+   "Respira con normalidad y mantén el movimiento lento y controlado."
+  ],
+  "fr": [
+   "Assieds-toi sur le rouleau de massage, placé sous les fesses, les mains au sol derrière toi pour t'appuyer.",
+   "Fais glisser lentement ton corps d'avant en arrière sur les fessiers.",
+   "Respire régulièrement et garde le mouvement lent et contrôlé."
+  ],
+  "de": [
+   "Setz dich so auf die Faszienrolle, dass sie unter dem Gesäß liegt, die Hände stützen sich hinter dir am Boden ab.",
+   "Rolle langsam vor und zurück über das Gesäß.",
+   "Atme gleichmäßig und halte die Bewegung langsam und kontrolliert."
+  ],
+  "it": [
+   "Siediti sul foam roller in modo che sia sotto i glutei, con le mani a terra dietro di te per sostegno.",
+   "Scorri lentamente avanti e indietro sui glutei.",
+   "Respira con regolarità e mantieni il movimento lento e controllato."
+  ],
+  "pt": [
+   "Sente-se sobre o rolo de espuma de modo que fique sob os glúteos, com as mãos no chão atrás de você como apoio.",
+   "Deslize devagar para a frente e para trás sobre os glúteos.",
+   "Respire de forma constante e mantenha o movimento lento e controlado."
+  ]
+ },
+ "description": {
+  "en": "Slide on the Foam Roller over your gluteus. Is english please",
+  "es": "Deslizate sobre el Foam Roller sobre tu glúteo. Es castellano por favor corrector"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [
+  "wger-1641",
+  "wger-1613",
+  "wger-1131",
+  "wger-257"
+ ],
+ "images": {
+  "width": 614,
+  "height": 409,
+  "thumb": "images/wger-1859/thumb.webp",
+  "card": "images/wger-1859/card.webp",
+  "start": "images/wger-1859/start.webp",
+  "end": "images/wger-1859/end.webp",
+  "between": [
+   "images/wger-1859/between-1.webp",
+   "images/wger-1859/between-2.webp",
+   "images/wger-1859/between-3.webp",
+   "images/wger-1859/between-4.webp",
+   "images/wger-1859/between-5.webp"
+  ],
+  "animation": "images/wger-1859/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1859",
+  "uuid": "164a31e9-ce70-4339-aee5-4ea7a3bdd246",
+  "url": "https://wger.de/en/exercise/1859/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1859/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1859/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1859/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1859/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1859/view/"
+    }
+   }
+  }
+ }
+}

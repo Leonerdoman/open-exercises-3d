@@ -1,0 +1,440 @@
+{
+ "id": "wger-1638",
+ "name": {
+  "en": "Barbell Clean and press",
+  "es": "Cargada y press con barra",
+  "fr": "Épaulé-développé à la barre",
+  "de": "Umsetzen und Drücken mit der Langhantel",
+  "it": "Clean and press con bilanciere",
+  "pt": "Clean and press com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and the barbell on the floor in front of you.",
+   "Bend your knees and hinge at the hips to lower down and grip the barbell with an overhand grip, hands slightly wider than shoulder-width apart.",
+   "Drive through your heels and extend your hips and knees to lift the barbell off the floor, keeping it close to your body.",
+   "As the barbell reaches your thighs, explosively extend your hips, shrug your shoulders, and pull the barbell up towards your chest.",
+   "As the barbell reaches chest height, quickly drop under it and catch it at shoulder level, with your elbows pointing forward and your palms facing up.",
+   "From the catch position, press the barbell overhead by extending your arms and pushing the barbell straight up.",
+   "Lower the barbell back down to the starting position and repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros y la barra en el suelo frente a ti.",
+   "Flexiona las rodillas y las caderas para bajar y agarrar la barra con un agarre pronado, con las manos un poco más separadas que el ancho de los hombros.",
+   "Empuja con los talones y extiende las caderas y las rodillas para levantar la barra del suelo, manteniéndola cerca del cuerpo.",
+   "Cuando la barra llegue a los muslos, extiende las caderas de forma explosiva, encoge los hombros y tira de la barra hacia el pecho.",
+   "Cuando la barra llegue a la altura del pecho, baja rápidamente debajo de ella y atrápala a la altura de los hombros, con los codos apuntando hacia delante y las palmas hacia arriba.",
+   "Desde la posición de recepción, empuja la barra por encima de la cabeza extendiendo los brazos y llevando la barra recta hacia arriba.",
+   "Baja la barra de vuelta a la posición inicial y repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules et la barre au sol devant toi.",
+   "Fléchis les genoux et bascule au niveau des hanches pour descendre et saisir la barre en prise pronation, les mains légèrement plus écartées que la largeur des épaules.",
+   "Pousse sur tes talons et étends tes hanches et tes genoux pour soulever la barre du sol, en la gardant près de ton corps.",
+   "Lorsque la barre atteint tes cuisses, étends tes hanches de façon explosive, hausse les épaules et tire la barre vers ta poitrine.",
+   "Lorsque la barre atteint la hauteur de la poitrine, glisse-toi rapidement en dessous et réceptionne-la à hauteur des épaules, les coudes pointés vers l'avant et les paumes tournées vers le haut.",
+   "Depuis la position de réception, développe la barre au-dessus de la tête en tendant tes bras et en poussant la barre droit vers le haut.",
+   "Abaisse la barre jusqu'à la position de départ et répète pour le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Langhantel liegt vor dir auf dem Boden.",
+   "Beuge die Knie und knicke in der Hüfte ein, um dich abzusenken, und greife die Langhantel im Obergriff, die Hände etwas weiter als schulterbreit auseinander.",
+   "Drücke dich über die Fersen ab und strecke Hüfte und Knie, um die Langhantel vom Boden zu heben, und halte sie dabei nah am Körper.",
+   "Wenn die Langhantel die Oberschenkel erreicht, strecke die Hüfte explosiv, ziehe die Schultern hoch und ziehe die Langhantel Richtung Brust.",
+   "Wenn die Langhantel Brusthöhe erreicht, gehe schnell unter sie und fange sie auf Schulterhöhe auf, die Ellbogen zeigen nach vorn und die Handflächen nach oben.",
+   "Drücke die Langhantel aus der Fangposition über den Kopf, indem du die Arme streckst und die Langhantel gerade nach oben drückst.",
+   "Senke die Langhantel zurück in die Ausgangsposition und wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai con i piedi alla larghezza delle spalle e il bilanciere sul pavimento di fronte a te.",
+   "Piega le ginocchia e fai perno sui fianchi per abbassarti e afferrare il bilanciere con una presa prona, con le mani leggermente più larghe della larghezza delle spalle.",
+   "Guida attraverso i talloni ed estendi i fianchi e le ginocchia per sollevare il bilanciere dal pavimento, tenendolo vicino al corpo.",
+   "Quando il bilanciere raggiunge le cosce, estendi in modo esplosivo i fianchi, alza le spalle e tira il bilanciere verso il petto.",
+   "Quando il bilanciere raggiunge l'altezza del petto, abbassati rapidamente sotto di esso e afferralo all'altezza delle spalle, con i gomiti rivolti in avanti e i palmi rivolti verso l'alto.",
+   "Dalla posizione di presa, premi il bilanciere sopra la testa estendendo le braccia e spingendo il bilanciere verso l'alto.",
+   "Abbassare nuovamente il bilanciere nella posizione iniziale e ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e a barra no chão à sua frente.",
+   "Dobre os joelhos e incline o quadril para baixo e segure a barra com pegada pronada, com as mãos um pouco mais afastadas que a largura dos ombros.",
+   "Empurre pelos calcanhares e estenda quadris e joelhos para levantar a barra do chão, mantendo-a perto do corpo.",
+   "Quando a barra chegar às coxas, estenda o quadril de forma explosiva, encolha os ombros e puxe a barra em direção ao peito.",
+   "Quando a barra chegar à altura do peito, desça rapidamente por baixo dela e receba-a na altura dos ombros, com os cotovelos apontando para a frente e as palmas voltadas para cima.",
+   "A partir da posição de recepção, empurre a barra acima da cabeça estendendo os braços e empurrando a barra reta para cima.",
+   "Baixe a barra de volta à posição inicial e repita o número desejado de repetições."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े हो जाएं और बारबेल आपके सामने फर्श पर हो।",
+   "अपने घुटनों को मोड़ें और कूल्हों पर टिकाकर नीचे की ओर झुकें और बारबेल को ओवरहैंड ग्रिप से पकड़ें, हाथों को कंधे की चौड़ाई से थोड़ा चौड़ा रखें।",
+   "अपनी एड़ी के माध्यम से ड्राइव करें और बारबेल को अपने शरीर के करीब रखते हुए, फर्श से उठाने के लिए अपने कूल्हों और घुटनों का विस्तार करें।",
+   "जैसे ही बारबेल आपकी जांघों तक पहुंचे, अपने कूल्हों को तेजी से फैलाएं, अपने कंधों को सिकोड़ें और बारबेल को अपनी छाती की ओर ऊपर खींचें।",
+   "जैसे ही बारबेल छाती की ऊंचाई तक पहुंचती है, तुरंत इसके नीचे झुकें और इसे कंधे के स्तर पर पकड़ें, आपकी कोहनी आगे की ओर और आपकी हथेलियाँ ऊपर की ओर हों।",
+   "पकड़ने की स्थिति से, अपनी बाहों को फैलाकर बारबेल को ऊपर की ओर दबाएं और बारबेल को सीधा ऊपर की ओर धकेलें।",
+   "बारबेल को वापस प्रारंभिक स्थिति में लाएँ और वांछित संख्या में दोहराव के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨넓이로 벌리고 서서 바벨을 몸 앞 바닥에 놓습니다.",
+   "무릎을 굽혀 허리를 숙이면서 손가락이 앞을 향하도록 바벨을 잡고 손은 어깨넓이보다 약간 넓게 위치시킵니다.",
+   "발 뒤꿈치로 힘을 주어 바벨을 들어올리면서 몸 가까이 유지하고 허리와 무릎을 펼칩니다.",
+   "바벨이 넓적다리에 닿으면 신속하게 허리를 펼치고 어깨를 으쓱하면서 바벨을 가슴 쪽으로 당깁니다.",
+   "바벨이 가슴 높이에 도달하면 신속하게 몸 아래로 내려가서 어깨 높이에서 바벨을 받으면서 팔꿈치는 앞으로 향하고 손바닥은 앞을 향하게 합니다.",
+   "받은 위치에서 팔을 펼쳐 바벨을 머리 위로 누릅니다.",
+   "바벨을 시작 위치로 내리고 원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań w rozkroku na szerokość barków, ze sztangą leżącą na podłodze przed tobą.",
+   "Ugnij kolana i pochyl się w biodrach, aby chwycić sztangę chwytem nachwytem, dłonie nieco szerzej niż szerokość barków.",
+   "Odepchnij się od podłoża piętami i wyprostuj biodra i kolana, unosząc sztangę z podłogi blisko ciała.",
+   "Gdy sztanga osiągnie wysokość ud, dynamicznie wyprostuj biodra, unieś barki i przyciągnij sztangę w górę w kierunku klatki piersiowej.",
+   "Gdy sztanga osiągnie wysokość klatki piersiowej, szybko zejdź pod nią i złap ją na wysokości barków, z łokciami skierowanymi do przodu i dłońmi skierowanymi do góry.",
+   "Z pozycji podchwytu wypchnij sztangę nad głowę, prostując ręce i pchając sztangę prosto w górę.",
+   "Opuść sztangę z powrotem do pozycji wyjściowej i powtórz odpowiednią liczbę razy."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, положите штангу на пол перед собой.",
+   "Согните ноги в коленях и наклоните бедра, чтобы опуститься и взять штангу хватом сверху, расставив руки чуть шире плеч.",
+   "Двигайтесь пятками и выпрямите бедра и колени, чтобы поднять штангу от пола, удерживая ее близко к телу.",
+   "Когда штанга достигнет бедер, резко разогните бедра, пожмите плечами и подтяните штангу к груди.",
+   "Когда штанга достигнет уровня груди, быстро опуститесь под нее и поймайте ее на уровне плеч, направив локти вперед и ладони вверх.",
+   "Из позиции захвата выжмите штангу над головой, вытянув руки и толкнув штангу прямо вверх.",
+   "Опустите штангу обратно в исходное положение и повторите желаемое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız omuz genişliğinde açık ve halter önünüzde yerde olacak şekilde ayakta durun.",
+   "Dizlerinizi bükün ve kalçalarınızı menteşeleyerek aşağı indirin ve halteri üstten kavrayarak tutun, eller omuz genişliğinden biraz daha açık olsun.",
+   "Topuklarınızın üzerinden geçin ve halterinizi vücudunuza yakın tutarak yerden kaldırmak için kalçalarınızı ve dizlerinizi uzatın.",
+   "Halter uyluklarınıza ulaştığında kalçalarınızı patlayıcı bir şekilde uzatın, omuzlarınızı silkin ve halteri göğsünüze doğru çekin.",
+   "Halter göğüs yüksekliğine ulaştığında, hızla altına inin ve dirsekleriniz öne ve avuçlarınız yukarıya bakacak şekilde omuz hizasında yakalayın.",
+   "Yakalama konumundan, kollarınızı uzatarak ve halteri düz bir şekilde yukarı doğru iterek halterin başının üstüne basın.",
+   "Halteri başlangıç pozisyonuna indirin ve istenilen sayıda tekrar yapın."
+  ],
+  "zh": [
+   "双脚分开与肩同宽站立，杠铃放在你面前的地板上。",
+   "弯曲膝盖并以臀部为铰链降低并用正手握住杠铃，双手分开略宽于肩宽。",
+   "通过脚后跟发力，伸展臀部和膝盖，将杠铃抬离地板，使其靠近身体。",
+   "当杠铃到达大腿时，爆发性伸展臀部，耸肩，并将杠铃拉向胸部。",
+   "当杠铃到达胸部高度时，迅速将其降至肩部水平，肘部向前，手掌朝上。",
+   "从接球位置开始，伸展双臂并将杠铃笔直向上推，将杠铃压过头顶。",
+   "将杠铃放回起始位置，然后重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "This exercise involves lifting a barbell from the ground to the shoulders, then pressing it overhead. It is a compound movement that targets multiple muscle groups, including the legs, back, shoulders, and arms. It is often used in strength and conditioning programs to improve overall power and athleticism.",
+  "es": "Este ejercicio consiste en levantar una barra desde el suelo hasta los hombros y luego empujarla por encima de la cabeza. Es un movimiento compuesto que trabaja varios grupos musculares, incluidas las piernas, la espalda, los hombros y los brazos. Se utiliza a menudo en programas de fuerza y acondicionamiento para mejorar la potencia y el rendimiento atlético en general.",
+  "fr": "Cet exercice consiste à soulever une barre du sol jusqu'aux épaules, puis à la pousser au-dessus de la tête. C'est un mouvement composé qui sollicite plusieurs groupes musculaires, notamment les jambes, le dos, les épaules et les bras. Il est souvent utilisé dans les programmes de force et de conditionnement physique pour améliorer la puissance globale et les qualités athlétiques.",
+  "de": "Bei dieser Übung hebst du eine Langhantel vom Boden bis zu den Schultern und drückst sie anschließend über den Kopf. Es ist eine Verbundübung, die mehrere Muskelgruppen beansprucht, darunter die Beine, den Rücken, die Schultern und die Arme. Sie wird häufig in Kraft- und Konditionsprogrammen eingesetzt, um die allgemeine Kraft und Athletik zu verbessern."
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "shoulders",
+   "traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "triceps",
+   "calves",
+   "chest",
+   "adductors",
+   "forearms",
+   "lats",
+   "biceps"
+  ],
+  "groups": {
+   "glutes": 1,
+   "shoulders": 1,
+   "traps": 1,
+   "hamstrings": 0.8,
+   "lower_back": 0.8,
+   "quads": 0.8,
+   "triceps": 0.7,
+   "calves": 0.6,
+   "chest": 0.6,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "lats": 0.4,
+   "biceps": 0.3
+  },
+  "shares": {
+   "delt_front": 1,
+   "glute_max": 1,
+   "traps_upper": 1,
+   "biceps_femoris": 0.8,
+   "erector_spinae": 0.8,
+   "semimembranosus": 0.8,
+   "semitendinosus": 0.8,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "gastrocnemius": 0.6,
+   "serratus_anterior": 0.6,
+   "adductor_magnus": 0.5,
+   "finger_flexors": 0.5,
+   "pec_upper": 0.5,
+   "soleus": 0.5,
+   "traps_middle": 0.5,
+   "triceps_long": 0.5,
+   "latissimus": 0.4,
+   "supraspinatus": 0.4,
+   "transversospinales": 0.4,
+   "anconeus": 0.3,
+   "biceps_brachii": 0.3,
+   "brachioradialis": 0.3,
+   "rhomboids": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "chest",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "clean and press"
+ },
+ "similar": [
+  "wger-1080",
+  "wger-1556",
+  "wger-567",
+  "everkinetic-137",
+  "wger-572",
+  "wger-348"
+ ],
+ "alternatives": [
+  "wger-566",
+  "wger-1893",
+  "wger-1901"
+ ],
+ "images": {
+  "width": 494,
+  "height": 617,
+  "thumb": "images/wger-1638/thumb.webp",
+  "card": "images/wger-1638/card.webp",
+  "start": "images/wger-1638/start.webp",
+  "end": "images/wger-1638/end.webp",
+  "steps": [
+   "images/wger-1638/step-1.webp"
+  ],
+  "animation": "images/wger-1638/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1638",
+  "uuid": "e9e7372c-b5c1-45d9-ae5c-b1aa0fc2e2ce",
+  "url": "https://wger.de/en/exercise/1638/view/",
+  "author": "Rottekongen (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1638/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

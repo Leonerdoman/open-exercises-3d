@@ -1,0 +1,385 @@
+{
+ "id": "wger-1901",
+ "name": {
+  "en": "Clean and Press",
+  "es": "Cargada y press",
+  "fr": "Épaulé-développé (clean and press)",
+  "de": "Umsetzen und Stoßen",
+  "it": "Clean and press",
+  "pt": "Clean and press"
+ },
+ "steps": {
+  "en": [
+   "First pull: lift the bar from the floor to knee height by driving with your legs, keeping the angle of your back constant.",
+   "As the bar reaches mid-thigh, explosively shrug and extend your hips.",
+   "Quickly turn your elbows under the bar to catch it on your front shoulders.",
+   "Press the bar straight up; once it clears your forehead, let your head move slightly forward to reach full lockout."
+  ],
+  "es": [
+   "Primer tirón: levanta la barra del suelo hasta la altura de las rodillas empujando con las piernas, manteniendo constante el ángulo de la espalda.",
+   "Cuando la barra llegue a mitad del muslo, encoge los hombros y extiende las caderas de forma explosiva.",
+   "Gira rápidamente los codos bajo la barra para recibirla sobre los hombros delanteros.",
+   "Empuja la barra en línea recta hacia arriba; cuando pase la frente, deja que la cabeza se adelante ligeramente hasta la extensión completa."
+  ],
+  "fr": [
+   "Premier tirage : monte la barre du sol jusqu'à hauteur des genoux en poussant avec les jambes, en gardant constant l'angle du dos.",
+   "Quand la barre arrive à mi-cuisse, hausse les épaules et tends les hanches de façon explosive.",
+   "Fais pivoter rapidement les coudes sous la barre pour la réceptionner sur l'avant des épaules.",
+   "Pousse la barre à la verticale ; une fois qu'elle dépasse le front, laisse la tête avancer légèrement pour arriver en extension complète."
+  ],
+  "de": [
+   "Erster Zug: Hebe die Stange durch Druck aus den Beinen vom Boden bis auf Kniehöhe und halte den Winkel des Rückens konstant.",
+   "Wenn die Stange die Oberschenkelmitte erreicht, ziehe explosiv die Schultern hoch und strecke die Hüfte.",
+   "Drehe die Ellbogen schnell unter die Stange, um sie auf den vorderen Schultern aufzufangen.",
+   "Drücke die Stange gerade nach oben; sobald sie an der Stirn vorbei ist, lass den Kopf leicht nach vorn wandern, bis du ganz gestreckt bist."
+  ],
+  "it": [
+   "Prima tirata: solleva il bilanciere da terra fino all'altezza delle ginocchia spingendo con le gambe, mantenendo costante l'angolo della schiena.",
+   "Quando il bilanciere arriva a metà coscia, alza esplosivamente le spalle ed estendi i fianchi.",
+   "Ruota rapidamente i gomiti sotto il bilanciere per riceverlo sulle spalle anteriori.",
+   "Spingi il bilanciere in linea retta verso l'alto; quando supera la fronte, lascia che la testa si sposti leggermente in avanti fino alla completa estensione."
+  ],
+  "pt": [
+   "Primeira puxada: levante a barra do chão até a altura dos joelhos empurrando com as pernas, mantendo constante o ângulo das costas.",
+   "Quando a barra chegar à metade da coxa, encolha os ombros e estenda o quadril de forma explosiva.",
+   "Gire rapidamente os cotovelos sob a barra para recebê-la sobre os ombros, na frente.",
+   "Empurre a barra em linha reta para cima; quando passar da testa, deixe a cabeça avançar um pouco até a extensão completa."
+  ]
+ },
+ "description": {
+  "en": "The First Pull: Lift the bar from the floor to knee-height by driving with the legs, keeping the angle of your back constant.\nThe \"Power\" Position: As the bar reaches mid-thigh, explosively shrug and extend your hips to create vertical momentum.\nThe Quick Elbow Turnover: In the catch phase, rotate your elbows rapidly under the bar to create a \"shelf\" on your front deltoids.\nThe Vertical Press: Press the bar in a straight line; your head should shift slightly forward once the bar clears your forehead to reach full lockout.",
+  "es": "El primer tirón: Levanta la barra desde el suelo hasta la altura de las rodillas impulsando con las piernas y manteniendo constante el ángulo de la espalda.\nLa posición de \"potencia\": Cuando la barra llegue a la mitad del muslo, encoge los hombros y extiende las caderas de forma explosiva para generar impulso vertical.\nEl giro rápido de los codos: En la fase de recepción, rota los codos rápidamente por debajo de la barra para crear una \"repisa\" sobre los deltoides anteriores.\nEl press vertical: Empuja la barra en línea recta; la cabeza debe desplazarse ligeramente hacia delante una vez que la barra pase la frente para llegar a la extensión completa.",
+  "fr": "Le premier tirage : Soulevez la barre du sol jusqu'à hauteur des genoux en poussant avec les jambes, en gardant l'angle de votre dos constant.\nLa position de « puissance » : Lorsque la barre atteint le milieu des cuisses, haussez explosivement les épaules et étendez les hanches pour créer une impulsion verticale.\nLe passage rapide des coudes : Pendant la phase de réception, faites pivoter rapidement vos coudes sous la barre pour créer une « tablette » sur vos deltoïdes antérieurs.\nLa poussée verticale : Poussez la barre en ligne droite ; votre tête doit se décaler légèrement vers l'avant une fois que la barre dépasse votre front afin d'atteindre le verrouillage complet.",
+  "de": "Der erste Zug: Hebe die Stange vom Boden bis auf Kniehöhe, indem du aus den Beinen arbeitest und den Winkel deines Rückens konstant hältst.\nDie \"Power\"-Position: Sobald die Stange die Mitte der Oberschenkel erreicht, ziehe explosiv die Schultern hoch und strecke die Hüfte, um vertikalen Schwung zu erzeugen.\nDas schnelle Umsetzen der Ellbogen: In der Fangphase drehst du die Ellbogen rasch unter die Stange, um ein \"Ablagebrett\" auf deinen vorderen Deltamuskeln zu schaffen.\nDas senkrechte Drücken: Drücke die Stange in einer geraden Linie nach oben; dein Kopf sollte sich leicht nach vorne schieben, sobald die Stange deine Stirn passiert, um die volle Streckung zu erreichen."
+ },
+ "aliases": {
+  "en": [
+   "Clean & Press",
+   "Barbell Clean and Press",
+   "Olympic Clean and Press"
+  ],
+  "es": [
+   "Cargada y envión"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "shoulders",
+   "traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "triceps",
+   "calves",
+   "chest",
+   "adductors",
+   "forearms",
+   "lats",
+   "biceps"
+  ],
+  "groups": {
+   "glutes": 1,
+   "shoulders": 1,
+   "traps": 1,
+   "hamstrings": 0.8,
+   "lower_back": 0.8,
+   "quads": 0.8,
+   "triceps": 0.7,
+   "calves": 0.6,
+   "chest": 0.6,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "lats": 0.4,
+   "biceps": 0.3
+  },
+  "shares": {
+   "delt_front": 1,
+   "glute_max": 1,
+   "traps_upper": 1,
+   "biceps_femoris": 0.8,
+   "erector_spinae": 0.8,
+   "semimembranosus": 0.8,
+   "semitendinosus": 0.8,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "gastrocnemius": 0.6,
+   "serratus_anterior": 0.6,
+   "adductor_magnus": 0.5,
+   "finger_flexors": 0.5,
+   "pec_upper": 0.5,
+   "soleus": 0.5,
+   "traps_middle": 0.5,
+   "triceps_long": 0.5,
+   "latissimus": 0.4,
+   "supraspinatus": 0.4,
+   "transversospinales": 0.4,
+   "anconeus": 0.3,
+   "biceps_brachii": 0.3,
+   "brachioradialis": 0.3,
+   "rhomboids": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "quads"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "clean and press"
+ },
+ "similar": [
+  "wger-566",
+  "wger-1893",
+  "wger-571",
+  "everkinetic-75",
+  "everkinetic-126",
+  "everkinetic-42",
+  "wger-916",
+  "wger-256"
+ ],
+ "alternatives": [
+  "wger-567",
+  "everkinetic-137",
+  "wger-572",
+  "wger-349",
+  "wger-348",
+  "wger-1745"
+ ],
+ "images": {
+  "width": 494,
+  "height": 617,
+  "thumb": "images/wger-1901/thumb.webp",
+  "card": "images/wger-1901/card.webp",
+  "start": "images/wger-1901/start.webp",
+  "end": "images/wger-1901/end.webp",
+  "steps": [
+   "images/wger-1901/step-1.webp"
+  ],
+  "animation": "images/wger-1901/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1901",
+  "uuid": "2a125f64-1d10-4926-95ad-33a48e61b3d6",
+  "url": "https://wger.de/en/exercise/1901/view/",
+  "author": "nishant0712 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1901/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1901/view/"
+   }
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "id": "wger-1285",
+ "name": {
+  "en": "Talons fesses",
+  "es": "Talones al glúteo",
+  "fr": "Talons-fesses",
+  "de": "Fersen zum Gesäß",
+  "it": "Talloni ai glutei",
+  "pt": "Calcanhares ao glúteo"
+ },
+ "steps": {
+  "en": [
+   "Stand upright. You can stay in place or move forward as you do the exercise.",
+   "Bring one heel up until it touches your buttocks.",
+   "Lower the foot and repeat with the other heel, alternating legs."
+  ],
+  "es": [
+   "Colócate erguido. Puedes quedarte en el sitio o avanzar mientras haces el ejercicio.",
+   "Sube un talón hasta tocar el glúteo.",
+   "Baja el pie y repite con el otro talón, alternando las piernas."
+  ],
+  "fr": [
+   "Tiens-toi bien debout. Tu peux rester sur place ou avancer pendant l'exercice.",
+   "Monte un talon jusqu'à toucher les fesses.",
+   "Repose le pied et recommence avec l'autre talon, en alternant les jambes."
+  ],
+  "de": [
+   "Stell dich aufrecht hin. Du kannst auf der Stelle bleiben oder dich dabei fortbewegen.",
+   "Ziehe eine Ferse hoch, bis sie das Gesäß berührt.",
+   "Setze den Fuß ab und wiederhole die Bewegung mit der anderen Ferse im Wechsel."
+  ],
+  "it": [
+   "Mettiti in piedi in posizione eretta. Puoi restare fermo o muoverti mentre esegui l'esercizio.",
+   "Porta un tallone verso l'alto fino a toccare i glutei.",
+   "Riabbassa il piede e ripeti con l'altro tallone, alternando le gambe."
+  ],
+  "pt": [
+   "Fique em pé, ereto. Você pode ficar parado ou se mover durante o exercício.",
+   "Leve um calcanhar para cima até tocar o glúteo.",
+   "Abaixe o pé e repita com o outro calcanhar, alternando as pernas."
+  ]
+ },
+ "description": {
+  "en": "Touch your heels to your buttocks, while remaining static or moving"
+ },
+ "aliases": {
+  "en": [
+   "Bum kicks"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1325",
+  "everkinetic-1029",
+  "wger-1854",
+  "wger-1804",
+  "wger-1274",
+  "wger-1243",
+  "wger-1239",
+  "everkinetic-1027"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033",
+  "everkinetic-1032",
+  "everkinetic-1030"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1285/thumb.webp",
+  "card": "images/wger-1285/card.webp",
+  "start": "images/wger-1285/start.webp",
+  "end": "images/wger-1285/end.webp",
+  "animation": "images/wger-1285/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1285",
+  "uuid": "42657bd4-bf4e-4429-8e6a-2f5f585aa22a",
+  "url": "https://wger.de/en/exercise/1285/view/",
+  "author": "painDpice (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "painDpice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1285/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "painDpice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1285/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "painDpice (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1285/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "painDpice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1285/view/"
+   }
+  }
+ }
+}

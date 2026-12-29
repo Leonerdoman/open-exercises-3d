@@ -1,0 +1,484 @@
+{
+ "id": "wger-984",
+ "name": {
+  "en": "Lunges",
+  "es": "Zancadas con peso",
+  "fr": "Fentes",
+  "de": "Ausfallschritte",
+  "it": "Affondi",
+  "pt": "Investidas",
+  "ar": "الطعنات",
+  "cs": "Výpady",
+  "el": "Προβολές",
+  "he": "מכרעים",
+  "hr": "Iskoraci",
+  "id": "Paru-paru",
+  "nl": "Uitvalspassen",
+  "tr": "Lunge hareketi",
+  "zh": "弓步"
+ },
+ "steps": {
+  "en": [
+   "Stand with your back straight.",
+   "Take a large step forward with your left leg.",
+   "Bring your pelvis down until you almost touch the floor with your right knee.",
+   "Bring your pelvis back up, then return to the starting position by stepping back.",
+   "Repeat, switching legs each time."
+  ],
+  "es": [
+   "Ponte de pie con la espalda recta.",
+   "Da un paso largo hacia delante con la pierna izquierda.",
+   "Baja la pelvis hasta casi tocar el suelo con la rodilla derecha.",
+   "Sube de nuevo la pelvis y vuelve a la posición inicial dando un paso atrás.",
+   "Repite, cambiando de pierna cada vez."
+  ],
+  "fr": [
+   "Tiens-toi debout, le dos plat.",
+   "Fais un grand pas en avant avec la jambe gauche.",
+   "Abaisse le bassin jusqu'à presque toucher le sol avec le genou droit.",
+   "Remonte le bassin, puis reviens à la position de départ en faisant un pas en arrière.",
+   "Recommence en changeant de jambe à chaque fois."
+  ],
+  "de": [
+   "Stelle dich mit geradem Rücken hin.",
+   "Mache mit dem linken Bein einen großen Schritt nach vorn.",
+   "Senke das Becken, bis du den Boden fast mit dem rechten Knie berührst.",
+   "Bringe das Becken wieder nach oben und gehe mit einem Schritt zurück in die Ausgangsposition.",
+   "Wiederhole und wechsle dabei jedes Mal das Bein."
+  ],
+  "it": [
+   "Stai in piedi con la schiena dritta.",
+   "Fai un ampio passo avanti con la gamba sinistra.",
+   "Abbassa il bacino finché quasi tocchi il suolo con il ginocchio destro.",
+   "Riporta su il bacino, poi torna alla posizione di partenza facendo un passo indietro.",
+   "Ripeti, cambiando gamba ogni volta."
+  ],
+  "pt": [
+   "Fique em pé com as costas retas.",
+   "Dê um passo grande para a frente com a perna esquerda.",
+   "Abaixe a pelve até quase tocar o chão com o joelho direito.",
+   "Suba a pelve de novo e volte à posição inicial dando um passo para trás.",
+   "Repita, trocando de perna a cada vez."
+  ]
+ },
+ "description": {
+  "en": "Starting position:\nStand with back straight.\nSteps:\nTake a large step forward with your left leg.\nBring your pelvis down until you almost touch the floor with your right knee.\nBring your pelvis back up.\nReturn to the starting position by stepping back.\nRepeat, switching legs each time.",
+  "es": "Párese con la espalda recta\nDé un gran paso adelante con su pierna izquierda\nBaje la pelvis hasta que casi toque el suelo con la rodilla derecha\nVuelva a subir la pelvis\nVuelva a la posición con el pie hacia atrás\nRepita, cambiando de pierna cada vez",
+  "fr": "Tenez-vous debout, le dos droit\nFaites un grand pas en avant avec votre jambe gauche\nDescendez votre bassin jusqu'à ce que votre genou droit touche presque le sol.\nRemontez votre bassin\nRevenez à la position debout en faisant un pas en arrière\nRépétez l'opération en changeant de jambe à chaque fois",
+  "de": "Ausgangsposition:\nMit geradem Rücken stehen.\nSchritte:\nMachen Sie mit dem linken Bein einen großen Schritt nach vorn.\nSenken Sie Ihr Becken, bis Sie mit dem rechten Knie fast den Boden berühren.\nBringen Sie Ihr Becken wieder nach oben.\nKehren Sie in die Ausgangsposition zurück, indem Sie einen Schritt zurücktreten.\nWiederholen Sie den Vorgang und wechseln Sie dabei jedes Mal die Beine.",
+  "it": "Stai in piedi a schiena dritta\nFai un grande passo avanti con la gamba sinistra\nAbbassa il bacino fino a toccare quasi il pavimento con il ginocchio destro\nTendi il bacino in avanti\nRitorna in posizione eretta facendo un passo indietro\nRipeti, alternando le gambe ogni volta",
+  "pt": "Fique de pé com as costas retas\nDê um grande passo adiante com sua perna esquerda\nDesça com sua pélvis até quase tocar o chão com o seu joelho direito\nLeve sua pélvis de volta para cima\nRetorne para a posição de pé, dando um passo atrás\nRepita, trocando de pernas a cada vez",
+  "ar": "الوقوف ب ظهر مستو\nاتخاذ خطوة كبيرة إلى الأمام ب ساقك اليسرى\nجلب الحوض الخاص بك إلى أسفل حتى تلامس الارض بركبتك اليمنى\nجلب الحوض الخاص بك مرة أخرى\nالعودة إلى وضعية الوقوف بالتراجع\nكرر، مع التبديل الساقين في كل مرة",
+  "cs": "Postavte se zády rovně\nUdělejte velký krok vpřed levou nohou\nPřiveďte pánev dolů, dokud se téměř nedotknete podlahy pravým kolenem\nPřiveďte pánev zpět nahoru\nVraťte se do stoje tím, že ustoupíte\nOpakujte, pokaždé přepněte nohy",
+  "el": "Σταθείτε με ίσια την πλάτη\nΚάντε ένα μεγάλο βήμα μπροστά με το αριστερό σας πόδι\nΦέρτε τη λεκάνη σας προς τα κάτω μέχρι να αγγίξετε σχεδόν το πάτωμα με το δεξί σας γόνατο\nΦέρτε τη λεκάνη σας πίσω προς τα πάνω\nΕπιστρέψτε στην όρθια θέση με βήμα προς τα πίσω.\nΕπαναλάβετε, αλλάζοντας πόδια κάθε φορά",
+  "id": "Berdiri dengan punggung lurus\nAmbil langkah maju besar dengan kaki kiri\nTurunkan panggulmu hingga kau hampir menyentuh lantai dengan lutut kananmu.\nPanggul kembali\nKembali ke posisi berdiri dengan melangkah mundur\nUlangi, beralih kaki setiap kali",
+  "nl": "Ga staan met een rechte rug.\nDoe een grote stap vooruit met je linkerbeen.\nDuw je bekken omlaag, zo ver tot je bijna de grond raakt met je rechterknie.\nDuw je bekken omhoog.\nGa weer recht staan.\nHerhaal, en wissel beide benen af",
+  "tr": "Sırtınız düz bir şekilde durun\nSol bacağınızla ileriye doğru büyük bir adım atın\nSağ dizinizle neredeyse yere değene kadar leğen kemiğinizi aşağı indirin\nLeğen kemiğinizi geri yukarı kaldırın\nGeri adım atarak ayakta durumuna dönün\nHer seferinde bacakları değiştirerek tekrarlayın",
+  "zh": "起始姿势：背部挺直站立。\n步骤：\n左腿向前迈出一大步。\n让骨盆向下，直到你的右膝几乎触地。\n将骨盆抬高。\n后退回到起始姿势。\n重复，每次换腿。"
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "wger-999",
+  "wger-988",
+  "wger-1733"
+ ],
+ "alternatives": [
+  "wger-1706",
+  "wger-1642",
+  "wger-1651",
+  "wger-1640"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-984/thumb.webp",
+  "card": "images/wger-984/card.webp",
+  "start": "images/wger-984/start.webp",
+  "end": "images/wger-984/end.webp",
+  "between": [
+   "images/wger-984/between-1.webp",
+   "images/wger-984/between-2.webp",
+   "images/wger-984/between-3.webp",
+   "images/wger-984/between-4.webp",
+   "images/wger-984/between-5.webp"
+  ],
+  "animation": "images/wger-984/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "984",
+  "uuid": "3284fd27-5402-4821-9c32-29066d4e2667",
+  "url": "https://wger.de/en/exercise/984/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/984/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/984/view/"
+    }
+   }
+  }
+ }
+}

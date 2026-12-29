@@ -1,0 +1,291 @@
+{
+ "id": "everkinetic-977",
+ "name": {
+  "en": "Biceps Hammer Curl with Dumbbell",
+  "es": "Curl martillo de bíceps con mancuernas",
+  "fr": "Curl marteau avec haltères",
+  "de": "Hammercurls mit Kurzhanteln",
+  "it": "Curl a martello con manubri",
+  "pt": "Rosca martelo com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, your knees slightly bent and your abs drawn in.",
+   "Hold a dumbbell in each hand with your palms facing each other and your arms at your sides.",
+   "Keeping your elbows fixed, curl the dumbbells in an arc towards your shoulders without turning your wrists.",
+   "Lower the dumbbells in a steady, controlled motion and repeat."
+  ],
+  "es": [
+   "De pie, con los pies a la anchura de los hombros, las rodillas ligeramente flexionadas y el abdomen metido.",
+   "Sujeta una mancuerna en cada mano con las palmas enfrentadas y los brazos a los lados del cuerpo.",
+   "Con los codos fijos, sube las mancuernas en arco hacia los hombros sin girar las muñecas.",
+   "Baja las mancuernas con un movimiento firme y controlado y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à la largeur des épaules, les genoux légèrement fléchis et les abdominaux rentrés.",
+   "Tiens un haltère dans chaque main, paumes face à face, les bras le long du corps.",
+   "Les coudes fixes, monte les haltères en arc vers les épaules sans tourner les poignets.",
+   "Redescends les haltères d'un mouvement régulier et contrôlé, puis recommence."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Knie leicht gebeugt und den Bauch angespannt.",
+   "Halte in jeder Hand eine Kurzhantel, die Handflächen zeigen zueinander, die Arme hängen seitlich am Körper.",
+   "Halte die Ellbogen fest und curle die Kurzhanteln im Bogen zu den Schultern, ohne die Handgelenke zu drehen.",
+   "Senke die Kurzhanteln in gleichmäßiger, kontrollierter Bewegung ab und wiederhole."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente piegate e gli addominali in dentro.",
+   "Tieni un manubrio per mano con i palmi uno di fronte all'altro e le braccia lungo i fianchi.",
+   "Tenendo fermi i gomiti, solleva i manubri ad arco verso le spalle senza ruotare i polsi.",
+   "Abbassa i manubri con un movimento regolare e controllato, poi ripeti."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, os joelhos levemente dobrados e o abdômen contraído.",
+   "Segure um halter em cada mão, com as palmas voltadas uma para a outra e os braços ao lado do corpo.",
+   "Mantendo os cotovelos fixos, levante os halteres em arco em direção aos ombros sem girar os punhos.",
+   "Baixe os halteres com um movimento constante e controlado e repita."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses a hammering (up and down) motion to isolate the biceps. Stand with your feet shoulder width apart, your knees slightly bent and your abs drawn in. Grasp a dumbbell in each hand so your palms are facing each other. Extend your arms so they are at the sides of your body. Keeping your elbows locked lift your arms in an arc towards your shoulders. Lower your arms in a steady controlled motion and repeat. Note: Do not turn your wrists during this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "biceps": 1,
+   "forearms": 1
+  },
+  "shares": {
+   "brachialis": 1,
+   "brachioradialis": 1,
+   "biceps_brachii": 0.6,
+   "finger_flexors": 0.3,
+   "wrist_extensors": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hammer curl"
+ },
+ "similar": [
+  "everkinetic-990",
+  "everkinetic-985",
+  "everkinetic-981",
+  "everkinetic-975",
+  "everkinetic-964",
+  "everkinetic-996",
+  "everkinetic-994",
+  "everkinetic-971"
+ ],
+ "alternatives": [
+  "everkinetic-984",
+  "everkinetic-995",
+  "everkinetic-988",
+  "everkinetic-966",
+  "everkinetic-965",
+  "everkinetic-983"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/everkinetic-977/thumb.webp",
+  "card": "images/everkinetic-977/card.webp",
+  "start": "images/everkinetic-977/start.webp",
+  "end": "images/everkinetic-977/end.webp",
+  "between": [
+   "images/everkinetic-977/between-1.webp",
+   "images/everkinetic-977/between-2.webp",
+   "images/everkinetic-977/between-3.webp",
+   "images/everkinetic-977/between-4.webp",
+   "images/everkinetic-977/between-5.webp"
+  ],
+  "animation": "images/everkinetic-977/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "977",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

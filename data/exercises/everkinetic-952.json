@@ -1,0 +1,288 @@
+{
+ "id": "everkinetic-952",
+ "name": {
+  "en": "Tate Press with Dumbbell",
+  "es": "Tate press con mancuernas",
+  "fr": "Tate press avec haltères",
+  "de": "Tate Press mit Kurzhanteln",
+  "it": "Tate press con manubri",
+  "pt": "Tate press com halteres"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on a bench with your feet firmly on the floor and a dumbbell in each hand, palms facing your feet.",
+   "Hold the dumbbells over your chest with your abs drawn in and your back on the bench.",
+   "Without moving your elbows, bend them slowly to lower the dumbbells to the centre of your chest.",
+   "Raise the dumbbells up and out by extending your arms, squeezing your triceps."
+  ],
+  "es": [
+   "Túmbate en un banco plano con los pies firmes en el suelo y una mancuerna en cada mano, con las palmas hacia tus pies.",
+   "Sujeta las mancuernas sobre el pecho, con el abdomen metido y la espalda apoyada en el banco.",
+   "Sin mover los codos, flexiónalos despacio para bajar las mancuernas hasta el centro del pecho.",
+   "Sube las mancuernas hacia arriba y hacia fuera extendiendo los brazos, contrayendo los tríceps."
+  ],
+  "fr": [
+   "Allonge-toi à plat sur un banc, les pieds bien posés au sol, un haltère dans chaque main, paumes vers tes pieds.",
+   "Tiens les haltères au-dessus de la poitrine, abdominaux rentrés et dos contre le banc.",
+   "Sans bouger les coudes, fléchis-les lentement pour descendre les haltères au centre de la poitrine.",
+   "Remonte les haltères vers le haut et vers l'extérieur en tendant les bras, en contractant les triceps."
+  ],
+  "de": [
+   "Lege dich flach auf eine Bank, die Füße stehen fest auf dem Boden, und halte in jeder Hand eine Kurzhantel, die Handflächen zeigen zu den Füßen.",
+   "Halte die Kurzhanteln über der Brust, den Bauch angespannt und den Rücken auf der Bank.",
+   "Bewege die Ellbogen nicht und beuge sie langsam, um die Kurzhanteln zur Brustmitte zu senken.",
+   "Drücke die Kurzhanteln nach oben und nach außen, indem du die Arme streckst, und spanne dabei den Trizeps an."
+  ],
+  "it": [
+   "Sdraiati in piano su una panca con i piedi ben appoggiati a terra e un manubrio per mano, con i palmi rivolti verso i piedi.",
+   "Tieni i manubri sopra il petto, con gli addominali in dentro e la schiena sulla panca.",
+   "Senza muovere i gomiti, piegali lentamente per abbassare i manubri al centro del petto.",
+   "Solleva i manubri verso l'alto e verso l'esterno estendendo le braccia, contraendo i tricipiti."
+  ],
+  "pt": [
+   "Deite-se em um banco reto com os pés firmes no chão e um halter em cada mão, com as palmas voltadas para os pés.",
+   "Segure os halteres sobre o peito, com o abdômen contraído e as costas apoiadas no banco.",
+   "Sem mover os cotovelos, dobre-os devagar para baixar os halteres até o centro do peito.",
+   "Levante os halteres para cima e para fora estendendo os braços, contraindo os tríceps."
+  ]
+ },
+ "description": {
+  "en": "Lay flat on a bench with your head at one end and your feet firmly planted on the floor. Hold a dumbbell in each hand so your palms are facing your feet. Drawing your abs in and keeping your back on the bench, raise the weights to the center of your chest. Without moving elbows, slowly raise your arms up and out contracting your triceps."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.9,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lying extension"
+ },
+ "similar": [
+  "everkinetic-943",
+  "everkinetic-917",
+  "everkinetic-921",
+  "everkinetic-941",
+  "everkinetic-940",
+  "everkinetic-936",
+  "everkinetic-935",
+  "everkinetic-932"
+ ],
+ "alternatives": [
+  "everkinetic-928",
+  "everkinetic-960",
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-951",
+  "everkinetic-950"
+ ],
+ "images": {
+  "width": 480,
+  "height": 600,
+  "thumb": "images/everkinetic-952/thumb.webp",
+  "card": "images/everkinetic-952/card.webp",
+  "start": "images/everkinetic-952/start.webp",
+  "end": "images/everkinetic-952/end.webp",
+  "between": [
+   "images/everkinetic-952/between-1.webp",
+   "images/everkinetic-952/between-2.webp",
+   "images/everkinetic-952/between-3.webp",
+   "images/everkinetic-952/between-4.webp",
+   "images/everkinetic-952/between-5.webp"
+  ],
+  "animation": "images/everkinetic-952/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "952",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

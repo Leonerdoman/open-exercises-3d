@@ -1,0 +1,290 @@
+{
+ "id": "everkinetic-1045",
+ "name": {
+  "en": "Decline Oblique Crunch",
+  "es": "Crunch oblicuo en banco declinado",
+  "fr": "Crunch oblique sur banc décliné",
+  "de": "Schräger Crunch auf der Negativbank",
+  "it": "Crunch obliquo su panca declinata",
+  "pt": "Abdominal oblíquo no banco declinado"
+ },
+ "steps": {
+  "en": [
+   "Lie face up on a decline bench with your feet secured under the pads.",
+   "Place your hands across your chest or on either side of your head, over your ears.",
+   "Raise your shoulders and chest, keeping your back straight, and slowly crunch your left elbow towards your right knee.",
+   "Pause for a moment and return to the starting position, lying fully back. Repeat with your right elbow towards your left knee."
+  ],
+  "es": [
+   "Túmbate boca arriba en un banco declinado con los pies sujetos bajo los rodillos.",
+   "Coloca las manos cruzadas sobre el pecho o a ambos lados de la cabeza, sobre las orejas.",
+   "Eleva los hombros y el pecho, con la espalda recta, y haz el crunch despacio llevando el codo izquierdo hacia la rodilla derecha.",
+   "Haz una pausa y vuelve a la posición inicial, tumbándote por completo. Repite con el codo derecho hacia la rodilla izquierda."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos sur un banc décliné, les pieds bien calés sous les rouleaux.",
+   "Place les mains croisées sur la poitrine ou de chaque côté de la tête, au niveau des oreilles.",
+   "Soulève les épaules et la poitrine, le dos bien aligné, et rapproche lentement le coude gauche du genou droit en contractant les abdominaux.",
+   "Marque une pause et reviens à la position de départ en t'allongeant complètement. Recommence avec le coude droit vers le genou gauche."
+  ],
+  "de": [
+   "Lege dich mit dem Gesicht nach oben auf eine Negativbank, die Füße sind sicher unter den Polstern fixiert.",
+   "Lege die Hände über der Brust gekreuzt ab oder seitlich an den Kopf, über die Ohren.",
+   "Hebe Schultern und Brust an, halte den Rücken gerade und führe den linken Ellbogen langsam zum rechten Knie, dabei spannst du den Bauch an.",
+   "Halte kurz inne und kehre in die Ausgangsposition zurück, indem du dich ganz zurücklegst. Wiederhole mit dem rechten Ellbogen zum linken Knie."
+  ],
+  "it": [
+   "Sdraiati supino su una panca declinata con i piedi ben fissati sotto i rulli.",
+   "Incrocia le mani sul petto oppure appoggiale ai lati della testa, sopra le orecchie.",
+   "Solleva spalle e petto, tenendo la schiena dritta, e porta lentamente il gomito sinistro verso il ginocchio destro contraendo gli addominali.",
+   "Fai una pausa e torna alla posizione di partenza, sdraiandoti completamente. Ripeti con il gomito destro verso il ginocchio sinistro."
+  ],
+  "pt": [
+   "Deite-se de barriga para cima em um banco declinado, com os pés presos sob os apoios.",
+   "Coloque as mãos cruzadas sobre o peito ou dos dois lados da cabeça, sobre as orelhas.",
+   "Levante os ombros e o peito, mantendo as costas retas, e leve devagar o cotovelo esquerdo em direção ao joelho direito, contraindo o abdômen.",
+   "Faça uma pausa e volte à posição inicial, deitando-se por completo. Repita com o cotovelo direito em direção ao joelho esquerdo."
+  ]
+ },
+ "description": {
+  "en": "This version of a decline crunch isolates the oblique (side) muscles of the abs. Lie on a decline bench face up. Place your feet securely under the pads. Place your hands either across your chest or on either side of your head (over your ears). Raise your shoulders and chest up keeping your back straight and bring your left elbow to your right knee, slowly crunching your abs. Pause for a moment and then return to the starting position. Lay fully back and repeat with your right elbow to your left knee."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.8
+  },
+  "shares": {
+   "rectus_upper": 1,
+   "rectus_lower": 0.9,
+   "external_oblique": 0.8,
+   "internal_oblique": 0.8,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "oblique crunch"
+ },
+ "similar": [
+  "everkinetic-1044",
+  "everkinetic-1041",
+  "everkinetic-1047",
+  "everkinetic-122",
+  "everkinetic-1048",
+  "everkinetic-1039",
+  "everkinetic-1036",
+  "wger-976"
+ ],
+ "alternatives": [
+  "everkinetic-1040",
+  "everkinetic-1042",
+  "everkinetic-1038",
+  "wger-978"
+ ],
+ "images": {
+  "width": 585,
+  "height": 627,
+  "thumb": "images/everkinetic-1045/thumb.webp",
+  "card": "images/everkinetic-1045/card.webp",
+  "start": "images/everkinetic-1045/start.webp",
+  "end": "images/everkinetic-1045/end.webp",
+  "between": [
+   "images/everkinetic-1045/between-1.webp",
+   "images/everkinetic-1045/between-2.webp",
+   "images/everkinetic-1045/between-3.webp",
+   "images/everkinetic-1045/between-4.webp",
+   "images/everkinetic-1045/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1045/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1045",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

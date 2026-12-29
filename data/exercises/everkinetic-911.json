@@ -1,0 +1,334 @@
+{
+ "id": "everkinetic-911",
+ "name": {
+  "en": "Incline Pushdown with Cable",
+  "es": "Tríceps inclinado polea",
+  "fr": "Pushdown triceps à la poulie sur banc incliné",
+  "de": "Trizepsdrücken am Kabelzug auf der Schrägbank",
+  "it": "Pushdown tricipiti ai cavi su panca inclinata",
+  "pt": "Tríceps pushdown na polia em banco inclinado"
+ },
+ "steps": {
+  "en": [
+   "Set an incline bench with its back to the cable pulley and attach a short straight bar.",
+   "Lie back on the bench and hold the bar with a narrow overhand grip.",
+   "Keep your elbows steady and push the bar down towards your feet by extending your arms.",
+   "Pause at the bottom, then return slowly to the starting position."
+  ],
+  "es": [
+   "Coloca un banco inclinado de espaldas a la polea y engancha una barra recta corta.",
+   "Túmbate en el banco y agarra la barra con un agarre pronado estrecho.",
+   "Mantén los codos quietos y empuja la barra hacia tus pies extendiendo los brazos.",
+   "Haz una pausa abajo y vuelve despacio a la posición inicial."
+  ],
+  "fr": [
+   "Place un banc incliné dos à la poulie et fixe une courte barre rectiligne.",
+   "Allonge-toi sur le banc et saisis la barre en pronation, mains rapprochées.",
+   "Garde les coudes stables et pousse la barre vers tes pieds en tendant les bras.",
+   "Marque une pause en bas, puis reviens lentement à la position de départ."
+  ],
+  "de": [
+   "Stelle eine Schrägbank mit dem Rücken zum Kabelzug auf und befestige eine kurze gerade Stange.",
+   "Lehne dich auf der Bank zurück und greife die Stange im engen Obergriff.",
+   "Halte die Ellbogen ruhig und drücke die Stange durch Strecken der Arme Richtung Füße.",
+   "Halte unten kurz inne und kehre langsam in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Posiziona una panca inclinata con le spalle al cavo e attacca una barra dritta corta.",
+   "Sdraiati sulla panca e impugna la barra con presa prona stretta.",
+   "Tieni i gomiti fermi e spingi la barra verso i piedi estendendo le braccia.",
+   "Fai una pausa in basso e torna lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Posicione um banco inclinado de costas para a polia e prenda uma barra reta curta.",
+   "Deite-se no banco e segure a barra com pegada pronada estreita.",
+   "Mantenha os cotovelos firmes e empurre a barra em direção aos pés, estendendo os braços.",
+   "Faça uma pausa embaixo e volte devagar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses cables to isolate and work the triceps (muscles on the back of the arms). Place an incline bench facing away from a cable pulley. Attach a short straight bar to the pulley and adjust the height so that your arms can extend fully. Lie face up on the bench and grasp the bar with a narrow overhand grip. Keeping your arms straight, slowly push the bar down towards your feet. Pause at the bottom and then return to starting position. Note: Keep your elbows steady throughout this exercise."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un banco inclinado de espaldas a la polea, con la barra corta enganchada. Ajusta la altura para poder estirar los brazos del todo.",
+   "feel": "En la parte de atrás de los brazos (tríceps).",
+   "mistakes": [
+    "Mover los codos para ayudarte.",
+    "Usar demasiado peso y levantar la espalda del banco.",
+    "Soltar la barra arriba de golpe."
+   ],
+   "safety": "Usa poco peso y mantén los hombros relajados.",
+   "steps": [
+    "Túmbate en el banco inclinado y agarra la barra con las palmas hacia abajo, manos cerca una de otra.",
+    "Empieza con los brazos estirados sobre la cabeza, apuntando algo hacia atrás.",
+    "Suelta el aire y baja la barra con los brazos casi estirados hacia los pies, hasta los muslos.",
+    "Haz una pausa abajo y vuelve despacio mientras coges aire. Mantén los codos quietos."
+   ]
+  },
+  "en": {
+   "setup": "Set an incline bench facing away from the pulley with the short bar attached. Adjust the height so your arms can fully extend.",
+   "feel": "In the back of your arms (triceps).",
+   "mistakes": [
+    "Moving your elbows to help.",
+    "Using too much weight and lifting your back off the bench.",
+    "Letting the bar fly back up."
+   ],
+   "safety": "Use a light weight and keep your shoulders relaxed.",
+   "steps": [
+    "Lie on the incline bench and grip the bar palms down, hands close together.",
+    "Start with your arms stretched overhead, pointing slightly back.",
+    "Breathe out and bring the bar down with almost straight arms towards your feet, to your thighs.",
+    "Pause at the bottom and return slowly while breathing in. Keep your elbows still."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.9,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lying extension"
+ },
+ "similar": [
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-912",
+  "everkinetic-938",
+  "everkinetic-926",
+  "everkinetic-925",
+  "everkinetic-913",
+  "everkinetic-924"
+ ],
+ "alternatives": [
+  "everkinetic-922",
+  "everkinetic-960",
+  "everkinetic-952",
+  "everkinetic-951",
+  "everkinetic-950",
+  "everkinetic-947"
+ ],
+ "images": {
+  "width": 616,
+  "height": 579,
+  "thumb": "images/everkinetic-911/thumb.webp",
+  "card": "images/everkinetic-911/card.webp",
+  "start": "images/everkinetic-911/start.webp",
+  "end": "images/everkinetic-911/end.webp",
+  "between": [
+   "images/everkinetic-911/between-1.webp",
+   "images/everkinetic-911/between-2.webp",
+   "images/everkinetic-911/between-3.webp",
+   "images/everkinetic-911/between-4.webp",
+   "images/everkinetic-911/between-5.webp"
+  ],
+  "animation": "images/everkinetic-911/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "911",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

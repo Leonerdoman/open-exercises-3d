@@ -1,0 +1,406 @@
+{
+ "id": "wger-184",
+ "name": {
+  "en": "Deadlifts",
+  "es": "Peso Muerto Convencional",
+  "fr": "Soulevés de terre",
+  "de": "Kreuzheben",
+  "it": "Stacco",
+  "pt": "Levantamento terra"
+ },
+ "steps": {
+  "en": [
+   "Stand with the bar over the middle of your feet. Bend your hips and knees and grip the bar overhand, palms facing your legs.",
+   "Hands just outside your legs, back flat, chest up and arms straight.",
+   "Breathe out and push the floor away, bringing the bar up close to your legs until you stand tall.",
+   "Breathe in, push your hips back and lower the bar close to your body to the floor."
+  ],
+  "es": [
+   "Ponte con la barra sobre el centro de los pies. Dobla caderas y rodillas y agarra la barra por encima, con las palmas hacia las piernas.",
+   "Manos algo más anchas que las piernas, espalda recta, pecho alto y brazos estirados.",
+   "Suelta el aire y empuja el suelo con los pies, subiendo la barra pegada a las piernas hasta quedar de pie.",
+   "Coge aire, lleva la cadera hacia atrás y baja la barra pegada al cuerpo hasta el suelo."
+  ],
+  "fr": [
+   "Place-toi avec la barre au-dessus du milieu des pieds. Fléchis les hanches et les genoux et saisis la barre en prise pronation, paumes face à tes jambes.",
+   "Les mains juste à l'extérieur des jambes, le dos plat, la poitrine haute et les bras tendus.",
+   "Expire et pousse le sol, en montant la barre près des jambes jusqu'à être debout, bien redressé.",
+   "Inspire, envoie les hanches vers l'arrière et redescends la barre jusqu'au sol, près du corps."
+  ],
+  "de": [
+   "Stelle dich so hin, dass die Stange über der Mitte deiner Füße ist. Beuge Hüfte und Knie und greife die Stange im Obergriff, die Handflächen zeigen zu deinen Beinen.",
+   "Die Hände direkt außerhalb der Beine, der Rücken flach, die Brust oben und die Arme gestreckt.",
+   "Atme aus und drücke den Boden weg, dabei führst du die Stange nah an den Beinen nach oben, bis du aufrecht stehst.",
+   "Atme ein, schiebe die Hüfte nach hinten und senke die Stange nah am Körper zum Boden ab."
+  ],
+  "it": [
+   "Mettiti con il bilanciere sopra la metà dei piedi. Fletti anche e ginocchia e impugna il bilanciere con presa prona, con i palmi rivolti verso le gambe.",
+   "Le mani appena fuori dalle gambe, la schiena piatta, il petto alto e le braccia tese.",
+   "Espira e spingi via il pavimento, portando il bilanciere in alto vicino alle gambe fino a stare in piedi ben eretto.",
+   "Inspira, porta i fianchi indietro e abbassa il bilanciere a terra, vicino al corpo."
+  ],
+  "pt": [
+   "Fique com a barra sobre o meio dos pés. Flexione quadris e joelhos e segure a barra com pegada pronada, com as palmas voltadas para as pernas.",
+   "Com as mãos logo fora das pernas, as costas retas, o peito erguido e os braços estendidos.",
+   "Expire e empurre o chão, levando a barra para cima, junto às pernas, até ficar em pé e ereto.",
+   "Inspire, leve o quadril para trás e abaixe a barra até o chão, junto ao corpo."
+  ]
+ },
+ "description": {
+  "en": "Stand firmly, with your feet slightly more than shoulder wide apart. Stand directly behind the bar where it should barely touch your shin, your feet pointing a bit out. Bend down with a straight back, the knees also pointing somewhat out. Grab the bar with a shoulder wide grip, one overhand, one underhand (mixed grip).\nPull the weight up. At the highest point make a slight hollow back and pull the bar back. Hold 1 or 2 seconds that position. Go down, making sure the back is not bent. Once down you can either go back again as soon as the weights touch the floor, or make a pause, depending on the weight.",
+  "es": "Considerado uno de los ejercicios de fuerza más completos, es fundamental para desarrollar la cadena posterior (espalda, glúteos, isquiotibiales) y la fuerza general de todo el cuerpo. La técnica correcta es crucial.\nInstrucciones:\nPárate con los pies separados al ancho de las caderas, con la barra sobre la mitad de tus pies (casi tocando tus canillas/espinillas). Agáchate manteniendo la espalda completamente recta y el pecho erguido; sujeta la barra justo por fuera de tus piernas (puedes usar un agarre prono o mixto).\nPara levantar, empuja el suelo con las piernas y extiende la cadera y las rodillas simultáneamente, manteniendo la barra siempre pegada a tu cuerpo. En la posición final, párate completamente erguido y aprieta los glúteos, sin hiperextender la espalda hacia atrás. Baja la barra de forma controlada invirtiendo el movimiento.",
+  "fr": "Tenez-vous fermement debout, les pieds un peu plus écartés que la largeur des épaules. Placez-vous directement derrière la barre, qui doit à peine toucher votre tibia, les pieds légèrement orientés vers l'extérieur. Penchez-vous en gardant le dos droit, les genoux eux aussi légèrement vers l'extérieur. Saisissez la barre avec une prise à largeur d'épaules, une main en pronation, l'autre en supination.\nTirez la charge vers le haut. Au point le plus haut, creusez légèrement le dos et tirez la barre vers l'arrière. Tenez cette position 1 ou 2 secondes. Redescendez en veillant à ne pas arrondir le dos. Une fois en bas, vous pouvez soit repartir dès que les poids touchent le sol, soit marquer une pause, selon la charge.",
+  "de": "Stelle dich mit etwas mehr als schulterbreitem Stand vor der Stange, die Füße zeigen leicht nach außen, die Stange ist direkt darüber und sehr nahe am Schienbein. Beuge die Knie (zeigen ebenfalls etwas nach außen) und neige den Oberkörper (bleibt während der ganzen Übung gerade). Greife die Stange schulterbreit mit einem Unter- und einem Obergriff.\nZiehe nun die Stange nach oben. An der höchsten Stelle mache ein leichtes Hohlkreuz und drücke die Schultern nach hinten. Gehe wieder runter, wobei du darauf achtest, dass der Rücken gerade bleibt und sich nicht krümmt. Du kannst unten angekommen eine kleine Pause einlegen oder sofort weitermachen.",
+  "it": "StaccoStacco\nStacco",
+  "pt": "Fique firme, com os pés ligeiramente mais afastados do que os ombros. Fique diretamente atrás da barra, onde ela mal deve tocar sua canela, com os pés apontando um pouco para fora. Curve-se com as costas retas, os joelhos também apontando um pouco para fora. Agarre a barra com uma pegada na largura dos ombros, uma pegada por baixo e uma pegada reversa.\nPuxe o peso para cima. No ponto mais alto, faça uma leve depressão para trás e puxe a barra para trás. Segure 1 ou 2 segundos nessa posição. Desça, certificando-se de que as costas não estão dobradas. Depois de descer, você pode voltar assim que os pesos tocarem o chão ou fazer uma pausa, dependendo do peso."
+ },
+ "aliases": {
+  "de": [
+   "Deadlift"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Don't arch your back!"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Carga la barra con poco peso. Colócate con los pies bajo la barra, a la anchura de las caderas.",
+   "feel": "En los glúteos, la parte de atrás del muslo y la espalda baja.",
+   "mistakes": [
+    "Redondear la espalda.",
+    "Separar la barra del cuerpo.",
+    "Tirar con los brazos o dar tirones al empezar."
+   ],
+   "safety": "Mantén la espalda siempre recta y empieza con poco peso hasta dominar el movimiento."
+  },
+  "en": {
+   "setup": "Load the bar with a light weight. Stand with your feet under the bar, hip-width apart.",
+   "feel": "In your glutes, the back of your thighs and your lower back.",
+   "mistakes": [
+    "Rounding your back.",
+    "Letting the bar drift away from your body.",
+    "Pulling with your arms or jerking at the start."
+   ],
+   "safety": "Always keep your back flat and start light until the movement feels solid."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "traps",
+   "forearms",
+   "lats"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.8,
+   "lower_back": 0.8,
+   "quads": 0.5,
+   "traps": 0.5,
+   "forearms": 0.4,
+   "lats": 0.3
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.8,
+   "erector_spinae": 0.8,
+   "semimembranosus": 0.8,
+   "semitendinosus": 0.8,
+   "traps_upper": 0.5,
+   "vastus_intermedius": 0.5,
+   "vastus_lateralis": 0.5,
+   "vastus_medialis": 0.5,
+   "transversospinales": 0.48,
+   "finger_flexors": 0.4,
+   "traps_middle": 0.333,
+   "latissimus": 0.3,
+   "rectus_femoris": 0.25,
+   "rhomboids": 0.25,
+   "quadratus_lumborum": 0.24,
+   "hand": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "deadlift"
+ },
+ "similar": [
+  "wger-84",
+  "wger-83",
+  "wger-512",
+  "wger-1696",
+  "wger-1634",
+  "wger-158"
+ ],
+ "alternatives": [
+  "wger-81",
+  "wger-1726",
+  "wger-1695",
+  "wger-1637",
+  "wger-1635"
+ ],
+ "images": {
+  "width": 488,
+  "height": 610,
+  "thumb": "images/wger-184/thumb.webp",
+  "card": "images/wger-184/card.webp",
+  "start": "images/wger-184/start.webp",
+  "end": "images/wger-184/end.webp",
+  "between": [
+   "images/wger-184/between-1.webp",
+   "images/wger-184/between-2.webp",
+   "images/wger-184/between-3.webp",
+   "images/wger-184/between-4.webp",
+   "images/wger-184/between-5.webp"
+  ],
+  "animation": "images/wger-184/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "184",
+  "uuid": "ee8e8db4-2d82-49e1-ab7f-891e9a354934",
+  "url": "https://wger.de/en/exercise/184/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/184/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/184/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/184/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

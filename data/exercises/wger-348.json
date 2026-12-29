@@ -1,0 +1,357 @@
+{
+ "id": "wger-348",
+ "name": {
+  "en": "Lateral Raises",
+  "es": "Elevación lateral con mancuernas",
+  "fr": "Élévations latérales",
+  "de": "Seitheben KH",
+  "it": "Alzate Laterali",
+  "pt": "Elevação lateral"
+ },
+ "steps": {
+  "en": [
+   "Stand with a dumbbell in each hand at your sides, leaning slightly forward with your hips and knees bent a little.",
+   "Keep your arms straight or slightly bent.",
+   "Raise your arms out to the sides in an arc until your hands are at about shoulder height.",
+   "Lower the weights back to the starting position."
+  ],
+  "es": [
+   "De pie, con una mancuerna en cada mano a los lados, inclinado ligeramente hacia delante y con caderas y rodillas algo flexionadas.",
+   "Mantén los brazos estirados o ligeramente flexionados.",
+   "Sube los brazos hacia los lados en arco hasta que las manos queden más o menos a la altura de los hombros.",
+   "Baja los pesos a la posición inicial."
+  ],
+  "fr": [
+   "Tiens-toi debout, un haltère dans chaque main le long du corps, légèrement penché vers l'avant, hanches et genoux un peu fléchis.",
+   "Garde les bras tendus ou légèrement fléchis.",
+   "Monte les bras sur les côtés en arc jusqu'à ce que les mains soient environ à hauteur d'épaule.",
+   "Redescends les charges à la position de départ."
+  ],
+  "de": [
+   "Stelle dich hin, in jeder Hand eine Kurzhantel seitlich am Körper, leicht nach vorn geneigt, Hüfte und Knie leicht gebeugt.",
+   "Halte die Arme gestreckt oder leicht gebeugt.",
+   "Hebe die Arme im Bogen seitlich, bis die Hände etwa auf Schulterhöhe sind.",
+   "Senke die Gewichte zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Stai in piedi con un manubrio per mano ai lati, leggermente inclinato in avanti, con fianchi e ginocchia un po' piegati.",
+   "Tieni le braccia tese o leggermente piegate.",
+   "Solleva le braccia di lato ad arco finché le mani sono più o meno all'altezza delle spalle.",
+   "Riporta i pesi alla posizione di partenza."
+  ],
+  "pt": [
+   "Fique em pé com um halter em cada mão ao lado do corpo, inclinado levemente para a frente, com quadris e joelhos um pouco dobrados.",
+   "Mantenha os braços estendidos ou levemente dobrados.",
+   "Levante os braços para os lados em arco até as mãos ficarem mais ou menos na altura dos ombros.",
+   "Leve os pesos de volta à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "This exercise works the deltoid muscle of the shoulder. The movement starts with the arms straight, and the hands holding weights at the sides or in front of the body. Body is in a slight forward-leaning position with hips and knees bent a little. Arms are kept straight or slightly bent, and raised through an arc of movement in the coronal plane that terminates when the hands are at approximately shoulder height. Weights are lowered to the starting position, completing one rep. When using a cable machine the individual stands with the coronal plane in line with the pulley, which is at or near the ground.[9] The exercise can be completed one shoulder at a time (with the other hand used to stabilize the body against the weight moved), or with both hands simultaneously if two parallel pulleys are available.",
+  "es": "Posición inicial De pie con los pies separados a la anchura de los hombros, los brazos a lo largo del cuerpo y una mancuerna en cada mano.",
+  "fr": "Cet exercice sollicite le deltoïde de l'épaule. Le mouvement débute bras tendus, les mains tenant des poids le long du corps ou devant le corps. Le corps est légèrement penché vers l'avant, les hanches et les genoux un peu fléchis. Les bras sont gardés tendus ou légèrement fléchis, et montés selon un arc de mouvement dans le plan frontal qui se termine lorsque les mains arrivent approximativement à hauteur des épaules. Les poids sont redescendus à la position de départ, ce qui complète une répétition. Avec une poulie, le pratiquant se place de manière à ce que son plan frontal soit aligné avec la poulie, qui se trouve au niveau du sol ou à proximité.[9] L'exercice peut être réalisé une épaule à la fois (l'autre main servant à stabiliser le corps contre la charge déplacée), ou des deux mains simultanément si deux poulies parallèles sont disponibles.",
+  "de": "Aufrechter Stand, Kopf nach vorne gerichtet, eine Kurzhantel in jeder Hand.\nHandflächen nach innen, in Richtung des Körpers, gerichtet.\nHebe die Hanteln seitlich nach oben, ohne Schwung zu holen. Atme aus. Die Ellenbogen sind leicht gebeugt. Hebe die Kurzhanteln soweit, bis die Arme parallel zum Boden sind.\nAm obersten Punkt sollten deine Handflächen nach unten zeigen.\nAm höchsten Punkt hältst du für 1-2 Sekunden inne und ziehst deine Schulterblätter zusammen.\nFühre die Hanteln langsam wieder nach unten in die Ausgangsposition und atme ein."
+ },
+ "aliases": {
+  "en": [
+   "Shoulder fly",
+   "Side raises"
+  ],
+  "de": [
+   "Seitenheben"
+  ]
+ },
+ "notes": {
+  "de": [
+   "Wenn oben, drehe die Hände etwas nach unten"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "chest"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.5,
+   "chest": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "supraspinatus": 0.6,
+   "traps_upper": 0.5,
+   "delt_front": 0.4,
+   "delt_rear": 0.3,
+   "serratus_anterior": 0.3,
+   "traps_middle": 0.3,
+   "levator_scapulae": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lateral raise"
+ },
+ "similar": [
+  "wger-572",
+  "wger-567",
+  "wger-256",
+  "wger-1338",
+  "everkinetic-146",
+  "everkinetic-143",
+  "everkinetic-137",
+  "everkinetic-109"
+ ],
+ "alternatives": [
+  "wger-1378",
+  "wger-349",
+  "everkinetic-152",
+  "wger-571",
+  "wger-566",
+  "wger-1893"
+ ],
+ "images": {
+  "width": 596,
+  "height": 613,
+  "thumb": "images/wger-348/thumb.webp",
+  "card": "images/wger-348/card.webp",
+  "start": "images/wger-348/start.webp",
+  "end": "images/wger-348/end.webp",
+  "between": [
+   "images/wger-348/between-1.webp",
+   "images/wger-348/between-2.webp",
+   "images/wger-348/between-3.webp",
+   "images/wger-348/between-4.webp",
+   "images/wger-348/between-5.webp"
+  ],
+  "animation": "images/wger-348/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "348",
+  "uuid": "63375f5b-2d81-471c-bea4-fc3d207e96cb",
+  "url": "https://wger.de/en/exercise/348/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/348/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/348/view/"
+   }
+  }
+ }
+}

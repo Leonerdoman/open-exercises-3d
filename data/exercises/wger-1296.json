@@ -1,0 +1,366 @@
+{
+ "id": "wger-1296",
+ "name": {
+  "en": "Low-Cable Cross-Over - NB",
+  "es": "Cruce de poleas bajas",
+  "fr": "Croisement à la poulie basse - NB",
+  "de": "Low-Cable Cross-Over am Kabelzug",
+  "it": "Croci ai cavi bassi - NB",
+  "pt": "Crucifixo cruzado na polia baixa - NB"
+ },
+ "steps": {
+  "en": [
+   "Hold the handles with palms up or forward, arms open at your sides and low.",
+   "Lean your torso forward slightly, elbows slightly bent.",
+   "Breathe out and raise your hands in an arc until they meet in front of your chest.",
+   "Squeeze your chest for a second.",
+   "Breathe in and open your arms slowly."
+  ],
+  "es": [
+   "Agarra las asas con las palmas hacia arriba o hacia delante, brazos abiertos a los lados y abajo.",
+   "Inclina un poco el tronco hacia delante, con los codos ligeramente flexionados.",
+   "Suelta el aire y sube las manos en arco hasta juntarlas delante, a la altura del pecho.",
+   "Aprieta el pecho un segundo.",
+   "Coge aire y abre los brazos despacio."
+  ],
+  "fr": [
+   "Tiens les poignées paumes vers le haut ou vers l'avant, les bras ouverts sur les côtés et bas.",
+   "Penche légèrement le buste vers l'avant, les coudes légèrement fléchis.",
+   "Expire et monte les mains en arc de cercle jusqu'à ce qu'elles se rejoignent devant la poitrine.",
+   "Contracte les pectoraux pendant une seconde.",
+   "Inspire et ouvre lentement les bras."
+  ],
+  "de": [
+   "Halte die Griffe mit den Handflächen nach oben oder nach vorn, die Arme seitlich geöffnet und tief.",
+   "Beuge den Oberkörper leicht nach vorn, die Ellbogen sind leicht gebeugt.",
+   "Atme aus und hebe die Hände in einem Bogen, bis sie sich vor der Brust treffen.",
+   "Spanne die Brust eine Sekunde lang an.",
+   "Atme ein und öffne die Arme langsam."
+  ],
+  "it": [
+   "Tieni le maniglie con i palmi verso l'alto o in avanti, le braccia aperte ai lati e in basso.",
+   "Inclina leggermente il busto in avanti, con i gomiti leggermente piegati.",
+   "Espira e solleva le mani in un arco finché si incontrano davanti al petto.",
+   "Contrai il petto per un secondo.",
+   "Inspira e apri lentamente le braccia."
+  ],
+  "pt": [
+   "Segure as alças com as palmas para cima ou para a frente, os braços abertos ao lado do corpo e baixos.",
+   "Incline levemente o tronco para a frente, com os cotovelos levemente flexionados.",
+   "Expire e eleve as mãos em arco até se encontrarem na frente do peito.",
+   "Contraia o peito por um segundo.",
+   "Inspire e abra os braços devagar."
+  ]
+ },
+ "description": {
+  "en": "The low-cable cross-over is an isolation movement that uses a cable stack to target the upper portion of the pectoral muscles. It is common in upper-body and chest-focused muscle-building workouts, often in combination with presses or flyes from other angles to target all portions of the chest.",
+  "es": "El cruce de poleas bajas es un movimiento de aislamiento que utiliza la polea para trabajar de forma específica la parte superior de los músculos pectorales. Es habitual en rutinas de tren superior y centradas en el pecho para ganar masa muscular, a menudo en combinación con presses o aperturas desde otros ángulos para trabajar todas las partes del pecho.",
+  "fr": "Le croisement à la poulie basse est un mouvement d'isolation qui utilise une colonne de poulies pour cibler la partie supérieure des pectoraux. On le retrouve couramment dans les séances de musculation du haut du corps et axées sur la poitrine, souvent en complément de développés ou d'écartés réalisés sous d'autres angles afin de cibler toutes les portions des pectoraux.",
+  "de": "Der Low-Cable Cross-Over ist eine Isolationsübung, die den Kabelzug nutzt, um den oberen Teil der Brustmuskulatur gezielt zu beanspruchen. Sie kommt häufig in Oberkörper- und brustorientierten Muskelaufbau-Workouts vor, oft in Kombination mit Drück- oder Flyes-Übungen aus anderen Winkeln, um alle Bereiche der Brust zu treffen."
+ },
+ "notes": {
+  "en": [
+   "To move into the starting position, place the pulleys at the low position, select the resistance to be used and grasp a handle in each hand.",
+   "Step forward, gaining tension in the pulleys. Your palms should be facing forward, hands below the waist, and your arms straight. This will be your starting position.",
+   "Return your arms back to the starting position after a brief pause.",
+   "With a slight bend in your arms, draw your hands upward and toward the midline of your body. Your hands should come together in front of your chest, palms facing up."
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon las dos poleas abajo con un asa en cada una. Colócate en el centro, con un pie algo adelantado.",
+   "feel": "Notarás el trabajo en la parte alta del pecho.",
+   "mistakes": [
+    "Doblar y estirar los codos como en un press",
+    "Balancear el cuerpo",
+    "Subir demasiado las manos hasta la cara"
+   ],
+   "safety": "Controla la bajada; los hombros no deben irse hacia delante."
+  },
+  "en": {
+   "setup": "Set both pulleys low with a handle on each. Stand in the middle with one foot slightly forward.",
+   "feel": "You should feel it in your upper chest.",
+   "mistakes": [
+    "Bending and straightening the elbows like a press",
+    "Swinging the body",
+    "Lifting the hands up to your face"
+   ],
+   "safety": "Control the way back; do not let your shoulders roll forward."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.5,
+   "biceps": 0.4
+  },
+  "shares": {
+   "pec_upper": 1,
+   "pec_lower": 0.7,
+   "pec_abdominal": 0.6,
+   "delt_front": 0.5,
+   "coracobrachialis": 0.4,
+   "biceps_brachii": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "incline fly"
+ },
+ "similar": [
+  "wger-323",
+  "everkinetic-234",
+  "everkinetic-273",
+  "wger-237",
+  "wger-1922",
+  "wger-135"
+ ],
+ "alternatives": [
+  "everkinetic-299",
+  "everkinetic-260",
+  "wger-75",
+  "wger-73"
+ ],
+ "images": {
+  "width": 611,
+  "height": 408,
+  "thumb": "images/wger-1296/thumb.webp",
+  "card": "images/wger-1296/card.webp",
+  "start": "images/wger-1296/start.webp",
+  "end": "images/wger-1296/end.webp",
+  "between": [
+   "images/wger-1296/between-1.webp",
+   "images/wger-1296/between-2.webp",
+   "images/wger-1296/between-3.webp",
+   "images/wger-1296/between-4.webp",
+   "images/wger-1296/between-5.webp"
+  ],
+  "animation": "images/wger-1296/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1296",
+  "uuid": "ac6e6a09-5175-4fea-9e56-e2ff3c00b0f2",
+  "url": "https://wger.de/en/exercise/1296/view/",
+  "author": "JackSparrow (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "JackSparrow (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1296/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "JackSparrow (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1296/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "JackSparrow (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1296/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

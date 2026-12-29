@@ -1,0 +1,368 @@
+{
+ "id": "everkinetic-1000",
+ "name": {
+  "en": "Wide Grip Standing Biceps Curl with Barbell",
+  "es": "Curl de bíceps de pie con barra, agarre ancho",
+  "fr": "Curl biceps debout à la barre, prise large",
+  "de": "Bizepscurl stehend mit Langhantel, weiter Griff",
+  "it": "Curl bicipiti in piedi con bilanciere, presa larga",
+  "pt": "Rosca bíceps em pé com barra, pegada aberta"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and hold a barbell with an underhand grip, hands wider than shoulder-width apart.",
+   "Keep your back straight and your elbows close to your torso.",
+   "Exhale and curl the barbell up towards your shoulders, keeping your upper arms stationary.",
+   "Pause for a moment at the top, squeezing your biceps.",
+   "Inhale and slowly lower the barbell back to the starting position, fully extending your arms.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros y sujeta una barra con agarre supino, manos más separadas que el ancho de los hombros.",
+   "Mantén la espalda recta y los codos cerca del torso.",
+   "Exhala y flexiona la barra hacia los hombros, manteniendo los brazos superiores quietos.",
+   "Haz una pausa breve en la parte alta, apretando los bíceps.",
+   "Inhala y baja lentamente la barra de vuelta a la posición inicial, extendiendo completamente los brazos.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules et tiens une barre en prise supination, les mains plus écartées que la largeur des épaules.",
+   "Garde le dos droit et tes coudes près de ton torse.",
+   "Expire et remonte la barre vers tes épaules, en gardant le haut de tes bras immobile.",
+   "Marque une pause en haut, en contractant tes biceps.",
+   "Inspire et abaisse lentement la barre jusqu'à la position de départ, en tendant complètement les bras.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin und halte eine Langhantel im Untergriff, die Hände weiter als schulterbreit auseinander.",
+   "Halte den Rücken gerade und die Ellbogen nah am Oberkörper.",
+   "Atme aus und curle die Langhantel zu den Schultern, die Oberarme bleiben dabei ruhig.",
+   "Halte oben kurz inne und spanne den Bizeps an.",
+   "Atme ein und senke die Langhantel langsam zurück in die Ausgangsposition, bis die Arme ganz gestreckt sind.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai con i piedi a larghezza delle spalle e tieni un bilanciere con una presa sottomano, le mani più distanti della larghezza delle spalle.",
+   "Tieni la schiena dritta e i gomiti vicini al busto.",
+   "Espira e arrotola il bilanciere verso le spalle, mantenendo ferme le braccia superiori.",
+   "Fermati un attimo in cima, stringendo i bicipiti.",
+   "Inspira e abbassa lentamente il bilanciere fino alla posizione iniziale, estendendo completamente le braccia.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e segure uma barra com pegada supinada, com as mãos mais afastadas do que a largura dos ombros.",
+   "Mantenha as costas retas e os cotovelos junto ao tronco.",
+   "Expire e flexione a barra em direção aos ombros, mantendo os braços parados.",
+   "Faça uma breve pausa no alto, contraindo o bíceps.",
+   "Inspire e abaixe a barra devagar até a posição inicial, estendendo totalmente os braços.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई से अलग करके खड़े हो जाएं और बारबेल को हाथ से पकड़ें, हाथ कंधे की चौड़ाई से अधिक चौड़े हों।",
+   "अपनी पीठ सीधी रखें और अपनी कोहनियाँ अपने धड़ के पास रखें।",
+   "साँस छोड़ें और बारबेल को अपने कंधों की ओर मोड़ें, अपनी ऊपरी भुजाओं को स्थिर रखें।",
+   "अपने बाइसेप्स को निचोड़ते हुए शीर्ष पर एक पल के लिए रुकें।",
+   "श्वास लें और धीरे-धीरे अपनी बाहों को पूरी तरह फैलाते हुए बारबेल को शुरुआती स्थिति में वापस लाएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨 너비로 벌리고 서서 바벨을 손바닥이 위를 향하도록 어깨 너비보다 넓게 잡습니다.",
+   "등을 펴서 유지하고 팔꿈치를 몸통에 가깝게 유지합니다.",
+   "숨을 내쉬며 바벨을 어깨로 들어올리면서 상체를 움직이지 않습니다.",
+   "가장 높은 지점에서 이두근을 조이며 잠시 멈춥니다.",
+   "숨을 들이쉬면서 천천히 바벨을 시작 위치로 내려 팔을 완전히 펼칩니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań ze stopami na szerokość barków, trzymając sztangę chwytem podchwytem, z dłońmi szerzej niż na szerokość barków.",
+   "Trzymaj plecy proste, a łokcie blisko tułowia.",
+   "Wydychaj powietrze i unieś sztangę w kierunku barków, trzymając ramiona nieruchomo.",
+   "Zatrzymaj się na chwilę w górnej pozycji, napinając mięśnie dwugłowe.",
+   "Wdychaj powietrze i powoli opuść sztangę z powrotem do pozycji wyjściowej, w pełni prostując ramiona.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, возьмите штангу обратным хватом, руки шире ширины плеч.",
+   "Держите спину прямо, а локти близко к туловищу.",
+   "Выдохните и поднимите штангу к плечам, сохраняя плечи неподвижными.",
+   "Задержитесь на мгновение в верхней точке, напрягая бицепсы.",
+   "Вдохните и медленно опустите штангу обратно в исходное положение, полностью выпрямляя руки.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız omuz genişliğinde açık olacak şekilde ayakta durun ve halteri alttan kavramayla tutun, eller omuz genişliğinden daha geniş olsun.",
+   "Sırtınızı düz tutun ve dirseklerinizi gövdenize yakın tutun.",
+   "Nefes verin ve halteri omuzlarınıza doğru kıvırın, üst kollarınızı sabit tutun.",
+   "Bicepslerinizi sıkarak tepede bir an duraklayın.",
+   "Nefes alın ve halteri yavaşça başlangıç pozisyonuna indirin, kollarınızı tamamen uzatın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "双脚分开与肩同宽站立，反握握住杠铃，双手分开比肩宽。",
+   "保持背部挺直，肘部靠近躯干。",
+   "呼气并将杠铃向上弯向肩膀，保持上臂静止。",
+   "在顶部暂停片刻，挤压你的二头肌。",
+   "吸气，慢慢将杠铃放回起始位置，充分伸展双臂。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "This is a wide grip version of a biceps curl. The wider grip targets the lateral or outer portion of the muscle. Stand with your feet shoulder width apart, your knees slightly bent and your abs drawn in. Grasp a barbell with palms up as wide as you comfortably can. Extend your arms fully against your thighs. Keeping your elbows straight, raise the bar towards your chest until your forearms touch your chest. Pause for moment and then return to the starting position. Note: Lean up against a wall or post if you have problems keeping from swinging."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "forearms"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "everkinetic-969",
+  "everkinetic-968",
+  "everkinetic-989",
+  "everkinetic-976",
+  "everkinetic-972",
+  "everkinetic-1005",
+  "everkinetic-984",
+  "everkinetic-995"
+ ],
+ "alternatives": [
+  "everkinetic-996",
+  "everkinetic-1008",
+  "everkinetic-994",
+  "everkinetic-997",
+  "everkinetic-1006",
+  "everkinetic-998"
+ ],
+ "images": {
+  "width": 620,
+  "height": 551,
+  "thumb": "images/everkinetic-1000/thumb.webp",
+  "card": "images/everkinetic-1000/card.webp",
+  "start": "images/everkinetic-1000/start.webp",
+  "end": "images/everkinetic-1000/end.webp",
+  "between": [
+   "images/everkinetic-1000/between-1.webp",
+   "images/everkinetic-1000/between-2.webp",
+   "images/everkinetic-1000/between-3.webp",
+   "images/everkinetic-1000/between-4.webp",
+   "images/everkinetic-1000/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1000/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1000",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

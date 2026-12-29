@@ -1,0 +1,298 @@
+{
+ "id": "everkinetic-1048",
+ "name": {
+  "en": "Exercise Ball Pull In",
+  "es": "Encogimiento con pelota de ejercicio",
+  "fr": "Rentrée de genoux sur ballon",
+  "de": "Knieanziehen auf dem Gymnastikball",
+  "it": "Raccolta ginocchia sulla palla",
+  "pt": "Encolhimento de joelhos na bola"
+ },
+ "steps": {
+  "en": [
+   "Get into a push-up position with your shins and feet over an exercise ball, supporting your weight on your hands.",
+   "Keeping your back straight, pull your knees towards your chest so the ball rolls forward under your ankles.",
+   "Crunch your abs at the top.",
+   "Roll the ball back and straighten your legs to the starting position."
+  ],
+  "es": [
+   "Colócate en posición de flexión con las espinillas y los pies sobre una pelota de ejercicio, apoyando el peso en las manos.",
+   "Con la espalda recta, lleva las rodillas hacia el pecho para que la pelota ruede hacia delante bajo los tobillos.",
+   "Contrae el abdomen arriba.",
+   "Haz rodar la pelota hacia atrás y estira las piernas hasta la posición inicial."
+  ],
+  "fr": [
+   "Mets-toi en position de pompe, les tibias et les pieds sur un ballon, le poids du corps sur les mains.",
+   "Le dos plat, ramène les genoux vers la poitrine pour que le ballon roule vers l'avant sous les chevilles.",
+   "Contracte les abdominaux en haut.",
+   "Fais rouler le ballon vers l'arrière et tends les jambes pour revenir à la position de départ."
+  ],
+  "de": [
+   "Gehe in die Liegestützposition, Schienbeine und Füße liegen auf einem Gymnastikball, das Gewicht ruht auf den Händen.",
+   "Halte den Rücken gerade und ziehe die Knie Richtung Brust, sodass der Ball unter den Knöcheln nach vorn rollt.",
+   "Spanne oben den Bauch an.",
+   "Rolle den Ball zurück und strecke die Beine in die Ausgangsposition."
+  ],
+  "it": [
+   "Mettiti in posizione da flessione con stinchi e piedi sopra una palla, con il peso sulle mani.",
+   "Tenendo la schiena dritta, porta le ginocchia verso il petto in modo che la palla rotoli in avanti sotto le caviglie.",
+   "Contrai gli addominali in alto.",
+   "Fai rotolare la palla indietro e distendi le gambe fino alla posizione di partenza."
+  ],
+  "pt": [
+   "Fique na posição de flexão com as canelas e os pés sobre uma bola de exercício, apoiando o peso nas mãos.",
+   "Mantendo as costas retas, leve os joelhos em direção ao peito para que a bola role para a frente sob os tornozelos.",
+   "Contraia o abdômen no alto.",
+   "Role a bola de volta e estenda as pernas até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Lay down as if you were performing a pushup. Place your feet and shins over an exercise or stability ball. Keeping your back straight and supporting your weight on your hands, pull your knees towards your chest, so the ball rolls forward under your ankles. Crunch your abs and then roll the ball back to starting position straighten your legs. Note: Keep your back straight as you perform this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "quads",
+   "chest",
+   "shoulders",
+   "triceps"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.8,
+   "quads": 0.8,
+   "chest": 0.4,
+   "shoulders": 0.4,
+   "triceps": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 0.9,
+   "external_oblique": 0.8,
+   "iliopsoas": 0.8,
+   "internal_oblique": 0.7,
+   "transversus_abdominis": 0.5,
+   "delt_front": 0.4,
+   "rectus_femoris": 0.4,
+   "serratus_anterior": 0.4,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "triceps_lateral": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "ball pull-in"
+ },
+ "similar": [
+  "everkinetic-1047",
+  "everkinetic-122",
+  "everkinetic-1045",
+  "everkinetic-1044",
+  "everkinetic-1041",
+  "everkinetic-1039",
+  "everkinetic-1036",
+  "wger-976"
+ ],
+ "alternatives": [
+  "everkinetic-1042",
+  "everkinetic-1040",
+  "everkinetic-1038",
+  "wger-978"
+ ],
+ "images": {
+  "width": 627,
+  "height": 418,
+  "thumb": "images/everkinetic-1048/thumb.webp",
+  "card": "images/everkinetic-1048/card.webp",
+  "start": "images/everkinetic-1048/start.webp",
+  "end": "images/everkinetic-1048/end.webp",
+  "animation": "images/everkinetic-1048/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1048",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

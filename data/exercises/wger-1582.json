@@ -1,0 +1,279 @@
+{
+ "id": "wger-1582",
+ "name": {
+  "en": "Side-laying interior rotation",
+  "es": "Rotación interna tumbado de lado",
+  "fr": "Rotation interne en décubitus latéral",
+  "de": "Innenrotation in Seitenlage",
+  "it": "Rotazione interna sul fianco",
+  "pt": "Rotação interna deitado de lado"
+ },
+ "steps": {
+  "en": [
+   "Lie on your side on a bench, using the arm closest to the bench.",
+   "Keep your elbow bent at 90 degrees and let the weight fall towards the floor, past the bench, as low as is comfortable.",
+   "Bring the weight back up using only rotation of your shoulder, towards the opposite shoulder.",
+   "Lower it again and repeat."
+  ],
+  "es": [
+   "Túmbate de lado en un banco, usando el brazo más cercano al banco.",
+   "Mantén el codo flexionado a 90 grados y deja que el peso caiga hacia el suelo, pasando el banco, hasta donde te resulte cómodo.",
+   "Sube el peso de nuevo usando solo la rotación del hombro, hacia el hombro contrario.",
+   "Vuelve a bajarlo y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur le côté sur un banc, en utilisant le bras le plus proche du banc.",
+   "Garde le coude fléchi à 90 degrés et laisse la charge descendre vers le sol, au-delà du banc, aussi bas que c'est confortable.",
+   "Remonte la charge en utilisant uniquement la rotation de l'épaule, vers l'épaule opposée.",
+   "Redescends-la et recommence."
+  ],
+  "de": [
+   "Lege dich seitlich auf eine Bank und nutze den Arm, der der Bank am nächsten ist.",
+   "Halte den Ellbogen im 90-Grad-Winkel gebeugt und lass das Gewicht an der Bank vorbei Richtung Boden sinken, so tief es angenehm ist.",
+   "Bringe das Gewicht allein durch Rotation der Schulter wieder nach oben, zur gegenüberliegenden Schulter.",
+   "Senke es erneut ab und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Sdraiati su un fianco su una panca, usando il braccio più vicino alla panca.",
+   "Mantieni il gomito piegato a 90 gradi e lascia cadere il peso verso il pavimento, oltre la panca, fin dove è comodo.",
+   "Riporta il peso in alto usando solo la rotazione della spalla, verso la spalla opposta.",
+   "Abbassalo di nuovo e ripeti."
+  ],
+  "pt": [
+   "Deite-se de lado em um banco, usando o braço mais próximo do banco.",
+   "Mantenha o cotovelo flexionado a 90 graus e deixe o peso cair em direção ao chão, passando o banco, até onde for confortável.",
+   "Suba o peso novamente usando apenas a rotação do ombro, em direção ao ombro oposto.",
+   "Abaixe-o novamente e repita."
+  ]
+ },
+ "description": {
+  "en": "Laying on your side and using the arm closest to the bench, maintain a 90 degree bend at the elbow and allow the weight to fall towards the ground past the bench as low as comfortable. Bring the weight up using only rotation of the shoulder to the opposing shoulder.",
+  "es": "Tumbado de lado y usando el brazo más cercano al banco, mantén una flexión de 90 grados en el codo y deja que el peso caiga hacia el suelo por delante del banco, tan bajo como te resulte cómodo. Sube el peso usando únicamente la rotación del hombro hacia el hombro contrario.",
+  "fr": "Allongé sur le côté et en utilisant le bras le plus proche du banc, maintenez le coude fléchi à 90 degrés et laissez le poids descendre vers le sol au-delà du banc, aussi bas que possible sans inconfort. Remontez le poids en utilisant uniquement la rotation de l'épaule vers l'épaule opposée.",
+  "de": "Lege dich auf die Seite und verwende den Arm, der der Bank am nächsten ist. Halte einen 90-Grad-Winkel im Ellbogen und lasse das Gewicht an der Bank vorbei so weit wie angenehm möglich in Richtung Boden sinken. Hebe das Gewicht wieder an, indem du nur die Schulter in Richtung der gegenüberliegenden Schulter rotierst."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "chest": 0.3,
+   "lats": 0.3
+  },
+  "shares": {
+   "subscapularis": 1,
+   "latissimus": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "teres_major": 0.3,
+   "delt_front": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell",
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "internal rotation"
+ },
+ "similar": [
+  "wger-1581",
+  "wger-79",
+  "wger-478",
+  "wger-301"
+ ],
+ "alternatives": [
+  "wger-570",
+  "wger-1519"
+ ],
+ "images": null,
+ "origin": {
+  "source": "wger",
+  "id": "1582",
+  "uuid": "d9c1f78c-7bf6-4e6a-92e4-7bf4ed4a0a67",
+  "url": "https://wger.de/en/exercise/1582/view/",
+  "author": "CptnFatbeard (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1582/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1582/view/"
+    }
+   }
+  }
+ }
+}

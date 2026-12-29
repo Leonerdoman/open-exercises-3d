@@ -1,0 +1,272 @@
+{
+ "id": "everkinetic-33",
+ "name": {
+  "en": "Static Neck Flexion and Extension",
+  "es": "Flexión y extensión estática del cuello",
+  "fr": "Flexion et extension statiques du cou",
+  "de": "Statische Nackenbeugung und -streckung",
+  "it": "Flessione ed estensione statica del collo",
+  "pt": "Flexão e extensão estática do pescoço"
+ },
+ "steps": {
+  "en": [
+   "Stand or sit with your head in a neutral position.",
+   "Place both hands on your forehead and press your head against your hands, contracting your neck muscles, without letting your head move forward.",
+   "Hold for at least 30 seconds.",
+   "Repeat with your hands on the back of your head, pressing back against them."
+  ],
+  "es": [
+   "Ponte de pie o siéntate con la cabeza en posición neutra.",
+   "Coloca las dos manos en la frente y presiona la cabeza contra las manos, contrayendo los músculos del cuello, sin dejar que la cabeza se mueva hacia delante.",
+   "Mantén al menos 30 segundos.",
+   "Repite con las manos en la parte posterior de la cabeza, presionando hacia atrás contra ellas."
+  ],
+  "fr": [
+   "Tiens-toi debout ou assis, la tête en position neutre.",
+   "Place les deux mains sur le front et appuie la tête contre les mains en contractant les muscles du cou, sans laisser la tête avancer.",
+   "Maintiens au moins 30 secondes.",
+   "Recommence avec les mains à l'arrière de la tête, en appuyant vers l'arrière contre elles."
+  ],
+  "de": [
+   "Stehe oder sitze mit dem Kopf in neutraler Position.",
+   "Lege beide Hände an die Stirn und drücke den Kopf gegen die Hände, dabei spannst du die Nackenmuskeln an und lässt den Kopf nicht nach vorn wandern.",
+   "Halte mindestens 30 Sekunden.",
+   "Wiederhole mit den Händen am Hinterkopf und drücke den Kopf nach hinten gegen sie."
+  ],
+  "it": [
+   "Stai in piedi o seduto con la testa in posizione neutra.",
+   "Metti entrambe le mani sulla fronte e premi la testa contro le mani, contraendo i muscoli del collo, senza lasciare che la testa si muova in avanti.",
+   "Mantieni per almeno 30 secondi.",
+   "Ripeti con le mani dietro la testa, premendo all'indietro contro di esse."
+  ],
+  "pt": [
+   "Fique em pé ou sentado com a cabeça em posição neutra.",
+   "Coloque as duas mãos na testa e pressione a cabeça contra as mãos, contraindo os músculos do pescoço, sem deixar a cabeça se mover para a frente.",
+   "Mantenha por pelo menos 30 segundos.",
+   "Repita com as mãos atrás da cabeça, pressionando para trás contra elas."
+  ]
+ },
+ "description": {
+  "en": "An exercise to either build or warm-up front and back neck muscles. Stand or sit with your head in neutral position. Place both of your hands on your forehead. Press your head against your hands and contract your neck muscles. Keep your head from moving forward. Hold for at least 30 seconds. Repeat with hands on the back of your head, pressing against them."
+ },
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "lower_back"
+  ],
+  "groups": {
+   "traps": 1,
+   "lower_back": 0.3
+  },
+  "shares": {
+   "splenius": 1,
+   "sternocleidomastoid": 1,
+   "scalenes": 0.6,
+   "traps_upper": 0.4,
+   "erector_spinae": 0.3,
+   "transversospinales": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "neck"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "neck flexion/extension"
+ },
+ "similar": [
+  "everkinetic-36"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/everkinetic-33/thumb.webp",
+  "card": "images/everkinetic-33/card.webp",
+  "start": "images/everkinetic-33/start.webp",
+  "end": "images/everkinetic-33/end.webp",
+  "animation": "images/everkinetic-33/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "33",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

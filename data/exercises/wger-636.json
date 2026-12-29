@@ -1,0 +1,349 @@
+{
+ "id": "wger-636",
+ "name": {
+  "en": "Superman",
+  "es": "Superman",
+  "fr": "Superman",
+  "de": "Superman",
+  "it": "Superman",
+  "pt": "Superman"
+ },
+ "steps": {
+  "en": [
+   "Lie face down with your arms stretched forward and your legs straight.",
+   "Look at the floor to keep your neck in line with your back.",
+   "Breathe out and lift your arms and legs off the floor together. Hold for 2 seconds.",
+   "Breathe in and lower slowly until they rest on the floor."
+  ],
+  "es": [
+   "Túmbate boca abajo con los brazos estirados hacia delante y las piernas rectas.",
+   "Mira al suelo para mantener el cuello alineado con la espalda.",
+   "Suelta el aire y levanta a la vez brazos y piernas del suelo. Aguanta 2 segundos.",
+   "Coge aire y baja despacio hasta apoyarlos en el suelo."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre, les bras tendus vers l'avant et les jambes tendues.",
+   "Regarde le sol pour garder la nuque dans le prolongement du dos.",
+   "Expire et lève ensemble les bras et les jambes du sol. Maintiens 2 secondes.",
+   "Inspire et redescends lentement jusqu'à ce qu'ils reposent au sol."
+  ],
+  "de": [
+   "Lege dich bäuchlings hin, die Arme sind nach vorn gestreckt und die Beine gestreckt.",
+   "Schaue zum Boden, damit der Nacken in Verlängerung des Rückens bleibt.",
+   "Atme aus und hebe Arme und Beine gleichzeitig vom Boden ab. Halte 2 Sekunden lang.",
+   "Atme ein und senke sie langsam ab, bis sie auf dem Boden liegen."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù con le braccia distese in avanti e le gambe tese.",
+   "Guarda il pavimento per mantenere il collo in linea con la schiena.",
+   "Espira e solleva insieme braccia e gambe da terra. Mantieni per 2 secondi.",
+   "Inspira e abbassa lentamente finché appoggiano a terra."
+  ],
+  "pt": [
+   "Deite-se de bruços com os braços esticados para a frente e as pernas esticadas.",
+   "Olhe para o chão para manter o pescoço alinhado com as costas.",
+   "Expire e levante os braços e as pernas do chão ao mesmo tempo. Segure por 2 segundos.",
+   "Inspire e abaixe devagar até que apoiem no chão."
+  ]
+ },
+ "description": {
+  "en": "Lay flat on your stomach with your arms extended in front of you on the ground as your legs are lying flat. Lift both your arms and legs at the same time, as if you were flying, and contract the lower back. Make sure that you are breathing and, depending on your fitness level, hold the movement for at least two to five seconds per repetition.",
+  "es": "Túmbate boca abajo con los brazos extendidos por delante de ti sobre el suelo y las piernas estiradas en el suelo. Levanta a la vez los brazos y las piernas, como si estuvieras volando, y contrae la zona lumbar. Asegúrate de respirar y, según tu nivel de forma física, mantén el movimiento al menos de dos a cinco segundos por repetición.",
+  "fr": "Allongez-vous à plat ventre, les bras tendus devant vous au sol et les jambes posées à plat. Levez simultanément les bras et les jambes, comme si vous voliez, et contractez le bas du dos. Veillez à bien respirer et, selon votre niveau de forme physique, maintenez la position pendant au moins deux à cinq secondes par répétition.",
+  "de": "Legen Sie sich flach auf den Bauch und strecken Sie die Arme vor sich auf den Boden, während Ihre Beine flach liegen. Heben Sie beide Arme und Beine gleichzeitig an, als ob Sie fliegen würden, und ziehen Sie den unteren Rücken zusammen. Stellen Sie sicher, dass Sie atmen und halten Sie die Bewegung, abhängig von Ihrer Fitness, mindestens zwei bis fünf Sekunden pro Wiederholung."
+ },
+ "guide": {
+  "es": {
+   "setup": "Túmbate boca abajo en una esterilla, con los brazos estirados por delante.",
+   "feel": "En la espalda baja y los glúteos.",
+   "mistakes": [
+    "Levantar la cabeza y arquear el cuello.",
+    "Subir con tirones.",
+    "Subir demasiado y forzar la zona lumbar."
+   ],
+   "safety": "Sube solo hasta donde estés cómodo y para si notas dolor en la espalda baja."
+  },
+  "en": {
+   "setup": "Lie face down on a mat with your arms stretched out in front of you.",
+   "feel": "In your lower back and glutes.",
+   "mistakes": [
+    "Lifting your head and arching your neck.",
+    "Lifting with jerks.",
+    "Going too high and straining the lower back."
+   ],
+   "safety": "Lift only as high as is comfortable and stop if your lower back hurts."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "traps",
+   "shoulders",
+   "lats"
+  ],
+  "groups": {
+   "lower_back": 1,
+   "glutes": 0.6,
+   "hamstrings": 0.4,
+   "traps": 0.4,
+   "shoulders": 0.3,
+   "lats": 0.2
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "transversospinales": 0.8,
+   "glute_max": 0.6,
+   "biceps_femoris": 0.4,
+   "traps_lower": 0.4,
+   "delt_rear": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "delt_side": 0.2,
+   "latissimus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "upper_back"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "superman"
+ },
+ "similar": [
+  "wger-184",
+  "wger-81",
+  "wger-512",
+  "wger-1726",
+  "wger-1696",
+  "wger-1695"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 620,
+  "height": 414,
+  "thumb": "images/wger-636/thumb.webp",
+  "card": "images/wger-636/card.webp",
+  "start": "images/wger-636/start.webp",
+  "end": "images/wger-636/end.webp",
+  "between": [
+   "images/wger-636/between-1.webp",
+   "images/wger-636/between-2.webp",
+   "images/wger-636/between-3.webp",
+   "images/wger-636/between-4.webp",
+   "images/wger-636/between-5.webp"
+  ],
+  "animation": "images/wger-636/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "636",
+  "uuid": "66c90ca7-23d8-47b1-820f-dc0c8140603b",
+  "url": "https://wger.de/en/exercise/636/view/",
+  "author": "baldurmen (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "baldurmen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/636/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "baldurmen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/636/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "baldurmen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/636/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

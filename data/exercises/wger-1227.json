@@ -1,0 +1,324 @@
+{
+ "id": "wger-1227",
+ "name": {
+  "en": "Dumbbell rear delt row",
+  "es": "Remo para deltoides posterior con mancuernas",
+  "fr": "Rowing pour deltoïdes postérieurs aux haltères",
+  "de": "Kurzhantel-Rudern für die hintere Schulter",
+  "it": "Rematore per deltoidi posteriori con manubri",
+  "pt": "Remada para deltoide posterior com halteres"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in each hand and bend at your hips until your back is almost parallel to the floor, letting your arms hang down.",
+   "Keep your arms in line with your shoulders.",
+   "Bend your elbows and lift them out to the sides until your upper arms are parallel to the floor.",
+   "Slowly lower the dumbbells and repeat."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano e inclínate por las caderas hasta que la espalda quede casi paralela al suelo, dejando los brazos colgando.",
+   "Mantén los brazos alineados con los hombros.",
+   "Flexiona los codos y súbelos hacia los lados hasta que la parte alta de los brazos quede paralela al suelo.",
+   "Baja las mancuernas despacio y repite."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main et penche-toi à partir des hanches jusqu'à ce que ton dos soit presque parallèle au sol, les bras pendants.",
+   "Garde les bras dans l'alignement des épaules.",
+   "Fléchis les coudes et monte-les sur les côtés jusqu'à ce que le haut des bras soit parallèle au sol.",
+   "Redescends lentement les haltères et recommence."
+  ],
+  "de": [
+   "Halte in jeder Hand eine Kurzhantel und beuge dich in der Hüfte, bis dein Rücken fast parallel zum Boden ist, die Arme hängen nach unten.",
+   "Halte die Arme in einer Linie mit den Schultern.",
+   "Beuge die Ellbogen und hebe sie seitlich an, bis die Oberarme parallel zum Boden sind.",
+   "Senke die Kurzhanteln langsam ab und wiederhole."
+  ],
+  "it": [
+   "Tieni un manubrio per mano e piegati in avanti dai fianchi finché la schiena è quasi parallela al pavimento, lasciando le braccia pendere.",
+   "Tieni le braccia in linea con le spalle.",
+   "Piega i gomiti e sollevali di lato finché la parte alta delle braccia è parallela al pavimento.",
+   "Abbassa lentamente i manubri e ripeti."
+  ],
+  "pt": [
+   "Segure um halter em cada mão e incline o tronco a partir do quadril até as costas ficarem quase paralelas ao chão, deixando os braços pendurados.",
+   "Mantenha os braços alinhados com os ombros.",
+   "Dobre os cotovelos e levante-os para os lados até a parte superior dos braços ficar paralela ao chão.",
+   "Baixe os halteres devagar e repita."
+  ]
+ },
+ "description": {
+  "en": "Hold a dumbbell in each hand. Bend at your hips to make your back almost parallel to the floor. Let your arms hang down. Keep your arms in line with your shoulders. bend and lift your elbows out to the sides until your upper arms are parallel to the floor. Slowly return and repeat",
+  "es": "Sujeta una mancuerna en cada mano. Flexiónate por la cadera hasta que la espalda quede casi paralela al suelo. Deja que los brazos cuelguen hacia abajo. Mantén los brazos en línea con los hombros. Flexiona y eleva los codos hacia los lados hasta que los brazos queden paralelos al suelo. Vuelve lentamente y repite.",
+  "fr": "Tenez un haltère dans chaque main. Penchez-vous au niveau des hanches pour rendre votre dos presque parallèle au sol. Laissez vos bras pendre vers le bas. Gardez vos bras dans l'alignement de vos épaules. Fléchissez et levez vos coudes vers les côtés jusqu'à ce que vos bras soient parallèles au sol. Redescendez lentement et répétez.",
+  "de": "Halte in jeder Hand eine Kurzhantel. Beuge dich in der Hüfte nach vorne, bis dein Rücken nahezu parallel zum Boden ist. Lass deine Arme nach unten hängen. Halte die Arme in einer Linie mit deinen Schultern. Beuge und hebe die Ellbogen seitlich nach außen, bis deine Oberarme parallel zum Boden sind. Kehre langsam zurück und wiederhole die Bewegung."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps",
+   "forearms",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.8,
+   "biceps": 0.4,
+   "forearms": 0.4,
+   "lats": 0.3
+  },
+  "shares": {
+   "delt_rear": 1,
+   "traps_middle": 0.8,
+   "rhomboids": 0.7,
+   "infraspinatus": 0.5,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "brachioradialis": 0.4,
+   "teres_minor": 0.4,
+   "latissimus": 0.3,
+   "teres_major": 0.3,
+   "traps_upper": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "biceps",
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt row"
+ },
+ "similar": [
+  "wger-694",
+  "wger-691",
+  "everkinetic-170",
+  "everkinetic-112",
+  "everkinetic-167"
+ ],
+ "alternatives": [
+  "wger-693",
+  "wger-822",
+  "wger-1835"
+ ],
+ "images": {
+  "width": 523,
+  "height": 608,
+  "thumb": "images/wger-1227/thumb.webp",
+  "card": "images/wger-1227/card.webp",
+  "start": "images/wger-1227/start.webp",
+  "end": "images/wger-1227/end.webp",
+  "between": [
+   "images/wger-1227/between-1.webp",
+   "images/wger-1227/between-2.webp",
+   "images/wger-1227/between-3.webp",
+   "images/wger-1227/between-4.webp",
+   "images/wger-1227/between-5.webp"
+  ],
+  "animation": "images/wger-1227/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1227",
+  "uuid": "adb6067f-fd48-4a25-a9b4-0793c5f158fa",
+  "url": "https://wger.de/en/exercise/1227/view/",
+  "author": "Lynn_McIntyre (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1227/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1227/view/"
+    }
+   }
+  }
+ }
+}

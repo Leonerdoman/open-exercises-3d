@@ -1,0 +1,271 @@
+{
+ "id": "wger-909",
+ "name": {
+  "en": "Reverse Nordic Curl",
+  "es": "Curl Nórdico Inverso",
+  "fr": "Curl nordique inversé",
+  "de": "Umgekehrter Nordic Curl",
+  "it": "Nordic curl inverso",
+  "pt": "Rosca nórdica invertida"
+ },
+ "steps": {
+  "en": [
+   "Kneel on a mat with your body upright, in a straight line from your knees to your head.",
+   "Keeping your hips extended, slowly lean back as far as you can control.",
+   "Use your thigh muscles to pull yourself back up to the upright position."
+  ],
+  "es": [
+   "Arrodíllate sobre una esterilla con el cuerpo erguido, formando una línea recta de las rodillas a la cabeza.",
+   "Manteniendo las caderas extendidas, inclínate hacia atrás despacio hasta donde puedas controlar.",
+   "Usa los músculos del muslo para volver a la posición erguida."
+  ],
+  "fr": [
+   "Mets-toi à genoux sur un tapis, le corps dressé, aligné des genoux à la tête.",
+   "En gardant les hanches étendues, penche-toi lentement en arrière aussi loin que tu peux contrôler.",
+   "Utilise les muscles des cuisses pour revenir à la position dressée."
+  ],
+  "de": [
+   "Knie dich auf eine Matte, der Körper ist aufgerichtet und bildet vom Knie bis zum Kopf eine gerade Linie.",
+   "Halte die Hüfte gestreckt und lehne dich langsam so weit nach hinten, wie du kontrollieren kannst.",
+   "Richte dich mit der Oberschenkelmuskulatur wieder in die aufrechte Position auf."
+  ],
+  "it": [
+   "Inginocchiati su un tappetino con il corpo eretto, in linea dalle ginocchia alla testa.",
+   "Mantenendo i fianchi estesi, inclinati lentamente all'indietro fin dove riesci a controllare.",
+   "Usa i muscoli delle cosce per tornare alla posizione eretta."
+  ],
+  "pt": [
+   "Ajoelhe-se em um tapete com o corpo ereto, formando uma linha reta dos joelhos à cabeça.",
+   "Mantendo o quadril estendido, incline-se devagar para trás até onde conseguir controlar.",
+   "Use os músculos das coxas para voltar à posição ereta."
+  ]
+ },
+ "description": {
+  "en": "Natural Leg Extension is alternative to Leg Extension machine with no equipment.",
+  "es": "Arrodíllate con los tobillos asegurados por un compañero o un objeto fijo. Manteniendo una línea recta desde las rodillas hasta la cabeza, inclínate lentamente hacia atrás, controlando el movimiento con tus cuádriceps. Usa la misma fuerza para volver a la posición inicial. Es una alternativa muy efectiva a la máquina de extensión de piernas."
+ },
+ "notes": {
+  "en": [
+   "Open your knees shoulder apart",
+   "Squeeze the glutes and posterior pelvic tlit",
+   "Activate abs and keep the upper body straight."
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "glutes"
+  ],
+  "groups": {
+   "quads": 1,
+   "abs": 0.3,
+   "glutes": 0.3
+  },
+  "shares": {
+   "rectus_femoris": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "reverse nordic"
+ },
+ "similar": [
+  "wger-1953",
+  "wger-1951",
+  "wger-374",
+  "wger-373",
+  "wger-206",
+  "wger-43"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 616,
+  "height": 603,
+  "thumb": "images/wger-909/thumb.webp",
+  "card": "images/wger-909/card.webp",
+  "start": "images/wger-909/start.webp",
+  "end": "images/wger-909/end.webp",
+  "between": [
+   "images/wger-909/between-1.webp",
+   "images/wger-909/between-2.webp",
+   "images/wger-909/between-3.webp",
+   "images/wger-909/between-4.webp",
+   "images/wger-909/between-5.webp"
+  ],
+  "animation": "images/wger-909/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "909",
+  "uuid": "6cbdd70c-0691-4288-b58a-24001384f1b3",
+  "url": "https://wger.de/en/exercise/909/view/",
+  "author": "karly (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "karly (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/909/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "karly (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/909/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "karly (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/909/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "karly (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/909/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "karly (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/909/view/"
+   }
+  }
+ }
+}

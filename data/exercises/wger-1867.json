@@ -1,0 +1,216 @@
+{
+ "id": "wger-1867",
+ "name": {
+  "en": "Hip Flexor Stretch",
+  "es": "Estiramiento de flexores de cadera",
+  "fr": "Étirement des fléchisseurs de la hanche",
+  "de": "Hüftbeuger-Dehnung",
+  "it": "Stretching dei flessori dell'anca",
+  "pt": "Alongamento dos flexores do quadril"
+ },
+ "steps": {
+  "en": [
+   "Kneel on one knee with your other foot flat on the floor in front of you, and stand tall.",
+   "Tuck your pelvis under and squeeze the glute of the kneeling leg.",
+   "Gently shift your hips forward until you feel a stretch at the front of the hip of the kneeling leg.",
+   "Hold the stretch without pain, then switch legs."
+  ],
+  "es": [
+   "Ponte de rodillas sobre una rodilla con el otro pie apoyado en el suelo delante de ti, y mantén el torso erguido.",
+   "Mete la pelvis hacia dentro y aprieta el glúteo de la pierna que está en el suelo.",
+   "Desplaza las caderas suavemente hacia delante hasta notar el estiramiento en la parte delantera de la cadera de la pierna de rodillas.",
+   "Mantén el estiramiento sin dolor y cambia de pierna."
+  ],
+  "fr": [
+   "Mets-toi à genoux sur un genou, l'autre pied à plat au sol devant toi, le buste bien grand.",
+   "Rentre le bassin en rétroversion et contracte le fessier de la jambe au sol.",
+   "Déplace doucement les hanches vers l'avant jusqu'à sentir l'étirement à l'avant de la hanche de la jambe à genoux.",
+   "Maintiens l'étirement sans douleur, puis change de jambe."
+  ],
+  "de": [
+   "Knie dich auf ein Knie, den anderen Fuß flach vor dir auf den Boden gestellt, und richte dich aufrecht auf.",
+   "Kippe das Becken nach hinten und spanne das Gesäß des knienden Beins an.",
+   "Schiebe die Hüfte sanft nach vorn, bis du eine Dehnung an der Vorderseite der Hüfte des knienden Beins spürst.",
+   "Halte die Dehnung schmerzfrei und wechsle dann das Bein."
+  ],
+  "it": [
+   "Inginocchiati su un ginocchio con l'altro piede appoggiato a terra davanti a te, tenendo il busto eretto.",
+   "Porta il bacino in retroversione e contrai il gluteo della gamba inginocchiata.",
+   "Sposta dolcemente i fianchi in avanti finché senti lo stiramento nella parte anteriore dell'anca della gamba inginocchiata.",
+   "Mantieni lo stiramento senza dolore, poi cambia gamba."
+  ],
+  "pt": [
+   "Ajoelhe-se sobre um joelho com o outro pé apoiado no chão à sua frente e mantenha o tronco ereto.",
+   "Leve a pelve para baixo e contraia o glúteo da perna que está ajoelhada.",
+   "Desloque o quadril suavemente para a frente até sentir o alongamento na parte da frente do quadril da perna ajoelhada.",
+   "Mantenha o alongamento sem dor e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 479,
+  "thumb": "images/wger-1867/thumb.webp",
+  "card": "images/wger-1867/card.webp",
+  "still": "images/wger-1867/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1867",
+  "uuid": "0cf08c73-6af3-4852-97a5-1dff53531971",
+  "url": "https://wger.de/en/exercise/1867/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1867/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1867/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

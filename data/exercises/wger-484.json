@@ -1,0 +1,375 @@
+{
+ "id": "wger-484",
+ "name": {
+  "en": "Rack Deadlift",
+  "es": "Peso muerto en rack",
+  "fr": "Soulevé de terre au rack",
+  "de": "Rack Deadlift",
+  "it": "Stacco dal rack",
+  "pt": "Levantamento terra em rack"
+ },
+ "steps": {
+  "en": [
+   "Set a bar in a Smith machine or a free rack so that it sits just below knee-cap level.",
+   "Stand close to the bar, grip it and keep your back straight.",
+   "Lift by driving through your heels and squeezing your glutes until you stand tall.",
+   "Lower the bar back to the starting position with a controlled movement of 2 seconds."
+  ],
+  "es": [
+   "Coloca una barra en una máquina Smith o en un rack libre de modo que quede justo por debajo de la altura de la rótula.",
+   "Ponte cerca de la barra, agárrala y mantén la espalda recta.",
+   "Levanta empujando con los talones y apretando los glúteos hasta quedar erguido.",
+   "Baja la barra a la posición inicial con un movimiento controlado de 2 segundos."
+  ],
+  "fr": [
+   "Place une barre dans une machine Smith ou un rack libre de sorte qu'elle se trouve juste sous la hauteur de la rotule.",
+   "Tiens-toi près de la barre, saisis-la et garde le dos plat.",
+   "Soulève en poussant dans les talons et en contractant les fessiers jusqu'à te tenir bien debout.",
+   "Redescends la barre à la position de départ avec un mouvement contrôlé de 2 secondes."
+  ],
+  "de": [
+   "Stelle eine Stange in einer Multipresse oder einem freien Rack so ein, dass sie knapp unterhalb der Kniescheibenhöhe liegt.",
+   "Stelle dich dicht an die Stange, greife sie und halte den Rücken gerade.",
+   "Hebe, indem du dich über die Fersen abdrückst und das Gesäß anspannst, bis du aufrecht stehst.",
+   "Senke die Stange mit einer kontrollierten Bewegung von 2 Sekunden zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Posiziona un bilanciere in un multipower o in un rack libero in modo che si trovi appena sotto l'altezza della rotula.",
+   "Mettiti vicino al bilanciere, impugnalo e mantieni la schiena dritta.",
+   "Solleva spingendo sui talloni e contraendo i glutei fino a stare ben eretto.",
+   "Riabbassa il bilanciere alla posizione di partenza con un movimento controllato di 2 secondi."
+  ],
+  "pt": [
+   "Posicione uma barra em um Smith ou em um rack livre de modo que fique logo abaixo da altura da patela.",
+   "Fique perto da barra, segure-a e mantenha as costas retas.",
+   "Levante empurrando pelos calcanhares e contraindo os glúteos até ficar em pé e ereto.",
+   "Abaixe a barra de volta à posição inicial com um movimento controlado de 2 segundos."
+  ]
+ },
+ "description": {
+  "en": "Deadlift to be done using a Smith machine or a free rack. Bar or barbell hould be just right under the knee cap level. Lift using the glutes and through the heels, then come back to starting postion with a control movement of 2 seconds.\nThis exercise targets mainly the lower back and glutes.",
+  "es": "Peso muerto que se realiza con una máquina Smith o un rack libre. La barra debe quedar justo por debajo del nivel de la rótula. Levanta con los glúteos y a través de los talones, y luego vuelve a la posición inicial con un movimiento controlado de 2 segundos.\nEste ejercicio trabaja principalmente la zona lumbar y los glúteos.",
+  "fr": "Soulevé de terre à réaliser sur une machine Smith ou un rack libre. La barre doit se trouver juste sous le niveau de la rotule. Soulevez en utilisant les fessiers et en poussant à travers les talons, puis revenez à la position de départ par un mouvement contrôlé de 2 secondes.\nCet exercice sollicite principalement le bas du dos et les fessiers.",
+  "de": "Kreuzheben, ausgeführt an einer Smith-Maschine oder einem freien Rack. Die Stange bzw. Langhantel sollte sich knapp unterhalb der Kniescheibe befinden. Hebe mit der Gesäßmuskulatur und über die Fersen und kehre dann mit einer kontrollierten Bewegung von 2 Sekunden in die Ausgangsposition zurück.\nDiese Übung beansprucht hauptsächlich den unteren Rücken und die Gesäßmuskulatur.",
+  "pt": "O levantamento terra deve ser feito usando uma máquina Smith ou um rack livre. A barra ou haltere deve ficar logo abaixo do nível da rótula. Levante usando os glúteos e através dos calcanhares e depois volte à posição inicial com um movimento de controle de 2 segundos.\nEste exercício tem como alvo principalmente a região lombar e os glúteos."
+ },
+ "aliases": {
+  "fr": [
+   "Rack pull"
+  ],
+  "de": [
+   "Rack-Kreuzheben"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "lower_back"
+  ],
+  "secondary": [
+   "adductors",
+   "traps",
+   "hamstrings",
+   "forearms",
+   "lats",
+   "obliques",
+   "quads",
+   "abs",
+   "calves"
+  ],
+  "groups": {
+   "glutes": 1,
+   "lower_back": 1,
+   "adductors": 0.8,
+   "traps": 0.8,
+   "hamstrings": 0.7,
+   "forearms": 0.6,
+   "lats": 0.4,
+   "obliques": 0.3,
+   "quads": 0.3,
+   "abs": 0.2,
+   "calves": 0.2
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "glute_max": 1,
+   "adductor_magnus": 0.8,
+   "traps_upper": 0.8,
+   "biceps_femoris": 0.7,
+   "semimembranosus": 0.7,
+   "semitendinosus": 0.7,
+   "finger_flexors": 0.6,
+   "transversospinales": 0.6,
+   "latissimus": 0.4,
+   "traps_middle": 0.4,
+   "external_oblique": 0.3,
+   "hand": 0.3,
+   "quadratus_lumborum": 0.3,
+   "rectus_femoris": 0.3,
+   "rhomboids": 0.3,
+   "vastus_intermedius": 0.3,
+   "vastus_lateralis": 0.3,
+   "vastus_medialis": 0.3,
+   "wrist_flexors": 0.3,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "biceps"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "rack pull"
+ },
+ "similar": [
+  "wger-1641",
+  "wger-1859",
+  "wger-1748",
+  "wger-1613",
+  "wger-12"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-484/thumb.webp",
+  "card": "images/wger-484/card.webp",
+  "start": "images/wger-484/start.webp",
+  "end": "images/wger-484/end.webp",
+  "between": [
+   "images/wger-484/between-1.webp",
+   "images/wger-484/between-2.webp",
+   "images/wger-484/between-3.webp",
+   "images/wger-484/between-4.webp",
+   "images/wger-484/between-5.webp"
+  ],
+  "animation": "images/wger-484/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "484",
+  "uuid": "a6c2a970-a621-4e03-be1d-4a29118b1687",
+  "url": "https://wger.de/en/exercise/484/view/",
+  "author": "Mahoney (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Mahoney (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/484/view/"
+    }
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mahoney (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/484/view/"
+   }
+  }
+ }
+}

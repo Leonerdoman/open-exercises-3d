@@ -1,0 +1,308 @@
+{
+ "id": "wger-1225",
+ "name": {
+  "en": "Dumbbell wide bicep curls",
+  "es": "Curls de bíceps abiertos con mancuernas",
+  "fr": "Curls biceps larges aux haltères",
+  "de": "Breite Bizeps-Curls mit Kurzhanteln",
+  "it": "Curl con manubri a presa larga",
+  "pt": "Rosca de bíceps aberta com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand holding a dumbbell in each hand, hands slightly wider than shoulder-width apart and palms facing forward.",
+   "Bend your elbows and lift the dumbbells up to your shoulders.",
+   "Slowly lower the dumbbells back down and repeat."
+  ],
+  "es": [
+   "Colócate de pie con una mancuerna en cada mano, las manos algo más separadas que la anchura de los hombros y las palmas hacia delante.",
+   "Flexiona los codos y sube las mancuernas hasta los hombros.",
+   "Baja las mancuernas despacio y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout avec un haltère dans chaque main, les mains un peu plus écartées que la largeur des épaules, paumes vers l'avant.",
+   "Fléchis les coudes et monte les haltères jusqu'aux épaules.",
+   "Redescends lentement les haltères et recommence."
+  ],
+  "de": [
+   "Stell dich hin und halte in jeder Hand eine Kurzhantel, die Hände etwas weiter als schulterbreit auseinander und die Handflächen nach vorn.",
+   "Beuge die Ellbogen und hebe die Kurzhanteln zu den Schultern.",
+   "Senke die Kurzhanteln langsam wieder ab und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Mettiti in piedi con un manubrio per mano, le mani leggermente più larghe delle spalle e i palmi rivolti in avanti.",
+   "Piega i gomiti e solleva i manubri fino alle spalle.",
+   "Abbassa lentamente i manubri e ripeti."
+  ],
+  "pt": [
+   "Fique em pé com um halter em cada mão, as mãos um pouco mais afastadas do que a largura dos ombros e as palmas voltadas para a frente.",
+   "Flexione os cotovelos e suba os halteres até os ombros.",
+   "Abaixe os halteres devagar e repita."
+  ]
+ },
+ "description": {
+  "en": "Hold a dumbbell in each hand with your hands slightly wider than shoulder-width apart and palms facing forward.\nBend your elbows and lift the dumbbells to your shoulders. Slowly return and repeat.",
+  "es": "Sujeta una mancuerna en cada mano con las manos un poco más separadas que el ancho de los hombros y las palmas mirando hacia delante.\nFlexiona los codos y eleva las mancuernas hasta los hombros. Vuelve lentamente y repite.",
+  "fr": "Tenez un haltère dans chaque main, les mains écartées un peu plus que la largeur des épaules et les paumes tournées vers l'avant.\nFléchissez vos coudes et montez les haltères jusqu'à vos épaules. Redescendez lentement et répétez.",
+  "de": "Halte in jeder Hand eine Kurzhantel, die Hände etwas weiter als schulterbreit auseinander und die Handflächen nach vorne gerichtet.\nBeuge die Ellbogen und hebe die Kurzhanteln zu den Schultern. Kehre langsam zurück und wiederhole die Bewegung."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-92",
+  "wger-1289",
+  "wger-1012",
+  "wger-1226",
+  "wger-1192",
+  "wger-272",
+  "wger-2046",
+  "wger-204"
+ ],
+ "alternatives": [
+  "wger-465",
+  "wger-94",
+  "wger-91",
+  "wger-975",
+  "wger-912",
+  "wger-1290"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-1225/thumb.webp",
+  "card": "images/wger-1225/card.webp",
+  "start": "images/wger-1225/start.webp",
+  "end": "images/wger-1225/end.webp",
+  "between": [
+   "images/wger-1225/between-1.webp",
+   "images/wger-1225/between-2.webp",
+   "images/wger-1225/between-3.webp",
+   "images/wger-1225/between-4.webp",
+   "images/wger-1225/between-5.webp"
+  ],
+  "animation": "images/wger-1225/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1225",
+  "uuid": "fd38d854-a244-4646-842b-ef1e0fbfede8",
+  "url": "https://wger.de/en/exercise/1225/view/",
+  "author": "Lynn_McIntyre (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1225/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1225/view/"
+    }
+   }
+  }
+ }
+}

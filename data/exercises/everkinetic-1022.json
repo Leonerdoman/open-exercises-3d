@@ -1,0 +1,327 @@
+{
+ "id": "everkinetic-1022",
+ "name": {
+  "en": "Ankle Circles",
+  "es": "Círculos de tobillo",
+  "fr": "Cercles de cheville",
+  "de": "Knöchelkreisen",
+  "it": "Cerchi con le caviglie",
+  "pt": "Círculos de tornozelo"
+ },
+ "steps": {
+  "en": [
+   "Sit on the ground with your legs extended in front of you.",
+   "Lift one leg off the ground and rotate your ankle in a circular motion.",
+   "Perform the desired number of circles in one direction, then switch to the other direction.",
+   "Repeat with the other leg."
+  ],
+  "es": [
+   "Siéntate en el suelo con las piernas extendidas frente a ti.",
+   "Levanta una pierna del suelo y rota el tobillo con un movimiento circular.",
+   "Realiza el número de círculos deseado en una dirección, luego cambia a la dirección contraria.",
+   "Repite con la otra pierna."
+  ],
+  "fr": [
+   "Assieds-toi au sol, les jambes tendues devant toi.",
+   "Décolle une jambe du sol et fais tourner ta cheville en cercle.",
+   "Effectue le nombre de cercles souhaité dans une direction, puis change de direction.",
+   "Répète avec l'autre jambe."
+  ],
+  "de": [
+   "Setz dich mit ausgestreckten Beinen auf den Boden.",
+   "Hebe ein Bein vom Boden und kreise mit dem Fußgelenk.",
+   "Mache die gewünschte Anzahl an Kreisen in eine Richtung und wechsle dann die Richtung.",
+   "Wiederhole die Übung mit dem anderen Bein."
+  ],
+  "it": [
+   "Siediti a terra con le gambe distese davanti a te.",
+   "Solleva una gamba da terra e ruota la caviglia con un movimento circolare.",
+   "Esegui il numero desiderato di cerchi in una direzione, quindi passa all'altra direzione.",
+   "Ripeti con l'altra gamba."
+  ],
+  "pt": [
+   "Sente-se no chão com as pernas estendidas à sua frente.",
+   "Levante uma perna do chão e gire o tornozelo em um movimento circular.",
+   "Faça o número desejado de círculos em um sentido e depois troque de sentido.",
+   "Repita com a outra perna."
+  ],
+  "hi": [
+   "अपने पैरों को सामने फैलाकर जमीन पर बैठें।",
+   "एक पैर को जमीन से ऊपर उठाएं और अपने टखने को गोलाकार गति में घुमाएं।",
+   "एक दिशा में वांछित संख्या में वृत्त बनाएं, फिर दूसरी दिशा में स्विच करें।",
+   "दूसरे पैर से दोहराएँ।"
+  ],
+  "ko": [
+   "바닥에 앉아 다리를 앞으로 펼칩니다.",
+   "한쪽 다리를 바닥에서 들어 발목을 원형으로 회전시킵니다.",
+   "원하는 횟수만큼 한 방향으로 회전한 다음 반대 방향으로 회전합니다.",
+   "반대쪽 다리로 같은 동작을 반복합니다."
+  ],
+  "pl": [
+   "Usiądź na podłodze z nogami wyciągniętymi przed sobą.",
+   "Unieś jedną nogę nad podłogę i wykonuj okrężny ruch kostką.",
+   "Wykonaj zalecaną liczbę okrążeń w jednym kierunku, a następnie zmień kierunek.",
+   "Powtórz drugą nogą."
+  ],
+  "ru": [
+   "Сядьте на пол, вытянув ноги перед собой.",
+   "Поднимите одну ногу с земли и сделайте круговые движения лодыжкой.",
+   "Выполните нужное количество кругов в одну сторону, затем переключитесь на другую сторону.",
+   "Повторите с другой ногой."
+  ],
+  "tr": [
+   "Bacaklarınız önünüzde uzatılmış halde yere oturun.",
+   "Bir bacağınızı yerden kaldırın ve bileğinizi dairesel bir hareketle döndürün.",
+   "İstediğiniz sayıda daireyi bir yönde gerçekleştirin, ardından diğer yöne geçin.",
+   "Diğer bacakla tekrarlayın."
+  ],
+  "zh": [
+   "坐在地上，双腿在身前伸展。",
+   "将一条腿抬离地面，并以圆周运动旋转脚踝。",
+   "在一个方向上转所需的圈数，然后切换到另一个方向。",
+   "换另一条腿重复上述步骤。"
+  ]
+ },
+ "description": {
+  "en": "Stand on one foot near a chair or wall for support. Lift your foot off the ground and draw circles clockwise in the air with your toes. Reverse the direction (counter-clockwise) as well as switch feet."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "everkinetic-1027",
+  "everkinetic-1029",
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1026"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033",
+  "everkinetic-1032",
+  "everkinetic-1030",
+  "everkinetic-1028"
+ ],
+ "images": {
+  "width": 488,
+  "height": 610,
+  "thumb": "images/everkinetic-1022/thumb.webp",
+  "card": "images/everkinetic-1022/card.webp",
+  "start": "images/everkinetic-1022/start.webp",
+  "end": "images/everkinetic-1022/end.webp",
+  "between": [
+   "images/everkinetic-1022/between-1.webp",
+   "images/everkinetic-1022/between-2.webp",
+   "images/everkinetic-1022/between-3.webp",
+   "images/everkinetic-1022/between-4.webp",
+   "images/everkinetic-1022/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1022/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1022",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

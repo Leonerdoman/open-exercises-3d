@@ -1,0 +1,312 @@
+{
+ "id": "wger-79",
+ "name": {
+  "en": "Bent High Pulls",
+  "es": "Jalón Alto Inclinado con Mancuernas",
+  "fr": "Tirages hauts buste penché",
+  "de": "Vorgebeugtes High Pull",
+  "it": "High pull piegato con manubri",
+  "pt": "Puxada alta inclinada com halteres"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in each hand and bend over slightly, keeping your back straight.",
+   "Pull the dumbbells up to your chest, keeping your elbows as high as you can.",
+   "Lower the dumbbells in a controlled way and repeat."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano e inclínate ligeramente hacia delante, con la espalda recta.",
+   "Sube las mancuernas hasta el pecho, manteniendo los codos lo más altos posible.",
+   "Baja las mancuernas de forma controlada y repite."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main et penche-toi légèrement en avant, le dos plat.",
+   "Monte les haltères jusqu'à la poitrine en gardant les coudes aussi hauts que possible.",
+   "Redescends les haltères de façon contrôlée et recommence."
+  ],
+  "de": [
+   "Halte in jeder Hand eine Kurzhantel und beuge dich leicht nach vorn, der Rücken bleibt gerade.",
+   "Ziehe die Kurzhanteln bis zur Brust hoch und halte die Ellbogen so hoch wie möglich.",
+   "Senke die Kurzhanteln kontrolliert ab und wiederhole."
+  ],
+  "it": [
+   "Tieni un manubrio per mano e piegati leggermente in avanti, con la schiena dritta.",
+   "Tira i manubri fino al petto, tenendo i gomiti il più in alto possibile.",
+   "Abbassa i manubri in modo controllato e ripeti."
+  ],
+  "pt": [
+   "Segure um halter em cada mão e incline-se levemente para a frente, mantendo as costas retas.",
+   "Puxe os halteres até o peito, mantendo os cotovelos o mais alto que conseguir.",
+   "Baixe os halteres de forma controlada e repita."
+  ]
+ },
+ "description": {
+  "en": "Bend over slightly while holding two dumbbells. Pull the dumbbells up to your chest, keeping your elbows as high as you can.",
+  "es": "Este ejercicio se enfoca en la parte alta de la espalda, los trapecios y los deltoides posteriores.\nDescripción:\nSostén un par de mancuernas e inclina el torso ligeramente hacia adelante, manteniendo la espalda recta. Desde esa posición, jala las mancuernas verticalmente hacia la parte alta de tu pecho.\nLa clave es liderar el movimiento con los codos, elevándolos lo más alto y hacia afuera posible. Asegúrate de que tus codos siempre permanezcan por encima de tus muñecas durante el jalón. Baja de forma controlada.",
+  "fr": "Penchez-vous légèrement vers l'avant en tenant deux haltères. Tirez les haltères vers la poitrine en gardant les coudes aussi hauts que possible.",
+  "de": "Beuge dich leicht nach vorne, während du zwei Kurzhanteln hältst. Ziehe die Kurzhanteln zur Brust hinauf und halte dabei deine Ellbogen so hoch wie möglich."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps",
+   "forearms",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.8,
+   "biceps": 0.4,
+   "forearms": 0.4,
+   "lats": 0.3
+  },
+  "shares": {
+   "delt_rear": 1,
+   "traps_middle": 0.8,
+   "rhomboids": 0.7,
+   "infraspinatus": 0.5,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "brachioradialis": 0.4,
+   "teres_minor": 0.4,
+   "latissimus": 0.3,
+   "teres_major": 0.3,
+   "traps_upper": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt row"
+ },
+ "similar": [
+  "wger-1582",
+  "wger-1581",
+  "wger-478",
+  "wger-301"
+ ],
+ "alternatives": [
+  "wger-570",
+  "wger-1519"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-79/thumb.webp",
+  "card": "images/wger-79/card.webp",
+  "start": "images/wger-79/start.webp",
+  "end": "images/wger-79/end.webp",
+  "between": [
+   "images/wger-79/between-1.webp",
+   "images/wger-79/between-2.webp",
+   "images/wger-79/between-3.webp",
+   "images/wger-79/between-4.webp",
+   "images/wger-79/between-5.webp"
+  ],
+  "animation": "images/wger-79/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "79",
+  "uuid": "01271ea0-088c-4e2b-95ad-876af7127057",
+  "url": "https://wger.de/en/exercise/79/view/",
+  "author": "lakerbeezel (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "lakerbeezel (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/79/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "lakerbeezel (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/79/view/"
+    }
+   }
+  }
+ }
+}

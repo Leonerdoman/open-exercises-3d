@@ -1,0 +1,278 @@
+{
+ "id": "everkinetic-1029",
+ "name": {
+  "en": "Knee Circles",
+  "es": "Círculos de rodillas",
+  "fr": "Cercles de genoux",
+  "de": "Kniekreisen",
+  "it": "Cerchi con le ginocchia",
+  "pt": "Círculos de joelhos"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet a little closer than shoulder-width apart, with your arms across your chest or on your hips.",
+   "Move your knees in a circular motion.",
+   "Keep your feet flat on the floor and let the movement come from your ankles.",
+   "Do not do this exercise if you have a rolled ankle or unstable ankles."
+  ],
+  "es": [
+   "De pie, con los pies algo más juntos que la anchura de los hombros y los brazos cruzados sobre el pecho o en las caderas.",
+   "Mueve las rodillas en un movimiento circular.",
+   "Mantén los pies planos en el suelo y deja que el movimiento salga de los tobillos.",
+   "No hagas este ejercicio si tienes un esguince de tobillo o los tobillos inestables."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds un peu plus rapprochés que la largeur des épaules, les bras croisés sur la poitrine ou sur les hanches.",
+   "Fais des mouvements circulaires avec les genoux.",
+   "Garde les pieds à plat au sol et laisse le mouvement venir des chevilles.",
+   "Ne fais pas cet exercice si tu as une entorse de la cheville ou des chevilles instables."
+  ],
+  "de": [
+   "Stelle dich mit den Füßen etwas enger als schulterbreit hin, die Arme vor der Brust verschränkt oder auf den Hüften.",
+   "Bewege die Knie in einer kreisenden Bewegung.",
+   "Halte die Füße flach auf dem Boden und lass die Bewegung aus den Knöcheln kommen.",
+   "Mache diese Übung nicht, wenn du ein verstauchtes oder instabiles Sprunggelenk hast."
+  ],
+  "it": [
+   "Stai in piedi con i piedi un po' più vicini della larghezza delle spalle, con le braccia incrociate sul petto o sui fianchi.",
+   "Muovi le ginocchia con un movimento circolare.",
+   "Tieni i piedi appoggiati a terra e lascia che il movimento parta dalle caviglie.",
+   "Non fare questo esercizio se hai una caviglia slogata o instabile."
+  ],
+  "pt": [
+   "Fique em pé com os pés um pouco mais próximos que a largura dos ombros, com os braços cruzados sobre o peito ou apoiados sobre os quadris.",
+   "Mova os joelhos em um movimento circular.",
+   "Mantenha os pés apoiados no chão e deixe o movimento vir dos tornozelos.",
+   "Não faça este exercício se tiver um tornozelo torcido ou instável."
+  ]
+ },
+ "description": {
+  "en": "Stand with your feet a little closer than shoulder width apart. Keeping your arms across your chest or on your hips, move your knees in a circular motion, paying attention to keeping your feet flat on the floor and the movement in your ankles. Note: Do not perform this exercise is you have rolled or unstable ankles."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "everkinetic-1022",
+  "everkinetic-1027",
+  "wger-1325",
+  "wger-1285",
+  "wger-622",
+  "wger-2015"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033",
+  "everkinetic-1032",
+  "everkinetic-1030"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/everkinetic-1029/thumb.webp",
+  "card": "images/everkinetic-1029/card.webp",
+  "start": "images/everkinetic-1029/start.webp",
+  "end": "images/everkinetic-1029/end.webp",
+  "between": [
+   "images/everkinetic-1029/between-1.webp",
+   "images/everkinetic-1029/between-2.webp",
+   "images/everkinetic-1029/between-3.webp",
+   "images/everkinetic-1029/between-4.webp",
+   "images/everkinetic-1029/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1029/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1029",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

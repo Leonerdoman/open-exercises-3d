@@ -1,0 +1,299 @@
+{
+ "id": "everkinetic-426",
+ "name": {
+  "en": "Smith Machine Good Mornings",
+  "es": "Buenos días en máquina Smith",
+  "fr": "Good morning à la machine Smith",
+  "de": "Good Mornings an der Multipresse",
+  "it": "Good morning al multipower",
+  "pt": "Bom dia no Smith"
+ },
+ "steps": {
+  "en": [
+   "Place the Smith machine bar across your shoulders and unlatch it.",
+   "Keeping your head up and your back completely straight, with a slight bend in your knees, bend at the waist until your back is parallel with the floor.",
+   "Return to the starting position and repeat."
+  ],
+  "es": [
+   "Coloca la barra de la máquina Smith sobre los hombros y desbloquéala.",
+   "Con la cabeza alta y la espalda completamente recta, con una ligera flexión de rodillas, inclínate desde la cintura hasta que la espalda quede paralela al suelo.",
+   "Vuelve a la posición inicial y repite."
+  ],
+  "fr": [
+   "Place la barre de la machine Smith sur tes épaules et décroche-la.",
+   "La tête haute et le dos parfaitement plat, avec une légère flexion des genoux, penche-toi à partir de la taille jusqu'à ce que ton dos soit parallèle au sol.",
+   "Reviens à la position de départ et recommence."
+  ],
+  "de": [
+   "Lege die Stange der Multipresse auf deine Schultern und entriegle sie.",
+   "Halte den Kopf oben und den Rücken ganz gerade, die Knie leicht gebeugt, und beuge dich aus der Taille nach vorn, bis dein Rücken parallel zum Boden ist.",
+   "Kehre in die Ausgangsposition zurück und wiederhole."
+  ],
+  "it": [
+   "Appoggia il bilanciere del multipower sulle spalle e sganciane i fermi.",
+   "Con la testa alta e la schiena completamente dritta, con le ginocchia leggermente flesse, piegati dalla vita finché la schiena è parallela al pavimento.",
+   "Torna alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Posicione a barra do Smith sobre os ombros e destrave-a.",
+   "Com a cabeça erguida e as costas completamente retas, com uma leve flexão dos joelhos, incline-se a partir da cintura até as costas ficarem paralelas ao chão.",
+   "Volte à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Place a barbell across your shoulders. Keeping your head up and your back completely straight, bend at the waist until your back is parallel with the floor. Return to starting position. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes",
+   "adductors",
+   "abs",
+   "traps"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "lower_back": 0.9,
+   "glutes": 0.8,
+   "adductors": 0.7,
+   "abs": 0.2,
+   "traps": 0.2
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "erector_spinae": 0.9,
+   "glute_max": 0.8,
+   "adductor_magnus": 0.7,
+   "transversospinales": 0.6,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "lower_back"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "smith_machine"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "good morning"
+ },
+ "similar": [
+  "everkinetic-420",
+  "everkinetic-877",
+  "wger-1392",
+  "everkinetic-468",
+  "wger-1593",
+  "wger-367",
+  "wger-366",
+  "wger-365"
+ ],
+ "alternatives": [
+  "everkinetic-423",
+  "everkinetic-444",
+  "everkinetic-433",
+  "everkinetic-417"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/everkinetic-426/thumb.webp",
+  "card": "images/everkinetic-426/card.webp",
+  "start": "images/everkinetic-426/start.webp",
+  "end": "images/everkinetic-426/end.webp",
+  "between": [
+   "images/everkinetic-426/between-1.webp",
+   "images/everkinetic-426/between-2.webp",
+   "images/everkinetic-426/between-3.webp",
+   "images/everkinetic-426/between-4.webp",
+   "images/everkinetic-426/between-5.webp"
+  ],
+  "animation": "images/everkinetic-426/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "426",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

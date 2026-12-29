@@ -1,0 +1,284 @@
+{
+ "id": "wger-1233",
+ "name": {
+  "en": "Standing biceps stretch right",
+  "es": "Estiramiento de bíceps de pie derecho",
+  "fr": "Étirement des biceps debout à droite",
+  "de": "Stehende Bizepsdehnung rechts",
+  "it": "Stretching dei bicipiti in piedi destro",
+  "pt": "Alongamento de bíceps em pé direito"
+ },
+ "steps": {
+  "en": [
+   "Stand with your right arm close to a wall.",
+   "Extend your right arm and put your right hand on the wall.",
+   "Gently turn your body to the left, away from the wall, until you feel the stretch."
+  ],
+  "es": [
+   "Colócate de pie con el brazo derecho cerca de una pared.",
+   "Extiende el brazo derecho y apoya la mano derecha en la pared.",
+   "Gira el cuerpo suavemente hacia la izquierda, alejándote de la pared, hasta notar el estiramiento."
+  ],
+  "fr": [
+   "Tiens-toi debout, le bras droit près d'un mur.",
+   "Tends le bras droit et pose la main droite sur le mur.",
+   "Tourne doucement le corps vers la gauche, en t'éloignant du mur, jusqu'à sentir l'étirement."
+  ],
+  "de": [
+   "Stell dich so hin, dass dein rechter Arm nah an einer Wand ist.",
+   "Strecke den rechten Arm aus und lege die rechte Hand an die Wand.",
+   "Drehe den Körper sanft nach links, von der Wand weg, bis du die Dehnung spürst."
+  ],
+  "it": [
+   "Mettiti in piedi con il braccio destro vicino a un muro.",
+   "Distendi il braccio destro e appoggia la mano destra al muro.",
+   "Ruota delicatamente il corpo verso sinistra, allontanandoti dal muro, finché senti lo stiramento."
+  ],
+  "pt": [
+   "Fique em pé com o braço direito perto de uma parede.",
+   "Estenda o braço direito e apoie a mão direita na parede.",
+   "Gire o corpo suavemente para a esquerda, afastando-se da parede, até sentir o alongamento."
+  ]
+ },
+ "description": {
+  "en": "Stand with your right arm close to a wall. Extend your right arm and put your right hand on the wall, then gently turn your body to the left.",
+  "es": "Ponte de pie con el brazo derecho cerca de una pared. Extiende el brazo derecho y apoya la mano derecha en la pared, luego gira suavemente el cuerpo hacia la izquierda.",
+  "fr": "Tenez-vous debout avec votre bras droit près d'un mur. Tendez votre bras droit et placez votre main droite sur le mur, puis tournez doucement votre corps vers la gauche.",
+  "de": "Stelle dich mit deinem rechten Arm dicht an eine Wand. Strecke deinen rechten Arm aus und lege deine rechte Hand an die Wand, dann drehe deinen Körper sanft nach links."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "biceps",
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1232",
+  "wger-958",
+  "wger-1217",
+  "wger-1223",
+  "wger-454"
+ ],
+ "alternatives": [
+  "wger-1638",
+  "wger-1227",
+  "wger-1556"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1233/thumb.webp",
+  "card": "images/wger-1233/card.webp",
+  "still": "images/wger-1233/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1233",
+  "uuid": "671568f9-6653-4e11-ac71-3f34c74329a0",
+  "url": "https://wger.de/en/exercise/1233/view/",
+  "author": "Lynn_McIntyre (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1233/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1233/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "id": "wger-1804",
+ "name": {
+  "en": "ankle dorsiflexion rocks",
+  "es": "Dorsiflexión de tobillo",
+  "fr": "Bascules en dorsiflexion de la cheville",
+  "de": "Wippen in die Sprunggelenk-Dorsalflexion",
+  "it": "Oscillazioni in dorsiflessione della caviglia",
+  "pt": "Balanços de dorsiflexão do tornozelo"
+ },
+ "steps": {
+  "en": [
+   "Place one foot flat on the floor, for example with your other knee on the ground.",
+   "Move your knee forward over your toes, keeping your heel on the ground.",
+   "Hold the position for a couple of seconds, then return to the starting position."
+  ],
+  "es": [
+   "Apoya un pie plano en el suelo, por ejemplo con la otra rodilla en el suelo.",
+   "Mueve la rodilla hacia delante sobre los dedos del pie, manteniendo el talón en el suelo.",
+   "Mantén la posición un par de segundos y vuelve a la posición inicial."
+  ],
+  "fr": [
+   "Pose un pied à plat au sol, par exemple avec l'autre genou au sol.",
+   "Avance le genou vers l'avant au-dessus des orteils en gardant le talon au sol.",
+   "Maintiens la position quelques secondes, puis reviens à la position de départ."
+  ],
+  "de": [
+   "Stelle einen Fuß flach auf den Boden, zum Beispiel mit dem anderen Knie am Boden.",
+   "Schiebe das Knie über die Zehen nach vorn und halte dabei die Ferse am Boden.",
+   "Halte die Position ein paar Sekunden lang und kehre dann in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Appoggia un piede a terra, ben piatto, ad esempio con l'altro ginocchio a terra.",
+   "Spingi il ginocchio in avanti sopra le dita dei piedi, mantenendo il tallone a terra.",
+   "Mantieni la posizione per un paio di secondi, poi torna alla posizione di partenza."
+  ],
+  "pt": [
+   "Apoie um pé inteiro no chão, por exemplo com o outro joelho no chão.",
+   "Leve o joelho para a frente, passando sobre os dedos do pé, mantendo o calcanhar no chão.",
+   "Mantenha a posição por alguns segundos e depois volte à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Move your knee forward, keeping your heel on the ground. Hold the position for a couple of seconds and return to the starting position.",
+  "es": "Mueve tu rodilla adelante evitando separar el talón del suelo. Manten la posición un par de segundos y vuelve a la posición inicial",
+  "fr": "Avancez le genou vers l'avant en gardant le talon au sol. Maintenez la position quelques secondes et revenez à la position de départ.",
+  "de": "Bewege dein Knie nach vorne und halte dabei deine Ferse am Boden. Halte die Position einige Sekunden und kehre in die Ausgangsposition zurück."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1274",
+  "wger-1854",
+  "wger-1243",
+  "wger-1239",
+  "wger-1325",
+  "everkinetic-1022",
+  "everkinetic-1027"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033",
+  "everkinetic-1032"
+ ],
+ "images": {
+  "width": 589,
+  "height": 614,
+  "thumb": "images/wger-1804/thumb.webp",
+  "card": "images/wger-1804/card.webp",
+  "start": "images/wger-1804/start.webp",
+  "end": "images/wger-1804/end.webp",
+  "between": [
+   "images/wger-1804/between-1.webp",
+   "images/wger-1804/between-2.webp",
+   "images/wger-1804/between-3.webp",
+   "images/wger-1804/between-4.webp",
+   "images/wger-1804/between-5.webp"
+  ],
+  "animation": "images/wger-1804/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1804",
+  "uuid": "fa5252d3-973c-4b35-9324-a02460545283",
+  "url": "https://wger.de/en/exercise/1804/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1804/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1804/view/"
+    }
+   }
+  }
+ }
+}

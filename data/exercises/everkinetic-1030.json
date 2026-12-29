@@ -1,0 +1,282 @@
+{
+ "id": "everkinetic-1030",
+ "name": {
+  "en": "Rocking Standing Calf Raise with Barbell",
+  "es": "Elevación de talones de pie con balanceo con barra",
+  "fr": "Extension mollets debout en bascule à la barre",
+  "de": "Stehendes Wadenheben mit Wippbewegung mit Langhantel",
+  "it": "Calf raise in piedi con oscillazione con bilanciere",
+  "pt": "Elevação de panturrilha em pé com balanço com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with a bar across your shoulders and your feet flat on the floor.",
+   "Rise onto the balls of your feet, as in a calf raise.",
+   "Then rock back onto your heels so your toes are flexed and off the floor.",
+   "Return to the starting position. Try the movement without weight first."
+  ],
+  "es": [
+   "Ponte de pie con una barra sobre los hombros y los pies planos en el suelo.",
+   "Elévate sobre las puntas de los pies, como en una elevación de talones.",
+   "Luego balancéate hacia atrás sobre los talones, de modo que los dedos queden flexionados y despegados del suelo.",
+   "Vuelve a la posición inicial. Prueba primero el movimiento sin peso."
+  ],
+  "fr": [
+   "Tiens-toi debout avec une barre sur les épaules et les pieds à plat au sol.",
+   "Monte sur la pointe des pieds, comme pour une extension des mollets.",
+   "Bascule ensuite en arrière sur les talons, les orteils fléchis et décollés du sol.",
+   "Reviens à la position de départ. Essaie d'abord le mouvement sans charge."
+  ],
+  "de": [
+   "Stelle dich mit einer Stange auf den Schultern hin, die Füße stehen flach auf dem Boden.",
+   "Stelle dich auf die Fußballen, wie beim Wadenheben.",
+   "Wippe dann nach hinten auf die Fersen, sodass die Zehen angezogen sind und vom Boden abheben.",
+   "Kehre in die Ausgangsposition zurück. Probiere die Bewegung zuerst ohne Gewicht aus."
+  ],
+  "it": [
+   "Stai in piedi con un bilanciere sulle spalle e i piedi appoggiati a terra.",
+   "Sollevati sulle punte dei piedi, come in un calf raise.",
+   "Poi oscilla all'indietro sui talloni, con le dita dei piedi flesse e staccate dal pavimento.",
+   "Torna alla posizione di partenza. Prova prima il movimento senza peso."
+  ],
+  "pt": [
+   "Fique em pé com uma barra sobre os ombros e os pés apoiados no chão.",
+   "Suba na ponta dos pés, como em uma elevação de panturrilha.",
+   "Depois balance para trás sobre os calcanhares, deixando os dedos flexionados e fora do chão.",
+   "Volte à posição inicial. Experimente primeiro o movimento sem peso."
+  ]
+ },
+ "description": {
+  "en": "Stand with a bar across your shoulders. With your feet flat on the floor, lift your feet up and forward as if you are performing a calf raise. Then “rock” back onto your ankles so your toes are flexed and off the floor. Return to starting position. Note: Wear running or cross training shoes while performing this exercise. Try performing this exercise without weight to become familiar with the movement,"
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1033",
+  "everkinetic-1024",
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1025",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1028",
+  "everkinetic-1027",
+  "everkinetic-1026",
+  "everkinetic-1032"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-1030/thumb.webp",
+  "card": "images/everkinetic-1030/card.webp",
+  "start": "images/everkinetic-1030/start.webp",
+  "end": "images/everkinetic-1030/end.webp",
+  "animation": "images/everkinetic-1030/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1030",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

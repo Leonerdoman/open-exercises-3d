@@ -1,0 +1,230 @@
+{
+ "id": "wger-1274",
+ "name": {
+  "en": "Sitting Calf Stretch (Dorsiflexion)",
+  "es": "Estiramiento de pantorrilla sentado (dorsiflexión)",
+  "fr": "Étirement du mollet assis (dorsiflexion)",
+  "de": "Wadendehnung im Sitzen (Dorsalflexion)",
+  "it": "Stretching del polpaccio da seduto (dorsiflessione)",
+  "pt": "Alongamento de panturrilha sentado (dorsiflexão)"
+ },
+ "steps": {
+  "en": [
+   "Sit on the floor with one leg extended straight in front of you.",
+   "Flex your foot, pulling your toes toward your shin, using your hand or a towel if needed.",
+   "Hold the stretch gently, without pain, then release.",
+   "Switch legs and repeat."
+  ],
+  "es": [
+   "Siéntate en el suelo con una pierna extendida recta delante de ti.",
+   "Flexiona el pie llevando los dedos hacia la espinilla, ayudándote de la mano o de una toalla si hace falta.",
+   "Mantén el estiramiento con suavidad, sin dolor, y suelta.",
+   "Cambia de pierna y repite."
+  ],
+  "fr": [
+   "Assieds-toi au sol, une jambe tendue devant toi.",
+   "Fléchis le pied en ramenant les orteils vers le tibia, en t'aidant de la main ou d'une serviette si besoin.",
+   "Maintiens l'étirement doucement, sans douleur, puis relâche.",
+   "Change de jambe et recommence."
+  ],
+  "de": [
+   "Setze dich auf den Boden, ein Bein gestreckt vor dir.",
+   "Ziehe den Fuß an, sodass die Zehen zum Schienbein zeigen, bei Bedarf mit Hilfe der Hand oder eines Handtuchs.",
+   "Halte die Dehnung sanft und schmerzfrei und löse sie dann.",
+   "Wechsle das Bein und wiederhole."
+  ],
+  "it": [
+   "Siediti a terra con una gamba distesa davanti a te.",
+   "Fletti il piede portando le dita verso lo stinco, aiutandoti con la mano o con un asciugamano se serve.",
+   "Mantieni lo stiramento con dolcezza, senza dolore, poi rilascia.",
+   "Cambia gamba e ripeti."
+  ],
+  "pt": [
+   "Sente-se no chão com uma perna estendida à sua frente.",
+   "Flexione o pé, puxando os dedos em direção à canela, usando a mão ou uma toalha se precisar.",
+   "Mantenha o alongamento com suavidade, sem dor, e depois solte.",
+   "Troque de perna e repita."
+  ]
+ },
+ "description": {
+  "en": "This is a light stretch for the calf that is great for rehab."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1239",
+  "wger-1804",
+  "wger-1243",
+  "wger-1854",
+  "wger-1325",
+  "everkinetic-1027"
+ ],
+ "alternatives": [
+  "everkinetic-1026",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1024"
+ ],
+ "images": {
+  "width": 620,
+  "height": 464,
+  "thumb": "images/wger-1274/thumb.webp",
+  "card": "images/wger-1274/card.webp",
+  "still": "images/wger-1274/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1274",
+  "uuid": "9f9bfa54-4702-4eb1-a72a-0fc12c846c72",
+  "url": "https://wger.de/en/exercise/1274/view/",
+  "author": "erikocobra (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1274/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1274/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "id": "wger-1290",
+ "name": {
+  "en": "Reverse Grip Barbell Curls",
+  "es": "Curl de bíceps con barra en agarre invertido",
+  "fr": "Curl à la barre en prise inversée",
+  "de": "Langhantel-Curls im Obergriff",
+  "it": "Curl inverso con bilanciere",
+  "pt": "Rosca inversa com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your back straight, shoulders slightly pulled back and arms fully extended, holding the barbell with an overhand grip (palms facing down) about shoulder-width apart.",
+   "Curl the barbell up toward your chest in a controlled motion, keeping your elbows close to your body, without swinging.",
+   "Pause briefly at chest level to maximize the contraction in your biceps and forearms.",
+   "Slowly lower the barbell back to the starting position with control, fully extending your arms."
+  ],
+  "es": [
+   "Ponte de pie con la espalda recta, los hombros ligeramente hacia atrás y los brazos totalmente extendidos, sujetando la barra con un agarre pronado (palmas hacia abajo) a la anchura de los hombros.",
+   "Sube la barra hacia el pecho con un movimiento controlado, con los codos cerca del cuerpo y sin balancearte.",
+   "Haz una breve pausa a la altura del pecho para maximizar la contracción de bíceps y antebrazos.",
+   "Baja la barra despacio y con control a la posición inicial, extendiendo del todo los brazos."
+  ],
+  "fr": [
+   "Tiens-toi debout, le dos plat, les épaules légèrement en arrière et les bras complètement tendus, la barre en prise pronation (paumes vers le bas) à peu près à la largeur des épaules.",
+   "Monte la barre vers la poitrine de façon contrôlée, les coudes près du corps, sans balancer.",
+   "Marque une courte pause à hauteur de la poitrine pour maximiser la contraction des biceps et des avant-bras.",
+   "Redescends lentement la barre à la position de départ de façon contrôlée, en tendant complètement les bras."
+  ],
+  "de": [
+   "Stelle dich mit geradem Rücken, leicht zurückgezogenen Schultern und ganz gestreckten Armen hin und halte die Langhantel im Obergriff (Handflächen nach unten) etwa schulterbreit.",
+   "Curle die Langhantel kontrolliert zur Brust, die Ellbogen nah am Körper, ohne zu schwingen.",
+   "Halte auf Brusthöhe kurz inne, um die Anspannung in Bizeps und Unterarmen zu maximieren.",
+   "Senke die Langhantel langsam und kontrolliert in die Ausgangsposition ab und strecke dabei die Arme vollständig."
+  ],
+  "it": [
+   "Stai in piedi con la schiena dritta, le spalle leggermente indietro e le braccia completamente distese, tenendo il bilanciere in presa prona (palmi verso il basso) a circa la larghezza delle spalle.",
+   "Solleva il bilanciere verso il petto con un movimento controllato, tenendo i gomiti vicini al corpo, senza oscillare.",
+   "Fai una breve pausa all'altezza del petto per massimizzare la contrazione di bicipiti e avambracci.",
+   "Abbassa lentamente il bilanciere alla posizione di partenza con controllo, distendendo completamente le braccia."
+  ],
+  "pt": [
+   "Fique em pé com as costas retas, os ombros levemente para trás e os braços totalmente estendidos, segurando a barra com pegada pronada (palmas para baixo) na largura dos ombros.",
+   "Eleve a barra em direção ao peito com um movimento controlado, mantendo os cotovelos junto ao corpo, sem balançar.",
+   "Faça uma breve pausa na altura do peito para maximizar a contração dos bíceps e antebraços.",
+   "Abaixe a barra devagar até a posição inicial com controle, estendendo totalmente os braços."
+  ]
+ },
+ "description": {
+  "en": "Hold the barbell with an overhand grip (palms facing down) approximately shoulder-width apart. Ensure your back is straight, shoulders slightly pulled back, and arms fully extended.\nCurl the barbell upwards towards your chest in a controlled motion, keeping your elbows close to your body. The motion should be smooth without any swinging or momentum use.\nOnce the barbell is at chest level, pause briefly to maximize contraction in the biceps and forearms.\nSlowly lower the barbell back to the starting position with a controlled movement, fully extending your arms.",
+  "es": "Sujeta la barra con un agarre prono (palmas hacia abajo) aproximadamente al ancho de los hombros. Asegúrate de mantener la espalda recta, los hombros ligeramente hacia atrás y los brazos completamente extendidos.\nFlexiona la barra hacia arriba en dirección al pecho con un movimiento controlado, manteniendo los codos cerca del cuerpo. El movimiento debe ser fluido, sin balanceos ni uso de impulso.\nUna vez que la barra esté a la altura del pecho, haz una breve pausa para maximizar la contracción en los bíceps y los antebrazos.\nBaja lentamente la barra de nuevo a la posición inicial con un movimiento controlado, extendiendo por completo los brazos.",
+  "fr": "Tenez la barre en prise pronation (paumes vers le bas), les mains écartées d'environ la largeur des épaules. Assurez-vous que votre dos est droit, les épaules légèrement tirées en arrière et les bras complètement tendus.\nFléchissez les bras pour ramener la barre vers votre poitrine dans un mouvement contrôlé, en gardant les coudes près du corps. Le mouvement doit être fluide, sans élan ni balancement.\nUne fois la barre au niveau de la poitrine, marquez une brève pause pour maximiser la contraction des biceps et des avant-bras.\nAbaissez lentement la barre jusqu'à la position de départ dans un mouvement contrôlé, en tendant complètement les bras.",
+  "de": "Halte die Langhantel im Obergriff (Handflächen nach unten) etwa schulterbreit. Achte darauf, dass dein Rücken gerade ist, die Schultern leicht zurückgezogen und die Arme vollständig gestreckt.\nCurle die Langhantel in einer kontrollierten Bewegung nach oben zu deiner Brust und halte deine Ellbogen dabei nah am Körper. Die Bewegung sollte gleichmäßig sein, ohne Schwung oder Schwungholen.\nSobald die Langhantel auf Brusthöhe ist, halte kurz inne, um die Kontraktion in Bizeps und Unterarmen zu maximieren.\nSenke die Langhantel langsam und kontrolliert zurück in die Ausgangsposition und strecke deine Arme vollständig."
+ },
+ "aliases": {
+  "fr": [
+   "Curl inversé à la barre"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "groups": {
+   "forearms": 1,
+   "biceps": 0.9
+  },
+  "shares": {
+   "brachioradialis": 1,
+   "brachialis": 0.9,
+   "wrist_extensors": 0.7,
+   "biceps_brachii": 0.4,
+   "finger_extensors": 0.4,
+   "supinator": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "reverse curl"
+ },
+ "similar": [
+  "wger-91",
+  "wger-975",
+  "wger-912",
+  "wger-1225",
+  "wger-1192",
+  "everkinetic-992",
+  "wger-958"
+ ],
+ "alternatives": [
+  "wger-465",
+  "wger-272",
+  "wger-94",
+  "wger-92",
+  "wger-1289",
+  "wger-1012"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-1290/thumb.webp",
+  "card": "images/wger-1290/card.webp",
+  "start": "images/wger-1290/start.webp",
+  "end": "images/wger-1290/end.webp",
+  "between": [
+   "images/wger-1290/between-1.webp",
+   "images/wger-1290/between-2.webp",
+   "images/wger-1290/between-3.webp",
+   "images/wger-1290/between-4.webp",
+   "images/wger-1290/between-5.webp"
+  ],
+  "animation": "images/wger-1290/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1290",
+  "uuid": "dd6e8753-a574-476e-900a-b794eb592e7b",
+  "url": "https://wger.de/en/exercise/1290/view/",
+  "author": "sTiKyt (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sTiKyt (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1290/view/"
+    }
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sTiKyt (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1290/view/"
+   }
+  }
+ }
+}

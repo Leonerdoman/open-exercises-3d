@@ -1,0 +1,366 @@
+{
+ "id": "wger-513",
+ "name": {
+  "en": "Rowing, T-bar",
+  "es": "Remo en \"T\"",
+  "fr": "Rowing à la T-bar",
+  "de": "T-Bar Rudern (breit)",
+  "it": "Rematore con T-bar",
+  "pt": "Remada com barra T"
+ },
+ "steps": {
+  "en": [
+   "Stand over the fixed barbell and grab it with a wide grip, slightly wider than your shoulders.",
+   "Lean forward so that your upper body is at a slight angle, not quite parallel to the floor, and keep your chest out.",
+   "Pull the barbell quickly towards your belly button, not higher.",
+   "Lower it slowly to the starting position, keeping your arms next to your body and without swinging."
+  ],
+  "es": [
+   "Colócate sobre la barra fija y agárrala con un agarre ancho, algo más separado que los hombros.",
+   "Inclínate hacia delante de modo que el torso forme un ligero ángulo, sin llegar a quedar paralelo al suelo, y mantén el pecho fuera.",
+   "Tira de la barra con un movimiento rápido hacia el ombligo, sin subir más.",
+   "Bájala despacio hasta la posición inicial, con los brazos junto al cuerpo y sin balancear el cuerpo."
+  ],
+  "fr": [
+   "Place-toi au-dessus de la barre fixe et saisis-la avec une prise large, un peu plus large que les épaules.",
+   "Penche-toi en avant pour que le buste forme un léger angle, sans être tout à fait parallèle au sol, et garde la poitrine sortie.",
+   "Tire la barre d'un mouvement rapide vers le nombril, sans monter plus haut.",
+   "Redescends-la lentement à la position de départ, les bras près du corps et sans balancer le corps."
+  ],
+  "de": [
+   "Stell dich über die fixierte Stange und greife sie weit, etwas weiter als schulterbreit.",
+   "Beuge dich so nach vorn, dass der Oberkörper einen leichten Winkel bildet und nicht ganz parallel zum Boden ist, und halte die Brust raus.",
+   "Ziehe die Stange mit einer schnellen Bewegung zum Bauchnabel, nicht höher.",
+   "Senke sie langsam in die Ausgangsposition, die Arme bleiben nah am Körper und du schwingst nicht mit dem Körper."
+  ],
+  "it": [
+   "Mettiti sopra la barra fissa e afferrala con una presa larga, un po' più larga delle spalle.",
+   "Inclinati in avanti in modo che il busto formi un leggero angolo, non del tutto parallelo al pavimento, e tieni il petto in fuori.",
+   "Tira la barra con un movimento rapido verso l'ombelico, senza salire più in alto.",
+   "Abbassala lentamente alla posizione di partenza, con le braccia vicino al corpo e senza oscillare."
+  ],
+  "pt": [
+   "Fique sobre a barra fixa e segure-a com pegada aberta, um pouco mais afastada do que a largura dos ombros.",
+   "Incline o tronco para a frente de modo que fique em um leve ângulo, sem ficar totalmente paralelo ao chão, e mantenha o peito aberto.",
+   "Puxe a barra com um movimento rápido em direção ao umbigo, sem subir mais.",
+   "Abaixe-a devagar até a posição inicial, com os braços junto ao corpo e sem balançar o corpo."
+  ]
+ },
+ "description": {
+  "en": "The execution of this exercise is very similar to the regular bent over rowing, only that the bar is fixed here.\nGrab the barbell with a wide grip (slightly more than shoulder wide) and lean forward. Your upper body is not quite parallel to the floor, but forms a slight angle. The chest's out during the whole exercise. Pull now the barbell with a fast movement towards your belly button, not further up. Go slowly down to the initial position. Don't swing with your body and keep your arms next to your body.",
+  "es": "La ejecución de este ejercicio es muy similar a la del remo inclinado normal, solo que aquí la barra está fija.\nAgarra la barra con un agarre amplio (ligeramente más ancho que los hombros) e inclínate hacia delante. La parte superior del cuerpo no debe quedar totalmente paralela al suelo, sino formar un ligero ángulo. Mantén el pecho hacia fuera durante todo el ejercicio.\nTira de la barra con un movimiento rápido hacia el ombligo, sin subirla más.\nVuelve lentamente a la posición inicial.\nNo balancees el cuerpo y mantén los brazos pegados al cuerpo.",
+  "fr": "L'exécution de cet exercice est très similaire au rowing penché classique, sauf qu'ici la barre est fixée.\nSaisissez la barre avec une prise large (légèrement plus large que la largeur des épaules) et penchez-vous en avant. Le haut de votre corps n'est pas tout à fait parallèle au sol, mais forme un léger angle. La poitrine est sortie pendant tout l'exercice. Tirez maintenant la barre par un mouvement rapide vers votre nombril, pas plus haut. Redescendez lentement à la position initiale. Ne balancez pas votre corps et gardez vos bras près du corps.",
+  "de": "Die Ausführung ist sehr ähnlich wie beim freien vorgebeugtem Rudern, nur ist hier die Stange fest.\nStelle dich auf das Gerät in die entsprechende Stelle und greife die Gewichtsstange mit mittelbreitem Griff. Gehe etwas in die Knie, bringe die Brust raus und führe den Oberkörper nach vorne. Hebe das Gewicht und ziehe es in Richtung Bauchnabel hoch (Ellenbogen am Körper lassen). Lasse es dann langsam wieder runter und spüre die Dehnung in den Kreuzmuskeln."
+ },
+ "notes": {
+  "en": [
+   "Don't arch your back!",
+   "Go somewhat down in your knees and pull back"
+  ],
+  "de": [
+   "Rücken gerade, keinen Buckel machen!",
+   "Etwas in die Knie gehen und nach hinten ziehen"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "lower_back",
+   "biceps",
+   "forearms",
+   "glutes",
+   "hamstrings",
+   "adductors"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "lower_back": 0.6,
+   "biceps": 0.5,
+   "forearms": 0.5,
+   "glutes": 0.3,
+   "hamstrings": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "erector_spinae": 0.6,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "transversospinales": 0.4,
+   "biceps_femoris": 0.3,
+   "finger_flexors": 0.3,
+   "glute_max": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "traps_upper": 0.3,
+   "adductor_magnus": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps",
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell",
+  "plate"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bent-over row"
+ },
+ "similar": [
+  "wger-83",
+  "wger-84",
+  "wger-695",
+  "wger-475",
+  "wger-684",
+  "wger-394",
+  "everkinetic-386"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 625,
+  "height": 510,
+  "thumb": "images/wger-513/thumb.webp",
+  "card": "images/wger-513/card.webp",
+  "start": "images/wger-513/start.webp",
+  "end": "images/wger-513/end.webp",
+  "between": [
+   "images/wger-513/between-1.webp",
+   "images/wger-513/between-2.webp",
+   "images/wger-513/between-3.webp",
+   "images/wger-513/between-4.webp",
+   "images/wger-513/between-5.webp"
+  ],
+  "animation": "images/wger-513/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "513",
+  "uuid": "32c129f7-cc28-4ebc-8465-e4fa62e220b1",
+  "url": "https://wger.de/en/exercise/513/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/513/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/513/view/"
+   }
+  }
+ }
+}

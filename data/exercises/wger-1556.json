@@ -1,0 +1,351 @@
+{
+ "id": "wger-1556",
+ "name": {
+  "en": "Devil’s Press",
+  "es": "Devil's Press",
+  "fr": "Devil's press",
+  "de": "Devil's Press",
+  "it": "Devil's press",
+  "pt": "Devil's press"
+ },
+ "steps": {
+  "en": [
+   "Start with a dumbbell in each hand and perform a burpee, letting your chest touch the ground while holding the dumbbells.",
+   "Explosively jump your feet forward and swing the dumbbells between your legs.",
+   "Drive the dumbbells overhead in one continuous motion, locking out your arms.",
+   "Lower the dumbbells with control to return to the starting position, and repeat."
+  ],
+  "es": [
+   "Empieza con una mancuerna en cada mano y haz un burpee, dejando que el pecho toque el suelo mientras sujetas las mancuernas.",
+   "Salta con fuerza llevando los pies hacia delante y balancea las mancuernas entre las piernas.",
+   "Lleva las mancuernas por encima de la cabeza en un movimiento continuo, extendiendo los brazos.",
+   "Baja las mancuernas con control para volver a la posición inicial y repite."
+  ],
+  "fr": [
+   "Commence avec un haltère dans chaque main et fais un burpee, en laissant la poitrine toucher le sol tout en tenant les haltères.",
+   "Saute avec explosivité les pieds vers l'avant et balance les haltères entre les jambes.",
+   "Propulse les haltères au-dessus de la tête en un mouvement continu, les bras verrouillés.",
+   "Redescends les haltères de façon contrôlée pour revenir à la position de départ et recommence."
+  ],
+  "de": [
+   "Beginne mit einer Kurzhantel in jeder Hand und mache einen Burpee, wobei die Brust den Boden berührt, während du die Kurzhanteln hältst.",
+   "Springe explosiv mit den Füßen nach vorn und schwinge die Kurzhanteln zwischen den Beinen durch.",
+   "Bringe die Kurzhanteln in einer fließenden Bewegung über den Kopf und strecke die Arme vollständig.",
+   "Senke die Kurzhanteln kontrolliert zurück in die Ausgangsposition und wiederhole."
+  ],
+  "it": [
+   "Parti con un manubrio per mano ed esegui un burpee, lasciando che il petto tocchi terra mentre tieni i manubri.",
+   "Salta con esplosività portando i piedi in avanti e fai oscillare i manubri tra le gambe.",
+   "Porta i manubri sopra la testa in un unico movimento continuo, bloccando le braccia.",
+   "Abbassa i manubri con controllo per tornare alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Comece com um halter em cada mão e faça um burpee, deixando o peito tocar o chão enquanto segura os halteres.",
+   "Salte com explosão levando os pés para a frente e balance os halteres entre as pernas.",
+   "Leve os halteres acima da cabeça em um movimento contínuo, travando os braços.",
+   "Abaixe os halteres com controle para voltar à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "The Devil’s Press is a hybrid movement combining a dumbbell burpee and a double dumbbell snatch. It’s a full-body, high-intensity exercise that develops strength, power, and metabolic conditioning.\nStart with a dumbbell in each hand and perform a burpee, letting your chest touch the ground while holding the dumbbells.\nExplosively jump your feet forward and swing the dumbbells between your legs.\nDrive the dumbbells overhead in one continuous motion, locking out your arms.\nLower the dumbbells with control to return to the starting position and repeat",
+  "es": "El Devil's Press es un movimiento híbrido que combina un burpee con mancuernas y un arrancada (snatch) con dos mancuernas. Es un ejercicio de cuerpo completo y alta intensidad que desarrolla fuerza, potencia y acondicionamiento metabólico.\nEmpieza con una mancuerna en cada mano y realiza un burpee, dejando que el pecho toque el suelo mientras sujetas las mancuernas.\nSalta de forma explosiva llevando los pies hacia delante y balancea las mancuernas entre las piernas.\nImpulsa las mancuernas por encima de la cabeza en un solo movimiento continuo, bloqueando los brazos.\nBaja las mancuernas con control para volver a la posición inicial y repite",
+  "fr": "Le Devil's Press est un mouvement hybride combinant un burpee avec haltères et un arraché à deux haltères. C'est un exercice complet et de haute intensité qui développe la force, la puissance et le conditionnement métabolique.\nCommencez avec un haltère dans chaque main et réalisez un burpee, en laissant votre poitrine toucher le sol tout en tenant les haltères.\nRamenez vos pieds vers l'avant d'un saut explosif et balancez les haltères entre vos jambes.\nPropulsez les haltères au-dessus de la tête en un seul mouvement continu, en verrouillant vos bras.\nAbaissez les haltères avec contrôle pour revenir à la position de départ et répétez",
+  "de": "Der Devil's Press ist eine Hybridbewegung, die einen Burpee mit Kurzhanteln und einen beidarmigen Kurzhantel-Snatch kombiniert. Es ist eine hochintensive Ganzkörperübung, die Kraft, Schnellkraft und die metabolische Kondition entwickelt.\nBeginne mit einer Kurzhantel in jeder Hand und führe einen Burpee aus, wobei deine Brust den Boden berührt, während du die Kurzhanteln festhältst.\nSpringe explosiv mit den Füßen nach vorn und schwinge die Kurzhanteln zwischen deinen Beinen hindurch.\nReiße die Kurzhanteln in einer durchgehenden Bewegung über den Kopf und strecke die Arme vollständig aus.\nSenke die Kurzhanteln kontrolliert ab, um in die Ausgangsposition zurückzukehren, und wiederhole die Bewegung"
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "shoulders",
+   "quads",
+   "hamstrings",
+   "chest",
+   "lower_back",
+   "traps",
+   "triceps",
+   "abs",
+   "forearms",
+   "calves",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "shoulders": 0.9,
+   "quads": 0.8,
+   "hamstrings": 0.7,
+   "chest": 0.6,
+   "lower_back": 0.6,
+   "traps": 0.6,
+   "triceps": 0.6,
+   "abs": 0.4,
+   "forearms": 0.4,
+   "calves": 0.3,
+   "obliques": 0.3
+  },
+  "shares": {
+   "glute_max": 1,
+   "delt_front": 0.9,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "biceps_femoris": 0.7,
+   "semimembranosus": 0.7,
+   "semitendinosus": 0.7,
+   "erector_spinae": 0.6,
+   "pec_abdominal": 0.6,
+   "pec_lower": 0.6,
+   "traps_upper": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "delt_side": 0.5,
+   "pec_upper": 0.5,
+   "serratus_anterior": 0.5,
+   "finger_flexors": 0.4,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "external_oblique": 0.3,
+   "gastrocnemius": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "glutes",
+    "chest"
+   ],
+   "secondary": [
+    "hamstrings",
+    "obliques",
+    "triceps",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "chest",
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "devil's press"
+ },
+ "similar": [
+  "wger-1638",
+  "wger-1080",
+  "wger-1956",
+  "everkinetic-167",
+  "wger-567",
+  "everkinetic-137"
+ ],
+ "alternatives": [
+  "wger-960"
+ ],
+ "images": {
+  "width": 495,
+  "height": 616,
+  "thumb": "images/wger-1556/thumb.webp",
+  "card": "images/wger-1556/card.webp",
+  "start": "images/wger-1556/start.webp",
+  "end": "images/wger-1556/end.webp",
+  "steps": [
+   "images/wger-1556/step-1.webp"
+  ],
+  "animation": "images/wger-1556/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1556",
+  "uuid": "bb9b994e-426f-4693-9d16-3f8d5a9c72b8",
+  "url": "https://wger.de/en/exercise/1556/view/",
+  "author": "Settebello (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1556/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1556/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "id": "everkinetic-282",
+ "name": {
+  "en": "Hammer Grip Incline Bench Press",
+  "es": "Press inclinado con agarre martillo",
+  "fr": "Développé incliné prise marteau",
+  "de": "Schrägbankdrücken im Hammergriff",
+  "it": "Panca inclinata con presa a martello",
+  "pt": "Supino inclinado com pegada martelo"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in each hand and lie on an incline bench set to 45 degrees, feet flat on the floor and back against the bench at all times.",
+   "Using a hammer grip, with your palms facing each other, lift the weights to shoulder height on either side of your chest.",
+   "Extend your arms fully and press the dumbbells up.",
+   "Slowly return the dumbbells to the starting position at the sides of your chest."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano y túmbate en un banco inclinado a 45 grados, con los pies planos en el suelo y la espalda siempre contra el banco.",
+   "Con agarre martillo, con las palmas enfrentadas, sube las pesas a la altura de los hombros, a cada lado del pecho.",
+   "Extiende del todo los brazos y empuja las mancuernas hacia arriba.",
+   "Devuelve despacio las mancuernas a la posición inicial, a los lados del pecho."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main et allonge-toi sur un banc incliné à 45 degrés, les pieds à plat au sol et le dos contre le banc en permanence.",
+   "En prise marteau, paumes face à face, monte les poids à hauteur d'épaules, de chaque côté de la poitrine.",
+   "Tends complètement les bras et pousse les haltères vers le haut.",
+   "Ramène lentement les haltères à la position de départ, sur les côtés de la poitrine."
+  ],
+  "de": [
+   "Nimm in jede Hand eine Kurzhantel und lege dich auf eine auf 45 Grad eingestellte Schrägbank, die Füße stehen flach auf dem Boden und der Rücken bleibt die ganze Zeit an der Bank.",
+   "Hebe die Gewichte im Hammergriff, die Handflächen zeigen zueinander, auf Schulterhöhe an beiden Seiten der Brust.",
+   "Strecke die Arme ganz aus und drücke die Kurzhanteln nach oben.",
+   "Führe die Kurzhanteln langsam zurück in die Ausgangsposition an den Seiten der Brust."
+  ],
+  "it": [
+   "Tieni un manubrio per mano e sdraiati su una panca inclinata a 45 gradi, con i piedi ben appoggiati a terra e la schiena sempre contro la panca.",
+   "Con presa a martello, con i palmi uno di fronte all'altro, porta i pesi all'altezza delle spalle ai lati del petto.",
+   "Distendi completamente le braccia e spingi i manubri verso l'alto.",
+   "Riporta lentamente i manubri alla posizione di partenza, ai lati del petto."
+  ],
+  "pt": [
+   "Segure um halter em cada mão e deite-se em um banco inclinado a 45 graus, com os pés apoiados no chão e as costas sempre contra o banco.",
+   "Com pegada martelo, com as palmas voltadas uma para a outra, leve os pesos até a altura dos ombros, nas laterais do peito.",
+   "Estenda totalmente os braços e empurre os halteres para cima.",
+   "Volte os halteres devagar à posição inicial, nas laterais do peito."
+  ]
+ },
+ "description": {
+  "en": "Grasp a dumbbell in each hand and lay on an incline bench set at a 45 degree angle. Keep your feet flat on the floor and your back against the bench at all times. Using a hammer grip (with your palms facing each other), lift the weights to shoulder height on either side of your chest. Extend your arms fully and press the dumbbells up. Slowly return the dumbbells to the starting position at the sides of your chest."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.8,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_upper": 1,
+   "delt_front": 0.8,
+   "pec_lower": 0.7,
+   "pec_abdominal": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "incline press"
+ },
+ "similar": [
+  "wger-537",
+  "everkinetic-350",
+  "everkinetic-312",
+  "wger-75",
+  "wger-539",
+  "wger-1773",
+  "everkinetic-238"
+ ],
+ "alternatives": [
+  "wger-538",
+  "everkinetic-358",
+  "everkinetic-362",
+  "everkinetic-355",
+  "wger-73",
+  "everkinetic-343"
+ ],
+ "images": {
+  "width": 487,
+  "height": 608,
+  "thumb": "images/everkinetic-282/thumb.webp",
+  "card": "images/everkinetic-282/card.webp",
+  "start": "images/everkinetic-282/start.webp",
+  "end": "images/everkinetic-282/end.webp",
+  "between": [
+   "images/everkinetic-282/between-1.webp",
+   "images/everkinetic-282/between-2.webp",
+   "images/everkinetic-282/between-3.webp",
+   "images/everkinetic-282/between-4.webp",
+   "images/everkinetic-282/between-5.webp"
+  ],
+  "animation": "images/everkinetic-282/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "282",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

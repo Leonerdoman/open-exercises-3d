@@ -1,0 +1,326 @@
+{
+ "id": "everkinetic-453",
+ "name": {
+  "en": "One Legged Cable Kickback",
+  "es": "Patada glúteo en polea",
+  "fr": "Kickback à la poulie sur une jambe",
+  "de": "Einbeiniger Kabelzug-Kickback",
+  "it": "Kickback ai cavi a una gamba",
+  "pt": "Coice no cabo com uma perna"
+ },
+ "steps": {
+  "en": [
+   "Face the stack, holding on for balance, with your knees slightly bent.",
+   "Draw your abs in and keep your torso still.",
+   "Breathe out and swing the leg with the ankle strap back in an arc, as far as you can without arching your back.",
+   "Return slowly while breathing in. Finish your reps and switch legs."
+  ],
+  "es": [
+   "Colócate de frente a la torre, agarrado para mantener el equilibrio, con las rodillas algo flexionadas.",
+   "Mete el abdomen y mantén el tronco quieto.",
+   "Suelta el aire y lleva la pierna con la tobillera hacia atrás en arco, hasta donde llegues sin arquear la espalda.",
+   "Vuelve despacio mientras coges aire. Termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Place-toi face aux charges, en te tenant pour l'équilibre, les genoux légèrement fléchis.",
+   "Rentre le ventre et garde le buste immobile.",
+   "Expire et balance en arc la jambe munie de la sangle de cheville vers l'arrière, aussi loin que possible sans cambrer le dos.",
+   "Reviens lentement en inspirant. Termine tes répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Stelle dich zum Gewichtsstapel und halte dich zum Gleichgewicht fest, die Knie leicht gebeugt.",
+   "Ziehe den Bauch ein und halte den Oberkörper ruhig.",
+   "Atme aus und schwinge das Bein mit der Knöchelmanschette in einem Bogen nach hinten, so weit du kannst, ohne ins Hohlkreuz zu gehen.",
+   "Kehre langsam zurück und atme dabei ein. Beende deine Wiederholungen und wechsle dann das Bein."
+  ],
+  "it": [
+   "Mettiti di fronte al blocco dei pesi, tenendoti per l'equilibrio, con le ginocchia leggermente flesse.",
+   "Tira dentro l'addome e tieni il busto fermo.",
+   "Espira e porta indietro con un arco la gamba con la cavigliera, il più lontano possibile senza inarcare la schiena.",
+   "Torna lentamente inspirando. Completa le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Fique de frente para a pilha de pesos, segurando-se para equilibrar, com os joelhos levemente flexionados.",
+   "Contraia o abdômen e mantenha o tronco parado.",
+   "Expire e leve a perna com a tornozeleira para trás em um arco, o mais longe que conseguir sem arquear as costas.",
+   "Volte devagar enquanto inspira. Termine as repetições e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Standing at a cable tower attach an ankle cuff to a low pulley. Facing the weight stack, with a slight bend in your knees and your abs drawn in Slowly kick your ankle back in and arc as high as you are able to. Return to starting position and switch ankles."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la tobillera en la polea baja y ajústala en un tobillo. Colócate de frente a la torre, sujetándote con las manos.",
+   "feel": "En el glúteo de la pierna que se mueve.",
+   "mistakes": [
+    "Arquear la espalda para subir más la pierna.",
+    "Balancear la pierna con impulso.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén la espalda recta y no arquees la zona lumbar."
+  },
+  "en": {
+   "setup": "Put the ankle strap on the low pulley and fasten it on one ankle. Face the stack, holding on with your hands.",
+   "feel": "In the glute of the moving leg.",
+   "mistakes": [
+    "Arching your back to lift the leg higher.",
+    "Swinging the leg with momentum.",
+    "Using too much weight."
+   ],
+   "safety": "Keep your back straight and do not arch your lower back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.6,
+   "adductors": 0.4,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "adductor_magnus": 0.4,
+   "glute_med": 0.4,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute kickback"
+ },
+ "similar": [
+  "wger-1131",
+  "wger-265",
+  "wger-1613",
+  "wger-1859",
+  "wger-1748",
+  "wger-12"
+ ],
+ "alternatives": [
+  "everkinetic-450",
+  "everkinetic-447",
+  "wger-990",
+  "wger-1452",
+  "wger-1641"
+ ],
+ "images": {
+  "width": 557,
+  "height": 612,
+  "thumb": "images/everkinetic-453/thumb.webp",
+  "card": "images/everkinetic-453/card.webp",
+  "start": "images/everkinetic-453/start.webp",
+  "end": "images/everkinetic-453/end.webp",
+  "between": [
+   "images/everkinetic-453/between-1.webp",
+   "images/everkinetic-453/between-2.webp",
+   "images/everkinetic-453/between-3.webp",
+   "images/everkinetic-453/between-4.webp",
+   "images/everkinetic-453/between-5.webp"
+  ],
+  "animation": "images/everkinetic-453/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "453",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

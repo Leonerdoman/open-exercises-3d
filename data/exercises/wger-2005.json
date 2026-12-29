@@ -1,0 +1,276 @@
+{
+ "id": "wger-2005",
+ "name": {
+  "en": "Hip-Out and Hip-In Lateral Steps",
+  "es": "Pasos laterales con cadera hacia fuera y hacia dentro",
+  "fr": "Pas latéraux hanche vers l'extérieur et vers l'intérieur",
+  "de": "Seitliche Schritte mit Hüfte nach außen und innen",
+  "it": "Passi laterali con anca verso l'esterno e l'interno",
+  "pt": "Passos laterais com quadril para fora e para dentro"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with a resistance band around your legs.",
+   "Hip-out step: step out to the side with one leg while the other leg stays stable.",
+   "Hip-in step: bring the leg back in towards the center.",
+   "Keep the movement controlled and repeat, then switch sides."
+  ],
+  "es": [
+   "Ponte de pie con una banda elástica alrededor de las piernas.",
+   "Paso con la cadera hacia fuera: da un paso lateral con una pierna mientras la otra se mantiene estable.",
+   "Paso con la cadera hacia dentro: devuelve la pierna hacia el centro.",
+   "Mantén el movimiento controlado y repite, luego cambia de lado."
+  ],
+  "fr": [
+   "Tiens-toi bien debout avec une bande élastique autour des jambes.",
+   "Pas hanche vers l'extérieur : fais un pas sur le côté avec une jambe pendant que l'autre reste stable.",
+   "Pas hanche vers l'intérieur : ramène la jambe vers le centre.",
+   "Garde le mouvement contrôlé et recommence, puis change de côté."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, ein Widerstandsband um die Beine.",
+   "Schritt mit der Hüfte nach außen: Tritt mit einem Bein seitlich nach außen, während das andere Bein stabil bleibt.",
+   "Schritt mit der Hüfte nach innen: Führe das Bein zurück zur Mitte.",
+   "Halte die Bewegung kontrolliert und wiederhole sie, wechsle dann die Seite."
+  ],
+  "it": [
+   "Stai in piedi con una banda elastica attorno alle gambe.",
+   "Passo con l'anca verso l'esterno: fai un passo laterale con una gamba mentre l'altra resta stabile.",
+   "Passo con l'anca verso l'interno: riporta la gamba verso il centro.",
+   "Mantieni il movimento controllato e ripeti, poi cambia lato."
+  ],
+  "pt": [
+   "Fique em pé com uma faixa elástica ao redor das pernas.",
+   "Passo com o quadril para fora: dê um passo para o lado com uma perna enquanto a outra fica estável.",
+   "Passo com o quadril para dentro: traga a perna de volta para o centro.",
+   "Mantenha o movimento controlado e repita, depois troque de lado."
+  ]
+ },
+ "description": {
+  "en": "Overview of Hip-Out and Hip-In Lateral Steps\nHip-out and hip-in lateral steps are effective exercises designed to strengthen the hip abductors and enhance lateral stability. These movements are beneficial for improving coordination and overall hip function.\nExercise Descriptions\nHip-Out Steps\nMovement: Step out to the side with one leg, keeping the other leg stable.\nTarget Muscles: Primarily engages the hip abductors, including the gluteus medius and minimus.\nBenefits: Increases lateral stability and strength in the hip area.\nHip-In Steps\nMovement: Bring the leg back in toward the center after stepping out.\nTarget Muscles: Continues to engage the hip abductors while also activating the adductors.\nBenefits: Enhances coordination and control of the hip joint.\nKey Benefits of Lateral Steps\n| Benefit | Description |\n|---|---|\n| Strengthening Hip Abductors | Improves muscle strength around the hip joint. |\n| Enhancing Stability | Increases lateral stability, reducing the risk of falls. |\n| Improving Coordination | Develops better control and movement patterns in the hips. |\nIncorporating hip-out and hip-in lateral steps into a regular exercise routine can lead to improved hip strength and stability, which is essential for various physical activities and daily movements."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 0.2
+  },
+  "shares": {
+   "glute_med": 1,
+   "glute_min": 0.8,
+   "tfl": 0.7,
+   "glute_max": 0.5,
+   "hip_rotators": 0.4,
+   "sartorius": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip abduction"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-2005/thumb.webp",
+  "card": "images/wger-2005/card.webp",
+  "start": "images/wger-2005/start.webp",
+  "end": "images/wger-2005/end.webp",
+  "between": [
+   "images/wger-2005/between-1.webp",
+   "images/wger-2005/between-2.webp",
+   "images/wger-2005/between-3.webp",
+   "images/wger-2005/between-4.webp",
+   "images/wger-2005/between-5.webp"
+  ],
+  "animation": "images/wger-2005/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2005",
+  "uuid": "a4f78033-90d7-45a2-96fa-509b41281ea3",
+  "url": "https://wger.de/en/exercise/2005/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2005/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2005/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2005/view/"
+    }
+   }
+  }
+ }
+}

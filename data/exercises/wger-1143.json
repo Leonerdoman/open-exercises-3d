@@ -1,0 +1,252 @@
+{
+ "id": "wger-1143",
+ "name": {
+  "en": "Back extensión",
+  "es": "Extensión de espalda en máquina",
+  "fr": "Extension du dos à la machine",
+  "de": "Rückenstrecker an der Maschine",
+  "it": "Estensione della schiena alla macchina",
+  "pt": "Extensão de costas na máquina"
+ },
+ "steps": {
+  "en": [
+   "Sit in the back extension machine and set the weight, with your upper back against the pad.",
+   "Keeping your feet and hips in place, push back against the pad by extending your torso until your back is straight.",
+   "Pause briefly, then return slowly to the starting position, keeping control of the weight."
+  ],
+  "es": [
+   "Siéntate en la máquina de extensión de espalda y ajusta el peso, con la parte alta de la espalda contra el apoyo.",
+   "Con los pies y las caderas firmes, empuja hacia atrás contra el apoyo extendiendo el torso hasta que la espalda quede recta.",
+   "Haz una breve pausa y vuelve despacio a la posición inicial, controlando el peso."
+  ],
+  "fr": [
+   "Assieds-toi dans la machine d'extension du dos et règle la charge, le haut du dos contre le coussin.",
+   "Les pieds et les hanches bien en place, pousse vers l'arrière contre le coussin en redressant le buste jusqu'à aligner le dos.",
+   "Marque une courte pause, puis reviens lentement à la position de départ en contrôlant la charge."
+  ],
+  "de": [
+   "Setz dich in die Rückenstrecker-Maschine und stelle das Gewicht ein, der obere Rücken liegt am Polster an.",
+   "Halte Füße und Hüften fest an ihrem Platz und drücke dich gegen das Polster nach hinten, indem du den Oberkörper streckst, bis der Rücken gerade ist.",
+   "Halte kurz inne und kehre dann langsam in die Ausgangsposition zurück, dabei behältst du die Kontrolle über das Gewicht."
+  ],
+  "it": [
+   "Siediti nella macchina per l'estensione della schiena e regola il carico, con la parte alta della schiena contro il cuscino.",
+   "Mantenendo fermi piedi e bacino, spingi all'indietro contro il cuscino estendendo il busto fino ad allineare la schiena.",
+   "Fai una breve pausa, poi torna lentamente alla posizione di partenza, controllando il carico."
+  ],
+  "pt": [
+   "Sente-se na máquina de extensão de costas e ajuste o peso, com a parte superior das costas apoiada no encosto.",
+   "Mantendo os pés e o quadril firmes, empurre para trás contra o apoio estendendo o tronco até alinhar as costas.",
+   "Faça uma breve pausa e depois volte devagar à posição inicial, controlando o peso."
+  ]
+ },
+ "description": {
+  "en": "Espalda en maquina de extensión con peso"
+ },
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "adductors"
+  ],
+  "groups": {
+   "lower_back": 1,
+   "glutes": 0.7,
+   "hamstrings": 0.6,
+   "adductors": 0.4
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "transversospinales": 0.8,
+   "glute_max": 0.7,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.6,
+   "semitendinosus": 0.6,
+   "adductor_magnus": 0.4,
+   "quadratus_lumborum": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back",
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "back extension"
+ },
+ "similar": [
+  "wger-1621",
+  "wger-1137",
+  "wger-1136",
+  "wger-81",
+  "wger-512",
+  "wger-1726",
+  "wger-1696",
+  "wger-1695"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 580,
+  "height": 609,
+  "thumb": "images/wger-1143/thumb.webp",
+  "card": "images/wger-1143/card.webp",
+  "start": "images/wger-1143/start.webp",
+  "end": "images/wger-1143/end.webp",
+  "between": [
+   "images/wger-1143/between-1.webp",
+   "images/wger-1143/between-2.webp",
+   "images/wger-1143/between-3.webp",
+   "images/wger-1143/between-4.webp",
+   "images/wger-1143/between-5.webp"
+  ],
+  "animation": "images/wger-1143/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1143",
+  "uuid": "deebd257-f84d-4879-9dc4-353ee0ea534f",
+  "url": "https://wger.de/en/exercise/1143/view/",
+  "author": "Franpol (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1143/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1143/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

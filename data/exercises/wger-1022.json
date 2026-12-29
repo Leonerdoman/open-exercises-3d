@@ -1,0 +1,220 @@
+{
+ "id": "wger-1022",
+ "name": {
+  "en": "Single Arm Plank to Row",
+  "es": "Remo en Plancha con un Brazo",
+  "fr": "Gainage avec tirage à un bras",
+  "de": "Einarmiges Planke-zu-Rudern",
+  "it": "Kettlebell swing a una mano",
+  "pt": "Prancha com remada unilateral"
+ },
+ "steps": {},
+ "description": {
+  "en": "Start position as row, extend to plank and back. Finish with row and repeat",
+  "es": "Comienza en una posición de plancha alta (como para hacer una flexión), pero con las manos agarrando unas mancuernas que están apoyadas en el suelo. Separa los pies un poco más que el ancho de tus caderas para tener una base más estable. Desde ahí, manteniendo el abdomen y los glúteos apretados para que tu cuerpo no se gire, jala una mancuerna hacia tu costado, llevando el codo hacia el techo. Haz una pausa arriba, baja la mancuerna de forma controlada y repite el movimiento. Completa todas las repeticiones de un lado antes de cambiar al otro.",
+  "it": "Come un normale swing con kettelbell, solo con un braccio. Gambe divaricate alla larghezza delle spalle, inizia con il kettelbell tra le gambe e fallo oscillare davanti a te mentre allunghi le gambe, quindi riportalo indietro tra le gambe."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "lats",
+   "traps",
+   "shoulders",
+   "biceps",
+   "chest",
+   "forearms",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.9,
+   "lats": 0.8,
+   "traps": 0.8,
+   "shoulders": 0.56,
+   "biceps": 0.4,
+   "chest": 0.4,
+   "forearms": 0.4,
+   "glutes": 0.3,
+   "quads": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.9,
+   "latissimus": 0.8,
+   "rhomboids": 0.8,
+   "transversus_abdominis": 0.8,
+   "traps_middle": 0.8,
+   "internal_oblique": 0.7,
+   "delt_rear": 0.56,
+   "teres_major": 0.56,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "brachioradialis": 0.4,
+   "delt_front": 0.4,
+   "infraspinatus": 0.4,
+   "serratus_anterior": 0.4,
+   "traps_lower": 0.4,
+   "teres_minor": 0.32,
+   "glute_max": 0.3,
+   "rectus_femoris": 0.3,
+   "finger_flexors": 0.24,
+   "traps_upper": 0.24,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2,
+   "wrist_flexors": 0.16
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "biceps",
+    "upper_back",
+    "obliques",
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "kettlebell"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back",
+  "core",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "plank to row"
+ },
+ "similar": [
+  "wger-1621",
+  "wger-1143",
+  "wger-1137",
+  "wger-1637",
+  "wger-1639",
+  "wger-152",
+  "wger-957",
+  "wger-1283"
+ ],
+ "alternatives": [
+  "wger-959",
+  "wger-1136",
+  "wger-1193"
+ ],
+ "images": {
+  "width": 632,
+  "height": 497,
+  "thumb": "images/wger-1022/thumb.webp",
+  "card": "images/wger-1022/card.webp",
+  "start": "images/wger-1022/start.webp",
+  "end": "images/wger-1022/end.webp",
+  "steps": [
+   "images/wger-1022/step-1.webp"
+  ],
+  "animation": "images/wger-1022/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1022",
+  "uuid": "768e0703-a04d-4d97-89ce-a49cd6be2b06",
+  "url": "https://wger.de/en/exercise/1022/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1022/view/"
+   }
+  }
+ }
+}

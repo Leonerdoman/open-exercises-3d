@@ -1,0 +1,347 @@
+{
+ "_about": "Labels of the values used in the data, in the six full languages. Machine written, CC-BY-SA-4.0.",
+ "muscles": {
+  "abs": {
+   "en": "Abs",
+   "es": "Abdominales",
+   "fr": "Abdominaux",
+   "de": "Bauch",
+   "it": "Addominali",
+   "pt": "Abdominais"
+  },
+  "adductors": {
+   "en": "Adductors",
+   "es": "Aductores",
+   "fr": "Adducteurs",
+   "de": "Adduktoren",
+   "it": "Adduttori",
+   "pt": "Adutores"
+  },
+  "biceps": {
+   "en": "Biceps",
+   "es": "Bíceps",
+   "fr": "Biceps",
+   "de": "Bizeps",
+   "it": "Bicipiti",
+   "pt": "Bíceps"
+  },
+  "calves": {
+   "en": "Calves",
+   "es": "Gemelos",
+   "fr": "Mollets",
+   "de": "Waden",
+   "it": "Polpacci",
+   "pt": "Panturrilhas"
+  },
+  "chest": {
+   "en": "Chest",
+   "es": "Pecho",
+   "fr": "Pectoraux",
+   "de": "Brust",
+   "it": "Petto",
+   "pt": "Peito"
+  },
+  "forearms": {
+   "en": "Forearms",
+   "es": "Antebrazos",
+   "fr": "Avant-bras",
+   "de": "Unterarme",
+   "it": "Avambracci",
+   "pt": "Antebraços"
+  },
+  "glutes": {
+   "en": "Glutes",
+   "es": "Glúteos",
+   "fr": "Fessiers",
+   "de": "Gesäß",
+   "it": "Glutei",
+   "pt": "Glúteos"
+  },
+  "hamstrings": {
+   "en": "Hamstrings",
+   "es": "Isquiotibiales",
+   "fr": "Ischio-jambiers",
+   "de": "Beinbeuger",
+   "it": "Femorali",
+   "pt": "Posteriores da coxa"
+  },
+  "lats": {
+   "en": "Lats",
+   "es": "Dorsales",
+   "fr": "Grands dorsaux",
+   "de": "Latissimus",
+   "it": "Dorsali",
+   "pt": "Dorsais"
+  },
+  "lower_back": {
+   "en": "Lower back",
+   "es": "Zona lumbar",
+   "fr": "Lombaires",
+   "de": "Unterer Rücken",
+   "it": "Zona lombare",
+   "pt": "Lombar"
+  },
+  "neck": {
+   "en": "Neck",
+   "es": "Cuello",
+   "fr": "Cou",
+   "de": "Nacken",
+   "it": "Collo",
+   "pt": "Pescoço"
+  },
+  "obliques": {
+   "en": "Obliques",
+   "es": "Oblicuos",
+   "fr": "Obliques",
+   "de": "Schräge Bauchmuskeln",
+   "it": "Obliqui",
+   "pt": "Oblíquos"
+  },
+  "quads": {
+   "en": "Quads",
+   "es": "Cuádriceps",
+   "fr": "Quadriceps",
+   "de": "Quadrizeps",
+   "it": "Quadricipiti",
+   "pt": "Quadríceps"
+  },
+  "shoulders": {
+   "en": "Shoulders",
+   "es": "Hombros",
+   "fr": "Épaules",
+   "de": "Schultern",
+   "it": "Spalle",
+   "pt": "Ombros"
+  },
+  "tibialis": {
+   "en": "Shins",
+   "es": "Tibial anterior",
+   "fr": "Tibial antérieur",
+   "de": "Schienbeinmuskel",
+   "it": "Tibiale anteriore",
+   "pt": "Tibial anterior"
+  },
+  "traps": {
+   "en": "Traps",
+   "es": "Trapecios",
+   "fr": "Trapèzes",
+   "de": "Trapezmuskel",
+   "it": "Trapezi",
+   "pt": "Trapézios"
+  },
+  "triceps": {
+   "en": "Triceps",
+   "es": "Tríceps",
+   "fr": "Triceps",
+   "de": "Trizeps",
+   "it": "Tricipiti",
+   "pt": "Tríceps"
+  },
+  "upper_back": {
+   "en": "Upper back",
+   "es": "Espalda alta",
+   "fr": "Haut du dos",
+   "de": "Oberer Rücken",
+   "it": "Parte alta della schiena",
+   "pt": "Parte superior das costas"
+  }
+ },
+ "equipment": {
+  "ball": {
+   "en": "Exercise ball",
+   "es": "Pelota de ejercicio",
+   "fr": "Ballon de gym",
+   "de": "Gymnastikball",
+   "it": "Palla da ginnastica",
+   "pt": "Bola de ginástica"
+  },
+  "band": {
+   "en": "Resistance band",
+   "es": "Banda elástica",
+   "fr": "Bande élastique",
+   "de": "Widerstandsband",
+   "it": "Banda elastica",
+   "pt": "Faixa elástica"
+  },
+  "barbell": {
+   "en": "Barbell",
+   "es": "Barra",
+   "fr": "Barre",
+   "de": "Langhantel",
+   "it": "Bilanciere",
+   "pt": "Barra"
+  },
+  "bench": {
+   "en": "Bench",
+   "es": "Banco",
+   "fr": "Banc",
+   "de": "Bank",
+   "it": "Panca",
+   "pt": "Banco"
+  },
+  "bodyweight": {
+   "en": "Bodyweight",
+   "es": "Peso corporal",
+   "fr": "Poids du corps",
+   "de": "Körpergewicht",
+   "it": "Corpo libero",
+   "pt": "Peso corporal"
+  },
+  "cable": {
+   "en": "Cable",
+   "es": "Polea",
+   "fr": "Poulie",
+   "de": "Kabelzug",
+   "it": "Cavo",
+   "pt": "Cabo"
+  },
+  "dumbbell": {
+   "en": "Dumbbell",
+   "es": "Mancuerna",
+   "fr": "Haltère",
+   "de": "Kurzhantel",
+   "it": "Manubrio",
+   "pt": "Halter"
+  },
+  "ez_bar": {
+   "en": "EZ bar",
+   "es": "Barra Z",
+   "fr": "Barre EZ",
+   "de": "SZ-Stange",
+   "it": "Bilanciere EZ",
+   "pt": "Barra W"
+  },
+  "kettlebell": {
+   "en": "Kettlebell",
+   "es": "Pesa rusa",
+   "fr": "Kettlebell",
+   "de": "Kettlebell",
+   "it": "Kettlebell",
+   "pt": "Kettlebell"
+  },
+  "machine": {
+   "en": "Machine",
+   "es": "Máquina",
+   "fr": "Machine",
+   "de": "Gerät",
+   "it": "Macchina",
+   "pt": "Máquina"
+  },
+  "mat": {
+   "en": "Mat",
+   "es": "Esterilla",
+   "fr": "Tapis",
+   "de": "Matte",
+   "it": "Tappetino",
+   "pt": "Colchonete"
+  },
+  "plate": {
+   "en": "Weight plate",
+   "es": "Disco",
+   "fr": "Disque",
+   "de": "Hantelscheibe",
+   "it": "Disco",
+   "pt": "Anilha"
+  },
+  "pullup_bar": {
+   "en": "Pull-up bar",
+   "es": "Barra de dominadas",
+   "fr": "Barre de traction",
+   "de": "Klimmzugstange",
+   "it": "Sbarra per trazioni",
+   "pt": "Barra fixa"
+  },
+  "smith_machine": {
+   "en": "Smith machine",
+   "es": "Máquina Smith",
+   "fr": "Smith machine",
+   "de": "Multipresse",
+   "it": "Multipower",
+   "pt": "Smith machine"
+  }
+ },
+ "kind": {
+  "compound": {
+   "en": "Compound",
+   "es": "Compuesto",
+   "fr": "Polyarticulaire",
+   "de": "Mehrgelenkig",
+   "it": "Multiarticolare",
+   "pt": "Composto"
+  },
+  "isolation": {
+   "en": "Isolation",
+   "es": "Aislamiento",
+   "fr": "Isolation",
+   "de": "Isolation",
+   "it": "Isolamento",
+   "pt": "Isolado"
+  },
+  "mobility": {
+   "en": "Mobility",
+   "es": "Movilidad",
+   "fr": "Mobilité",
+   "de": "Mobilität",
+   "it": "Mobilità",
+   "pt": "Mobilidade"
+  },
+  "cardio": {
+   "en": "Cardio",
+   "es": "Cardio",
+   "fr": "Cardio",
+   "de": "Cardio",
+   "it": "Cardio",
+   "pt": "Cardio"
+  }
+ },
+ "region": {
+  "arms": {
+   "en": "Arms",
+   "es": "Brazos",
+   "fr": "Bras",
+   "de": "Arme",
+   "it": "Braccia",
+   "pt": "Braços"
+  },
+  "back": {
+   "en": "Back",
+   "es": "Espalda",
+   "fr": "Dos",
+   "de": "Rücken",
+   "it": "Schiena",
+   "pt": "Costas"
+  },
+  "chest": {
+   "en": "Chest",
+   "es": "Pecho",
+   "fr": "Poitrine",
+   "de": "Brust",
+   "it": "Petto",
+   "pt": "Peito"
+  },
+  "core": {
+   "en": "Core",
+   "es": "Tronco",
+   "fr": "Tronc",
+   "de": "Rumpf",
+   "it": "Core",
+   "pt": "Core"
+  },
+  "legs": {
+   "en": "Legs",
+   "es": "Piernas",
+   "fr": "Jambes",
+   "de": "Beine",
+   "it": "Gambe",
+   "pt": "Pernas"
+  },
+  "shoulders": {
+   "en": "Shoulders",
+   "es": "Hombros",
+   "fr": "Épaules",
+   "de": "Schultern",
+   "it": "Spalle",
+   "pt": "Ombros"
+  }
+ }
+}

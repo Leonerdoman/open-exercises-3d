@@ -1,0 +1,349 @@
+{
+ "id": "everkinetic-1036",
+ "name": {
+  "en": "Air Bike",
+  "es": "Bicicleta en el aire",
+  "fr": "Vélo aérien",
+  "de": "Fahrrad-Crunch in der Luft",
+  "it": "Bicicletta in aria",
+  "pt": "Bicicleta no ar"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back with your hands placed behind your head.",
+   "Lift your legs off the ground and bend your knees at a 90-degree angle.",
+   "Bring your right elbow towards your left knee while simultaneously straightening your right leg.",
+   "Return to the starting position and repeat the movement on the opposite side, bringing your left elbow towards your right knee while straightening your left leg.",
+   "Continue alternating sides in a pedaling motion for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate sobre tu espalda con las manos colocadas detrás de la cabeza.",
+   "Levanta las piernas del suelo y flexiona las rodillas formando un ángulo de 90 grados.",
+   "Lleva el codo derecho hacia la rodilla izquierda mientras simultáneamente estiras la pierna derecha.",
+   "Regresa a la posición inicial y repite el movimiento del lado opuesto, llevando el codo izquierdo hacia la rodilla derecha mientras estiras la pierna izquierda.",
+   "Continúa alternando lados con un movimiento de pedaleo durante el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos, les mains placées derrière la tête.",
+   "Décolle tes jambes du sol et fléchis tes genoux à un angle de 90 degrés.",
+   "Amène ton coude droit vers ton genou gauche tout en tendant simultanément ta jambe droite.",
+   "Reviens à la position de départ et répète le mouvement du côté opposé, en amenant ton coude gauche vers ton genou droit tout en tendant ta jambe gauche.",
+   "Continue à alterner les côtés dans un mouvement de pédalage pour le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken und lege die Hände hinter den Kopf.",
+   "Hebe die Beine vom Boden und beuge die Knie im 90-Grad-Winkel.",
+   "Führe den rechten Ellbogen zum linken Knie und strecke dabei gleichzeitig das rechte Bein.",
+   "Kehre in die Ausgangsposition zurück und wiederhole die Bewegung auf der anderen Seite: Führe den linken Ellbogen zum rechten Knie und strecke dabei das linke Bein.",
+   "Wechsle die Seiten weiter in einer Tretbewegung, bis du die gewünschte Anzahl an Wiederholungen erreicht hast."
+  ],
+  "it": [
+   "Sdraiati sulla schiena con le mani dietro la testa.",
+   "Solleva le gambe da terra e piega le ginocchia con un angolo di 90 gradi.",
+   "Porta il gomito destro verso il ginocchio sinistro mentre contemporaneamente raddrizzi la gamba destra.",
+   "Ritorna alla posizione di partenza e ripeti il movimento dal lato opposto, portando il gomito sinistro verso il ginocchio destro mentre raddrizzi la gamba sinistra.",
+   "Continua ad alternare i lati con un movimento di pedalata per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Deite-se de costas com as mãos atrás da cabeça.",
+   "Levante as pernas do chão e flexione os joelhos em um ângulo de 90 graus.",
+   "Leve o cotovelo direito em direção ao joelho esquerdo enquanto estende ao mesmo tempo a perna direita.",
+   "Volte à posição inicial e repita o movimento do lado oposto, levando o cotovelo esquerdo em direção ao joelho direito enquanto estende a perna esquerda.",
+   "Continue alternando os lados em um movimento de pedalada até completar o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने हाथों को अपने सिर के पीछे रखते हुए अपनी पीठ के बल सीधे लेट जाएँ।",
+   "अपने पैरों को ज़मीन से ऊपर उठाएं और अपने घुटनों को 90 डिग्री के कोण पर मोड़ें।",
+   "अपने दाहिने पैर को सीधा करते हुए अपनी दाहिनी कोहनी को अपने बाएँ घुटने की ओर लाएँ।",
+   "प्रारंभिक स्थिति पर लौटें और अपने बाएं पैर को सीधा करते हुए अपनी बाईं कोहनी को अपने दाहिने घुटने की ओर लाते हुए, विपरीत दिशा में आंदोलन को दोहराएं।",
+   "पुनरावृत्ति की वांछित संख्या के लिए पैडल गति में पक्षों को बदलना जारी रखें।"
+  ],
+  "ko": [
+   "등을 바닥에 누워 손을 머리 뒤에 깍지껴 올립니다.",
+   "다리를 바닥에서 들어 올려 무릎을 90도 각도로 구부립니다.",
+   "오른쪽 팔꿈치를 왼쪽 무릎으로 가져오면서 동시에 오른쪽 다리를 펼칩니다.",
+   "시작 자세로 돌아와 반대쪽을 반복하며 왼쪽 팔꿈치를 오른쪽 무릎으로 가져오면서 왼쪽 다리를 펼칩니다.",
+   "자전거 페달을 밟는 동작으로 양쪽을 번갈아가며 원하는 반복 횟수만큼 계속합니다."
+  ],
+  "pl": [
+   "Połóż się płasko na plecach, dłonie umieść za głową.",
+   "Unieś nogi nad podłogę i ugnij kolana pod kątem 90 stopni.",
+   "Przyciągnij prawy łokieć w kierunku lewego kolana, jednocześnie prostując prawą nogę.",
+   "Wróć do pozycji wyjściowej i powtórz ruch po przeciwnej stronie, przyciągając lewy łokieć do prawego kolana i prostując lewą nogę.",
+   "Kontynuuj naprzemienny ruch przypominający pedałowanie przez zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Лягте на спину, положив руки за голову.",
+   "Поднимите ноги от земли и согните колени под углом 90 градусов.",
+   "Поднесите правый локоть к левому колену, одновременно выпрямляя правую ногу.",
+   "Вернитесь в исходное положение и повторите движение в противоположную сторону, приближая левый локоть к правому колену и выпрямляя левую ногу.",
+   "Продолжайте чередовать стороны, вращая педали, необходимое количество повторений."
+  ],
+  "tr": [
+   "Elleriniz başınızın arkasında olacak şekilde sırt üstü uzanın.",
+   "Bacaklarınızı yerden kaldırın ve dizlerinizi 90 derecelik bir açıyla bükün.",
+   "Sağ bacağınızı düzleştirirken aynı anda sağ dirseğinizi sol dizinize doğru getirin.",
+   "Başlangıç pozisyonuna dönün ve sol bacağınızı düzleştirirken sol dirseğinizi sağ dizinize doğru getirerek hareketi diğer tarafta tekrarlayın.",
+   "İstenilen sayıda tekrarlama için pedal çevirme hareketinde alternatif tarafları kullanmaya devam edin."
+  ],
+  "zh": [
+   "平躺，双手放在脑后。",
+   "将双腿抬离地面，并以 90 度角弯曲膝盖。",
+   "将右肘靠近左膝盖，同时伸直右腿。",
+   "返回起始位置，在另一侧重复该动作，将左肘拉向右膝盖，同时伸直左腿。",
+   "继续交替进行蹬踏动作，达到所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "This exercise works your abs by raising your arms to meet your legs. The movements are similar to riding a bike. Lie on your back on a mat. Place your hands on either side of your head (over your ears). Raise your legs up, bending your knees and keeping your calves parallel to the floor. Bring your left arm elbow up to meet your right knee, as if riding a bike. Repeat with your right elbow and left knee. Continue alternating sides. Note: Move your arms across your chest, squeezing your abs as you move."
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "quads"
+  ],
+  "groups": {
+   "obliques": 1,
+   "abs": 0.8,
+   "quads": 0.5
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "iliopsoas": 0.5,
+   "rectus_femoris": 0.3,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "bicycle crunch"
+ },
+ "similar": [
+  "everkinetic-122",
+  "everkinetic-1048",
+  "everkinetic-1047",
+  "everkinetic-1045",
+  "everkinetic-1044",
+  "everkinetic-1041",
+  "everkinetic-1039",
+  "wger-976"
+ ],
+ "alternatives": [
+  "everkinetic-1042",
+  "everkinetic-1040",
+  "everkinetic-1038",
+  "wger-978"
+ ],
+ "images": {
+  "width": 617,
+  "height": 412,
+  "thumb": "images/everkinetic-1036/thumb.webp",
+  "card": "images/everkinetic-1036/card.webp",
+  "start": "images/everkinetic-1036/start.webp",
+  "end": "images/everkinetic-1036/end.webp",
+  "animation": "images/everkinetic-1036/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1036",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

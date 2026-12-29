@@ -1,0 +1,390 @@
+{
+ "id": "wger-185",
+ "name": {
+  "en": "Decline Bench Press Barbell",
+  "es": "Press de Banca Declinado con Barra",
+  "fr": "Développé couché décliné à la barre",
+  "de": "Negativ Bankdrücken",
+  "it": "Panca declinata con bilanciere",
+  "pt": "Supino declinado com barra"
+ },
+ "steps": {
+  "en": [
+   "Lie on a decline bench with your feet secured and your head lower than your hips.",
+   "Grasp the barbell with an overhand grip slightly wider than shoulder-width apart.",
+   "Unrack the barbell and lower it slowly towards your chest, keeping your elbows tucked in.",
+   "Pause for a moment at the bottom, then push the barbell back up to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate en un banco declinado con los pies sujetos y la cabeza más baja que las caderas.",
+   "Agarra la barra con un agarre pronado un poco más ancho que la separación de los hombros.",
+   "Saca la barra del soporte y bájala lentamente hacia el pecho, manteniendo los codos pegados al cuerpo.",
+   "Haz una pausa breve en la parte baja y luego empuja la barra de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc décliné, les pieds bloqués et la tête plus basse que les hanches.",
+   "Saisis la barre avec une prise en pronation un peu plus large que la largeur des épaules.",
+   "Sors la barre du support et abaisse-la lentement vers ta poitrine, en gardant les coudes rentrés.",
+   "Marque une pause en bas, puis pousse la barre vers le haut jusqu'à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich auf eine Negativbank, die Füße sind gesichert und dein Kopf liegt tiefer als die Hüfte.",
+   "Greife die Langhantel im Obergriff, etwas weiter als schulterbreit.",
+   "Hebe die Langhantel aus der Ablage und senke sie langsam zur Brust, die Ellbogen eng am Körper.",
+   "Halte unten kurz inne und drücke die Langhantel dann zurück in die Ausgangsposition.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Sdraiati su una panca declinata con i piedi fissati e la testa più in basso rispetto ai fianchi.",
+   "Afferrare il bilanciere con una presa prona leggermente più larga della larghezza delle spalle.",
+   "Togli il bilanciere e abbassalo lentamente verso il petto, mantenendo i gomiti piegati.",
+   "Fermati per un momento in basso, quindi riporta il bilanciere nella posizione iniziale.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Deite-se em um banco declinado com os pés presos e a cabeça mais baixa que o quadril.",
+   "Segure a barra com pegada pronada, um pouco mais larga que a largura dos ombros.",
+   "Retire a barra do suporte e abaixe-a devagar em direção ao peito, mantendo os cotovelos junto ao corpo.",
+   "Faça uma pausa breve embaixo e depois empurre a barra de volta à posição inicial.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "अपने पैरों को सुरक्षित रखते हुए और अपने सिर को अपने कूल्हों से नीचे करके एक डिक्लाइन बेंच पर लेटें।",
+   "बारबेल को कंधे की चौड़ाई से थोड़ी अधिक चौड़ी पकड़ के साथ पकड़ें।",
+   "बारबेल को खोलें और अपनी कोहनियों को अंदर की ओर रखते हुए इसे धीरे-धीरे अपनी छाती की ओर नीचे करें।",
+   "नीचे एक क्षण के लिए रुकें, फिर बारबेल को वापस प्रारंभिक स्थिति में धकेलें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 고정한 하강 벤치에 누운 상태로 머리가 허리보다 아래에 위치하도록 합니다.",
+   "손가락이 앞을 향하도록 어깨넓이보다 약간 넓게 바벨을 잡습니다.",
+   "바벨을 받쳐주는 거치대에서 내려놓은 후 천천히 가슴 쪽으로 내립니다. 팔꿈치를 안쪽으로 유지합니다.",
+   "맨 아래에서 잠시 멈춘 후 바벨을 시작 위치로 올립니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Połóż się na ławce skośnej ujemnej, zabezpieczając stopy, tak aby głowa znajdowała się niżej niż biodra.",
+   "Chwyć sztangę chwytem nachwytem, nieco szerszym niż szerokość barków.",
+   "Zdejmij sztangę ze stojaka i powoli opuszczaj ją w kierunku klatki piersiowej, trzymając łokcie przy ciele.",
+   "Zatrzymaj się na chwilę na dole, a następnie wypchnij sztangę z powrotem do pozycji wyjściowej.",
+   "Powtórz odpowiednią liczbę razy."
+  ],
+  "ru": [
+   "Лягте на наклонную скамью, зафиксировав ноги и опустив голову ниже бедер.",
+   "Возьмите штангу хватом сверху на расстоянии чуть шире плеч.",
+   "Ослабьте штангу и медленно опустите ее к груди, держа локти прижатыми.",
+   "Сделайте небольшую паузу в нижней точке, затем верните штангу в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız sabitlenmiş ve başınız kalçalarınızdan aşağıda olacak şekilde bir iniş bankına uzanın.",
+   "Halteri omuz genişliğinden biraz daha geniş olacak şekilde üstten kavrayın.",
+   "Halterin askısını açın ve dirseklerinizi içeride tutarak yavaşça göğsünüze doğru indirin.",
+   "Altta bir an duraklayın, ardından halteri başlangıç pozisyonuna geri itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "躺在倾斜的长凳上，双脚固定，头部低于臀部。",
+   "正手握住杠铃，握距略宽于肩宽。",
+   "松开杠铃，慢慢将其降低到胸部，保持肘部内收。",
+   "在底部停顿片刻，然后将杠铃推回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Lay down on a decline bench, the bar should be directly above your eyes, the knees are somewhat angled and the feet are firmly on the floor. Concentrate, breath deeply and grab the bar more than shoulder wide. Bring it slowly down till it briefly touches your chest at the height of your nipples. Push the bar up.",
+  "es": "Esta variante del press de banca pone un mayor énfasis en la porción inferior de los músculos pectorales.\nInstrucciones\nPosición: Acuéstate en un banco declinado y asegura tus piernas firmemente en los soportes. Sujeta la barra con un agarre un poco más ancho que tus hombros.\nDescenso: Baja la barra de forma controlada hasta que toque la parte baja de tu pecho o el esternón.\nAscenso: Empuja la barra con fuerza hacia arriba hasta extender los brazos (sin bloquear los codos), concentrándote en apretar la parte baja del pectoral.",
+  "fr": "Allongez-vous sur un banc décliné, la barre doit se trouver directement au-dessus de vos yeux, les genoux légèrement fléchis et les pieds fermement posés au sol. Concentrez-vous, respirez profondément et saisissez la barre un peu plus large que la largeur des épaules. Abaissez-la lentement jusqu'à ce qu'elle effleure brièvement votre poitrine à la hauteur des mamelons. Poussez la barre vers le haut.",
+  "de": "Lege dich auf die Negativbank hin, die Oberschenkel und der Rücken legen fest auf der drauf. Greife die Stange breit und lasse sie langsam und kontrolliert runter, dabei sollte die Stange kurz auf Brustwarzenhöhe den Körper berühren. Dann das Gewicht wieder hochdrücken bis die Arme durchgestreckt sind.",
+  "it": "Sdraiatevi su una panca declinata, il bilanciere deve trovarsi direttamente sopra gli occhi, le ginocchia sono leggermente angolate e i piedi sono ben saldi sul pavimento. Concentratevi, respirate profondamente e afferrate la sbarra a più della larghezza delle spalle. Portatela lentamente verso il basso fino a sfiorare brevemente il petto all'altezza dei capezzoli. Spingere il bilanciere verso l'alto."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "triceps": 0.6,
+   "shoulders": 0.4,
+   "biceps": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "delt_front": 0.4,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "decline press"
+ },
+ "similar": [
+  "everkinetic-302",
+  "everkinetic-309",
+  "wger-538",
+  "wger-73",
+  "everkinetic-362",
+  "wger-129",
+  "wger-925"
+ ],
+ "alternatives": [
+  "wger-186",
+  "everkinetic-321",
+  "wger-308",
+  "wger-238",
+  "wger-237"
+ ],
+ "images": {
+  "width": 613,
+  "height": 583,
+  "thumb": "images/wger-185/thumb.webp",
+  "card": "images/wger-185/card.webp",
+  "start": "images/wger-185/start.webp",
+  "end": "images/wger-185/end.webp",
+  "between": [
+   "images/wger-185/between-1.webp",
+   "images/wger-185/between-2.webp",
+   "images/wger-185/between-3.webp",
+   "images/wger-185/between-4.webp",
+   "images/wger-185/between-5.webp"
+  ],
+  "animation": "images/wger-185/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "185",
+  "uuid": "bcd801f0-9a38-4615-a91c-900153c8c234",
+  "url": "https://wger.de/en/exercise/185/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/185/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "wger-983",
+ "name": {
+  "en": "High knees",
+  "es": "Rodillas elevadas",
+  "fr": "Genoux hauts",
+  "de": "Knie hoch",
+  "it": "Corsa sul posto con ginocchia alte",
+  "pt": "Joelhos para cima",
+  "ar": "الركبتين العالية",
+  "cs": "Vysoká kolena",
+  "el": "Γόνατα ψηλά",
+  "he": "ברכיים גבוהות",
+  "hr": "Trčanje na mjestu",
+  "id": "Lutut tinggi",
+  "nl": "Stilstaand joggen",
+  "tr": "Yüksek dizler",
+  "zh": "高抬腿"
+ },
+ "steps": {
+  "en": [
+   "Stand straight.",
+   "Run in place, lifting your knees as high as is comfortable.",
+   "Switch legs at a quick pace."
+  ],
+  "es": [
+   "Ponte de pie, erguido.",
+   "Corre en el sitio, subiendo las rodillas todo lo alto que te resulte cómodo.",
+   "Cambia de pierna a un ritmo rápido."
+  ],
+  "fr": [
+   "Tiens-toi bien debout.",
+   "Cours sur place en montant les genoux aussi haut que c'est confortable.",
+   "Alterne les jambes à un rythme rapide."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin.",
+   "Laufe auf der Stelle und hebe die Knie so hoch, wie es angenehm ist.",
+   "Wechsle die Beine in schnellem Tempo."
+  ],
+  "it": [
+   "Stai in piedi, eretto.",
+   "Corri sul posto, sollevando le ginocchia più in alto che puoi comodamente.",
+   "Cambia gamba a un ritmo veloce."
+  ],
+  "pt": [
+   "Fique em pé, ereto.",
+   "Corra no lugar, levantando os joelhos o mais alto que for confortável.",
+   "Alterne as pernas em um ritmo rápido."
+  ]
+ },
+ "description": {
+  "en": "Starting positionStand straight.\nSteps:\nRun in place, putting knees as high up as is comfortable and switching legs at a quick pace.",
+  "es": "Trote en el lugar, con las rodillas tan altas como pueda y cambie de pierna a un ritmo rápido",
+  "fr": "Courez sur place, en plaçant les genoux aussi haut que possible et en changeant de jambe à un rythme rapide",
+  "de": "Auf der Stelle laufen, dabei die Knie so hoch wie möglich ansetzen und die Beine in schnellem Tempo wechseln.",
+  "it": "Fai una corsa veloce sul posto, porta in alto le ginocchia ma senza sforzare",
+  "pt": "Corra no lugar, colocando os joelhos o mais alto o confortável e trocando de pernas a um ritmo rápido",
+  "ar": "الجري في المكان، وضع الركبتين عاليا كما هو مريح وتبديل بين الساقين بوتيرة سريعة",
+  "cs": "Běh na místě, uvedení kolena tak vysoko, jak je pohodlné a přepínání nohy rychlým tempem",
+  "el": "Τρέξτε επί τόπου, βάζοντας τα γόνατα όσο πιο ψηλά γίνεται και εναλλάσσοντας πόδια με γρήγορο ρυθμό",
+  "he": "לרוץ במקום, להרים את הברכיים כמה שנוח לך ואז להחליף בין הרגליים במהירות",
+  "id": "Run in place, put knees as high as is comfortable and switching legs at a quick pace",
+  "nl": "Sta stil, maar maak een rennende beweging - duw je knieën zover mogelijk omhoog en wissel je benen af",
+  "tr": "Dizleri kaldırabildiğiniz kadar yukarı kaldırarak ve bacakları hızlı bir şekilde değiştirerek olduğunuz yerde koşun",
+  "zh": "起始姿势：站直。\n步骤：\n原地跑步，尽可能将膝盖抬高到舒适高度，并快速换腿。"
+ },
+ "aliases": {
+  "en": [
+   "Running in place"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-983/thumb.webp",
+  "card": "images/wger-983/card.webp",
+  "start": "images/wger-983/start.webp",
+  "end": "images/wger-983/end.webp",
+  "animation": "images/wger-983/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "983",
+  "uuid": "db5bd076-2f1d-4b72-9be9-610e5c3f5724",
+  "url": "https://wger.de/en/exercise/983/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/983/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/983/view/"
+   }
+  }
+ }
+}

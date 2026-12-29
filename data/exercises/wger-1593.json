@@ -1,0 +1,337 @@
+{
+ "id": "wger-1593",
+ "name": {
+  "en": "Smith Machine Split Squat",
+  "es": "Sentadilla split en máquina Smith",
+  "fr": "Split squat à la Smith machine",
+  "de": "Split-Kniebeuge an der Smith-Maschine",
+  "it": "Split squat al multipower",
+  "pt": "Agachamento dividido no Smith"
+ },
+ "steps": {
+  "en": [
+   "Set the bar of the Smith machine across your upper back and place one foot forward and the other back.",
+   "Lower your body until the front thigh is parallel to the ground, while the bar slides vertically.",
+   "Push through your front foot to rise back up.",
+   "Finish your repetitions, then switch legs."
+  ],
+  "es": [
+   "Coloca la barra de la máquina Smith sobre la parte alta de la espalda y pon un pie delante y el otro detrás.",
+   "Baja el cuerpo hasta que el muslo delantero quede paralelo al suelo, mientras la barra se desliza en vertical.",
+   "Empuja con el pie delantero para volver a subir.",
+   "Termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Place la barre de la machine Smith sur le haut du dos, un pied devant et l'autre derrière.",
+   "Descends jusqu'à ce que la cuisse avant soit parallèle au sol, pendant que la barre coulisse à la verticale.",
+   "Pousse sur le pied avant pour remonter.",
+   "Termine tes répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Lege die Stange der Multipresse auf deinen oberen Rücken und stelle einen Fuß nach vorn und den anderen nach hinten.",
+   "Senke deinen Körper, bis der vordere Oberschenkel parallel zum Boden ist, während die Stange senkrecht gleitet.",
+   "Drücke dich über den vorderen Fuß wieder nach oben.",
+   "Beende deine Wiederholungen und wechsle dann das Bein."
+  ],
+  "it": [
+   "Appoggia la barra del multipower sulla parte alta della schiena e porta un piede avanti e l'altro indietro.",
+   "Scendi finché la coscia davanti è parallela al suolo, mentre la barra scorre in verticale.",
+   "Spingi con il piede davanti per risalire.",
+   "Completa le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Posicione a barra do Smith na parte superior das costas e coloque um pé à frente e o outro atrás.",
+   "Desça o corpo até a coxa da frente ficar paralela ao chão, enquanto a barra desliza na vertical.",
+   "Empurre pelo pé da frente para subir.",
+   "Termine as repetições e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "The \"Smith Machine Split Squat\" is a strength exercise\nperformed on the Smith machine, ideal for targeting the legs and glutes.\nIt involves placing one foot forward and the other back, lowering the\nbody until the front thigh is parallel to the ground while the bar\nslides vertically along the machine. This exercise helps improve\nstability, correct muscle imbalances, and reduces stress on the back,\nproviding a safe environment for strength training.",
+  "es": "La \"Sentadilla split en máquina Smith\" es un ejercicio de fuerza\nrealizado en la máquina Smith, ideal para trabajar las piernas y los glúteos.\nConsiste en colocar un pie adelante y el otro atrás, bajando el\ncuerpo hasta que el muslo delantero quede paralelo al suelo mientras la barra\nse desliza verticalmente a lo largo de la máquina. Este ejercicio ayuda a mejorar\nla estabilidad, corregir desequilibrios musculares y reduce la tensión en la espalda,\nproporcionando un entorno seguro para el entrenamiento de fuerza.",
+  "fr": "Le « Split squat à la Smith machine » est un exercice de renforcement\nréalisé sur la Smith machine, idéal pour cibler les jambes et les fessiers.\nIl consiste à placer un pied vers l'avant et l'autre vers l'arrière, puis à abaisser\nle corps jusqu'à ce que la cuisse avant soit parallèle au sol tandis que la barre\ncoulisse verticalement le long de la machine. Cet exercice aide à améliorer\nla stabilité, à corriger les déséquilibres musculaires et à réduire les contraintes sur le dos,\noffrant un environnement sûr pour l'entraînement en force.",
+  "de": "Die \"Split-Kniebeuge an der Smith-Maschine\" ist eine Kraftübung,\ndie an der Smith-Maschine ausgeführt wird und sich ideal zum Beanspruchen von Beinen und Gesäßmuskulatur eignet.\nDabei stellst du einen Fuß nach vorn und den anderen nach hinten und senkst den\nKörper ab, bis der vordere Oberschenkel parallel zum Boden ist, während die Stange\nvertikal an der Maschine entlanggleitet. Diese Übung hilft, die\nStabilität zu verbessern, muskuläre Dysbalancen auszugleichen und die Belastung des Rückens zu reduzieren,\nund bietet so eine sichere Umgebung für das Krafttraining."
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "smith_machine"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "wger-1801",
+  "wger-1604",
+  "wger-43",
+  "wger-1830",
+  "everkinetic-485",
+  "wger-630"
+ ],
+ "alternatives": [
+  "wger-1940",
+  "wger-1612",
+  "wger-1951",
+  "wger-203"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1593/thumb.webp",
+  "card": "images/wger-1593/card.webp",
+  "start": "images/wger-1593/start.webp",
+  "end": "images/wger-1593/end.webp",
+  "between": [
+   "images/wger-1593/between-1.webp",
+   "images/wger-1593/between-2.webp",
+   "images/wger-1593/between-3.webp",
+   "images/wger-1593/between-4.webp",
+   "images/wger-1593/between-5.webp"
+  ],
+  "animation": "images/wger-1593/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1593",
+  "uuid": "b382dcb2-60a8-412d-b0ee-6afe9c9f36d7",
+  "url": "https://wger.de/en/exercise/1593/view/",
+  "author": "workout (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "workout (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1593/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "workout (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1593/view/"
+    }
+   }
+  }
+ }
+}

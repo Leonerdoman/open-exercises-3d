@@ -1,0 +1,327 @@
+{
+ "id": "wger-580",
+ "name": {
+  "en": "Side Plank",
+  "es": "Plancha de lado izquierdo",
+  "fr": "Planche latérale gauche",
+  "de": "Side Plank",
+  "it": "Plank su lato sinistro",
+  "pt": "Prancha lateral esquerda",
+  "ar": "اللوح الجانبي الأيسر",
+  "cs": "Prkno na levém boku",
+  "el": "Πλάγια σανίδα αριστερά",
+  "he": "פלאנק על צד שמאל",
+  "hr": "Bočni izdržaj lijevo",
+  "id": "Plank samping kiri",
+  "nl": "Links planken",
+  "tr": "Yan plank hareketi (sol)",
+  "zh": "左前臂平板支撑"
+ },
+ "steps": {
+  "en": [
+   "Lie on your side with your legs stacked and place your forearm on the floor directly under your shoulder.",
+   "Lift your hips off the floor until your body forms a straight line from head to feet.",
+   "Keep your abs tight and hold the position.",
+   "Lower your hips with control, then repeat on the other side."
+  ],
+  "es": [
+   "Túmbate de lado con las piernas apiladas y apoya el antebrazo en el suelo justo bajo el hombro.",
+   "Levanta las caderas del suelo hasta que el cuerpo forme una línea recta de la cabeza a los pies.",
+   "Mantén el abdomen firme y aguanta la posición.",
+   "Baja las caderas con control y repite del otro lado."
+  ],
+  "fr": [
+   "Allonge-toi sur le côté, les jambes empilées, et pose l'avant-bras au sol juste sous l'épaule.",
+   "Soulève les hanches du sol jusqu'à ce que ton corps forme une ligne de la tête aux pieds.",
+   "Garde les abdominaux serrés et tiens la position.",
+   "Redescends les hanches de façon contrôlée, puis recommence de l'autre côté."
+  ],
+  "de": [
+   "Lege dich seitlich hin, die Beine übereinander, und stütze den Unterarm direkt unter der Schulter auf dem Boden ab.",
+   "Hebe die Hüfte vom Boden ab, bis dein Körper eine gerade Linie von Kopf bis Fuß bildet.",
+   "Halte den Bauch angespannt und halte die Position.",
+   "Senke die Hüfte kontrolliert ab und wiederhole dann auf der anderen Seite."
+  ],
+  "it": [
+   "Sdraiati su un fianco con le gambe sovrapposte e appoggia l'avambraccio a terra esattamente sotto la spalla.",
+   "Solleva i fianchi da terra finché il corpo forma una linea retta dalla testa ai piedi.",
+   "Tieni l'addome contratto e mantieni la posizione.",
+   "Abbassa i fianchi con controllo, poi ripeti dall'altro lato."
+  ],
+  "pt": [
+   "Deite-se de lado com as pernas empilhadas e apoie o antebraço no chão bem abaixo do ombro.",
+   "Eleve o quadril do chão até o corpo formar uma linha reta da cabeça aos pés.",
+   "Mantenha o abdômen contraído e sustente a posição.",
+   "Abaixe o quadril com controle e depois repita do outro lado."
+  ]
+ },
+ "description": {},
+ "notes": {
+  "es": [
+   "Acuéstese sobre su lado derecho, elevándose sobre su antebrazo derecho",
+   "Coloca el hombro derecho directamente sobre el codo derecho, manteniendo los hombros, las caderas y las rodillas en línea recta",
+   "Apoya el brazo izquierdo a lo largo del costado del cuerpo.",
+   "Antes de presionar, contrae los abdominales, aleja los hombros de las orejas y alarga la columna vertebral."
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes",
+   "abs",
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "obliques": 1,
+   "lower_back": 0.8,
+   "glutes": 0.7,
+   "abs": 0.5,
+   "chest": 0.3,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "quadratus_lumborum": 0.8,
+   "glute_med": 0.7,
+   "transversus_abdominis": 0.5,
+   "glute_min": 0.4,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "delt_side": 0.3,
+   "serratus_anterior": 0.3,
+   "tfl": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "side plank"
+ },
+ "similar": [
+  "wger-1573",
+  "wger-1105",
+  "wger-1307"
+ ],
+ "alternatives": [
+  "wger-978",
+  "wger-979"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-580/thumb.webp",
+  "card": "images/wger-580/card.webp",
+  "still": "images/wger-580/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "580",
+  "uuid": "e1b99153-0102-47fc-b0cd-c21509827b0b",
+  "url": "https://wger.de/en/exercise/580/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "notes": {
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/580/view/"
+   }
+  }
+ }
+}

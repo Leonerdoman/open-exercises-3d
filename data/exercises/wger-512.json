@@ -1,0 +1,371 @@
+{
+ "id": "wger-512",
+ "name": {
+  "en": "Rowing seated, narrow grip",
+  "es": "Remo Gironda",
+  "fr": "Rowing assis, prise serrée",
+  "de": "Rudern Sitzend, Eng",
+  "it": "Rematore seduto, presa stretta",
+  "pt": "Remada sentada, pegada fechada"
+ },
+ "steps": {
+  "en": [
+   "Sit with your feet on the supports, knees slightly bent and arms straight.",
+   "Grab the handle with your palms facing each other and straighten your back.",
+   "Breathe out and pull the handle to just below your belly button, elbows close.",
+   "Squeeze your shoulder blades together for a second.",
+   "Breathe in and straighten your arms slowly."
+  ],
+  "es": [
+   "Siéntate con los pies en los apoyos, las rodillas algo flexionadas y los brazos estirados.",
+   "Agarra el asa con las palmas enfrentadas y endereza la espalda.",
+   "Suelta el aire y tira del asa hacia debajo del ombligo, con los codos pegados.",
+   "Aprieta los omóplatos un segundo.",
+   "Coge aire y estira los brazos despacio."
+  ],
+  "fr": [
+   "Assieds-toi, les pieds sur les supports, les genoux légèrement fléchis et les bras tendus.",
+   "Saisis la poignée, paumes face à face, et redresse le dos.",
+   "Expire et tire la poignée juste sous le nombril, les coudes serrés.",
+   "Serre les omoplates l'une contre l'autre pendant une seconde.",
+   "Inspire et tends lentement les bras."
+  ],
+  "de": [
+   "Setz dich, die Füße stehen auf den Stützen, die Knie sind leicht gebeugt und die Arme gestreckt.",
+   "Greife den Griff mit zueinander zeigenden Handflächen und richte den Rücken auf.",
+   "Atme aus und ziehe den Griff bis knapp unter den Bauchnabel, die Ellbogen eng am Körper.",
+   "Drücke die Schulterblätter eine Sekunde lang zusammen.",
+   "Atme ein und strecke die Arme langsam."
+  ],
+  "it": [
+   "Siediti con i piedi sugli appoggi, le ginocchia leggermente piegate e le braccia tese.",
+   "Afferra la maniglia con i palmi uno di fronte all'altro e raddrizza la schiena.",
+   "Espira e tira la maniglia fino appena sotto l'ombelico, con i gomiti vicini.",
+   "Stringi le scapole per un secondo.",
+   "Inspira e distendi lentamente le braccia."
+  ],
+  "pt": [
+   "Sente-se com os pés sobre os apoios, os joelhos levemente flexionados e os braços esticados.",
+   "Segure a alça com as palmas voltadas uma para a outra e endireite as costas.",
+   "Expire e puxe a alça até logo abaixo do umbigo, com os cotovelos junto ao corpo.",
+   "Aperte as escápulas uma contra a outra por um segundo.",
+   "Inspire e estique os braços devagar."
+  ]
+ },
+ "description": {
+  "en": "Tighten muscles\nControlled movement\nSlow movement\nKeep upper body upright\nDo not lean back\nPull toward chest",
+  "es": "Coloca la polea en el peldaño más bajo de la máquina. Coloque los pies en los soportes disponibles, si no hay soporte, busca un step y colócalo delante de la máquina antes de colocar los pies en ella. Comienza con los brazos completamente extendidos, ya que este movimiento se dirige a los dorsales y esta posición es la que mejor compromete la zona. Mantén la cabeza, la espalda y la columna vertebral alineadas de forma neutra, con el pecho elevado y el núcleo comprometido. Con una pequeña flexión de las rodillas, tira del accesorio hacia tu cuerpo hasta justo debajo del ombligo, iniciando el movimiento llevando los codos hacia las caderas, manteniendo los codos dentro. Cuando el agarre (accesorio) llegue a tu torso, aprieta los dorsales y los omóplatos, manteniendo la contracción durante 1-2 segundos. Vuelve al principio y repite el número de repeticiones deseado.",
+  "fr": "Contractez les muscles\nMouvement contrôlé\nMouvement lent\nGardez le haut du corps droit\nNe vous penchez pas en arrière\nTirez vers la poitrine",
+  "de": "beim Einatmen den Haltegriff zum Schwertfortsatz des Brustbeins führen. während der Rücken aufgerichtet und die Ellbogen so weit wie möglich nach hinten gezogen werden"
+ },
+ "notes": {
+  "en": [
+   "Keep your chest out",
+   "Pull the weight towards your belly button, not further up"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Apoya los pies en los topes y siéntate con las rodillas algo flexionadas. Usa el agarre cerrado, con las palmas enfrentadas.",
+   "feel": "Notarás el trabajo en la espalda, sobre todo en los dorsales.",
+   "mistakes": [
+    "Echar el cuerpo atrás al tirar",
+    "Encoger los hombros",
+    "Redondear la espalda"
+   ],
+   "safety": "Mantén la espalda recta; si se redondea, baja el peso."
+  },
+  "en": {
+   "setup": "Put your feet on the supports and sit with your knees slightly bent. Use the close grip, with your palms facing each other.",
+   "feel": "You should feel it in your back, mostly the lats.",
+   "mistakes": [
+    "Leaning back as you pull",
+    "Shrugging the shoulders",
+    "Rounding the back"
+   ],
+   "safety": "Keep your back straight; if it rounds, lower the weight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "finger_flexors": 0.3,
+   "traps_upper": 0.3,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": "seated_row",
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "row"
+ },
+ "similar": [
+  "wger-1696",
+  "wger-1695",
+  "wger-1098",
+  "wger-158",
+  "wger-1127",
+  "wger-81",
+  "wger-1726",
+  "wger-1637"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 628,
+  "height": 496,
+  "thumb": "images/wger-512/thumb.webp",
+  "card": "images/wger-512/card.webp",
+  "start": "images/wger-512/start.webp",
+  "end": "images/wger-512/end.webp",
+  "between": [
+   "images/wger-512/between-1.webp",
+   "images/wger-512/between-2.webp",
+   "images/wger-512/between-3.webp",
+   "images/wger-512/between-4.webp",
+   "images/wger-512/between-5.webp"
+  ],
+  "animation": "images/wger-512/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "512",
+  "uuid": "00fcf603-b0d0-48d2-9b5e-c7f0d510d46c",
+  "url": "https://wger.de/en/exercise/512/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/512/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/512/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/512/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

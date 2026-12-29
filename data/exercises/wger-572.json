@@ -1,0 +1,417 @@
+{
+ "id": "wger-572",
+ "name": {
+  "en": "Shrugs, Dumbbells",
+  "es": "Encogimientos de hombros con mancuernas",
+  "fr": "Shrugs aux haltères",
+  "de": "Shrugs KH",
+  "it": "Scrollate con manubri",
+  "pt": "Encolhimento com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and hold a dumbbell in each hand with your palms facing your body.",
+   "Keep your arms straight and let the dumbbells hang by your sides.",
+   "Raise your shoulders as high as possible, as if you are trying to touch your ears with your shoulders.",
+   "Hold the contraction for a second, then slowly lower your shoulders back down to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros y sujeta una mancuerna en cada mano con las palmas hacia tu cuerpo.",
+   "Mantén los brazos rectos y deja que las mancuernas cuelguen a tus costados.",
+   "Eleva los hombros lo más alto posible, como si intentaras tocarte las orejas con ellos.",
+   "Mantén la contracción durante un segundo, luego baja lentamente los hombros de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules et tiens un haltère dans chaque main, paumes tournées vers ton corps.",
+   "Garde tes bras tendus et laisse les haltères pendre le long de tes flancs.",
+   "Lève tes épaules aussi haut que possible, comme si tu essayais de toucher tes oreilles avec tes épaules.",
+   "Maintiens la contraction une seconde, puis abaisse lentement tes épaules jusqu'à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin und halte in jeder Hand eine Kurzhantel, die Handflächen zeigen zum Körper.",
+   "Halte die Arme gestreckt und lass die Kurzhanteln seitlich hängen.",
+   "Ziehe die Schultern so hoch wie möglich, als wolltest du mit den Schultern die Ohren berühren.",
+   "Halte die Anspannung eine Sekunde lang und senke die Schultern dann langsam zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle e tieni un manubrio in ciascuna mano con i palmi rivolti verso il corpo.",
+   "Tieni le braccia dritte e lascia che i manubri pendano lungo i fianchi.",
+   "Alza le spalle il più possibile, come se volessi toccare le orecchie con le spalle.",
+   "Mantieni la contrazione per un secondo, poi abbassa lentamente le spalle fino alla posizione iniziale.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e segure um halter em cada mão, com as palmas voltadas para o corpo.",
+   "Mantenha os braços estendidos e deixe os halteres pendurados ao lado do corpo.",
+   "Eleve os ombros o mais alto possível, como se tentasse encostar os ombros nas orelhas.",
+   "Segure a contração por um segundo e depois abaixe os ombros devagar até a posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े हो जाएं और अपनी हथेलियों को अपने शरीर की ओर रखते हुए प्रत्येक हाथ में डंबल पकड़ लें।",
+   "अपनी भुजाओं को सीधा रखें और डम्बल को अपने बगल में लटका दें।",
+   "अपने कंधों को जितना संभव हो उतना ऊपर उठाएं, जैसे कि आप अपने कंधों से अपने कानों को छूने की कोशिश कर रहे हों।",
+   "एक सेकंड के लिए संकुचन को रोककर रखें, फिर धीरे-धीरे अपने कंधों को वापस प्रारंभिक स्थिति में ले आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨 너비로 벌리고 섭니다.",
+   "각 손에 덤벨을 들되 손바닥이 몸 쪽을 향하도록 잡습니다.",
+   "팔을 곧게 펴고 덤벨을 옆에 내린 상태로 유지합니다.",
+   "어깨를 최대한 높이 올려 귀에 닿으려는 듯이 합니다.",
+   "수축을 1초간 유지한 후 어깨를 처음 위치로 천천히 내립니다."
+  ],
+  "pl": [
+   "Stań w rozkroku na szerokość barków i trzymaj hantle w obu dłoniach, dłonie skierowane do ciała.",
+   "Trzymaj ramiona proste i pozwól hantlom swobodnie zwisać wzdłuż ciała.",
+   "Unieś barki jak najwyżej, jakbyś próbował dotknąć nimi uszu.",
+   "Zatrzymaj napięcie na sekundę, a następnie powoli opuść barki do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, возьмите в каждую руку по гантели ладонями к телу.",
+   "Держите руки прямо и позвольте гантелям висеть по бокам.",
+   "Поднимите плечи как можно выше, как будто пытаетесь коснуться плечами ушей.",
+   "Удерживайте напряжение в течение секунды, затем медленно опустите плечи обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınızı omuz genişliğinde açın ve avuçlarınız vücudunuza bakacak şekilde her iki elinizde birer dambıl tutun.",
+   "Kollarınızı düz tutun ve dambılların yanlarınızda asılı kalmasına izin verin.",
+   "Sanki omuzlarınızla kulaklarınıza dokunmaya çalışıyormuş gibi omuzlarınızı olabildiğince yükseğe kaldırın.",
+   "Kasılmayı bir saniye kadar tutun, ardından omuzlarınızı yavaşça başlangıç pozisyonuna indirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "双脚分开与肩同宽站立，双手各握一个哑铃，手掌朝向身体。",
+   "保持手臂伸直，让哑铃垂在身体两侧。",
+   "尽可能高地抬高肩膀，就像试图用肩膀触碰耳朵一样。",
+   "保持收缩一秒钟，然后慢慢将肩膀放回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Stand with straight body, the hands are hanging freely on the side and hold each a dumbbell. Lift from this position the shoulders as high as you can, but don't bend the arms during the movement. On the highest point, make a short pause of 1 or 2 seconds before returning slowly to the initial position.\nWhen training with a higher weight, make sure that you still do the whole movement!",
+  "es": "Ponte de pie con el cuerpo erguido; las manos cuelgan libremente a los lados, cada una sujetando una mancuerna. Desde esta posición, eleva los hombros lo más alto que puedas, pero no flexiones los brazos durante el movimiento. En el punto más alto, haz una breve pausa de 1 o 2 segundos antes de volver lentamente a la posición inicial.\nCuando entrenes con un peso mayor, asegúrate de seguir realizando el movimiento completo.",
+  "fr": "Tenez-vous debout, le corps droit, les mains pendant librement sur les côtés et tenant chacune un haltère. Depuis cette position, levez les épaules aussi haut que possible, mais sans plier les bras pendant le mouvement. Au point le plus haut, marquez une courte pause de 1 ou 2 secondes avant de redescendre lentement à la position initiale.\nLorsque vous vous entraînez avec un poids plus lourd, veillez à toujours effectuer le mouvement complet !",
+  "de": "Stelle dich mit geradem Oberkörper hin, die Hände hängen frei nach unten und halten je eine Kurzhantel. Hebe aus dieser Position die Schultern so weit nach oben, wie es geht, beuge aber die Arme während der Übung nicht. Am höchsten Punkt kannst du eine oder zwei Sekunden Pause machen bevor du langsam wieder runtergehst.\nBei größerem Gewicht, beachte immer, dass du immer noch die volle Bewegungsamplitude durchführen kannst."
+ },
+ "aliases": {
+  "fr": [
+   "Haussement d'épaules aux haltères"
+  ],
+  "de": [
+   "Schulterheben KH"
+  ]
+ },
+ "notes": {
+  "de": [
+   "Arme während der Übung nicht beugen."
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "traps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "traps_upper": 1,
+   "levator_scapulae": 0.7,
+   "finger_flexors": 0.5,
+   "traps_middle": 0.4,
+   "hand": 0.3,
+   "rhomboids": 0.3,
+   "wrist_flexors": 0.3,
+   "splenius": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "shrug"
+ },
+ "similar": [
+  "wger-567",
+  "wger-348",
+  "wger-1338",
+  "everkinetic-146",
+  "everkinetic-143",
+  "everkinetic-137",
+  "wger-256",
+  "everkinetic-164"
+ ],
+ "alternatives": [
+  "wger-571",
+  "everkinetic-215",
+  "wger-566",
+  "wger-349",
+  "wger-1893",
+  "wger-1745"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-572/thumb.webp",
+  "card": "images/wger-572/card.webp",
+  "start": "images/wger-572/start.webp",
+  "end": "images/wger-572/end.webp",
+  "between": [
+   "images/wger-572/between-1.webp",
+   "images/wger-572/between-2.webp",
+   "images/wger-572/between-3.webp",
+   "images/wger-572/between-4.webp",
+   "images/wger-572/between-5.webp"
+  ],
+  "animation": "images/wger-572/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "572",
+  "uuid": "72a945ec-3a7f-424b-9a05-1616ef7dce91",
+  "url": "https://wger.de/en/exercise/572/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/572/view/"
+   }
+  }
+ }
+}

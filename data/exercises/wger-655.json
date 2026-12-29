@@ -1,0 +1,256 @@
+{
+ "id": "wger-655",
+ "name": {
+  "en": "Tricep Dumbbell Kickback",
+  "es": "Contragolpe de tríceps con mancuernas",
+  "fr": "Extension des avant-bras avec haltère",
+  "de": "Kick-Backs",
+  "it": "Kickback per tricipiti con manubrio",
+  "pt": "Coice de tríceps com halter"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, bend forward at the hips with your back straight and hold a dumbbell in one hand.",
+   "Bring your upper arm up beside your torso, with your elbow bent and your forearm hanging down.",
+   "Extend your elbow to press the dumbbell back, keeping your upper arm still, and squeeze your triceps.",
+   "Bend your elbow to return to the starting position, finish your reps, then switch arms."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, inclínate hacia delante desde las caderas con la espalda recta y sujeta una mancuerna con una mano.",
+   "Sube la parte alta del brazo junto al torso, con el codo flexionado y el antebrazo colgando.",
+   "Extiende el codo para llevar la mancuerna hacia atrás, manteniendo quieta la parte alta del brazo, y aprieta el tríceps.",
+   "Flexiona el codo para volver a la posición inicial, termina las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des épaules, penche-toi en avant depuis les hanches, le dos plat, un haltère dans une main.",
+   "Monte le haut du bras le long du buste, le coude fléchi et l'avant-bras pendant vers le bas.",
+   "Tends le coude pour pousser l'haltère vers l'arrière, en gardant le haut du bras immobile, et contracte les triceps.",
+   "Fléchis le coude pour revenir à la position de départ, termine tes répétitions, puis change de bras."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, beuge dich mit geradem Rücken aus der Hüfte nach vorn und halte eine Kurzhantel in einer Hand.",
+   "Führe den Oberarm seitlich am Oberkörper nach oben, der Ellbogen ist gebeugt und der Unterarm hängt nach unten.",
+   "Strecke den Ellbogen, um die Kurzhantel nach hinten zu drücken, halte dabei den Oberarm ruhig und spanne den Trizeps an.",
+   "Beuge den Ellbogen, um in die Ausgangsposition zurückzukehren, beende deine Wiederholungen und wechsle dann den Arm."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, piegati in avanti dalle anche con la schiena dritta e tieni un manubrio in una mano.",
+   "Porta la parte alta del braccio lungo il busto, con il gomito flesso e l'avambraccio che pende verso il basso.",
+   "Estendi il gomito per spingere il manubrio all'indietro, tenendo fermo l'omero, e contrai i tricipiti.",
+   "Fletti il gomito per tornare alla posizione di partenza, completa le ripetizioni, poi cambia braccio."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, incline-se para a frente a partir do quadril com as costas retas e segure um halter em uma mão.",
+   "Leve a parte superior do braço para cima, junto ao tronco, com o cotovelo flexionado e o antebraço pendurado.",
+   "Estenda o cotovelo para empurrar o halter para trás, mantendo a parte superior do braço parada, e contraia o tríceps.",
+   "Flexione o cotovelo para voltar à posição inicial, termine as repetições e depois troque de braço."
+  ]
+ },
+ "description": {},
+ "notes": {
+  "de": [
+   "Ellenbogen eng am Körper, nicht bewegen",
+   "Nicht zu hohe Gewichte nehmen"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders",
+   "lats"
+  ],
+  "groups": {
+   "triceps": 1,
+   "shoulders": 0.3,
+   "lats": 0.2
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.8,
+   "anconeus": 0.5,
+   "delt_rear": 0.3,
+   "latissimus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "triceps kickback"
+ },
+ "similar": [
+  "wger-1336",
+  "wger-197",
+  "wger-1231",
+  "wger-1230",
+  "wger-1185"
+ ],
+ "alternatives": [
+  "wger-805",
+  "wger-1298",
+  "wger-803",
+  "wger-659",
+  "wger-246"
+ ],
+ "images": {
+  "width": 619,
+  "height": 478,
+  "thumb": "images/wger-655/thumb.webp",
+  "card": "images/wger-655/card.webp",
+  "start": "images/wger-655/start.webp",
+  "end": "images/wger-655/end.webp",
+  "between": [
+   "images/wger-655/between-1.webp",
+   "images/wger-655/between-2.webp",
+   "images/wger-655/between-3.webp",
+   "images/wger-655/between-4.webp",
+   "images/wger-655/between-5.webp"
+  ],
+  "animation": "images/wger-655/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "655",
+  "uuid": "5915fabe-c941-4dac-b196-bc4e8c7ce57b",
+  "url": "https://wger.de/en/exercise/655/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/655/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/655/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/655/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/655/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/655/view/"
+   }
+  }
+ }
+}

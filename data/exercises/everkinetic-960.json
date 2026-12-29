@@ -1,0 +1,251 @@
+{
+ "id": "everkinetic-960",
+ "name": {
+  "en": "Triceps Extensions using Machine",
+  "es": "Extensión de tríceps en máquina",
+  "fr": "Extension triceps à la machine",
+  "de": "Trizepsstrecken an der Maschine",
+  "it": "Estensione tricipiti alla macchina",
+  "pt": "Extensão de tríceps na máquina"
+ },
+ "steps": {
+  "en": [
+   "Adjust the seat so your upper arms and elbows rest flat on the pad, and sit upright with your feet firmly on the floor.",
+   "Grasp the handles with your elbows bent and your abs drawn in.",
+   "Press the handles down and away until your arms are fully extended, squeezing your triceps.",
+   "Hold for a moment, then slowly return to the starting position."
+  ],
+  "es": [
+   "Ajusta el asiento para que la parte alta de los brazos y los codos queden planos sobre el cojín, y siéntate erguido con los pies firmes en el suelo.",
+   "Agarra las asas con los codos flexionados y el abdomen metido.",
+   "Empuja las asas hacia abajo y hacia delante hasta extender del todo los brazos, contrayendo los tríceps.",
+   "Mantén un momento y vuelve despacio a la posición inicial."
+  ],
+  "fr": [
+   "Règle le siège pour que le haut des bras et les coudes reposent à plat sur le coussin, et assieds-toi bien vertical, les pieds bien posés au sol.",
+   "Saisis les poignées, coudes fléchis et abdominaux rentrés.",
+   "Pousse les poignées vers le bas et vers l'avant jusqu'à tendre complètement les bras, en contractant les triceps.",
+   "Maintiens un instant, puis reviens lentement à la position de départ."
+  ],
+  "de": [
+   "Stelle den Sitz so ein, dass Oberarme und Ellbogen flach auf dem Polster liegen, und setze dich aufrecht hin, die Füße stehen fest auf dem Boden.",
+   "Greife die Griffe mit gebeugten Ellbogen und angespanntem Bauch.",
+   "Drücke die Griffe nach unten und vorn, bis die Arme vollständig gestreckt sind, und spanne dabei den Trizeps an.",
+   "Halte kurz und kehre langsam in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Regola il sedile in modo che la parte alta delle braccia e i gomiti poggino piatti sul cuscino, e siediti dritto con i piedi ben appoggiati a terra.",
+   "Impugna le maniglie con i gomiti piegati e gli addominali in dentro.",
+   "Spingi le maniglie verso il basso e in avanti fino a estendere completamente le braccia, contraendo i tricipiti.",
+   "Resta fermo un istante, poi torna lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Ajuste o assento para que a parte superior dos braços e os cotovelos fiquem apoiados no estofado, e sente-se ereto com os pés firmes no chão.",
+   "Segure as manoplas com os cotovelos dobrados e o abdômen contraído.",
+   "Empurre as manoplas para baixo e para a frente até estender totalmente os braços, contraindo os tríceps.",
+   "Segure por um instante e volte devagar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Name: This exercise uses a machine to insure proper range of motion. This is a good exercise for beginners and people rehabilitating from injury. Adjust the seat height of the machine so your upper arms and elbows lie flat on the pad. Draw your abs in and sit upright with your back straight. With your arms fully extended grasp the handles and pull them towards your body. Hold for a moment and then slowly return to the starting position. Note: Stay seated and keep your feet firmly on the floor throughout this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.9,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "triceps",
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lying extension"
+ },
+ "similar": [
+  "everkinetic-919",
+  "everkinetic-933",
+  "everkinetic-929",
+  "everkinetic-926",
+  "everkinetic-925",
+  "everkinetic-922",
+  "everkinetic-917",
+  "everkinetic-912"
+ ],
+ "alternatives": [
+  "everkinetic-947",
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-951",
+  "everkinetic-943",
+  "everkinetic-938"
+ ],
+ "images": {
+  "width": 488,
+  "height": 611,
+  "thumb": "images/everkinetic-960/thumb.webp",
+  "card": "images/everkinetic-960/card.webp",
+  "start": "images/everkinetic-960/start.webp",
+  "end": "images/everkinetic-960/end.webp",
+  "between": [
+   "images/everkinetic-960/between-1.webp",
+   "images/everkinetic-960/between-2.webp",
+   "images/everkinetic-960/between-3.webp",
+   "images/everkinetic-960/between-4.webp",
+   "images/everkinetic-960/between-5.webp"
+  ],
+  "animation": "images/everkinetic-960/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "960",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

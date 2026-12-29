@@ -1,0 +1,311 @@
+{
+ "id": "everkinetic-1014",
+ "name": {
+  "en": "Bicep Curl on Stability Ball with Leg Raised",
+  "es": "Curl de bíceps en fitball con una pierna elevada",
+  "fr": "Curl biceps avec une jambe sur swiss ball",
+  "de": "Bizepscurls mit einem Bein auf dem Gymnastikball",
+  "it": "Curl bicipiti con una gamba sul fitball",
+  "pt": "Rosca bíceps com uma perna na bola suíça"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in each hand with your palms facing up.",
+   "Place the top of one foot behind you on a stability ball, as if you were stretching your leg.",
+   "Keep your back straight and your abs drawn in, with your arms down in front of your legs.",
+   "Curl your arms up, contracting your biceps.",
+   "Lower your arms to the starting position, finish your reps and switch legs."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano con las palmas hacia arriba.",
+   "Apoya el empeine de un pie detrás de ti sobre un fitball, como si estiraras la pierna.",
+   "Mantén la espalda recta y el abdomen contraído, con los brazos abajo delante de las piernas.",
+   "Flexiona los brazos hacia arriba, contrayendo los bíceps.",
+   "Baja los brazos a la posición inicial, termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main, paumes vers le haut.",
+   "Pose le dessus d'un pied derrière toi sur un swiss ball, comme pour étirer la jambe.",
+   "Garde le dos plat et le ventre rentré, les bras pendant devant les jambes.",
+   "Fléchis les bras vers le haut en contractant les biceps.",
+   "Redescends les bras à la position de départ, termine tes répétitions et change de jambe."
+  ],
+  "de": [
+   "Halte in jeder Hand eine Kurzhantel, die Handflächen zeigen nach oben.",
+   "Lege den Spann eines Fußes hinter dir auf einen Gymnastikball, als würdest du das Bein dehnen.",
+   "Halte den Rücken gerade und den Bauch angespannt, die Arme hängen vor den Beinen.",
+   "Beuge die Arme nach oben und spanne dabei den Bizeps an.",
+   "Senke die Arme in die Ausgangsposition, beende deine Wiederholungen und wechsle das Bein."
+  ],
+  "it": [
+   "Tieni un manubrio per mano con i palmi rivolti verso l'alto.",
+   "Appoggia il collo di un piede dietro di te su un fitball, come per allungare la gamba.",
+   "Tieni la schiena dritta e l'addome in dentro, con le braccia in basso davanti alle gambe.",
+   "Fletti le braccia verso l'alto, contraendo i bicipiti.",
+   "Abbassa le braccia alla posizione di partenza, completa le ripetizioni e cambia gamba."
+  ],
+  "pt": [
+   "Segure um halter em cada mão com as palmas voltadas para cima.",
+   "Apoie o peito de um pé atrás de você em uma bola suíça, como se estivesse alongando a perna.",
+   "Mantenha as costas retas e o abdômen contraído, com os braços para baixo à frente das pernas.",
+   "Flexione os braços para cima, contraindo os bíceps.",
+   "Abaixe os braços até a posição inicial, termine as repetições e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Grasp a dumbbell in each hand with a palms up grip. Place the top of one foot behind you on a Stability Ball (see illustration) as if you were stretching your leg. Keep your back straight and your abs drawn in. Bring your arms down in front of your legs. Raise your arms up, curling and contracting your biceps. Lower your arms and return to starting position and switch legs."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5,
+   "abs": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "wrist_flexors": 0.3,
+   "external_oblique": 0.2,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "calves",
+    "forearms",
+    "hamstrings",
+    "quads"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl on a ball"
+ },
+ "similar": [
+  "everkinetic-1018",
+  "everkinetic-1017",
+  "everkinetic-1020",
+  "everkinetic-1006",
+  "everkinetic-1009",
+  "everkinetic-1001",
+  "everkinetic-1008",
+  "everkinetic-1002"
+ ],
+ "alternatives": [
+  "everkinetic-1010",
+  "everkinetic-1019",
+  "everkinetic-982",
+  "everkinetic-997",
+  "everkinetic-1005",
+  "everkinetic-989"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-1014/thumb.webp",
+  "card": "images/everkinetic-1014/card.webp",
+  "start": "images/everkinetic-1014/start.webp",
+  "end": "images/everkinetic-1014/end.webp",
+  "between": [
+   "images/everkinetic-1014/between-1.webp",
+   "images/everkinetic-1014/between-2.webp",
+   "images/everkinetic-1014/between-3.webp",
+   "images/everkinetic-1014/between-4.webp",
+   "images/everkinetic-1014/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1014/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1014",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

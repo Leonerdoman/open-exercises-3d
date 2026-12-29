@@ -1,0 +1,283 @@
+{
+ "id": "wger-1230",
+ "name": {
+  "en": "Triceps stretch left",
+  "es": "Estiramiento de tríceps izquierdo",
+  "fr": "Étirement des triceps à gauche",
+  "de": "Trizepsdehnung links",
+  "it": "Stretching dei tricipiti sinistro",
+  "pt": "Alongamento de tríceps esquerdo"
+ },
+ "steps": {
+  "en": [
+   "Stand tall and put your left hand on your back.",
+   "Use your right hand to grab your left elbow and gently pull it.",
+   "Hold this position for a few seconds."
+  ],
+  "es": [
+   "Colócate erguido y lleva la mano izquierda a la espalda.",
+   "Con la mano derecha, agarra el codo izquierdo y tira de él con suavidad.",
+   "Mantén esta posición unos segundos."
+  ],
+  "fr": [
+   "Tiens-toi bien debout et place la main gauche dans le dos.",
+   "Avec la main droite, attrape ton coude gauche et tire doucement dessus.",
+   "Maintiens cette position quelques secondes."
+  ],
+  "de": [
+   "Stell dich aufrecht hin und lege die linke Hand auf den Rücken.",
+   "Greife mit der rechten Hand den linken Ellbogen und ziehe sanft daran.",
+   "Halte diese Position einige Sekunden lang."
+  ],
+  "it": [
+   "Mettiti in piedi in posizione eretta e appoggia la mano sinistra sulla schiena.",
+   "Con la mano destra afferra il gomito sinistro e tiralo delicatamente.",
+   "Mantieni la posizione per qualche secondo."
+  ],
+  "pt": [
+   "Fique em pé, ereto, e coloque a mão esquerda nas costas.",
+   "Com a mão direita, segure o cotovelo esquerdo e puxe-o suavemente.",
+   "Mantenha essa posição por alguns segundos."
+  ]
+ },
+ "description": {
+  "en": "Put your left hand on your back, use your right hand to grab your left elbow and gently pull it. Hold this position for a few seconds.",
+  "es": "Coloca la mano izquierda en la espalda, agarra el codo izquierdo con la mano derecha y tira suavemente de él. Mantén esta posición durante unos segundos.",
+  "fr": "Placez votre main gauche dans votre dos, utilisez votre main droite pour saisir votre coude gauche et tirez-le doucement. Maintenez cette position pendant quelques secondes.",
+  "de": "Lege deine linke Hand auf den Rücken, greife mit der rechten Hand deinen linken Ellbogen und ziehe ihn sanft. Halte diese Position für einige Sekunden."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1231",
+  "wger-246",
+  "wger-197",
+  "wger-1298",
+  "everkinetic-951"
+ ],
+ "alternatives": [
+  "wger-1185",
+  "wger-659",
+  "wger-1336",
+  "wger-803",
+  "wger-805",
+  "wger-655"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1230/thumb.webp",
+  "card": "images/wger-1230/card.webp",
+  "still": "images/wger-1230/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1230",
+  "uuid": "aa72741d-17ae-410e-b49a-1df7aaf0afe1",
+  "url": "https://wger.de/en/exercise/1230/view/",
+  "author": "Lynn_McIntyre (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1230/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1230/view/"
+    }
+   }
+  }
+ }
+}

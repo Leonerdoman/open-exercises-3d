@@ -1,0 +1,271 @@
+{
+ "id": "wger-1243",
+ "name": {
+  "en": "Double Leg Calf Raise",
+  "es": "Elevación de talones a dos piernas",
+  "fr": "Extension des mollets sur deux jambes",
+  "de": "Beidbeiniges Wadenheben",
+  "it": "Calf raise a due gambe",
+  "pt": "Elevação de panturrilha com duas pernas"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with both feet flat on the floor.",
+   "Push through the balls of both feet and raise your heels as high as you can.",
+   "Pause for a moment at the top, keeping your balance.",
+   "Lower your heels slowly back to the floor."
+  ],
+  "es": [
+   "Ponte de pie con ambos pies planos en el suelo.",
+   "Empuja con la parte delantera de ambos pies y eleva los talones tanto como puedas.",
+   "Haz una pausa breve arriba, manteniendo el equilibrio.",
+   "Baja los talones despacio hasta el suelo."
+  ],
+  "fr": [
+   "Tiens-toi bien debout, les deux pieds à plat au sol.",
+   "Pousse avec l'avant des deux pieds et monte les talons aussi haut que possible.",
+   "Marque une brève pause en haut en gardant l'équilibre.",
+   "Redescends lentement les talons au sol."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, beide Füße stehen flach auf dem Boden.",
+   "Drücke dich über die Fußballen beider Füße ab und hebe die Fersen so hoch wie möglich.",
+   "Halte oben kurz inne und bewahre das Gleichgewicht.",
+   "Senke die Fersen langsam zurück zum Boden."
+  ],
+  "it": [
+   "Stai in piedi con entrambi i piedi appoggiati a terra.",
+   "Spingi con l'avampiede di entrambi i piedi e solleva i talloni il più in alto possibile.",
+   "Fai una breve pausa in alto, mantenendo l'equilibrio.",
+   "Abbassa lentamente i talloni a terra."
+  ],
+  "pt": [
+   "Fique em pé com os dois pés apoiados no chão.",
+   "Empurre pela parte da frente dos dois pés e levante os calcanhares o mais alto possível.",
+   "Faça uma breve pausa no alto, mantendo o equilíbrio.",
+   "Baixe os calcanhares devagar até o chão."
+  ]
+ },
+ "description": {
+  "en": "The double leg heel raise is important to strengthen and create control and stability around the ankle and knee, and provide balance and control for the hip and pelvis.",
+  "es": "La elevación de talones a dos piernas es importante para fortalecer y crear control y estabilidad alrededor del tobillo y la rodilla, y para aportar equilibrio y control a la cadera y la pelvis.",
+  "fr": "L'extension des talons sur deux jambes est importante pour renforcer et développer le contrôle et la stabilité autour de la cheville et du genou, et pour assurer l'équilibre et le contrôle de la hanche et du bassin.",
+  "de": "Das beidbeinige Wadenheben ist wichtig, um Kontrolle und Stabilität rund um Sprunggelenk und Knie zu stärken und aufzubauen sowie Gleichgewicht und Kontrolle für Hüfte und Becken zu schaffen."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "wger-1239",
+  "wger-1274",
+  "wger-1854",
+  "wger-1804",
+  "wger-1325",
+  "everkinetic-1027"
+ ],
+ "alternatives": [
+  "everkinetic-1028",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1024"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1243/thumb.webp",
+  "card": "images/wger-1243/card.webp",
+  "start": "images/wger-1243/start.webp",
+  "end": "images/wger-1243/end.webp",
+  "between": [
+   "images/wger-1243/between-1.webp",
+   "images/wger-1243/between-2.webp",
+   "images/wger-1243/between-3.webp",
+   "images/wger-1243/between-4.webp",
+   "images/wger-1243/between-5.webp"
+  ],
+  "animation": "images/wger-1243/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1243",
+  "uuid": "58ca3e51-ea64-4771-a74a-a74d29f5c40c",
+  "url": "https://wger.de/en/exercise/1243/view/",
+  "author": "erikocobra (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1243/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "id": "wger-1551",
+ "name": {
+  "en": "Push-Up",
+  "es": "Push-Up",
+  "fr": "Pompe",
+  "de": "Liegestütz",
+  "it": "Flessioni sulle braccia",
+  "pt": "Flexão de braço"
+ },
+ "steps": {
+  "en": [
+   "Start in a high plank position with your hands slightly wider than shoulder-width apart and your feet together.",
+   "Engage your core and lower your body towards the ground by bending your elbows, keeping your body in a straight line.",
+   "Pause for a moment when your chest is just above the ground, then push yourself back up to the starting position by straightening your arms.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Comienza en una posición de plancha alta con las manos un poco más separadas que la anchura de los hombros y los pies juntos.",
+   "Activa el core y baja el cuerpo hacia el suelo flexionando los codos, manteniendo el cuerpo en línea recta.",
+   "Haz una pausa cuando el pecho esté justo por encima del suelo y luego empújate de vuelta a la posición inicial estirando los brazos.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Commence en position de planche haute, les mains un peu plus écartées que la largeur des épaules et les pieds joints.",
+   "Gaine ta sangle abdominale et abaisse ton corps vers le sol en pliant tes coudes, en gardant ton corps en ligne droite.",
+   "Marque une pause lorsque ta poitrine est juste au-dessus du sol, puis repousse-toi vers le haut pour revenir à la position de départ en tendant tes bras.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Gehe in eine hohe Plank-Position, die Hände etwas weiter als schulterbreit auseinander und die Füße zusammen.",
+   "Spanne die Körpermitte an und senke den Körper durch Beugen der Ellbogen Richtung Boden, der Körper bleibt dabei eine gerade Linie.",
+   "Halte kurz inne, wenn die Brust knapp über dem Boden ist, und drücke dich dann durch Strecken der Arme zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Inizia in una posizione di plancia alta con le mani leggermente più larghe della larghezza delle spalle e i piedi uniti.",
+   "Coinvolgi il core e abbassa il corpo verso terra piegando i gomiti, mantenendo il corpo in linea retta.",
+   "Fai una pausa per un momento quando il petto è appena sopra il suolo, quindi ritorna alla posizione di partenza raddrizzando le braccia.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Comece na posição de prancha alta, com as mãos um pouco mais afastadas do que a largura dos ombros e os pés juntos.",
+   "Contraia o abdômen e abaixe o corpo em direção ao chão flexionando os cotovelos, mantendo o corpo em linha reta.",
+   "Faça uma breve pausa quando o peito estiver logo acima do chão e depois empurre o corpo de volta à posição inicial esticando os braços.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने हाथों को कंधे की चौड़ाई से थोड़ा अधिक चौड़ा और अपने पैरों को एक साथ मिलाकर एक ऊंचे तख़्ते की स्थिति से शुरुआत करें।",
+   "अपने कोर को संलग्न करें और अपने शरीर को एक सीधी रेखा में रखते हुए, अपनी कोहनियों को मोड़कर जमीन की ओर नीचे करें।",
+   "जब आपकी छाती ज़मीन से ठीक ऊपर हो तो एक पल के लिए रुकें, फिर अपनी बाहों को सीधा करके अपने आप को शुरुआती स्थिति में वापस धकेलें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "손이 어깨 너비보다 약간 넓고 발이 함께 있으며 머리에서 발끝까지 일직선인 높은 플랭크 자세에서 시작합니다.",
+   "코어를 조여 팔꿈치를 구부려 가슴을 땅 쪽으로 낮추면서 몸을 일직선으로 유지합니다.",
+   "가슴이 땅 바로 위에 있을 때 잠깐 멈춘 후 팔을 펴서 처음 자세로 다시 올립니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Rozpocznij w wysokiej pozycji deski z dłońmi ustawionymi nieco szerzej niż barki i stopami złączonymi.",
+   "Napnij mięśnie brzucha i opuść ciało w kierunku podłogi, uginając łokcie i trzymając ciało w linii prostej.",
+   "Zatrzymaj się na chwilę, gdy klatka piersiowa znajdzie się tuż nad podłogą, a następnie odepchnij się z powrotem do pozycji wyjściowej, prostując ręce.",
+   "Powtórz zalecaną liczbę razy."
+  ],
+  "ru": [
+   "Начните с позиции высокой планки, расставив руки чуть шире плеч и поставив ноги вместе.",
+   "Напрягите корпус и опустите тело к земле, сгибая локти, удерживая тело на прямой линии.",
+   "Сделайте паузу на мгновение, когда ваша грудь окажется чуть выше земли, затем вернитесь в исходное положение, выпрямляя руки.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Elleriniz omuz genişliğinden biraz daha açık ve ayaklarınız bitişik olacak şekilde yüksek bir plank pozisyonuyla başlayın.",
+   "Gövdenizi düz bir çizgide tutarak dirseklerinizi bükerek gövdenizi yere doğru indirin.",
+   "Göğsünüz yerden hemen yukarıdayken bir an duraklayın, ardından kollarınızı düzleştirerek kendinizi başlangıç pozisyonuna doğru itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "从高位平板支撑开始，双手分开略宽于肩宽，双脚并拢。",
+   "弯曲肘部，调动核心力量，将身体压向地面，保持身体呈一条直线。",
+   "当你的胸部刚好高于地面时，暂停片刻，然后伸直手臂，将自己推回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "The push-up is a fundamental bodyweight exercise that targets the chest, arms, and shoulders while engaging the core for stability. It requires no equipment and is excellent for building upper body strength.\nInstructions:\nStart in a plank position with hands placed slightly wider than shoulder-width, feet together, and body in a straight line from head to heels.\nEngage your core and lower your body by bending your elbows, keeping them close to your body or flared slightly outward.\nLower until your chest nearly touches the ground while maintaining a neutral spine.\nPush through your palms to return to the starting position, fully extending your arms.",
+  "es": "La flexión es un ejercicio fundamental con peso corporal que trabaja el pecho, los brazos y los hombros, a la vez que trabaja el core para lograr estabilidad. No requiere equipo y es excelente para fortalecer la parte superior del cuerpo.\nInstrucciones:\nComience en posición de plancha con las manos colocadas ligeramente más anchas que el ancho de los hombros, los pies juntos y el cuerpo en línea recta desde la cabeza hasta los talones.\nContraiga el torso y baje el cuerpo flexionando los codos, manteniéndolos cerca del cuerpo o ligeramente separados.\nBaje hasta que el pecho casi toque el suelo, manteniendo la columna neutra.\nEmpuje con las palmas de las manos para volver a la posición inicial, extendiendo completamente los brazos.",
+  "fr": "La pompe est un exercice fondamental au poids du corps qui sollicite les pectoraux, les bras et les épaules tout en mobilisant la sangle abdominale pour la stabilité. Elle ne nécessite aucun matériel et est excellente pour développer la force du haut du corps.\nInstructions :\nCommencez en position de planche, les mains placées légèrement plus écartées que la largeur des épaules, les pieds joints et le corps aligné de la tête aux talons.\nEngagez votre sangle abdominale et abaissez votre corps en pliant les coudes, en les gardant près du corps ou légèrement écartés vers l'extérieur.\nDescendez jusqu'à ce que votre poitrine touche presque le sol, tout en maintenant une colonne vertébrale neutre.\nPoussez sur vos paumes pour revenir à la position de départ en tendant complètement les bras.",
+  "de": "Der Liegestütz ist eine grundlegende Körpergewichtsübung, die Brust, Arme und Schultern beansprucht und gleichzeitig den Rumpf zur Stabilisierung aktiviert. Sie erfordert keine Ausrüstung und eignet sich hervorragend zum Aufbau der Oberkörperkraft.\nAnleitung:\nBeginne in einer Liegestützposition mit den Händen etwas weiter als schulterbreit, die Füße zusammen und der Körper in einer geraden Linie von Kopf bis Fersen.\nSpanne deinen Rumpf an und senke deinen Körper, indem du die Ellbogen beugst und sie nah am Körper hältst oder leicht nach außen abspreizt.\nSenke dich ab, bis deine Brust fast den Boden berührt, während du eine neutrale Wirbelsäule beibehältst.\nDrücke dich über die Handflächen in die Ausgangsposition zurück und strecke die Arme vollständig durch."
+ },
+ "aliases": {
+  "es": [
+   "Flexiones",
+   "Lagartijas"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs",
+   "biceps",
+   "obliques",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push-up"
+ },
+ "similar": [
+  "wger-1554",
+  "wger-1983",
+  "everkinetic-340",
+  "wger-1982",
+  "wger-1902",
+  "everkinetic-337",
+  "wger-1112"
+ ],
+ "alternatives": [
+  "everkinetic-315",
+  "everkinetic-324",
+  "wger-75",
+  "wger-73",
+  "wger-538"
+ ],
+ "images": {
+  "width": 634,
+  "height": 423,
+  "thumb": "images/wger-1551/thumb.webp",
+  "card": "images/wger-1551/card.webp",
+  "start": "images/wger-1551/start.webp",
+  "end": "images/wger-1551/end.webp",
+  "between": [
+   "images/wger-1551/between-1.webp",
+   "images/wger-1551/between-2.webp",
+   "images/wger-1551/between-3.webp",
+   "images/wger-1551/between-4.webp",
+   "images/wger-1551/between-5.webp"
+  ],
+  "animation": "images/wger-1551/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1551",
+  "uuid": "f5b84269-18af-4464-a61f-b767cbcd81dc",
+  "url": "https://wger.de/en/exercise/1551/view/",
+  "author": "Settebello (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "aliases": {
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1551/view/"
+   }
+  }
+ }
+}

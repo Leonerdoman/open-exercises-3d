@@ -1,0 +1,322 @@
+{
+ "id": "wger-1080",
+ "name": {
+  "en": "Hindu Pushups",
+  "es": "Hindu Pushups",
+  "fr": "Pompes hindoues",
+  "de": "Hindu-Liegestütze",
+  "it": "Flessioni hindu",
+  "pt": "Flexão hindu"
+ },
+ "steps": {
+  "en": [
+   "Start in the yoga position Downward-Facing Dog, with your hips high and your hands and feet on the floor.",
+   "Move forward and down into the Cobra position, without resting your legs or torso on the ground.",
+   "Finish with a normal push-up.",
+   "You can also do the exercise in reverse, back to the starting position, or raise your hips after the push-up to return to Downward-Facing Dog."
+  ],
+  "es": [
+   "Empieza en la postura de yoga del perro boca abajo, con las caderas altas y las manos y los pies en el suelo.",
+   "Avanza y baja hacia la postura de la cobra, sin apoyar las piernas ni el torso en el suelo.",
+   "Termina con una flexión normal.",
+   "También puedes hacerlo a la inversa, de vuelta a la posición inicial, o elevar las caderas tras la flexión para volver al perro boca abajo."
+  ],
+  "fr": [
+   "Commence dans la posture de yoga du chien tête en bas, les hanches hautes et les mains et les pieds au sol.",
+   "Avance et descends vers la posture du cobra, sans poser les jambes ni le torse au sol.",
+   "Termine par une pompe normale.",
+   "Tu peux aussi faire l'exercice en sens inverse, pour revenir à la position de départ, ou relever les hanches après la pompe pour revenir en chien tête en bas."
+  ],
+  "de": [
+   "Beginne in der Yoga-Position Herabschauender Hund, die Hüfte ist hoch und Hände und Füße stehen am Boden.",
+   "Bewege dich nach vorn und unten in die Kobra-Position, ohne Beine oder Oberkörper auf dem Boden abzulegen.",
+   "Beende die Bewegung mit einem normalen Liegestütz.",
+   "Du kannst die Übung auch rückwärts ausführen, zurück in die Ausgangsposition, oder nach dem Liegestütz die Hüfte anheben, um in den Herabschauenden Hund zurückzukehren."
+  ],
+  "it": [
+   "Parti dalla posizione yoga del cane a testa in giù, con i fianchi alti e mani e piedi a terra.",
+   "Avanza e scendi verso la posizione del cobra, senza appoggiare le gambe né il busto a terra.",
+   "Concludi con una flessione normale.",
+   "Puoi anche eseguire l'esercizio al contrario, tornando alla posizione di partenza, oppure sollevare i fianchi dopo la flessione per tornare al cane a testa in giù."
+  ],
+  "pt": [
+   "Comece na posição de yoga do cachorro olhando para baixo, com o quadril alto e as mãos e os pés no chão.",
+   "Avance e desça em direção à posição da cobra, sem apoiar as pernas nem o tronco no chão.",
+   "Termine com uma flexão normal.",
+   "Você também pode fazer o exercício ao contrário, voltando à posição inicial, ou levantar o quadril depois da flexão para voltar ao cachorro olhando para baixo."
+  ]
+ },
+ "description": {
+  "en": "Exercise to strengthen the shoulders and pectorals. Its name is due to the fact that it begins in the Yoga position \"Dog Facing Down\", passing to \"Cobra\" but without resting the legs or torso on the ground to finally end with a normal flexion. The exercise can also be performed backwards (back to the starting position). As a variation, after doing the push-up, the hip can be raised to return to downward facing dog.",
+  "es": "Ejercicio para fortalecer los hombros y pectorales. Su nombre se debe a que se empieza en la postura de Yoga \"Perro boca abajo\", pasando a \"Cobra\" pero sin apoyar las piernas ni torso en el suelo para finalmente acabar con una flexión normal. El ejercicio también se puede realizar hacia atrás (de vuelta a la postura inicial). Como variación, tras hacer la flexión, se puede elevar la cadera para volver a la postura del perro boca abajo",
+  "fr": "Exercice destiné à renforcer les épaules et les pectoraux. Son nom vient du fait qu'il débute dans la posture de yoga « chien tête en bas », passe à la posture du « cobra » mais sans poser les jambes ni le buste au sol, pour finir enfin par une pompe classique. L'exercice peut aussi être exécuté en sens inverse (retour à la position de départ). Comme variante, après avoir réalisé la pompe, on peut lever les hanches pour revenir à la posture du chien tête en bas.",
+  "de": "Übung zur Kräftigung der Schultern und der Brustmuskulatur. Ihr Name rührt daher, dass sie in der Yoga-Position \"herabschauender Hund\" beginnt, in die \"Kobra\" übergeht, jedoch ohne die Beine oder den Oberkörper auf dem Boden abzulegen, um schließlich mit einem normalen Liegestütz zu enden. Die Übung kann auch rückwärts ausgeführt werden (zurück in die Ausgangsposition). Als Variation kann nach dem Liegestütz die Hüfte angehoben werden, um in den herabschauenden Hund zurückzukehren."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "triceps",
+   "abs",
+   "lower_back",
+   "traps",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "chest": 0.8,
+   "triceps": 0.7,
+   "abs": 0.3,
+   "lower_back": 0.3,
+   "traps": 0.3,
+   "lats": 0.2
+  },
+  "shares": {
+   "delt_front": 1,
+   "pec_upper": 0.8,
+   "pec_abdominal": 0.7,
+   "pec_lower": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "triceps_long": 0.5,
+   "erector_spinae": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "traps_upper": 0.3,
+   "latissimus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "chest"
+   ],
+   "secondary": [
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hindu push-up"
+ },
+ "similar": [
+  "wger-1638",
+  "wger-1556",
+  "wger-543",
+  "everkinetic-42"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 624,
+  "height": 416,
+  "thumb": "images/wger-1080/thumb.webp",
+  "card": "images/wger-1080/card.webp",
+  "start": "images/wger-1080/start.webp",
+  "end": "images/wger-1080/end.webp",
+  "steps": [
+   "images/wger-1080/step-1.webp",
+   "images/wger-1080/step-2.webp"
+  ],
+  "animation": "images/wger-1080/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1080",
+  "uuid": "476c1d96-6590-4f86-98f0-3f12808fab53",
+  "url": "https://wger.de/en/exercise/1080/view/",
+  "author": "Imobard (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Imobard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1080/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Imobard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1080/view/"
+    }
+   }
+  }
+ }
+}

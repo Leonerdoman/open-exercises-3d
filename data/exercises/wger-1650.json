@@ -1,0 +1,361 @@
+{
+ "id": "wger-1650",
+ "name": {
+  "en": "Dumbbell Side Bend",
+  "es": "Flexión lateral con mancuerna",
+  "fr": "Flexion Latérale avec haltère",
+  "de": "Seitneigung mit Kurzhantel",
+  "it": "Flessioni laterali con manubrio",
+  "pt": "Flexão lateral com halter"
+ },
+ "steps": {
+  "en": [
+   "Stand up straight with your feet shoulder-width apart and hold a dumbbell in one hand, letting it hang down by your side.",
+   "Keeping your back straight and your core engaged, slowly bend sideways at the waist toward the side holding the dumbbell, lowering it along your leg as far as you comfortably can.",
+   "Pause for a moment, then use your side muscles to return to the upright starting position.",
+   "Repeat for the desired number of repetitions, then switch sides."
+  ],
+  "es": [
+   "Ponte de pie y recto con los pies a la anchura de los hombros y sujeta una mancuerna con una mano, dejándola colgar a tu lado.",
+   "Con la espalda recta y el abdomen activo, inclínate despacio hacia el lado de la mancuerna desde la cintura, bajándola por la pierna hasta donde puedas con comodidad.",
+   "Haz una pausa y usa los músculos laterales del tronco para volver a la posición inicial erguida.",
+   "Repite y después cambia de lado."
+  ],
+  "fr": [
+   "Tiens-toi debout, bien redressé, pieds écartés à la largeur des épaules, un haltère dans une main, le bras pendant le long du corps.",
+   "Le dos plat et le tronc gainé, incline-toi lentement sur le côté depuis la taille, vers le côté de l'haltère, en le descendant le long de la jambe aussi bas que tu peux confortablement.",
+   "Marque une pause, puis utilise les muscles latéraux du tronc pour revenir à la position de départ debout.",
+   "Recommence, puis change de côté."
+  ],
+  "de": [
+   "Stelle dich aufrecht und schulterbreit hin und halte eine Kurzhantel in einer Hand, sie hängt seitlich am Körper.",
+   "Halte den Rücken gerade und die Körpermitte angespannt und beuge dich langsam aus der Taille zur Seite der Kurzhantel, wobei du sie am Bein entlang so weit absenkst, wie es angenehm ist.",
+   "Halte kurz inne und richte dich dann mit der seitlichen Rumpfmuskulatur wieder in die aufrechte Ausgangsposition auf.",
+   "Wiederhole und wechsle dann die Seite."
+  ],
+  "it": [
+   "Stai in piedi, eretto, con i piedi alla larghezza delle spalle e tieni un manubrio in una mano, lasciandolo pendere lungo il fianco.",
+   "Con la schiena dritta e il core attivo, piegati lentamente di lato dalla vita verso il lato del manubrio, abbassandolo lungo la gamba fin dove riesci comodamente.",
+   "Fai una pausa, poi usa i muscoli laterali del tronco per tornare alla posizione di partenza eretta.",
+   "Ripeti, poi cambia lato."
+  ],
+  "pt": [
+   "Fique em pé e ereto com os pés na largura dos ombros e segure um halter em uma mão, deixando-o pendurado ao lado do corpo.",
+   "Mantendo as costas retas e o abdômen ativo, incline devagar o tronco para o lado, a partir da cintura, em direção ao lado do halter, descendo-o ao longo da perna até onde for confortável.",
+   "Faça uma pausa e depois use os músculos laterais do tronco para voltar à posição inicial em pé.",
+   "Repita pelo número de repetições desejado e depois troque de lado."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves holding a dumbbell in one hand and bending sideways to work the oblique muscles on the side of the body. It can be done standing or seated and is often used as a core strengthening exercise.",
+  "es": "En este ejercicio sostienes una mancuerna en una mano y te inclinas hacia un lado para trabajar los oblicuos en el costado del cuerpo. Puede realizarse de pie o sentado y se utiliza a menudo como ejercicio para fortalecer el core.",
+  "fr": "Cet exercice consiste à tenir un haltère dans une main et à se pencher sur le côté pour travailler les muscles obliques sur le flanc du corps. Il peut être effectué debout ou assis et est souvent utilisé comme exercice de renforcement du tronc (core strengthening).",
+  "de": "Bei dieser Übung hältst du eine Kurzhantel in einer Hand und neigst dich zur Seite, um die seitliche Bauchmuskulatur (Obliques) zu trainieren. Sie kann im Stehen oder im Sitzen ausgeführt werden und wird häufig zur Kräftigung des Rumpfes eingesetzt."
+ },
+ "guide": {
+  "es": {
+   "setup": "Coge una mancuerna con una mano. Elige poco peso para empezar.",
+   "feel": "En los laterales del abdomen (oblicuos).",
+   "mistakes": [
+    "Usar demasiado peso y balancearte.",
+    "Inclinarte hacia delante o hacia atrás.",
+    "Hacerlo con prisa y sin control."
+   ],
+   "safety": "Mantén la espalda recta y no uses un peso que te tire del tronco.",
+   "steps": [
+    "Ponte de pie con los pies a la anchura de los hombros y las rodillas algo flexionadas.",
+    "Deja caer la mancuerna a un lado de la pierna y mete el abdomen.",
+    "Inclina el tronco hacia el lado de la mancuerna, sin girar ni ir hacia delante.",
+    "Suelta el aire y sube hasta quedar recto, contrayendo el lado opuesto al de la mancuerna.",
+    "Termina las repeticiones y cambia de lado."
+   ]
+  },
+  "en": {
+   "setup": "Take one dumbbell in one hand. Start with a light weight.",
+   "feel": "In the sides of your abdomen (obliques).",
+   "mistakes": [
+    "Using too much weight and swinging.",
+    "Leaning forward or backward.",
+    "Rushing with no control."
+   ],
+   "safety": "Keep your back straight and avoid a weight that pulls your torso around.",
+   "steps": [
+    "Stand with your feet shoulder-width apart and your knees slightly bent.",
+    "Let the dumbbell hang at the side of your leg and draw your abs in.",
+    "Bend your torso towards the dumbbell side, without twisting or leaning forward.",
+    "Breathe out and come back up to upright, squeezing the side opposite the dumbbell.",
+    "Finish your reps and switch sides."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back",
+   "forearms",
+   "abs"
+  ],
+  "groups": {
+   "obliques": 1,
+   "lower_back": 0.8,
+   "forearms": 0.3,
+   "abs": 0.2
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "quadratus_lumborum": 0.8,
+   "erector_spinae": 0.4,
+   "finger_flexors": 0.3,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "side bend"
+ },
+ "similar": [
+  "wger-1648",
+  "wger-1188",
+  "wger-576"
+ ],
+ "alternatives": [
+  "wger-41",
+  "everkinetic-957"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1650/thumb.webp",
+  "card": "images/wger-1650/card.webp",
+  "start": "images/wger-1650/start.webp",
+  "end": "images/wger-1650/end.webp",
+  "between": [
+   "images/wger-1650/between-1.webp",
+   "images/wger-1650/between-2.webp",
+   "images/wger-1650/between-3.webp",
+   "images/wger-1650/between-4.webp",
+   "images/wger-1650/between-5.webp"
+  ],
+  "animation": "images/wger-1650/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1650",
+  "uuid": "3e9b3bb0-7958-4836-89a5-ed0c5f7eeb03",
+  "url": "https://wger.de/en/exercise/1650/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1650/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1650/view/"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "id": "wger-1336",
+ "name": {
+  "en": "Triceps Overhead (Dumbbell)",
+  "es": "Extensión de tríceps sobre la cabeza (mancuerna)",
+  "fr": "Extension des triceps au-dessus de la tête (haltère)",
+  "de": "Trizepsdrücken über Kopf (Kurzhantel)",
+  "it": "Estensione tricipiti sopra la testa (manubrio)",
+  "pt": "Extensão de tríceps acima da cabeça (halter)"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell overhead with both hands, your muscles engaged.",
+   "Keep your elbows fixed and close to your head.",
+   "Bend your elbows to lower the dumbbell slowly behind your head, without using momentum.",
+   "Extend your arms back up in a controlled way, without overextending."
+  ],
+  "es": [
+   "Sujeta una mancuerna por encima de la cabeza con ambas manos, con los músculos activados.",
+   "Mantén los codos fijos y cerca de la cabeza.",
+   "Flexiona los codos para bajar la mancuerna despacio por detrás de la cabeza, sin usar impulso.",
+   "Extiende los brazos hacia arriba de forma controlada, sin hiperextender."
+  ],
+  "fr": [
+   "Tiens un haltère au-dessus de la tête à deux mains, muscles engagés.",
+   "Garde les coudes fixes et près de la tête.",
+   "Fléchis les coudes pour descendre lentement l'haltère derrière la tête, sans utiliser d'élan.",
+   "Tends les bras vers le haut de façon contrôlée, sans hyperextension."
+  ],
+  "de": [
+   "Halte eine Kurzhantel mit beiden Händen über dem Kopf, die Muskeln sind angespannt.",
+   "Halte die Ellbogen fest und nah am Kopf.",
+   "Beuge die Ellbogen, um die Kurzhantel langsam hinter den Kopf zu senken, ohne Schwung zu holen.",
+   "Strecke die Arme kontrolliert wieder nach oben, ohne sie zu überstrecken."
+  ],
+  "it": [
+   "Tieni un manubrio sopra la testa con entrambe le mani, con i muscoli attivi.",
+   "Tieni i gomiti fermi e vicini alla testa.",
+   "Piega i gomiti per abbassare lentamente il manubrio dietro la testa, senza usare lo slancio.",
+   "Estendi le braccia verso l'alto in modo controllato, senza iperestendere."
+  ],
+  "pt": [
+   "Segure um halter acima da cabeça com as duas mãos, com os músculos ativados.",
+   "Mantenha os cotovelos fixos e perto da cabeça.",
+   "Dobre os cotovelos para baixar o halter devagar atrás da cabeça, sem usar impulso.",
+   "Estenda os braços para cima de forma controlada, sem hiperestender."
+  ]
+ },
+ "description": {
+  "en": "Keep the elbows fixed\nEngage the muscles\nDon't use momentum\nControlled movement\nSlow movement\nDon't overextend",
+  "es": "Fija los codos\nActiva la musculatura\nNo uses impulso\nMovimiento controlado\nMovimiento lento\nNo sobreextiendas",
+  "fr": "Gardez les coudes fixes\nEngagez les muscles\nN'utilisez pas d'élan\nMouvement contrôlé\nMouvement lent\nNe tendez pas à l'excès",
+  "de": "Ellbogen fixieren\nMuskulatur anspannen\nKein Schwung holen\nKontrollierte Bewegung\nLangsame Bewegung\nNicht überdehnen"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_long": 1,
+   "triceps_lateral": 0.8,
+   "triceps_medial": 0.8,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "overhead extension"
+ },
+ "similar": [
+  "wger-655",
+  "everkinetic-943",
+  "everkinetic-917",
+  "wger-246"
+ ],
+ "alternatives": [
+  "wger-1185",
+  "wger-659",
+  "wger-1231",
+  "wger-1230",
+  "wger-803",
+  "wger-805"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-1336/thumb.webp",
+  "card": "images/wger-1336/card.webp",
+  "start": "images/wger-1336/start.webp",
+  "end": "images/wger-1336/end.webp",
+  "between": [
+   "images/wger-1336/between-1.webp",
+   "images/wger-1336/between-2.webp",
+   "images/wger-1336/between-3.webp",
+   "images/wger-1336/between-4.webp",
+   "images/wger-1336/between-5.webp"
+  ],
+  "animation": "images/wger-1336/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1336",
+  "uuid": "19133a0d-e6b2-4d57-8a84-8aac3d962a99",
+  "url": "https://wger.de/en/exercise/1336/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1336/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anastasious (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1336/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "wger-1856",
+ "name": {
+  "en": "Foam Roller Anterior tibialis",
+  "es": "Foam Roller Tibial anterior",
+  "fr": "Rouleau de massage tibial antérieur",
+  "de": "Faszienrolle vorderer Schienbeinmuskel",
+  "it": "Foam roller tibiale anteriore",
+  "pt": "Rolo de espuma tibial anterior"
+ },
+ "steps": {
+  "en": [
+   "Kneel on the floor and place the front of one shin on the foam roller, with your hands on the floor for support.",
+   "Slowly roll along the front of your shin, from just below the knee towards the ankle.",
+   "Roll back up slowly, then switch legs."
+  ],
+  "es": [
+   "Arrodíllate en el suelo y apoya la parte delantera de una espinilla sobre el foam roller, con las manos en el suelo como apoyo.",
+   "Rueda despacio por la parte delantera de la espinilla, desde justo debajo de la rodilla hacia el tobillo.",
+   "Vuelve a subir despacio y cambia de pierna."
+  ],
+  "fr": [
+   "Mets-toi à genoux au sol et pose l'avant d'un tibia sur le rouleau de massage, les mains au sol pour t'appuyer.",
+   "Fais rouler lentement le rouleau le long de l'avant du tibia, de juste sous le genou vers la cheville.",
+   "Remonte lentement, puis change de jambe."
+  ],
+  "de": [
+   "Knie dich auf den Boden und lege die Vorderseite eines Schienbeins auf die Faszienrolle, die Hände stützen dich am Boden ab.",
+   "Rolle langsam an der Vorderseite des Schienbeins entlang, von knapp unter dem Knie Richtung Knöchel.",
+   "Rolle langsam wieder zurück und wechsle dann das Bein."
+  ],
+  "it": [
+   "Inginocchiati a terra e appoggia la parte anteriore di uno stinco sul foam roller, con le mani a terra per sostegno.",
+   "Rotola lentamente lungo la parte anteriore dello stinco, da appena sotto il ginocchio verso la caviglia.",
+   "Risali lentamente, poi cambia gamba."
+  ],
+  "pt": [
+   "Ajoelhe-se no chão e apoie a frente de uma canela sobre o rolo de espuma, com as mãos no chão para apoio.",
+   "Role devagar pela frente da canela, de logo abaixo do joelho em direção ao tornozelo.",
+   "Role de volta devagar e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Use the foam roller slowly in the tibial anterioris. This is english, please",
+  "es": "Deslice el tibial anterior lentamente sobre el Foam Roller"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-1856/thumb.webp",
+  "card": "images/wger-1856/card.webp",
+  "start": "images/wger-1856/start.webp",
+  "end": "images/wger-1856/end.webp",
+  "between": [
+   "images/wger-1856/between-1.webp",
+   "images/wger-1856/between-2.webp",
+   "images/wger-1856/between-3.webp",
+   "images/wger-1856/between-4.webp",
+   "images/wger-1856/between-5.webp"
+  ],
+  "animation": "images/wger-1856/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1856",
+  "uuid": "8a9fff1e-0908-4706-8baa-7f400e2dac19",
+  "url": "https://wger.de/en/exercise/1856/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1856/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1856/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1856/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1856/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1856/view/"
+    }
+   }
+  }
+ }
+}

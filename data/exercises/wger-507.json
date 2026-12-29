@@ -1,0 +1,314 @@
+{
+ "id": "wger-507",
+ "name": {
+  "en": "Romanian Deadlift",
+  "es": "Peso muerto rumano con barra",
+  "fr": "Soulevé de terre roumain",
+  "de": "Rumänisches Kreuzheben",
+  "it": "Stacco rumeno",
+  "pt": "Levantamento terra romeno",
+  "cs": "Rumunský Mrtvý Tah"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet hip-width apart, holding a barbell in front of your thighs with an overhand grip.",
+   "Keeping your back flat and your knees slightly bent, push your hips back and lower the bar along your legs until you feel a stretch in your hamstrings.",
+   "Drive your hips forward to stand up and bring the bar back to the starting position."
+  ],
+  "es": [
+   "Colócate de pie con los pies a la anchura de las caderas, sujetando una barra delante de los muslos con agarre prono.",
+   "Con la espalda plana y las rodillas ligeramente flexionadas, lleva las caderas hacia atrás y baja la barra pegada a las piernas hasta notar un estiramiento en los isquiotibiales.",
+   "Empuja las caderas hacia delante para ponerte de pie y devuelve la barra a la posición inicial."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur du bassin, une barre devant les cuisses en pronation.",
+   "Le dos plat et les genoux légèrement fléchis, recule les hanches et descends la barre le long des jambes jusqu'à sentir un étirement des ischio-jambiers.",
+   "Pousse les hanches vers l'avant pour te redresser et ramène la barre à la position de départ."
+  ],
+  "de": [
+   "Stell dich hüftbreit hin und halte eine Langhantel im Obergriff vor den Oberschenkeln.",
+   "Halte den Rücken flach und die Knie leicht gebeugt, schiebe die Hüfte nach hinten und senke die Stange an den Beinen entlang, bis du eine Dehnung in den hinteren Oberschenkeln spürst.",
+   "Schiebe die Hüfte nach vorn, um dich aufzurichten, und bringe die Stange zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza del bacino, tenendo un bilanciere davanti alle cosce in presa prona.",
+   "Con la schiena piatta e le ginocchia leggermente piegate, porta indietro i fianchi e abbassa il bilanciere lungo le gambe finché senti uno stiramento nei femorali.",
+   "Spingi i fianchi in avanti per rialzarti e riporta il bilanciere alla posizione di partenza."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura do quadril, segurando uma barra à frente das coxas com pegada pronada.",
+   "Com as costas planas e os joelhos levemente flexionados, leve o quadril para trás e abaixe a barra rente às pernas até sentir um alongamento na parte posterior das coxas.",
+   "Empurre o quadril para a frente para ficar em pé e leve a barra de volta à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "DL from top to pos 2: https://www.youtube.com/watch?v=WtWtjViRsKo",
+  "es": "De pie con los pies separados a la anchura de los hombros y los dedos de los pies mirando hacia adelante. Dobla las rodillas ligeramente y empuja el pecho hacia afuera. Agarra una barra que descanse en la parte superior de los muslos, con las manos en pronación a la anchura de los hombros.",
+  "cs": "volíme velmi úzký postoj(mezi chodidly pouze několik cm) a nohy necháváme při provádění cviku napnuté. Činku držíme pevně oběma rukama a s napnutými nohami vytahujeme nahoru. Při tomto cviku pracují především hamstringy a vzpřimovače zad. Je velice důležité, abychom činku po celou dobu drželi co nejblíže těla. Pokud ji totiž dáme od těla daleko, tak na spodní záda působí obrovská páka a hrozí velké riziko zranění.\nhttp://mrtvytah.eu/rumunsky-mrtvy-tah/"
+ },
+ "aliases": {
+  "en": [
+   "RDL"
+  ],
+  "de": [
+   "Romanian Deadlift",
+   "RDL"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "forearms",
+   "traps",
+   "calves",
+   "lats"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.8,
+   "forearms": 0.4,
+   "traps": 0.3,
+   "calves": 0.2,
+   "lats": 0.2
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.8,
+   "transversospinales": 0.5,
+   "finger_flexors": 0.4,
+   "traps_upper": 0.3,
+   "gastrocnemius": 0.2,
+   "hand": 0.2,
+   "latissimus": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "romanian deadlift"
+ },
+ "similar": [
+  "wger-364",
+  "wger-456",
+  "wger-630"
+ ],
+ "alternatives": [
+  "wger-1652",
+  "wger-1088",
+  "wger-1736",
+  "wger-1616",
+  "wger-1141"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-507/thumb.webp",
+  "card": "images/wger-507/card.webp",
+  "start": "images/wger-507/start.webp",
+  "end": "images/wger-507/end.webp",
+  "between": [
+   "images/wger-507/between-1.webp",
+   "images/wger-507/between-2.webp",
+   "images/wger-507/between-3.webp",
+   "images/wger-507/between-4.webp",
+   "images/wger-507/between-5.webp"
+  ],
+  "animation": "images/wger-507/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "507",
+  "uuid": "2e7ffff9-e603-4b28-98c8-31d1a6ce8cd9",
+  "url": "https://wger.de/en/exercise/507/view/",
+  "author": "pjwirth (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "pjwirth (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/507/view/"
+   }
+  }
+ }
+}

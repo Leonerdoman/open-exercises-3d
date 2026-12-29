@@ -1,0 +1,325 @@
+{
+ "id": "wger-41",
+ "name": {
+  "en": "Barbell Ab Rollout",
+  "es": "Rollout Abdominal con Barra",
+  "fr": "Rollout abdominal à la barre",
+  "de": "Rollout mit der Langhantel",
+  "it": "Rollout addominale con bilanciere",
+  "pt": "Rollout abdominal com barra"
+ },
+ "steps": {
+  "en": [
+   "Place a barbell on the floor at your feet and, bending at the waist, grip it with an overhand grip, hands shoulder-width apart.",
+   "With a slow, controlled motion, roll the bar out in front of you so that your back is straight.",
+   "Roll back up, raising your hips and butt as you return to the starting position."
+  ],
+  "es": [
+   "Coloca una barra en el suelo junto a tus pies e inclínate por la cintura para agarrarla con agarre pronado, con las manos a la anchura de los hombros.",
+   "Con un movimiento lento y controlado, haz rodar la barra hacia delante de modo que la espalda se mantenga recta.",
+   "Vuelve a rodar hacia atrás, elevando las caderas y los glúteos al regresar a la posición inicial."
+  ],
+  "fr": [
+   "Place une barre au sol près de tes pieds et, en te penchant à la taille, saisis-la en pronation, les mains à la largeur des épaules.",
+   "D'un mouvement lent et contrôlé, fais rouler la barre devant toi en gardant le dos bien aligné.",
+   "Reviens en roulant vers l'arrière en relevant les hanches et les fessiers pour retrouver la position de départ."
+  ],
+  "de": [
+   "Lege eine Langhantel am Boden vor deine Füße, beuge dich in der Hüfte nach vorn und greife sie im Obergriff, die Hände schulterbreit auseinander.",
+   "Rolle die Stange in langsamer, kontrollierter Bewegung vor dir nach vorn, sodass dein Rücken gerade bleibt.",
+   "Rolle zurück nach oben und hebe dabei Hüfte und Gesäß an, bis du wieder in der Ausgangsposition bist."
+  ],
+  "it": [
+   "Posiziona un bilanciere a terra ai tuoi piedi e, piegandoti in avanti dalla vita, impugnalo con presa prona, con le mani alla larghezza delle spalle.",
+   "Con un movimento lento e controllato, fai rotolare la barra in avanti in modo che la schiena resti dritta.",
+   "Torna indietro rotolando, sollevando fianchi e glutei mentre rientri nella posizione di partenza."
+  ],
+  "pt": [
+   "Coloque uma barra no chão junto aos seus pés e, inclinando o tronco a partir da cintura, segure-a com pegada pronada, com as mãos na largura dos ombros.",
+   "Com um movimento lento e controlado, role a barra para a frente de modo que as costas fiquem retas.",
+   "Role de volta, elevando o quadril e os glúteos ao retornar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Place a barbell on the floor at your feet.\nBending at the waist, grip the barbell with a shoulder with overhand grip.\nWith a slow controlled motion, roll the bar out so that your back is straight.\nRoll back up raising your hips and butt as you return to the starting position.",
+  "es": "Cómo realizarlo:\nPreparación: Carga una barra con discos redondos (de 5 o 10 kg es suficiente para que ruede bien). Arrodíllate en el suelo, preferiblemente sobre una colchoneta. Agarra la barra con las palmas hacia abajo (agarre prono) y las manos separadas al ancho de los hombros.\nEl Despliegue (Rollout): Manteniendo el abdomen y los glúteos fuertemente contraídos, rueda la barra hacia adelante de manera lenta y controlada. Extiende tu cuerpo en una línea lo más recta posible, llegando tan lejos como puedas sin que tu espalda baja se arquee.\nEl Regreso: Haz una breve pausa en el punto de máxima extensión. Luego, usa la fuerza de tus abdominales para jalar la barra hacia ti, revirtiendo el movimiento hasta volver a la posición inicial de forma controlada.",
+  "fr": "Placez une barre au sol, à vos pieds.\nEn vous penchant à partir de la taille, saisissez la barre en prise pronation à la largeur des épaules.\nDans un mouvement lent et contrôlé, faites rouler la barre vers l'avant jusqu'à ce que votre dos soit droit.\nFaites rouler la barre en arrière en relevant les hanches et les fessiers pour revenir à la position de départ.",
+  "de": "Lege eine Langhantel auf den Boden vor deine Füße.\nBeuge dich in der Hüfte und greife die Langhantel schulterbreit im Obergriff.\nRolle die Stange in einer langsamen, kontrollierten Bewegung nach vorne aus, sodass dein Rücken gerade ist.\nRolle wieder zurück und hebe dabei deine Hüfte und dein Gesäß an, während du in die Ausgangsposition zurückkehrst."
+ },
+ "aliases": {
+  "de": [
+   "Bauchroller mit der Langhantel"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "lats",
+   "chest",
+   "shoulders",
+   "triceps",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.7,
+   "lats": 0.6,
+   "chest": 0.5,
+   "shoulders": 0.4,
+   "triceps": 0.4,
+   "quads": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.7,
+   "internal_oblique": 0.7,
+   "latissimus": 0.6,
+   "transversus_abdominis": 0.6,
+   "serratus_anterior": 0.5,
+   "delt_front": 0.4,
+   "teres_major": 0.4,
+   "triceps_long": 0.4,
+   "iliopsoas": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "rectus_femoris": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rollout"
+ },
+ "similar": [
+  "wger-576"
+ ],
+ "alternatives": [
+  "wger-1650",
+  "wger-1648",
+  "wger-1188",
+  "everkinetic-957"
+ ],
+ "images": {
+  "width": 619,
+  "height": 413,
+  "thumb": "images/wger-41/thumb.webp",
+  "card": "images/wger-41/card.webp",
+  "start": "images/wger-41/start.webp",
+  "end": "images/wger-41/end.webp",
+  "animation": "images/wger-41/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "41",
+  "uuid": "a6bced3c-72f5-42a3-9438-5569d46f49fd",
+  "url": "https://wger.de/en/exercise/41/view/",
+  "author": "sevae (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sevae (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/41/view/"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/41/view/"
+   }
+  }
+ }
+}

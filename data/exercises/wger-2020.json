@@ -1,0 +1,249 @@
+{
+ "id": "wger-2020",
+ "name": {
+  "en": "Preacher Curl Machine",
+  "es": "Máquina de curl predicador",
+  "fr": "Machine à curl pupitre",
+  "de": "Scott-Curl-Maschine",
+  "it": "Macchina per curl alla panca Scott",
+  "pt": "Máquina de rosca Scott"
+ },
+ "steps": {
+  "en": [
+   "Adjust the seat so your upper arms rest flat on the pad and the handles are within easy reach.",
+   "Grip the handles with your palms facing up and your arms extended.",
+   "Curl the handles towards your shoulders by bending your elbows, keeping your upper arms on the pad.",
+   "Lower the handles slowly back to the starting position."
+  ],
+  "es": [
+   "Ajusta el asiento para que la parte superior de los brazos descanse plana sobre el apoyo y las asas queden al alcance.",
+   "Agarra las asas con las palmas hacia arriba y los brazos estirados.",
+   "Sube las asas hacia los hombros flexionando los codos, sin despegar los brazos del apoyo.",
+   "Baja las asas despacio hasta la posición inicial."
+  ],
+  "fr": [
+   "Règle le siège pour que le haut de tes bras repose à plat sur le pupitre et que les poignées soient à portée de main.",
+   "Saisis les poignées paumes vers le haut, les bras tendus.",
+   "Amène les poignées vers les épaules en fléchissant les coudes, sans décoller les bras du pupitre.",
+   "Redescends lentement les poignées à la position de départ."
+  ],
+  "de": [
+   "Stelle den Sitz so ein, dass deine Oberarme flach auf dem Polster liegen und die Griffe gut erreichbar sind.",
+   "Greife die Griffe mit den Handflächen nach oben und gestreckten Armen.",
+   "Führe die Griffe durch Beugen der Ellbogen zu den Schultern, die Oberarme bleiben auf dem Polster.",
+   "Senke die Griffe langsam zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Regola il sedile in modo che la parte alta delle braccia poggi piatta sul cuscino e le maniglie siano facili da raggiungere.",
+   "Impugna le maniglie con i palmi verso l'alto e le braccia distese.",
+   "Porta le maniglie verso le spalle piegando i gomiti, senza staccare le braccia dal cuscino.",
+   "Abbassa lentamente le maniglie fino alla posizione di partenza."
+  ],
+  "pt": [
+   "Ajuste o assento para que a parte superior dos braços fique apoiada no estofado e as alças fiquem ao alcance.",
+   "Segure as alças com as palmas voltadas para cima e os braços estendidos.",
+   "Leve as alças em direção aos ombros flexionando os cotovelos, sem tirar os braços do apoio.",
+   "Abaixe as alças devagar até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Custom description created by the Integrated Conditioning routine importer for wger."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "biceps_curl",
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-1424",
+  "wger-465",
+  "wger-1448",
+  "wger-95",
+  "wger-2046",
+  "wger-204",
+  "wger-202",
+  "wger-1109"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 553,
+  "height": 609,
+  "thumb": "images/wger-2020/thumb.webp",
+  "card": "images/wger-2020/card.webp",
+  "start": "images/wger-2020/start.webp",
+  "end": "images/wger-2020/end.webp",
+  "between": [
+   "images/wger-2020/between-1.webp",
+   "images/wger-2020/between-2.webp",
+   "images/wger-2020/between-3.webp",
+   "images/wger-2020/between-4.webp",
+   "images/wger-2020/between-5.webp"
+  ],
+  "animation": "images/wger-2020/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2020",
+  "uuid": "7eb52939-0e33-4319-829d-d8e142fc74d9",
+  "url": "https://wger.de/en/exercise/2020/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2020/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2020/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

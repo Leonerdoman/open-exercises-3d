@@ -1,0 +1,293 @@
+{
+ "id": "wger-1098",
+ "name": {
+  "en": "Seated rear delt rise",
+  "es": "Elevación posterior de deltoides sentado",
+  "fr": "Élévation arrière des deltoïdes assis",
+  "de": "Seitheben hinten sitzend",
+  "it": "Alzate deltoidi posteriori da seduto",
+  "pt": "Elevação de deltoide posterior sentado"
+ },
+ "steps": {
+  "en": [
+   "Sit with a dumbbell in each hand and bend about 45 degrees forward.",
+   "Let your arms hang fully stretched out.",
+   "Raise your arms out to the sides up to shoulder height.",
+   "Lower them back down and repeat."
+  ],
+  "es": [
+   "Siéntate con una mancuerna en cada mano e inclínate unos 45 grados hacia delante.",
+   "Deja los brazos colgando completamente estirados.",
+   "Sube los brazos hacia los lados hasta la altura de los hombros.",
+   "Bájalos de nuevo y repite."
+  ],
+  "fr": [
+   "Assieds-toi avec un haltère dans chaque main et penche-toi d'environ 45 degrés vers l'avant.",
+   "Laisse les bras pendre, complètement tendus.",
+   "Lève les bras sur les côtés jusqu'à la hauteur des épaules.",
+   "Redescends-les et recommence."
+  ],
+  "de": [
+   "Setze dich mit einer Kurzhantel in jeder Hand und beuge dich etwa 45 Grad nach vorn.",
+   "Lass die Arme vollständig gestreckt hängen.",
+   "Hebe die Arme seitlich bis auf Schulterhöhe.",
+   "Senke sie wieder ab und wiederhole."
+  ],
+  "it": [
+   "Siediti con un manubrio per mano e piegati in avanti di circa 45 gradi.",
+   "Lascia pendere le braccia completamente tese.",
+   "Solleva le braccia di lato fino all'altezza delle spalle.",
+   "Riabbassale e ripeti."
+  ],
+  "pt": [
+   "Sente-se com um halter em cada mão e incline-se cerca de 45 graus para a frente.",
+   "Deixe os braços pendurados, totalmente estendidos.",
+   "Eleve os braços para os lados até a altura dos ombros.",
+   "Abaixe-os de volta e repita."
+  ]
+ },
+ "description": {
+  "en": "Seated, bent 45 deg forward. Arms fully stretched out, raise arms up to shoulder height and back down"
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.7
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "traps_middle": 0.7,
+   "rhomboids": 0.6,
+   "teres_minor": 0.6,
+   "traps_lower": 0.4,
+   "delt_side": 0.3,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [
+  "wger-81",
+  "wger-512",
+  "wger-1696",
+  "wger-158",
+  "wger-1127"
+ ],
+ "alternatives": [
+  "wger-1726",
+  "wger-1695",
+  "wger-1637",
+  "wger-1635",
+  "wger-1634",
+  "wger-1138"
+ ],
+ "images": {
+  "width": 622,
+  "height": 414,
+  "thumb": "images/wger-1098/thumb.webp",
+  "card": "images/wger-1098/card.webp",
+  "start": "images/wger-1098/start.webp",
+  "end": "images/wger-1098/end.webp",
+  "between": [
+   "images/wger-1098/between-1.webp",
+   "images/wger-1098/between-2.webp",
+   "images/wger-1098/between-3.webp",
+   "images/wger-1098/between-4.webp",
+   "images/wger-1098/between-5.webp"
+  ],
+  "animation": "images/wger-1098/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1098",
+  "uuid": "c302fd80-ce74-4202-9eee-30834872cffb",
+  "url": "https://wger.de/en/exercise/1098/view/",
+  "author": "philip (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1098/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1098/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1098/view/"
+    }
+   }
+  }
+ }
+}

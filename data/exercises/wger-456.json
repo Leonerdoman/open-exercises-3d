@@ -1,0 +1,480 @@
+{
+ "id": "wger-456",
+ "name": {
+  "en": "Pistol Squat",
+  "es": "Sentadillas en pistol izquierda",
+  "fr": "Pistol squats gauches",
+  "de": "Einbeinige Kniebeuge",
+  "it": "Squat a pistola a sinistra",
+  "pt": "Pistol squats esquerda",
+  "ar": "Pistol squats اليسار",
+  "cs": "Dřep na levé noze",
+  "el": "Βαθύ κάθισμα αριστερού ποδιού",
+  "hr": "Pištoljski čučnjevi lijevo",
+  "id": "Pistol squat kiri",
+  "nl": "Pistoolzit (links)",
+  "tr": "Tabanca durumunda çömelme (sol)",
+  "zh": "左腿手枪式深蹲"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet hip-width apart, toes pointing forward and chest tall.",
+   "Extend one leg straight out in front of you and both arms in front of you at shoulder level, brace your core and look ahead.",
+   "Slowly squat down on the standing leg, with an optional pause at the bottom.",
+   "Keep your free leg and arms extended for the whole movement, then return to standing."
+  ],
+  "es": [
+   "Colócate de pie con los pies a la anchura de las caderas, las puntas hacia delante y el pecho erguido.",
+   "Extiende una pierna hacia delante y ambos brazos delante de ti a la altura de los hombros, activa el abdomen y mira al frente.",
+   "Baja despacio en sentadilla sobre la pierna de apoyo, con una pausa opcional abajo.",
+   "Mantén la pierna libre y los brazos extendidos durante todo el movimiento y vuelve a ponerte de pie."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur du bassin, les pointes de pieds vers l'avant et la poitrine haute.",
+   "Tends une jambe devant toi et les deux bras devant toi à hauteur d'épaules, gaine les abdominaux et regarde devant toi.",
+   "Descends lentement en squat sur la jambe d'appui, avec une pause facultative en bas.",
+   "Garde la jambe libre et les bras tendus pendant tout le mouvement, puis redresse-toi."
+  ],
+  "de": [
+   "Stell dich hüftbreit hin, die Zehen zeigen nach vorn und die Brust ist aufgerichtet.",
+   "Strecke ein Bein nach vorn aus und beide Arme vor dir auf Schulterhöhe, spanne die Körpermitte an und blicke nach vorn.",
+   "Gehe langsam auf dem Standbein in die Hocke, unten ist eine Pause optional.",
+   "Halte das freie Bein und die Arme während der ganzen Bewegung gestreckt und richte dich dann wieder auf."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza del bacino, le punte in avanti e il petto alto.",
+   "Estendi una gamba davanti a te e le braccia entrambe davanti a te all'altezza delle spalle, contrai l'addome e guarda davanti a te.",
+   "Scendi lentamente in squat sulla gamba d'appoggio, con una pausa facoltativa in basso.",
+   "Mantieni la gamba libera e le braccia distese per tutto il movimento, poi torna in piedi."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura do quadril, as pontas dos pés para a frente e o peito erguido.",
+   "Estenda uma perna à sua frente e os dois braços à sua frente na altura dos ombros, contraia o abdômen e olhe para a frente.",
+   "Agache devagar sobre a perna de apoio, com uma pausa opcional embaixo.",
+   "Mantenha a perna livre e os braços estendidos durante todo o movimento e depois volte a ficar em pé."
+  ]
+ },
+ "description": {
+  "en": "Stand with feet hip-width apart, toes pointed forward, and chest tall.\nExtend your leg straight out; extend both arms in front of you, at shoulder level. Brace your core and look straight ahead.\nSlowly squat down.\n(optional) pause at the bottom.\nKeep your (free) leg and arms extended for the whole duration.",
+  "es": "Párese en una pierna, con la otra pierna estirada y ligeramente hacia adelante.\nDoble una rodilla lentamente, bajando en sentadilla y manteniendo la espalda y la otra pierna estirada.\nLevántese lentamente de la sentadilla, enderezando la rodilla doblada y manteniendo la otra pierna recta.\nRepita",
+  "fr": "Tenez-vous debout sur une jambe, l'autre jambe droite et légèrement en avant\nPliez lentement un genou, descendez en position accroupie et gardez votre dos et votre autre jambe droits\nSoulevez-vous lentement du squat, en redressant le genou plié et en gardant l'autre jambe droite\nRépéter",
+  "de": "Ein Bein nach hinten auf einem Stuhl oder Bank ablegen, mit dem anderen Bein eine Kniebeuge machen. Gewicht optional mit Langhantel auf Rücken, Kurzhantel in den Armen oder Kugelhantel in Brusthöhe.",
+  "it": "Stai in piedi su una gamba, con l'altra gamba dritta e leggermente in avanti.\nPiegare un ginocchio lentamente, scendendo in uno squat e mantenendo la schiena e l'altra gamba dritta.\nAlzati lentamente dallo squat, raddrizzando il ginocchio piegato e mantenendo l'altra gamba dritta.\nRipeti",
+  "pt": "Fique de pé em uma perna, com a outra perna reta e ligeiramente para frente.\nDobre um joelho lentamente, descendo para um agachamento e mantendo as costas e a outra perna reta.\nLevante-se lentamente do agachamento, endireitando o joelho dobrado e mantendo a outra perna reta.\nRepita",
+  "ar": "قف على ساق واحدة وساقك الأخرى مستقيمة للأمام قليلًا.\nاثنِ ركبة واحدة ببطء ، وانزل إلى وضع القرفصاء وحافظ على استقامة ظهرك ورجلك الأخرى.\nارفع نفسك ببطء من وضع القرفصاء ، مستقيم الركبة المثنية مع إبقاء الساق الأخرى مستقيمة.\nكرر",
+  "cs": "Postavte se na jednu nohu, druhou nohu rovně a mírně dopředu.\nPomalu ohněte jedno koleno, sestupujte do dřepu a udržujte záda a druhou nohu rovně.\nPomalu se zvedněte z dřepu, narovnejte ohnuté koleno a udržujte druhou nohu rovnou.\nOpakovat",
+  "el": "Σταθείτε στο ένα πόδι, με το άλλο πόδι σας ίσιο και ελαφρώς μπροστά.\nΛυγίστε αργά το ένα γόνατο, κατεβαίνοντας σε βαθύ κάθισμα και κρατώντας την πλάτη σας και το άλλο πόδι σας ίσιο.\nΣηκωθείτε αργά από το βαθύ κάθισμα, ισιώνοντας το λυγισμένο γόνατο και κρατώντας το άλλο πόδι ίσιο.\nΕπαναλάβετε",
+  "id": "Berdiri pada satu kaki, dengan kaki yang lain lurus dan sedikit ke depan.\nBend satu lutut perlahan-lahan, turun ke dalam jongkok dan menjaga punggung dan kaki Anda yang lain lurus.\nPerlahan-lahan angkat dirimu dari jongkok, meluruskan lutut yang bengkok dan menjaga kaki yang lain lurus.\nUlangi",
+  "nl": "Zet één been voor je.\nBuig je knie totdat je hurkt - houd je rug en andere been recht.\nBuig je knie terug en maak hem weer recht.\nHerhaal",
+  "tr": "Diğer bacağınız düz ve hafifçe öne gelecek şekilde tek ayak üzerinde durun.\nBir dizinizi yavaşça bükün, sırtınızı ve diğer bacağınızı düz tutarak çömelme durumuna inin.\nEğik dizinizi düzelterek ve diğer bacağınızı düz tutarak çömelme durumundan yavaşça kendinizi kaldırın.\nTekrarlayın",
+  "zh": "单腿站立，另一条腿伸直，略微向前。\n慢慢弯曲一条腿的膝盖，下蹲，保持背部和另一条腿伸直。\n从下蹲状态慢慢起身，伸直弯曲的膝盖，保持另一条腿伸直。\n重复。"
+ },
+ "aliases": {
+  "de": [
+   "Pistol squat"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "abs",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "adductors": 0.6,
+   "abs": 0.4,
+   "calves": 0.4,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "glute_med": 0.7,
+   "adductor_magnus": 0.6,
+   "rectus_femoris": 0.6,
+   "iliopsoas": 0.5,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "soleus": 0.4,
+   "tibialis_anterior": 0.4,
+   "biceps_femoris": 0.3,
+   "fibularis": 0.3,
+   "foot": 0.3,
+   "gastrocnemius": 0.3,
+   "hip_rotators": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "biceps",
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "pistol squat"
+ },
+ "similar": [
+  "wger-364",
+  "wger-1736",
+  "wger-1652",
+  "wger-1616",
+  "wger-1141",
+  "wger-507",
+  "wger-1088"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-456/thumb.webp",
+  "card": "images/wger-456/card.webp",
+  "start": "images/wger-456/start.webp",
+  "end": "images/wger-456/end.webp",
+  "between": [
+   "images/wger-456/between-1.webp",
+   "images/wger-456/between-2.webp",
+   "images/wger-456/between-3.webp",
+   "images/wger-456/between-4.webp",
+   "images/wger-456/between-5.webp"
+  ],
+  "animation": "images/wger-456/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "456",
+  "uuid": "fe04cf35-1af5-4b51-89d4-c38d7eaa0db1",
+  "url": "https://wger.de/en/exercise/456/view/",
+  "author": "minifigmaster125 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "minifigmaster125 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/456/view/"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "minifigmaster125 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/456/view/"
+   }
+  }
+ }
+}

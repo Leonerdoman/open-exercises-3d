@@ -1,0 +1,408 @@
+{
+ "id": "everkinetic-925",
+ "name": {
+  "en": "Kneeling Triceps Extension with Cable",
+  "es": "Tríceps de rodillas polea",
+  "fr": "Extension triceps à genoux à la poulie",
+  "de": "Trizepsstrecken kniend am Kabelzug",
+  "it": "Estensione tricipiti in ginocchio ai cavi",
+  "pt": "Extensão de tríceps ajoelhado na polia"
+ },
+ "steps": {
+  "en": [
+   "Attach a rope handle to a high pulley and kneel down facing the cable machine.",
+   "Grasp the rope with a neutral grip (palms facing each other) and bring your hands to the sides of your head.",
+   "Keep your elbows close to your head and your upper arms stationary throughout the exercise.",
+   "Extend your forearms by contracting your triceps until your arms are fully extended.",
+   "Pause for a moment, then slowly return to the starting position by bending your elbows.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Sujeta una agarradera de cuerda a una polea alta y ponte de rodillas frente a la máquina de cable.",
+   "Sujeta la cuerda con un agarre neutro (las palmas una frente a la otra) y lleva las manos a los lados de la cabeza.",
+   "Mantén los codos cerca de la cabeza y la parte superior de los brazos inmóvil durante todo el ejercicio.",
+   "Extiende los antebrazos contrayendo los tríceps hasta que los brazos queden completamente extendidos.",
+   "Haz una pausa por un momento y luego vuelve lentamente a la posición inicial flexionando los codos.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Fixe une poignée à corde à une poulie haute et agenouille-toi face à la machine à câble.",
+   "Saisis la corde avec une prise neutre (paumes tournées l'une vers l'autre) et amène tes mains sur les côtés de ta tête.",
+   "Garde tes coudes près de ta tête et le haut de tes bras immobile tout au long de l'exercice.",
+   "Étends tes avant-bras en contractant tes triceps jusqu'à ce que tes bras soient complètement tendus.",
+   "Marque une pause, puis reviens lentement à la position de départ en pliant tes coudes.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Befestige einen Seilgriff an einem hohen Kabelzug und knie dich mit dem Gesicht zum Kabelzug hin.",
+   "Greife das Seil im Neutralgriff (Handflächen zeigen zueinander) und führe die Hände seitlich an den Kopf.",
+   "Halte die Ellbogen nah am Kopf und die Oberarme während der ganzen Übung ruhig.",
+   "Strecke die Unterarme, indem du den Trizeps anspannst, bis die Arme vollständig gestreckt sind.",
+   "Halte kurz inne und kehre langsam in die Ausgangsposition zurück, indem du die Ellbogen beugst.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Attacca una maniglia di corda a una carrucola alta e inginocchiati di fronte alla macchina per cavi.",
+   "Afferra la corda con una presa neutra (palmi rivolti l'uno verso l'altro) e porta le mani ai lati della testa.",
+   "Tieni i gomiti vicini alla testa e le braccia superiori ferme durante l'esercizio.",
+   "Allunga gli avambracci contraendo i tricipiti finché le braccia non sono completamente estese.",
+   "Fermati un attimo, poi torna lentamente alla posizione iniziale piegando i gomiti.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Prenda uma corda a uma polia alta e ajoelhe-se de frente para a máquina.",
+   "Segure a corda com pegada neutra (palmas voltadas uma para a outra) e leve as mãos para os lados da cabeça.",
+   "Mantenha os cotovelos perto da cabeça e os braços superiores parados durante todo o exercício.",
+   "Estenda os antebraços contraindo os tríceps até os braços ficarem totalmente estendidos.",
+   "Faça uma pausa e volte devagar à posição inicial dobrando os cotovelos.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "एक ऊंची चरखी में रस्सी का हैंडल जोड़ें और केबल मशीन की ओर घुटने टेकें।",
+   "रस्सी को तटस्थ पकड़ से पकड़ें (हथेलियाँ एक-दूसरे के सामने) और अपने हाथों को अपने सिर के किनारों पर लाएँ।",
+   "पूरे अभ्यास के दौरान अपनी कोहनियों को अपने सिर के पास और अपनी ऊपरी भुजाओं को स्थिर रखें।",
+   "अपने ट्राइसेप्स को सिकोड़कर अपने अग्रबाहुओं को तब तक फैलाएँ जब तक कि आपकी भुजाएँ पूरी तरह विस्तारित न हो जाएँ।",
+   "एक पल के लिए रुकें, फिर धीरे-धीरे अपनी कोहनियों को मोड़कर प्रारंभिक स्थिति में लौट आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "로프 손잡이를 높은 풀리에 부착하고 케이블 머신을 향해 무릎을 꿇고 앉습니다.",
+   "로프를 니트럴 그립(손가락이 서로 향함)으로 잡고 손을 머리 옆에 옵니다.",
+   "팔꿈치를 머리에 가깝게 유지하고 동작 전체에서 위팔을 고정합니다.",
+   "삼두근을 수축시켜 전완을 펼쳐 팔을 완전히 펼칩니다.",
+   "잠깐 멈추었다가 팔꿈치를 구부려 천천히 시작 위치로 돌아옵니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Podłącz uchwyt z liną do górnego bloczka i uklęknij przodem do wyciągu.",
+   "Chwyć linę chwytem neutralnym (dłonie skierowane do siebie) i przyłóż dłonie po bokach głowy.",
+   "Trzymaj łokcie blisko głowy, a ramiona górne nieruchomo przez cały czas trwania ćwiczenia.",
+   "Wyprostuj przedramiona, napinając triceps, aż ramiona będą całkowicie wyprostowane.",
+   "Zatrzymaj się na moment, a następnie powoli wróć do pozycji wyjściowej, uginając łokcie.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Прикрепите веревочную ручку к высокому блоку и встаньте на колени лицом к канатной машине.",
+   "Возьмите веревку нейтральным хватом (ладони обращены друг к другу) и поднимите руки по бокам головы.",
+   "На протяжении всего упражнения держите локти близко к голове, а плечи неподвижно.",
+   "Разгибайте предплечья, сокращая трицепсы до тех пор, пока руки не выпрямятся полностью.",
+   "Сделайте паузу на мгновение, затем медленно вернитесь в исходное положение, согнув руки в локтях.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Yüksek bir makaraya bir halat sapı takın ve kablo makinesine bakacak şekilde diz çökün.",
+   "İpi nötr bir tutuşla (avuç içleri birbirine bakacak şekilde) kavrayın ve ellerinizi başınızın yanlarına getirin.",
+   "Egzersiz boyunca dirseklerinizi başınıza yakın tutun ve üst kollarınızı sabit tutun.",
+   "Kollarınız tamamen uzayıncaya kadar trisepslerinizi kasarak ön kollarınızı uzatın.",
+   "Bir an duraklayın, ardından dirseklerinizi bükerek yavaşça başlangıç pozisyonuna dönün.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "将绳索手柄连接到高滑轮上，面向绳索机跪下。",
+   "以中立握法（手掌相对）抓住绳子，并将双手放在头的两侧。",
+   "在整个练习过程中，保持肘部靠近头部，上臂保持静止。",
+   "通过收缩三头肌来伸展前臂，直到手臂完全伸展。",
+   "暂停片刻，然后弯曲肘部慢慢回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Place a bench sideways in front of a high pulley machine. Grasp a straight bar with an over head grip. Kneel on the floor in front of the bench with your back straight and your head down. With your elbows and forearms above your head, push the bar down in an arc so that your forearms are touching the bench. Note: Keep your abs drawn in and your back straight as you perform this exercise."
+ },
+ "guide": {
+  "es": {
+   "setup": "Coloca un banco de lado delante de la torre, con la barra recta en la polea alta. Ponte de rodillas delante del banco.",
+   "feel": "En la parte de atrás de los brazos (tríceps).",
+   "mistakes": [
+    "Mover los codos hacia delante y atrás.",
+    "Arquear la espalda.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén el abdomen metido y la espalda recta.",
+   "steps": [
+    "Ponte de rodillas delante del banco, con la espalda recta y la cabeza baja.",
+    "Agarra la barra con las palmas hacia abajo y apoya los codos y antebrazos junto al banco, por encima de la cabeza.",
+    "Suelta el aire y empuja la barra hacia abajo en arco, hasta estirar los brazos con los antebrazos sobre el banco.",
+    "Coge aire y vuelve despacio a la posición inicial, sin mover los codos."
+   ]
+  },
+  "en": {
+   "setup": "Place a bench sideways in front of the high pulley with the straight bar attached. Kneel in front of the bench.",
+   "feel": "In the back of your arms (triceps).",
+   "mistakes": [
+    "Moving your elbows back and forth.",
+    "Arching your back.",
+    "Using too much weight."
+   ],
+   "safety": "Keep your abs drawn in and your back straight.",
+   "steps": [
+    "Kneel in front of the bench with your back straight and your head down.",
+    "Grip the bar palms down and rest your elbows and forearms by the bench, above your head.",
+    "Breathe out and push the bar down in an arc until your arms are straight, with your forearms on the bench.",
+    "Breathe in and return slowly to the start, keeping your elbows still."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_long": 1,
+   "triceps_lateral": 0.8,
+   "triceps_medial": 0.8,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "overhead extension"
+ },
+ "similar": [
+  "everkinetic-924",
+  "everkinetic-926",
+  "everkinetic-912",
+  "everkinetic-948",
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-913",
+  "everkinetic-911"
+ ],
+ "alternatives": [
+  "everkinetic-947",
+  "everkinetic-951",
+  "everkinetic-929",
+  "everkinetic-922",
+  "everkinetic-917",
+  "everkinetic-950"
+ ],
+ "images": {
+  "width": 616,
+  "height": 518,
+  "thumb": "images/everkinetic-925/thumb.webp",
+  "card": "images/everkinetic-925/card.webp",
+  "start": "images/everkinetic-925/start.webp",
+  "end": "images/everkinetic-925/end.webp",
+  "between": [
+   "images/everkinetic-925/between-1.webp",
+   "images/everkinetic-925/between-2.webp",
+   "images/everkinetic-925/between-3.webp",
+   "images/everkinetic-925/between-4.webp",
+   "images/everkinetic-925/between-5.webp"
+  ],
+  "animation": "images/everkinetic-925/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "925",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

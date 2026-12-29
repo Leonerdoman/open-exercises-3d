@@ -1,0 +1,404 @@
+{
+ "id": "everkinetic-263",
+ "name": {
+  "en": "Chest Dips",
+  "es": "Fondos para pecho",
+  "fr": "Dips pour pectoraux",
+  "de": "Brust-Dips",
+  "it": "Dip per i pettorali",
+  "pt": "Paralelas para peitoral"
+ },
+ "steps": {
+  "en": [
+   "Position yourself on parallel bars with your arms fully extended and your body straight.",
+   "Lower your body by bending your elbows until your shoulders are below your elbows.",
+   "Push yourself back up to the starting position by straightening your arms.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Colócate en las barras paralelas con los brazos completamente extendidos y el cuerpo recto.",
+   "Baja el cuerpo flexionando los codos hasta que los hombros queden por debajo de los codos.",
+   "Empújate de vuelta hacia arriba a la posición inicial extendiendo los brazos.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Positionne-toi sur des barres parallèles, les bras complètement tendus et le corps droit.",
+   "Abaisse ton corps en fléchissant tes coudes jusqu'à ce que tes épaules soient sous tes coudes.",
+   "Repousse-toi vers le haut jusqu'à la position de départ en tendant tes bras.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stütze dich an parallelen Barren ab, die Arme vollständig gestreckt und der Körper gerade.",
+   "Senke deinen Körper, indem du die Ellbogen beugst, bis deine Schultern unter den Ellbogen sind.",
+   "Drücke dich zurück in die Ausgangsposition, indem du die Arme streckst.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Posizionati sulle barre parallele con le braccia completamente estese e il corpo dritto.",
+   "Abbassa il corpo piegando i gomiti finché le spalle non saranno sotto i gomiti.",
+   "Spingi di nuovo verso la posizione iniziale raddrizzando le braccia.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Posicione-se nas barras paralelas, com os braços totalmente estendidos e o corpo reto.",
+   "Abaixe o corpo flexionando os cotovelos até os ombros ficarem abaixo dos cotovelos.",
+   "Empurre-se de volta à posição inicial estendendo os braços.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "अपनी भुजाओं को पूरी तरह फैलाकर और अपने शरीर को सीधा रखते हुए अपने आप को समानांतर सलाखों पर रखें।",
+   "अपनी कोहनियों को मोड़कर अपने शरीर को तब तक नीचे लाएँ जब तक कि आपके कंधे आपकी कोहनियों से नीचे न आ जाएँ।",
+   "अपनी भुजाओं को सीधा करके स्वयं को प्रारंभिक स्थिति में वापस धकेलें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "평행봉에 팔을 곧게 펴고 몸을 곧게 한 상태로 위치합니다.",
+   "팔꿈치를 구부려서 어깨가 팔꿈치 아래로 내려올 때까지 몸을 내려놓습니다.",
+   "팔을 펴서 몸을 시작 위치로 다시 올립니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Ustaw się na poręczach równoległych, ramiona w pełni wyprostowane, ciało proste.",
+   "Opuść ciało, zginając łokcie, aż barki znajdą się poniżej łokci.",
+   "Wypchnij ciało z powrotem do pozycji wyjściowej, prostując ramiona.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте на параллельные брусья, полностью вытянув руки и выпрямив тело.",
+   "Опускайте корпус, сгибая локти, пока плечи не окажутся ниже локтей.",
+   "Вернитесь в исходное положение, выпрямляя руки.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Kollarınız tamamen uzatılmış ve vücudunuz düz olacak şekilde kendinizi paralel çubukların üzerinde konumlandırın.",
+   "Omuzlarınız dirseklerinizin altına gelinceye kadar dirseklerinizi bükerek vücudunuzu indirin.",
+   "Kollarınızı düzleştirerek kendinizi başlangıç pozisyonuna doğru itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "将自己置于双杠上，双臂完全伸展，身体伸直。",
+   "弯曲肘部，降低身体，直到肩膀低于肘部。",
+   "伸直手臂，将自己推回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Stand in between the parallel bars. Grip the handles of the parallel bars and push yourself up to the starting position with straightened arms. With your elbows close to your body keep your hips straight, lower your body forward by bending your elbows so your chest is leading as you go down. Raise yourself back up to the starting position and repeat. Repeat."
+ },
+ "guide": {
+  "es": {
+   "setup": "Usa las paralelas o la máquina de fondos asistidos si aún no te salen. Agarra las barras con los brazos estirados.",
+   "feel": "En el pecho, el hombro y la parte de atrás del brazo.",
+   "mistakes": [
+    "Bajar demasiado y forzar los hombros.",
+    "Mantener el cuerpo vertical, que carga más el tríceps.",
+    "Balancear las piernas."
+   ],
+   "safety": "Baja solo hasta donde el hombro esté cómodo y sin dolor.",
+   "steps": [
+    "Agarra las barras paralelas y sube hasta tener los brazos estirados, con el cuerpo sobre ellas.",
+    "Inclina el tronco hacia delante con el pecho adelantado y los pies hacia atrás.",
+    "Coge aire y baja doblando los codos hasta notar el pecho estirado.",
+    "Suelta el aire y empuja las barras para subir hasta estirar los brazos."
+   ]
+  },
+  "en": {
+   "setup": "Use the parallel bars or the assisted dip machine if you cannot do them yet. Grip the bars with your arms straight.",
+   "feel": "In your chest, shoulders and the back of your arms.",
+   "mistakes": [
+    "Going too deep and straining your shoulders.",
+    "Staying upright, which loads the triceps more.",
+    "Swinging your legs."
+   ],
+   "safety": "Lower only as far as your shoulders feel comfortable and pain-free.",
+   "steps": [
+    "Grip the parallel bars and push up until your arms are straight and your body is above them.",
+    "Lean your torso forward, chest leading, with your feet behind you.",
+    "Breathe in and lower by bending your elbows until you feel a chest stretch.",
+    "Breathe out and push through the bars to come back up until your arms are straight."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders",
+   "lats",
+   "traps"
+  ],
+  "groups": {
+   "chest": 1,
+   "triceps": 0.8,
+   "shoulders": 0.6,
+   "lats": 0.2,
+   "traps": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "triceps_lateral": 0.8,
+   "triceps_medial": 0.8,
+   "delt_front": 0.6,
+   "triceps_long": 0.6,
+   "pec_minor": 0.5,
+   "anconeus": 0.4,
+   "pec_upper": 0.3,
+   "latissimus": 0.2,
+   "rhomboids": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "dips"
+ },
+ "similar": [
+  "wger-1982",
+  "everkinetic-340",
+  "everkinetic-337",
+  "wger-1831",
+  "wger-539",
+  "wger-1983",
+  "wger-1773",
+  "wger-1554"
+ ],
+ "alternatives": [
+  "wger-75",
+  "wger-73",
+  "wger-538",
+  "wger-537",
+  "everkinetic-362",
+  "everkinetic-358"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/everkinetic-263/thumb.webp",
+  "card": "images/everkinetic-263/card.webp",
+  "start": "images/everkinetic-263/start.webp",
+  "end": "images/everkinetic-263/end.webp",
+  "between": [
+   "images/everkinetic-263/between-1.webp",
+   "images/everkinetic-263/between-2.webp",
+   "images/everkinetic-263/between-3.webp",
+   "images/everkinetic-263/between-4.webp",
+   "images/everkinetic-263/between-5.webp"
+  ],
+  "animation": "images/everkinetic-263/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "263",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

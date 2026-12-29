@@ -1,0 +1,420 @@
+{
+ "id": "everkinetic-474",
+ "name": {
+  "en": "Seated Leg Curl",
+  "es": "Curl femoral sentado",
+  "fr": "Leg curl assis",
+  "de": "Beinbeugen sitzend",
+  "it": "Leg curl da seduto",
+  "pt": "Cadeira flexora"
+ },
+ "steps": {
+  "en": [
+   "Adjust the machine to fit your body and sit on it with your back against the backrest.",
+   "Place your lower legs under the padded lever, just above your ankles.",
+   "Grasp the handles on the sides of the machine for support.",
+   "Keeping your upper legs stationary, exhale and curl your legs up as far as possible.",
+   "Hold the contracted position for a brief pause as you squeeze your hamstrings.",
+   "Inhale and slowly lower the lever back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ajusta la máquina a tu cuerpo y siéntate en ella con la espalda apoyada en el respaldo.",
+   "Coloca la parte baja de las piernas debajo de la palanca acolchada, justo por encima de los tobillos.",
+   "Sujeta las asas a los lados de la máquina para mayor apoyo.",
+   "Manteniendo la parte superior de las piernas inmóvil, exhala y flexiona las piernas hacia arriba todo lo que puedas.",
+   "Mantén la posición contraída durante una pausa breve mientras aprietas los isquiotibiales.",
+   "Inhala y baja lentamente la palanca de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Règle la machine pour l'adapter à ton corps et assieds-toi dessus, le dos contre le dossier.",
+   "Place le bas de tes jambes sous le levier rembourré, juste au-dessus de tes chevilles.",
+   "Saisis les poignées sur les côtés de la machine pour te soutenir.",
+   "En gardant le haut de tes jambes immobile, expire et fléchis tes jambes vers le haut aussi loin que possible.",
+   "Maintiens la position contractée pendant une brève pause en contractant tes ischio-jambiers.",
+   "Inspire et abaisse lentement le levier jusqu'à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle die Maschine auf deinen Körper ein und setze dich mit dem Rücken an die Rückenlehne.",
+   "Lege die Unterschenkel unter den gepolsterten Hebel, knapp über den Knöcheln.",
+   "Greife die Griffe an den Seiten der Maschine, um dich abzustützen.",
+   "Halte die Oberschenkel ruhig, atme aus und beuge die Beine so weit wie möglich.",
+   "Halte die angespannte Position kurz und spanne dabei die hinteren Oberschenkel an.",
+   "Atme ein und senke den Hebel langsam zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Regola la macchina per adattarla al tuo corpo e siediti con la schiena contro lo schienale.",
+   "Posiziona la parte inferiore delle gambe sotto la leva imbottita, appena sopra le caviglie.",
+   "Afferrare le maniglie ai lati della macchina per sostenersi.",
+   "Mantenendo ferma la parte superiore delle gambe, espira e piega le gambe il più possibile.",
+   "Mantieni la posizione contratta per una breve pausa mentre contrai i muscoli posteriori della coscia.",
+   "Inspira e abbassa lentamente la leva nella posizione iniziale.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Ajuste a máquina ao seu corpo e sente-se com as costas apoiadas no encosto.",
+   "Coloque as pernas sob o rolo acolchoado, logo acima dos tornozelos.",
+   "Segure as manoplas nas laterais da máquina para se apoiar.",
+   "Mantendo as coxas paradas, expire e flexione as pernas o máximo possível.",
+   "Mantenha a posição contraída por uma breve pausa, apertando os posteriores de coxa.",
+   "Inspire e baixe o rolo devagar de volta à posição inicial.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "मशीन को अपने शरीर के अनुरूप समायोजित करें और अपनी पीठ को पीछे की ओर टिकाकर उस पर बैठें।",
+   "अपने निचले पैरों को गद्देदार लीवर के नीचे, अपने टखनों के ठीक ऊपर रखें।",
+   "समर्थन के लिए मशीन के किनारों पर लगे हैंडल को पकड़ें।",
+   "अपने ऊपरी पैरों को स्थिर रखते हुए, सांस छोड़ें और जहां तक संभव हो अपने पैरों को ऊपर की ओर मोड़ें।",
+   "जब आप अपनी हैमस्ट्रिंग को निचोड़ें तो थोड़ी देर के लिए अनुबंधित स्थिति में रहें।",
+   "श्वास लें और धीरे-धीरे लीवर को प्रारंभिक स्थिति में वापस लाएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "머신을 몸에 맞게 조절하고 등받이에 등을 붙여 앉습니다.",
+   "발목 위의 패드 레버 아래에 다리 아래를 놓습니다.",
+   "머신 양쪽의 손잡이를 잡아 지지합니다.",
+   "위쪽 다리를 고정한 상태에서 숨을 내쉬며 다리를 가능한 한 높이 위로 구부립니다.",
+   "햄스트링을 수축시키며 잠시 멈춘 위치를 유지합니다.",
+   "숨을 들이쉬며 천천히 레버를 시작 위치로 내립니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Wyreguluj maszynę do swojej sylwetki i usiądź na niej, opierając plecy o oparcie.",
+   "Umieść podudzia pod wyścielonym wałkiem, tuż nad kostkami.",
+   "Chwyć uchwyty po bokach maszyny dla podparcia.",
+   "Utrzymując uda nieruchomo, wydychaj powietrze i unieś nogi jak najdalej.",
+   "Przytrzymaj skurczoną pozycję przez chwilę, napinając mięśnie dwugłowe uda.",
+   "Wdychaj powietrze i powoli opuść wałek do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Отрегулируйте машину по размеру вашего тела и сядьте на нее, прижавшись спиной к спинке сиденья.",
+   "Поместите голени под мягкий рычаг, чуть выше лодыжек.",
+   "Возьмитесь за ручки по бокам машины для поддержки.",
+   "Удерживая верхнюю часть ног неподвижно, выдохните и согните ноги как можно сильнее.",
+   "Задержитесь в сокращенном положении на короткую паузу, сжимая мышцы задней поверхности бедра.",
+   "Вдохните и медленно опустите рычаг обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Makineyi vücudunuza uyacak şekilde ayarlayın ve sırtınızı koltuk arkalığına yaslayacak şekilde üzerine oturun.",
+   "Alt bacaklarınızı ayak bileklerinizin hemen üzerindeki yastıklı kolun altına yerleştirin.",
+   "Destek için makinenin yanlarındaki tutamaçlardan tutun.",
+   "Üst bacaklarınızı sabit tutarak nefes verin ve bacaklarınızı mümkün olduğunca yukarı doğru kıvırın.",
+   "Diz arkası kaslarınızı sıkarken kısa bir süre kasılmış pozisyonu koruyun.",
+   "Nefes alın ve kolu yavaşça başlangıç pozisyonuna indirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "调整机器以适合您的身体，然后坐在机器上，背部靠在靠背上。",
+   "将小腿放在带衬垫的杠杆下方，就在脚踝上方。",
+   "抓住机器两侧的手柄以提供支撑。",
+   "保持大腿不动，呼气并尽可能向上弯曲双腿。",
+   "挤压腿筋时，保持收缩位置短暂停顿。",
+   "吸气并缓慢地将控制杆降低回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Adjust the machine so that the footpad is just above your heels. Sit upright with your abs drawn in and your legs in front of you. Slowly curl your legs back towards you and hold for a moment. With controlled movement return to the starting position."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el respaldo y el rodillo para que quede justo encima de los talones. Baja el cojín sobre los muslos si la máquina lo tiene.",
+   "feel": "En la parte de atrás del muslo (isquios).",
+   "mistakes": [
+    "Despegar la espalda del respaldo.",
+    "Usar demasiado peso y tirar de golpe.",
+    "Soltar el peso arriba sin control."
+   ],
+   "safety": "Controla siempre la vuelta y no estires las rodillas de golpe.",
+   "steps": [
+    "Siéntate con la espalda recta y las piernas estiradas sobre el rodillo, justo encima de los talones.",
+    "Mete el abdomen y agarra las asas.",
+    "Suelta el aire y dobla las rodillas llevando los talones hacia abajo y atrás.",
+    "Pausa breve y vuelve despacio mientras coges aire."
+   ]
+  },
+  "en": {
+   "setup": "Adjust the back pad and roller so it sits just above your heels. Lower the thigh pad onto your legs if the machine has one.",
+   "feel": "In the back of your thighs (hamstrings).",
+   "mistakes": [
+    "Lifting your back off the pad.",
+    "Using too much weight and yanking.",
+    "Letting the weight snap back."
+   ],
+   "safety": "Always control the return and do not snap your knees straight.",
+   "steps": [
+    "Sit upright with your legs straight and the roller just above your heels.",
+    "Draw your abs in and hold the grips.",
+    "Breathe out and bend your knees, taking your heels down and back.",
+    "Pause briefly and return slowly while breathing in."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "calves": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "gastrocnemius": 0.3,
+   "popliteus": 0.18,
+   "plantaris": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_curl",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg curl"
+ },
+ "similar": [
+  "everkinetic-477",
+  "everkinetic-468",
+  "wger-367",
+  "wger-366",
+  "wger-365"
+ ],
+ "alternatives": [
+  "everkinetic-892",
+  "wger-1392",
+  "everkinetic-480",
+  "everkinetic-471"
+ ],
+ "images": {
+  "width": 610,
+  "height": 609,
+  "thumb": "images/everkinetic-474/thumb.webp",
+  "card": "images/everkinetic-474/card.webp",
+  "start": "images/everkinetic-474/start.webp",
+  "end": "images/everkinetic-474/end.webp",
+  "between": [
+   "images/everkinetic-474/between-1.webp",
+   "images/everkinetic-474/between-2.webp",
+   "images/everkinetic-474/between-3.webp",
+   "images/everkinetic-474/between-4.webp",
+   "images/everkinetic-474/between-5.webp"
+  ],
+  "animation": "images/everkinetic-474/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "474",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

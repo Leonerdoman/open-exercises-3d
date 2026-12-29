@@ -1,0 +1,360 @@
+{
+ "id": "wger-349",
+ "name": {
+  "en": "Lateral Rows on Cable, One Armed",
+  "es": "Remo lateral en polea a un brazo",
+  "fr": "Tirage latéral à la poulie, à un bras",
+  "de": "Seitheben am Kabel, Einarmig",
+  "it": "Rematore laterale al cavo a un braccio",
+  "pt": "Remada lateral no cabo com um braço"
+ },
+ "steps": {
+  "en": [
+   "Bend forward from the hips, with your knees bent and your back straight.",
+   "Let your arm hang with a slightly bent elbow.",
+   "Breathe out and raise your arm out to the side to shoulder height.",
+   "Squeeze the back of your shoulder for a second.",
+   "Breathe in and lower slowly."
+  ],
+  "es": [
+   "Inclínate hacia delante desde la cadera, con las rodillas flexionadas y la espalda recta.",
+   "Deja el brazo colgando con el codo ligeramente flexionado.",
+   "Suelta el aire y sube el brazo hacia el lado hasta la altura del hombro.",
+   "Aprieta la parte de atrás del hombro un segundo.",
+   "Coge aire y baja despacio."
+  ],
+  "fr": [
+   "Penche-toi en avant depuis les hanches, les genoux fléchis et le dos plat.",
+   "Laisse le bras pendre, le coude légèrement fléchi.",
+   "Expire et lève le bras sur le côté jusqu'à la hauteur de l'épaule.",
+   "Contracte l'arrière de l'épaule pendant une seconde.",
+   "Inspire et redescends lentement."
+  ],
+  "de": [
+   "Beuge dich aus der Hüfte nach vorn, die Knie gebeugt und der Rücken gerade.",
+   "Lass den Arm mit leicht gebeugtem Ellbogen hängen.",
+   "Atme aus und hebe den Arm seitlich bis auf Schulterhöhe.",
+   "Spanne die Rückseite der Schulter eine Sekunde lang an.",
+   "Atme ein und senke den Arm langsam."
+  ],
+  "it": [
+   "Piegati in avanti dai fianchi, con le ginocchia flesse e la schiena dritta.",
+   "Lascia pendere il braccio con il gomito leggermente flesso.",
+   "Espira e solleva il braccio di lato fino all'altezza della spalla.",
+   "Contrai la parte posteriore della spalla per un secondo.",
+   "Inspira e abbassa lentamente."
+  ],
+  "pt": [
+   "Incline-se para a frente a partir do quadril, com os joelhos flexionados e as costas retas.",
+   "Deixe o braço pendurado, com o cotovelo levemente flexionado.",
+   "Expire e eleve o braço para o lado até a altura do ombro.",
+   "Contraia a parte de trás do ombro por um segundo.",
+   "Inspire e abaixe devagar."
+  ]
+ },
+ "description": {
+  "en": "Set cable at waist height, start with arm across your belly and move han over and out too other side, one arm at the time.",
+  "es": "Coloca la polea a la altura de la cintura, comienza con el brazo cruzado sobre el abdomen y desplaza la mano hacia el otro lado y hacia afuera, un brazo cada vez.",
+  "fr": "Réglez la poulie à hauteur de la taille, commencez le bras en travers du ventre puis déplacez la main vers l'autre côté en l'éloignant, un bras à la fois.",
+  "de": "Stelle dich aufrecht neben einem Kabelzug und halte dich mit der einen Hand fest, mit der anderen nimmst du den Kabelgriff. Hebe nun den Arm mit dem Gewicht seitlich, strecke ihn aber nicht aus. Bewege während der Übung nur diesen Arm, schwinge nicht mit und drehe deinen Rumpf auch nicht mit. Auf dem höchsten Punkt machst du 1sek. Pause und gehst dann langsam runter. Wenn deine Hand kurz vor deinem Körper ist, bringst du das Gewicht wieder rauf."
+ },
+ "aliases": {
+  "en": [
+   "Side raises on Cable"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea abajo con un asa individual. Agarra el asa con la mano contraria al lado de la polea y apoya la otra mano en el muslo o la máquina.",
+   "feel": "Notarás el trabajo en la parte de atrás del hombro y en la espalda alta.",
+   "mistakes": [
+    "Girar el tronco",
+    "Subir el brazo con impulso",
+    "Doblar mucho el codo"
+   ],
+   "safety": "Usa poco peso y mantén la espalda recta."
+  },
+  "en": {
+   "setup": "Set the pulley low with a single handle. Hold the handle with the hand on the far side from the pulley and rest the other hand on your thigh or the machine.",
+   "feel": "You should feel it in the back of your shoulder and your upper back.",
+   "mistakes": [
+    "Twisting the torso",
+    "Swinging the arm up",
+    "Bending the elbow a lot"
+   ],
+   "safety": "Use light weight and keep your back straight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.7
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "traps_middle": 0.7,
+   "rhomboids": 0.6,
+   "teres_minor": 0.6,
+   "traps_lower": 0.4,
+   "delt_side": 0.3,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [
+  "wger-1378",
+  "everkinetic-152",
+  "wger-1745"
+ ],
+ "alternatives": [
+  "everkinetic-164",
+  "wger-348",
+  "everkinetic-109",
+  "wger-572",
+  "wger-571",
+  "wger-567"
+ ],
+ "images": {
+  "width": 616,
+  "height": 486,
+  "thumb": "images/wger-349/thumb.webp",
+  "card": "images/wger-349/card.webp",
+  "start": "images/wger-349/start.webp",
+  "end": "images/wger-349/end.webp",
+  "between": [
+   "images/wger-349/between-1.webp",
+   "images/wger-349/between-2.webp",
+   "images/wger-349/between-3.webp",
+   "images/wger-349/between-4.webp",
+   "images/wger-349/between-5.webp"
+  ],
+  "animation": "images/wger-349/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "349",
+  "uuid": "57263316-6f34-4539-952b-b07e09bac3ba",
+  "url": "https://wger.de/en/exercise/349/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/349/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/349/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/349/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

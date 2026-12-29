@@ -1,0 +1,315 @@
+{
+ "id": "wger-1889",
+ "name": {
+  "en": "Decline Bench Leg Raise",
+  "es": "Elevación de piernas en banco declinado",
+  "fr": "Relevé de jambes sur banc décliné",
+  "de": "Beinheben auf der Schrägbank",
+  "it": "Sollevamento gambe su panca declinata",
+  "pt": "Elevação de pernas no banco declinado"
+ },
+ "steps": {
+  "en": [
+   "Lie on a decline bench with your head at the top end and grip the handles.",
+   "Extend your legs fully, keeping them slightly raised to engage your core.",
+   "Raise your legs towards the ceiling using your abs, not momentum, and pause at the top, contracting your lower abs.",
+   "Lower your legs slowly to the starting position with control."
+  ],
+  "es": [
+   "Túmbate en un banco declinado con la cabeza en el extremo alto y agarra las asas.",
+   "Extiende las piernas por completo, manteniéndolas ligeramente elevadas para activar el abdomen.",
+   "Sube las piernas hacia el techo usando los abdominales, no el impulso, y haz una pausa arriba contrayendo el abdomen bajo.",
+   "Baja las piernas despacio a la posición inicial con control."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc décliné, la tête du côté haut, et saisis les poignées.",
+   "Tends complètement les jambes en les gardant légèrement surélevées pour engager les abdominaux.",
+   "Monte les jambes vers le plafond avec les abdominaux, sans élan, et marque une pause en haut en contractant le bas des abdominaux.",
+   "Redescends lentement les jambes à la position de départ en contrôlant le mouvement."
+  ],
+  "de": [
+   "Lege dich auf eine Negativbank, der Kopf am oberen Ende, und greife die Griffe.",
+   "Strecke die Beine vollständig und halte sie leicht angehoben, um den Rumpf zu aktivieren.",
+   "Hebe die Beine mit der Bauchmuskulatur Richtung Decke, nicht mit Schwung, und halte oben kurz inne, dabei spannst du den unteren Bauch an.",
+   "Senke die Beine langsam und kontrolliert zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Sdraiati su una panca declinata con la testa dalla parte alta e impugna le maniglie.",
+   "Estendi completamente le gambe, tenendole leggermente sollevate per attivare il core.",
+   "Solleva le gambe verso il soffitto usando gli addominali, non lo slancio, e fai una pausa in alto contraendo gli addominali bassi.",
+   "Abbassa lentamente le gambe alla posizione di partenza con controllo."
+  ],
+  "pt": [
+   "Deite-se em um banco declinado com a cabeça na extremidade mais alta e segure as empunhaduras.",
+   "Estenda totalmente as pernas, mantendo-as levemente elevadas para ativar o abdômen.",
+   "Levante as pernas em direção ao teto usando o abdômen, e não o impulso, e faça uma pausa no alto contraindo o abdômen inferior.",
+   "Baixe as pernas devagar até a posição inicial, com controle."
+  ]
+ },
+ "description": {
+  "en": "Setup: Lie on a decline bench with your head at the top and grip the handles.\nThe Start: Extend legs fully, keeping them slightly elevated to engage your core.\nThe Lift: Raise your legs toward the ceiling using your abs, not momentum.\nThe Squeeze: Pause and contract your lower abdominals at the top.\nThe Return: Lower your legs slowly to the starting position with control.",
+  "es": "Preparación: Túmbate en un banco declinado con la cabeza en la parte superior y agarra las empuñaduras.\nEl inicio: Estira las piernas por completo, manteniéndolas ligeramente elevadas para activar el core.\nLa elevación: Eleva las piernas hacia el techo usando los abdominales, no el impulso.\nLa contracción: Haz una pausa y contrae la parte baja de los abdominales en la parte superior.\nEl retorno: Baja las piernas lentamente a la posición inicial con control.",
+  "fr": "Installation : Allongez-vous sur un banc décliné, la tête en haut, et saisissez les poignées.\nLe départ : Tendez complètement les jambes en les gardant légèrement surélevées pour engager la sangle abdominale.\nLa montée : Soulevez vos jambes vers le plafond à l'aide des abdominaux, sans utiliser l'élan.\nLa contraction : Marquez une pause et contractez le bas des abdominaux en position haute.\nLe retour : Abaissez lentement vos jambes vers la position de départ en gardant le contrôle.",
+  "de": "Aufbau: Lege dich auf eine Schrägbank, mit dem Kopf am oberen Ende, und greife die Griffe.\nDer Start: Strecke die Beine vollständig und halte sie leicht angehoben, um deinen Rumpf zu aktivieren.\nDas Anheben: Hebe deine Beine in Richtung Decke, indem du die Bauchmuskulatur einsetzt, nicht den Schwung.\nDas Anspannen: Halte kurz inne und ziehe oben deine untere Bauchmuskulatur zusammen.\nDie Rückführung: Senke deine Beine langsam und kontrolliert in die Ausgangsposition."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "glutes",
+   "adductors"
+  ],
+  "groups": {
+   "quads": 1,
+   "abs": 0.8,
+   "obliques": 0.5,
+   "glutes": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "iliopsoas": 1,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "rectus_femoris": 0.6,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "sartorius": 0.3,
+   "tfl": 0.3,
+   "transversus_abdominis": 0.3,
+   "adductor_longus": 0.2,
+   "pectineus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg raise"
+ },
+ "similar": [
+  "wger-171",
+  "wger-976",
+  "wger-427",
+  "wger-1377"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 615,
+  "height": 573,
+  "thumb": "images/wger-1889/thumb.webp",
+  "card": "images/wger-1889/card.webp",
+  "start": "images/wger-1889/start.webp",
+  "end": "images/wger-1889/end.webp",
+  "between": [
+   "images/wger-1889/between-1.webp",
+   "images/wger-1889/between-2.webp",
+   "images/wger-1889/between-3.webp",
+   "images/wger-1889/between-4.webp",
+   "images/wger-1889/between-5.webp"
+  ],
+  "animation": "images/wger-1889/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1889",
+  "uuid": "9ac4813e-79a6-4a4d-ab93-9cfa5bf7b8fa",
+  "url": "https://wger.de/en/exercise/1889/view/",
+  "author": "nishant0712 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1889/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1889/view/"
+    }
+   }
+  }
+ }
+}

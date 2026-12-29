@@ -1,0 +1,314 @@
+{
+ "id": "everkinetic-468",
+ "name": {
+  "en": "Lying Leg Curl Machine",
+  "es": "Curl femoral tumbado",
+  "fr": "Leg curl allongé à la machine",
+  "de": "Beinbeugen liegend an der Maschine",
+  "it": "Leg curl sdraiato alla macchina",
+  "pt": "Mesa flexora"
+ },
+ "steps": {
+  "en": [
+   "Lie face down with your heels under the roller and hold the grips.",
+   "Keep your hips on the bench and your legs almost straight.",
+   "Breathe out and bend your knees, bringing your heels towards your glutes.",
+   "Pause briefly at the top and lower slowly while breathing in."
+  ],
+  "es": [
+   "Túmbate boca abajo con los talones bajo el rodillo y agarra las asas.",
+   "Mantén las caderas pegadas al banco y las piernas casi estiradas.",
+   "Suelta el aire y dobla las rodillas llevando los talones hacia los glúteos.",
+   "Pausa breve arriba y baja despacio mientras coges aire."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre, les talons sous le rouleau, et tiens les poignées.",
+   "Garde les hanches sur le banc et les jambes presque tendues.",
+   "Expire et fléchis les genoux en amenant les talons vers les fessiers.",
+   "Marque une brève pause en haut et redescends lentement en inspirant."
+  ],
+  "de": [
+   "Lege dich auf den Bauch, die Fersen unter der Rolle, und halte die Griffe.",
+   "Halte die Hüfte auf der Bank und die Beine fast gestreckt.",
+   "Atme aus und beuge die Knie, dabei führst du die Fersen Richtung Gesäß.",
+   "Halte oben kurz inne und senke langsam ab, während du einatmest."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù con i talloni sotto il rullo e impugna le maniglie.",
+   "Tieni i fianchi sulla panca e le gambe quasi tese.",
+   "Espira e piega le ginocchia, portando i talloni verso i glutei.",
+   "Fai una breve pausa in alto e scendi lentamente inspirando."
+  ],
+  "pt": [
+   "Deite-se de bruços com os calcanhares sob o rolo e segure as empunhaduras.",
+   "Mantenha o quadril no banco e as pernas quase estendidas.",
+   "Expire e dobre os joelhos, levando os calcanhares em direção aos glúteos.",
+   "Faça uma breve pausa no alto e desça devagar enquanto inspira."
+  ]
+ },
+ "description": {
+  "en": "Lie face down on a leg curl machine and place your heels under the roller pad. Grasp the grips with your hands for support and slowly curl your ankles up towards your back. Hold for a moment and then return to starting position. Repeat."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el rodillo para que quede justo encima de los talones. Las rodillas deben quedar al borde del banco.",
+   "feel": "En la parte de atrás del muslo (isquios).",
+   "mistakes": [
+    "Levantar las caderas del banco.",
+    "Dar tirones con mucho peso.",
+    "Dejar caer el peso al bajar."
+   ],
+   "safety": "Baja siempre con control y no estires las rodillas de golpe."
+  },
+  "en": {
+   "setup": "Set the roller just above your heels. Your knees should be at the edge of the bench.",
+   "feel": "In the back of your thighs (hamstrings).",
+   "mistakes": [
+    "Lifting your hips off the bench.",
+    "Jerking with too much weight.",
+    "Dropping the weight on the way down."
+   ],
+   "safety": "Always lower with control and do not snap your knees straight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "calves": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "gastrocnemius": 0.3,
+   "popliteus": 0.18,
+   "plantaris": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_curl",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg curl"
+ },
+ "similar": [
+  "everkinetic-474",
+  "everkinetic-477",
+  "wger-367",
+  "wger-366",
+  "wger-365"
+ ],
+ "alternatives": [
+  "wger-1392",
+  "everkinetic-892",
+  "everkinetic-462",
+  "everkinetic-459"
+ ],
+ "images": {
+  "width": 618,
+  "height": 440,
+  "thumb": "images/everkinetic-468/thumb.webp",
+  "card": "images/everkinetic-468/card.webp",
+  "start": "images/everkinetic-468/start.webp",
+  "end": "images/everkinetic-468/end.webp",
+  "between": [
+   "images/everkinetic-468/between-1.webp",
+   "images/everkinetic-468/between-2.webp",
+   "images/everkinetic-468/between-3.webp",
+   "images/everkinetic-468/between-4.webp",
+   "images/everkinetic-468/between-5.webp"
+  ],
+  "animation": "images/everkinetic-468/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "468",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "id": "everkinetic-305",
+ "name": {
+  "en": "Machine Bench Press",
+  "es": "Press de banca en máquina",
+  "fr": "Développé couché à la machine",
+  "de": "Bankdrücken an der Maschine",
+  "it": "Panca piana alla macchina",
+  "pt": "Supino na máquina"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back and head against the pad and grip the handles at chest height.",
+   "Keep your elbows slightly below shoulder height and your feet firm.",
+   "Breathe out and press forward until your arms are straight without locking your elbows.",
+   "Pause briefly and return slowly while breathing in."
+  ],
+  "es": [
+   "Siéntate con la espalda y la cabeza apoyadas y agarra las asas a la altura del pecho.",
+   "Mantén los codos algo por debajo de los hombros y los pies firmes.",
+   "Suelta el aire y empuja hacia delante hasta estirar los brazos sin bloquear los codos.",
+   "Pausa breve y vuelve despacio mientras coges aire."
+  ],
+  "fr": [
+   "Assieds-toi, le dos et la tête contre le dossier, et attrape les poignées à hauteur de poitrine.",
+   "Garde les coudes légèrement sous la hauteur des épaules et les pieds bien stables.",
+   "Expire et pousse vers l'avant jusqu'à ce que tes bras soient tendus, sans verrouiller les coudes.",
+   "Marque une courte pause et reviens lentement en inspirant."
+  ],
+  "de": [
+   "Setze dich mit Rücken und Kopf an das Polster und greife die Griffe auf Brusthöhe.",
+   "Halte die Ellbogen leicht unterhalb der Schulterhöhe und die Füße fest.",
+   "Atme aus und drücke nach vorn, bis deine Arme gestreckt sind, ohne die Ellbogen durchzudrücken.",
+   "Halte kurz inne und führe die Griffe langsam zurück, während du einatmest."
+  ],
+  "it": [
+   "Siediti con la schiena e la testa contro l'imbottitura e impugna le maniglie all'altezza del petto.",
+   "Tieni i gomiti leggermente sotto l'altezza delle spalle e i piedi saldi.",
+   "Espira e spingi in avanti finché le braccia sono tese, senza bloccare i gomiti.",
+   "Fai una breve pausa e ritorna lentamente inspirando."
+  ],
+  "pt": [
+   "Sente-se com as costas e a cabeça apoiadas no encosto e segure as pegadas na altura do peito.",
+   "Mantenha os cotovelos um pouco abaixo da altura dos ombros e os pés firmes.",
+   "Expire e empurre para a frente até os braços ficarem estendidos, sem travar os cotovelos.",
+   "Faça uma pausa breve e volte devagar enquanto inspira."
+  ]
+ },
+ "description": {
+  "en": "Adjust the machine so that you are sitting with the bars at chest height. Place your hands on the bars and place your feet on the foot rest. Press out, extending your arms as far as possible in a steady motion. Pause for a moment and then return slowly to starting position."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el asiento para que las asas queden a la altura del pecho. Apoya la espalda en el respaldo y los pies en el suelo o reposapiés.",
+   "feel": "En el pecho, el hombro y la parte de atrás del brazo.",
+   "mistakes": [
+    "Despegar la espalda del respaldo.",
+    "Encoger los hombros.",
+    "Dejar caer el peso al volver."
+   ],
+   "safety": "No dejes que los codos vayan muy atrás al volver."
+  },
+  "en": {
+   "setup": "Adjust the seat so the handles are at chest height. Put your back on the pad and your feet on the floor or footrest.",
+   "feel": "In your chest, shoulders and the back of your arms.",
+   "mistakes": [
+    "Lifting your back off the pad.",
+    "Shrugging your shoulders.",
+    "Dropping the weight on the way back."
+   ],
+   "safety": "Do not let your elbows go far back on the way in."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "chest_press",
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "wger-539",
+  "wger-1773",
+  "everkinetic-312",
+  "everkinetic-362",
+  "everkinetic-282",
+  "everkinetic-238",
+  "everkinetic-350",
+  "wger-1831"
+ ],
+ "alternatives": [
+  "everkinetic-343",
+  "wger-73",
+  "everkinetic-355",
+  "wger-538",
+  "wger-537",
+  "everkinetic-358"
+ ],
+ "images": {
+  "width": 489,
+  "height": 612,
+  "thumb": "images/everkinetic-305/thumb.webp",
+  "card": "images/everkinetic-305/card.webp",
+  "start": "images/everkinetic-305/start.webp",
+  "end": "images/everkinetic-305/end.webp",
+  "between": [
+   "images/everkinetic-305/between-1.webp",
+   "images/everkinetic-305/between-2.webp",
+   "images/everkinetic-305/between-3.webp",
+   "images/everkinetic-305/between-4.webp",
+   "images/everkinetic-305/between-5.webp"
+  ],
+  "animation": "images/everkinetic-305/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "305",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

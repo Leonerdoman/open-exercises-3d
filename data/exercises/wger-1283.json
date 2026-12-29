@@ -1,0 +1,320 @@
+{
+ "id": "wger-1283",
+ "name": {
+  "en": "Incline Chest-Supported Dumbbell Row",
+  "es": "Remo con mancuernas en banco inclinado con apoyo en el pecho",
+  "fr": "Rowing avec haltères incliné, poitrine soutenue",
+  "de": "Schrägbank-Kurzhantelrudern mit Brustauflage",
+  "it": "Rematore con manubri su panca inclinata, petto appoggiato",
+  "pt": "Remada com halteres no banco inclinado com apoio no peito"
+ },
+ "steps": {
+  "en": [
+   "Set an adjustable bench to a 45-degree angle and lie on your stomach with your head just above the top edge.",
+   "Hold a dumbbell in each hand with good posture: core and lats engaged and shoulders neutral.",
+   "Row the dumbbells towards the top of your stomach and squeeze your back at the top of the movement.",
+   "Lower the dumbbells back to the starting position and repeat."
+  ],
+  "es": [
+   "Ajusta un banco regulable a 45 grados y túmbate boca abajo sobre él, con la cabeza justo por encima del borde superior.",
+   "Sujeta una mancuerna en cada mano con buena postura: abdomen y dorsales activados y hombros neutros.",
+   "Rema con las mancuernas hacia la parte alta del abdomen y aprieta la espalda arriba.",
+   "Baja las mancuernas a la posición inicial y repite."
+  ],
+  "fr": [
+   "Règle un banc réglable à 45 degrés et allonge-toi dessus sur le ventre, la tête juste au-dessus du bord supérieur.",
+   "Tiens un haltère dans chaque main avec une bonne posture : abdominaux et dorsaux engagés, épaules neutres.",
+   "Tire les haltères vers le haut du ventre et serre le dos en haut du mouvement.",
+   "Redescends les haltères à la position de départ et recommence."
+  ],
+  "de": [
+   "Stelle eine verstellbare Bank auf 45 Grad und lege dich bäuchlings darauf, der Kopf ragt knapp über die Oberkante.",
+   "Nimm in jede Hand eine Kurzhantel und achte auf eine gute Haltung: Körpermitte und Latissimus aktiv, Schultern neutral.",
+   "Rudere die Kurzhanteln zum oberen Bauch und drücke oben den Rücken zusammen.",
+   "Senke die Kurzhanteln zurück in die Ausgangsposition und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Regola una panca regolabile a 45 gradi e sdraiati a pancia in giù, con la testa appena sopra il bordo superiore.",
+   "Prendi un manubrio per mano con una buona postura: addome e dorsali attivi e spalle neutre.",
+   "Rema con i manubri verso la parte alta dello stomaco e contrai la schiena in alto.",
+   "Abbassa i manubri alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Ajuste um banco regulável em 45 graus e deite-se de bruços nele, com a cabeça um pouco acima da borda superior.",
+   "Segure um halter em cada mão com boa postura: abdômen e dorsais ativados e ombros neutros.",
+   "Reme os halteres em direção à parte superior do abdômen e contraia as costas no alto.",
+   "Abaixe os halteres até a posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Set up an adjustable bench at a 45-degree angle.\nLay on your stomach with your head hanging just above the edge of the bench.\nGrab a dumbbell in each hand and set up with a good posture – core and lats engaged and shoulders neutral.\nRow the dumbbells toward the top of the stomach and squeeze the back at the top of the rep.\nFinally, lower the dumbbells back to the starting position and repeat until all reps are completed.",
+  "es": "Coloca un banco ajustable en un ángulo de 45 grados.\nTúmbate boca abajo con la cabeza colgando justo por encima del borde del banco.\nAgarra una mancuerna en cada mano y colócate con una buena postura: el core y los dorsales activados y los hombros neutros.\nRema las mancuernas hacia la parte superior del abdomen y aprieta la espalda en la parte alta de la repetición.\nPor último, baja las mancuernas de nuevo a la posición inicial y repite hasta completar todas las repeticiones.",
+  "fr": "Réglez un banc inclinable à un angle de 45 degrés.\nAllongez-vous sur le ventre, la tête juste au-dessus du bord du banc.\nSaisissez un haltère dans chaque main et installez-vous avec une bonne posture : la sangle abdominale et le grand dorsal engagés, les épaules en position neutre.\nTirez les haltères vers le haut de l'abdomen et contractez le dos au sommet de la répétition.\nEnfin, redescendez les haltères à la position de départ et répétez jusqu'à avoir effectué toutes les répétitions.",
+  "de": "Stelle eine verstellbare Bank in einem 45-Grad-Winkel ein.\nLege dich auf den Bauch, sodass dein Kopf knapp über die Kante der Bank ragt.\nGreife in jede Hand eine Kurzhantel und nimm eine gute Haltung ein, mit angespannter Rumpf- und Latissimusmuskulatur und neutralen Schultern.\nRudere die Kurzhanteln zum oberen Bauch hin und spanne den Rücken am oberen Punkt der Wiederholung an.\nSenke schließlich die Kurzhanteln zurück in die Ausgangsposition und wiederhole, bis alle Wiederholungen abgeschlossen sind."
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "finger_flexors": 0.3,
+   "traps_upper": 0.3,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps",
+    "upper_back",
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "row"
+ },
+ "similar": [],
+ "alternatives": [
+  "wger-152",
+  "wger-919"
+ ],
+ "images": {
+  "width": 548,
+  "height": 607,
+  "thumb": "images/wger-1283/thumb.webp",
+  "card": "images/wger-1283/card.webp",
+  "start": "images/wger-1283/start.webp",
+  "end": "images/wger-1283/end.webp",
+  "between": [
+   "images/wger-1283/between-1.webp",
+   "images/wger-1283/between-2.webp",
+   "images/wger-1283/between-3.webp",
+   "images/wger-1283/between-4.webp",
+   "images/wger-1283/between-5.webp"
+  ],
+  "animation": "images/wger-1283/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1283",
+  "uuid": "51a2d520-b510-4b6e-bd65-9fc40365e8de",
+  "url": "https://wger.de/en/exercise/1283/view/",
+  "author": "carlos3c (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1283/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1283/view/"
+    }
+   }
+  }
+ }
+}

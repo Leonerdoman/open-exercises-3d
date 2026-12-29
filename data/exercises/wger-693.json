@@ -1,0 +1,366 @@
+{
+ "id": "wger-693",
+ "name": {
+  "en": "Upright Row, SZ-bar",
+  "es": "Remo al Menton",
+  "fr": "Tirage menton, barre EZ",
+  "de": "Rudern Aufrecht ß-Stange",
+  "it": "Tirate al mento con barra EZ",
+  "pt": "Remada alta com barra EZ"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and hold an EZ bar with an overhand grip in front of your thighs, arms extended.",
+   "Lift the bar close to your body up to your chin.",
+   "Let your elbows point out so that at the top they form a V.",
+   "Pause briefly at the top, then lower the bar slowly and repeat."
+  ],
+  "es": [
+   "Colócate de pie con los pies a la anchura de los hombros y agarra una barra Z con agarre prono delante de los muslos, con los brazos estirados.",
+   "Sube la barra pegada al cuerpo hasta la barbilla.",
+   "Deja que los codos apunten hacia fuera, de modo que arriba formen una V.",
+   "Haz una breve pausa arriba, baja la barra despacio y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules, et saisis une barre EZ en pronation devant les cuisses, les bras tendus.",
+   "Monte la barre près du corps jusqu'au menton.",
+   "Laisse les coudes pointer vers l'extérieur pour qu'ils forment un V en haut.",
+   "Marque une courte pause en haut, redescends lentement la barre et recommence."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin und greife eine SZ-Stange im Obergriff vor den Oberschenkeln, die Arme sind gestreckt.",
+   "Ziehe die Stange nah am Körper bis zum Kinn nach oben.",
+   "Lass die Ellbogen nach außen zeigen, sodass sie oben ein V bilden.",
+   "Halte oben kurz inne, senke die Stange dann langsam ab und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza delle spalle e impugna un bilanciere EZ in presa prona davanti alle cosce, con le braccia distese.",
+   "Solleva il bilanciere vicino al corpo fino al mento.",
+   "Lascia che i gomiti puntino verso l'esterno, in modo che in alto formino una V.",
+   "Fai una breve pausa in alto, abbassa lentamente il bilanciere e ripeti."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e segure uma barra EZ com pegada pronada na frente das coxas, com os braços estendidos.",
+   "Suba a barra rente ao corpo até o queixo.",
+   "Deixe os cotovelos apontarem para fora, de modo que no alto formem um V.",
+   "Faça uma breve pausa no alto, abaixe a barra devagar e repita."
+  ]
+ },
+ "description": {
+  "en": "Stand straight, your feet are shoulder-width apart. Hold the SZ-bar with an overhand grip on your thighs, the arms are stretched. Lift the bar close to the body till your chin. The elbows point out so that at the highest point they form a V. Make here a short pause before going slowly down and repeating the movement.",
+  "es": "Separamos las piernas a la distancia de los hombros. Cogemos la barra con agarre Prono, siendo el agarre ancho a la altura de los hombros por lo menos.(explicaremos en los errores comunes el porque de este agarre). Elevamos la barra hacia el mentón pero sin llegar a tocarlo, aguantamos 1 segundo y volvemos a bajar de forma controlada. La espalda siempre recta y sin ningún tipo de balanceo corporal.",
+  "fr": "Tenez-vous bien droit, les pieds écartés de la largeur des épaules. Tenez la barre EZ en prise pronation contre vos cuisses, les bras tendus. Soulevez la barre près du corps jusqu'à votre menton. Les coudes pointent vers l'extérieur de sorte qu'au point le plus haut ils forment un V. Marquez ici une courte pause avant de redescendre lentement et de répéter le mouvement.",
+  "de": "Stelle dich gerade hin, die Füße etwa schulterbreit. Halte die ß-Stange mit einem Obergriff vor den Oberschenkel, die Arme ausgestreckt. Ziehe dann die Stange dicht am Körper hoch, bis etwa zum Kinn. Die Ellenbogen zeigen nach oben, so, dass in der höchsten Position die Arme ein leichtes V machen. Mache nach Möglichkeit hier eine kurze Pause und gehe dann langsam wieder runter."
+ },
+ "aliases": {
+  "fr": [
+   "Rowing menton"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Pull the weight till your chin",
+   "Make a rather narrow grip"
+  ],
+  "de": [
+   "Arme hochziehen bis zum Kinn",
+   "Eher einen engen Griff machen"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps",
+   "forearms",
+   "chest"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.9,
+   "biceps": 0.4,
+   "forearms": 0.4,
+   "chest": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "traps_upper": 0.9,
+   "delt_front": 0.6,
+   "supraspinatus": 0.5,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "brachioradialis": 0.4,
+   "traps_middle": 0.4,
+   "infraspinatus": 0.3,
+   "levator_scapulae": 0.3,
+   "serratus_anterior": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "traps"
+   ],
+   "secondary": [
+    "biceps"
+   ]
+  }
+ },
+ "equipment": [
+  "ez_bar"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "upright row"
+ },
+ "similar": [
+  "wger-691",
+  "wger-418",
+  "everkinetic-79",
+  "everkinetic-72",
+  "everkinetic-170"
+ ],
+ "alternatives": [
+  "wger-694",
+  "wger-1835",
+  "wger-822",
+  "wger-1227"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-693/thumb.webp",
+  "card": "images/wger-693/card.webp",
+  "start": "images/wger-693/start.webp",
+  "end": "images/wger-693/end.webp",
+  "between": [
+   "images/wger-693/between-1.webp",
+   "images/wger-693/between-2.webp",
+   "images/wger-693/between-3.webp",
+   "images/wger-693/between-4.webp",
+   "images/wger-693/between-5.webp"
+  ],
+  "animation": "images/wger-693/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "693",
+  "uuid": "5d40c67d-be59-4092-9c9c-301ca5310e2b",
+  "url": "https://wger.de/en/exercise/693/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/693/view/"
+    }
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/693/view/"
+   }
+  }
+ }
+}

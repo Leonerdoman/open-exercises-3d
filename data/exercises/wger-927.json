@@ -1,0 +1,298 @@
+{
+ "id": "wger-927",
+ "name": {
+  "en": "Suspended crossess",
+  "es": "flexiones en TRX",
+  "fr": "Écartés suspendus au TRX",
+  "de": "Fliegende am TRX",
+  "it": "Croci in sospensione",
+  "pt": "Crucifixo suspenso no TRX"
+ },
+ "steps": {
+  "en": [
+   "Hold the handles of the TRX and lean forward with your body in a straight line and your arms extended in front of you.",
+   "Open your arms out to the sides in a wide arc while your chest lowers.",
+   "Squeeze your chest to bring your hands back together in front of you.",
+   "Keep your core tight throughout the exercise."
+  ],
+  "es": [
+   "Sujeta las asas del TRX e inclínate hacia delante con el cuerpo en línea recta y los brazos extendidos delante de ti.",
+   "Abre los brazos hacia los lados en un arco amplio mientras el pecho desciende.",
+   "Aprieta el pecho para juntar de nuevo las manos delante de ti.",
+   "Mantén el abdomen firme durante todo el ejercicio."
+  ],
+  "fr": [
+   "Saisis les poignées du TRX et penche-toi en avant, le corps bien aligné, les bras tendus devant toi.",
+   "Ouvre les bras sur les côtés en un large arc pendant que la poitrine descend.",
+   "Contracte les pectoraux pour ramener les mains l'une vers l'autre devant toi.",
+   "Garde les abdominaux gainés pendant tout l'exercice."
+  ],
+  "de": [
+   "Greife die TRX-Griffe und lehne dich nach vorn, der Körper bildet eine gerade Linie und die Arme sind vor dir gestreckt.",
+   "Öffne die Arme in einem weiten Bogen zur Seite, während die Brust absinkt.",
+   "Spanne die Brust an, um die Hände wieder vor dir zusammenzuführen.",
+   "Halte die Körpermitte während der ganzen Übung angespannt."
+  ],
+  "it": [
+   "Impugna le maniglie del TRX e inclinati in avanti con il corpo in linea retta e le braccia distese davanti a te.",
+   "Apri le braccia ai lati in un ampio arco mentre il petto si abbassa.",
+   "Contrai il petto per riportare le mani una verso l'altra davanti a te.",
+   "Mantieni l'addome contratto per tutto l'esercizio."
+  ],
+  "pt": [
+   "Segure as alças do TRX e incline-se para a frente com o corpo em linha reta e os braços estendidos à sua frente.",
+   "Abra os braços para os lados em um arco amplo enquanto o peito desce.",
+   "Contraia o peito para juntar as mãos novamente à sua frente.",
+   "Mantenha o abdômen firme durante todo o exercício."
+  ]
+ },
+ "description": {
+  "en": "Suspension exercise with trx for chest training",
+  "es": "Las flexiones de brazos en TRX añaden un componente de inestabilidad que hará que tus hombros y tus pectorales trabajen de manera diferente. Puedes hacer que el ejercicio sea más o menos intenso colocando tu cuerpo más paralelo o menos al suelo. Evita que tus brazos rocen con las cuerdas porque puede que no lo notes mientras entrenas, pero podrás tener rozaduras y moratones después.",
+  "it": "Esercizio di sospensione con trx per l'allenamento del torace"
+ },
+ "aliases": {
+  "en": [
+   "croci",
+   "sospensione",
+   "trx"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4,
+   "abs": 0.3,
+   "obliques": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "serratus_anterior": 0.4,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "biceps_brachii": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "suspended fly"
+ },
+ "similar": [
+  "wger-926",
+  "wger-925",
+  "wger-454",
+  "wger-1902",
+  "wger-129",
+  "everkinetic-321",
+  "everkinetic-302"
+ ],
+ "alternatives": [
+  "wger-308",
+  "wger-238",
+  "wger-237",
+  "wger-1922",
+  "wger-186",
+  "wger-185"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-927/thumb.webp",
+  "card": "images/wger-927/card.webp",
+  "start": "images/wger-927/start.webp",
+  "end": "images/wger-927/end.webp",
+  "between": [
+   "images/wger-927/between-1.webp",
+   "images/wger-927/between-2.webp",
+   "images/wger-927/between-3.webp",
+   "images/wger-927/between-4.webp",
+   "images/wger-927/between-5.webp"
+  ],
+  "animation": "images/wger-927/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "927",
+  "uuid": "e0d9e9ef-09ee-4d26-9504-622093810414",
+  "url": "https://wger.de/en/exercise/927/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/927/view/"
+   }
+  }
+ }
+}

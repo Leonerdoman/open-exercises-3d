@@ -1,0 +1,306 @@
+{
+ "id": "everkinetic-318",
+ "name": {
+  "en": "One Arm Barbell Floor Press",
+  "es": "Press de suelo a un brazo con barra",
+  "fr": "Développé au sol à un bras avec barre",
+  "de": "Einarmiges Floor Press mit Langhantel",
+  "it": "Floor press a un braccio con bilanciere",
+  "pt": "Supino no chão com um braço e barra"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back on the floor with your knees bent and your feet firmly on the floor.",
+   "Draw in your abs and tighten your lats and glutes.",
+   "Have a partner hand you the bar and hold it in one hand with an overhand grip, your upper arm parallel to the floor.",
+   "Press the bar up until your arm is fully straight, then return to the starting position.",
+   "Complete your reps, then switch arms."
+  ],
+  "es": [
+   "Túmbate boca arriba en el suelo con las rodillas flexionadas y los pies firmes en el suelo.",
+   "Mete el abdomen y contrae los dorsales y los glúteos.",
+   "Pide a un compañero que te pase la barra y sujétala con una mano con agarre pronado, con la parte alta del brazo paralela al suelo.",
+   "Empuja la barra hacia arriba hasta estirar el brazo por completo y vuelve a la posición inicial.",
+   "Completa las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos au sol, les genoux fléchis et les pieds bien posés au sol.",
+   "Rentre le ventre et contracte les dorsaux et les fessiers.",
+   "Demande à un partenaire de te passer la barre et tiens-la d'une main en prise pronation, le haut du bras parallèle au sol.",
+   "Pousse la barre vers le haut jusqu'à ce que ton bras soit complètement tendu, puis reviens à la position de départ.",
+   "Termine tes répétitions, puis change de bras."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken auf den Boden, die Knie gebeugt und die Füße fest auf dem Boden.",
+   "Ziehe den Bauch ein und spanne Latissimus und Gesäß an.",
+   "Lass dir von einem Partner die Stange reichen und halte sie mit einer Hand im Obergriff, den Oberarm parallel zum Boden.",
+   "Drücke die Stange nach oben, bis dein Arm vollständig gestreckt ist, und kehre dann in die Ausgangsposition zurück.",
+   "Beende deine Wiederholungen und wechsle dann den Arm."
+  ],
+  "it": [
+   "Sdraiati supino a terra con le ginocchia flesse e i piedi ben appoggiati al suolo.",
+   "Tira dentro l'addome e contrai dorsali e glutei.",
+   "Fatti passare il bilanciere da un compagno e tienilo con una mano in presa prona, con la parte alta del braccio parallela al suolo.",
+   "Spingi il bilanciere verso l'alto finché il braccio è completamente teso, poi torna alla posizione di partenza.",
+   "Completa le ripetizioni, poi cambia braccio."
+  ],
+  "pt": [
+   "Deite-se de costas no chão, com os joelhos flexionados e os pés firmes no chão.",
+   "Contraia o abdômen e ative os dorsais e os glúteos.",
+   "Peça a um parceiro que lhe passe a barra e segure-a com uma mão em pegada pronada, com a parte superior do braço paralela ao chão.",
+   "Empurre a barra para cima até o braço ficar totalmente estendido e volte à posição inicial.",
+   "Complete as repetições e depois troque de braço."
+  ]
+ },
+ "description": {
+  "en": "Lie flat on your back with your knees bent and your feet firmly on the floor. Draw in your abs and contract your lats, and glutes. Have your partner hand you the bar and with your bicep parallel to the floor lift and extend your arm fully so it is straight. Return to the starting position. Complete reps and switch arms."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "everkinetic-238",
+  "wger-538",
+  "wger-73",
+  "everkinetic-358",
+  "everkinetic-279",
+  "everkinetic-362",
+  "wger-185"
+ ],
+ "alternatives": [
+  "everkinetic-312",
+  "wger-1902",
+  "everkinetic-350",
+  "everkinetic-305"
+ ],
+ "images": {
+  "width": 619,
+  "height": 412,
+  "thumb": "images/everkinetic-318/thumb.webp",
+  "card": "images/everkinetic-318/card.webp",
+  "start": "images/everkinetic-318/start.webp",
+  "end": "images/everkinetic-318/end.webp",
+  "between": [
+   "images/everkinetic-318/between-1.webp",
+   "images/everkinetic-318/between-2.webp",
+   "images/everkinetic-318/between-3.webp",
+   "images/everkinetic-318/between-4.webp",
+   "images/everkinetic-318/between-5.webp"
+  ],
+  "animation": "images/everkinetic-318/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "318",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

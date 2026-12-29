@@ -1,0 +1,335 @@
+{
+ "id": "wger-94",
+ "name": {
+  "en": "Biceps Curls With SZ-bar",
+  "es": "Curl de biceps con barra Z",
+  "fr": "Curl biceps avec barre SZ",
+  "de": "Bizeps Curls Mit SZ-Stange",
+  "it": "Curl bicipiti con barra EZ",
+  "pt": "Rosca de bíceps com barra EZ"
+ },
+ "steps": {
+  "en": [
+   "Stand with your back straight and your shoulders slightly back, holding an EZ bar shoulder-width apart, arms extended.",
+   "Bend your arms and curl the bar up with a quick movement.",
+   "Without pausing, lower the bar with a slow, controlled movement.",
+   "Do not let your body swing and keep your elbows still, so that your biceps do all the work."
+  ],
+  "es": [
+   "Colócate de pie con la espalda recta y los hombros ligeramente hacia atrás, sujetando una barra Z a la anchura de los hombros y con los brazos estirados.",
+   "Flexiona los brazos y sube la barra con un movimiento rápido.",
+   "Sin hacer pausa, baja la barra con un movimiento lento y controlado.",
+   "No dejes que el cuerpo se balancee y mantén los codos quietos, para que el trabajo lo hagan los bíceps."
+  ],
+  "fr": [
+   "Tiens-toi debout, le dos plat et les épaules légèrement en arrière, une barre EZ à la largeur des épaules, les bras tendus.",
+   "Fléchis les bras et monte la barre d'un mouvement rapide.",
+   "Sans pause, redescends la barre d'un mouvement lent et contrôlé.",
+   "Ne balance pas le corps et garde les coudes immobiles, pour que ce soient les biceps qui fassent tout le travail."
+  ],
+  "de": [
+   "Stell dich mit geradem Rücken und leicht nach hinten genommenen Schultern hin und halte eine SZ-Stange schulterbreit, die Arme gestreckt.",
+   "Beuge die Arme und curle die Stange mit einer schnellen Bewegung nach oben.",
+   "Senke die Stange ohne Pause mit einer langsamen, kontrollierten Bewegung ab.",
+   "Lass den Körper nicht schwingen und halte die Ellbogen still, damit der Bizeps die ganze Arbeit macht."
+  ],
+  "it": [
+   "Mettiti in piedi con la schiena dritta e le spalle leggermente indietro, tenendo un bilanciere EZ alla larghezza delle spalle, con le braccia distese.",
+   "Piega le braccia e solleva il bilanciere con un movimento rapido.",
+   "Senza fermarti, abbassa il bilanciere con un movimento lento e controllato.",
+   "Non lasciare oscillare il corpo e tieni fermi i gomiti, così il lavoro lo fanno i bicipiti."
+  ],
+  "pt": [
+   "Fique em pé com as costas retas e os ombros ligeiramente para trás, segurando uma barra EZ na largura dos ombros, com os braços estendidos.",
+   "Flexione os braços e suba a barra com um movimento rápido.",
+   "Sem pausar, abaixe a barra com um movimento lento e controlado.",
+   "Não deixe o corpo balançar e mantenha os cotovelos parados, para que o bíceps faça todo o trabalho."
+  ]
+ },
+ "description": {
+  "en": "Hold the SZ-bar shoulder-wide, the back is straight, the shoulders slightly back, the arms are streched. Bend the arms, bringing the weight up, with a fast movement. Without pausing, let down the bar with a slow and controlled movement.\nDon't allow your body to swing during the exercise, all work is done by the biceps, which are the only mucles that should move (pay attention to the elbows).",
+  "es": "Sostenga la barra SZ a la altura de los hombros, la espalda recta, los hombros ligeramente hacia atrás, los brazos estirados. Dobla los brazos, elevando el peso, con un movimiento rápido. Sin pausa, baja la barra con un movimiento lento y controlado.\nNo dejes que tu cuerpo se balancee durante el ejercicio, todo el trabajo lo hacen los bíceps, que son los únicos músculos que deben moverse (presta atención a los codos).",
+  "fr": "Tenez la barre SZ à la largeur des épaules, le dos droit, les épaules légèrement en arrière, les bras tendus. Fléchissez les bras en montant la charge d'un mouvement rapide. Sans marquer de pause, redescendez la barre d'un mouvement lent et contrôlé.\nNe laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+  "de": "Halte die Hantel mit etwa schulterbreitem Griff, die Arme sind ausgestreckt. Beuge die Arme und brige die Hantel mit einer schnellen Bewegung nach oben. Ohne Pause wird das Gewicht nun kontrolliert nach unten gebracht. Beachte, dass die Bewegung nach oben schneller ist als nach unten.\nWährend des Bewegungablaufs darf der Körper nicht mitschwingen. Die Ellenbogen bleiben dabei immer an der Stelle."
+ },
+ "notes": {
+  "en": [
+   "Fluid movements with no pauses at the top or the bottom"
+  ],
+  "de": [
+   "Flüssige Bewegung, keine Pausen oben oder unten"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "ez_bar"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-465",
+  "wger-95",
+  "wger-1424",
+  "wger-1289",
+  "wger-1012"
+ ],
+ "alternatives": [
+  "wger-92",
+  "wger-91",
+  "wger-912",
+  "wger-1192",
+  "wger-958",
+  "wger-272"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-94/thumb.webp",
+  "card": "images/wger-94/card.webp",
+  "start": "images/wger-94/start.webp",
+  "end": "images/wger-94/end.webp",
+  "between": [
+   "images/wger-94/between-1.webp",
+   "images/wger-94/between-2.webp",
+   "images/wger-94/between-3.webp",
+   "images/wger-94/between-4.webp",
+   "images/wger-94/between-5.webp"
+  ],
+  "animation": "images/wger-94/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "94",
+  "uuid": "42227131-9b1e-4220-b082-c523f0651057",
+  "url": "https://wger.de/en/exercise/94/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/94/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/94/view/"
+   }
+  }
+ }
+}

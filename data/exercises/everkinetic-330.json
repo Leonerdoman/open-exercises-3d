@@ -1,0 +1,284 @@
+{
+ "id": "everkinetic-330",
+ "name": {
+  "en": "Push Up with Feet Elevated",
+  "es": "Flexiones con los pies elevados",
+  "fr": "Pompes pieds surélevés",
+  "de": "Liegestütze mit erhöhten Füßen",
+  "it": "Flessioni con piedi rialzati",
+  "pt": "Flexão de braço com os pés elevados"
+ },
+ "steps": {
+  "en": [
+   "Place your feet on a bench, with the tops of your feet flat against it, and your hands on the floor slightly wider than shoulder-width apart.",
+   "Keep your hands directly under your shoulders and your back and neck in a straight line, looking forward.",
+   "Press up from the floor until your arms are fully extended, then pause.",
+   "Lower yourself to the floor again with slow, controlled movements."
+  ],
+  "es": [
+   "Coloca los pies en un banco, con el empeine apoyado en él, y las manos en el suelo algo más separadas que la anchura de los hombros.",
+   "Mantén las manos justo debajo de los hombros y la espalda y el cuello en línea recta, mirando al frente.",
+   "Empuja desde el suelo hasta extender del todo los brazos y haz una pausa.",
+   "Baja de nuevo hacia el suelo con movimientos lentos y controlados."
+  ],
+  "fr": [
+   "Place les pieds sur un banc, le dessus des pieds bien à plat contre lui, et les mains au sol un peu plus écartées que la largeur des épaules.",
+   "Garde les mains juste sous les épaules, le dos et la nuque alignés, en regardant devant toi.",
+   "Pousse depuis le sol jusqu'à tendre complètement les bras, puis marque une pause.",
+   "Redescends vers le sol avec des mouvements lents et contrôlés."
+  ],
+  "de": [
+   "Stelle die Füße auf eine Bank, die Fußrücken liegen flach an ihr, und die Hände auf den Boden, etwas weiter als schulterbreit.",
+   "Halte die Hände direkt unter den Schultern sowie Rücken und Nacken in einer Linie und blicke nach vorn.",
+   "Drücke dich vom Boden hoch, bis die Arme vollständig gestreckt sind, und halte kurz inne.",
+   "Senke dich mit langsamen, kontrollierten Bewegungen wieder zum Boden ab."
+  ],
+  "it": [
+   "Appoggia i piedi su una panca, con il dorso dei piedi ben aderente, e le mani a terra un po' più larghe delle spalle.",
+   "Tieni le mani proprio sotto le spalle e la schiena e il collo allineati, guardando avanti.",
+   "Spingi dal pavimento fino a estendere completamente le braccia, poi fai una pausa.",
+   "Abbassati di nuovo verso il pavimento con movimenti lenti e controllati."
+  ],
+  "pt": [
+   "Apoie os pés em um banco, com o peito dos pés bem encostado nele, e as mãos no chão um pouco mais afastadas que a largura dos ombros.",
+   "Mantenha as mãos bem abaixo dos ombros e as costas e o pescoço em linha reta, olhando para a frente.",
+   "Empurre o chão até estender totalmente os braços e faça uma pausa.",
+   "Desça de novo em direção ao chão com movimentos lentos e controlados."
+  ]
+ },
+ "description": {
+  "en": "This is the same general movement as with a Push Up except your feet are elevated allowing greater range of motions and targeting the pectorals differently than the regular Push Up. Place your feet on a bench at least 18” off the ground. Make sure the tops of your feet are flush against the bench. Place your hands on the floor slightly wider than shoulder width apart. With your hands directly under your shoulders, press up from the floor, keeping your back and neck in a straight line so you are looking forward during the entire exercise. Once your arms are fully extended pause and then with slow controlled movements lower yourself to the floor again."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.5,
+   "triceps": 0.5,
+   "abs": 0.3
+  },
+  "shares": {
+   "pec_upper": 1,
+   "pec_lower": 0.8,
+   "pec_abdominal": 0.7,
+   "serratus_anterior": 0.6,
+   "delt_front": 0.5,
+   "triceps_lateral": 0.5,
+   "triceps_medial": 0.5,
+   "triceps_long": 0.333,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "anconeus": 0.25
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench",
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [],
+ "movement": {
+  "kind": "compound",
+  "pattern": "feet-up push-up"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 629,
+  "height": 420,
+  "thumb": "images/everkinetic-330/thumb.webp",
+  "card": "images/everkinetic-330/card.webp",
+  "start": "images/everkinetic-330/start.webp",
+  "end": "images/everkinetic-330/end.webp",
+  "between": [
+   "images/everkinetic-330/between-1.webp",
+   "images/everkinetic-330/between-2.webp",
+   "images/everkinetic-330/between-3.webp",
+   "images/everkinetic-330/between-4.webp",
+   "images/everkinetic-330/between-5.webp"
+  ],
+  "animation": "images/everkinetic-330/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "330",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

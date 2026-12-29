@@ -1,0 +1,1562 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/yupipi93/open-exercises-3d/main/schema/exercise.schema.json",
+ "title": "Exercise",
+ "description": "One file of data/exercises/. The same object is in the list \"exercises\" of data/exercises.json.",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^(wger|everkinetic)-\\d+$",
+   "description": "Never changes and is never used again."
+  },
+  "name": {
+   "type": "object",
+   "description": "Name by language.",
+   "patternProperties": {
+    "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "additionalProperties": false,
+   "required": [
+    "en"
+   ]
+  },
+  "steps": {
+   "type": "object",
+   "description": "What to do, in order, by language. Steps of one language match those of another one by one when one is the translation of the other.",
+   "patternProperties": {
+    "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "description": {
+   "type": "object",
+   "description": "Text of the source, as published, without its HTML.",
+   "patternProperties": {
+    "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "aliases": {
+   "type": "object",
+   "description": "Other names.",
+   "patternProperties": {
+    "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "notes": {
+   "type": "object",
+   "description": "Short comments of the source.",
+   "patternProperties": {
+    "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "guide": {
+   "type": "object",
+   "description": "A longer guide, in Spanish and English, for some exercises.",
+   "properties": {
+    "es": {
+     "type": "object",
+     "properties": {
+      "setup": {
+       "type": "string",
+       "minLength": 1
+      },
+      "steps": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       },
+       "minItems": 1
+      },
+      "feel": {
+       "type": "string",
+       "minLength": 1
+      },
+      "mistakes": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "safety": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "setup",
+      "feel",
+      "mistakes",
+      "safety"
+     ],
+     "additionalProperties": false
+    },
+    "en": {
+     "type": "object",
+     "properties": {
+      "setup": {
+       "type": "string",
+       "minLength": 1
+      },
+      "steps": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       },
+       "minItems": 1
+      },
+      "feel": {
+       "type": "string",
+       "minLength": 1
+      },
+      "mistakes": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "safety": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "setup",
+      "feel",
+      "mistakes",
+      "safety"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "additionalProperties": false
+  },
+  "muscles": {
+   "type": "object",
+   "properties": {
+    "primary": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "abs",
+       "adductors",
+       "biceps",
+       "calves",
+       "chest",
+       "forearms",
+       "glutes",
+       "hamstrings",
+       "lats",
+       "lower_back",
+       "neck",
+       "obliques",
+       "quads",
+       "shoulders",
+       "tibialis",
+       "traps",
+       "triceps",
+       "upper_back"
+      ]
+     },
+     "uniqueItems": true,
+     "description": "The groups that work most: those with the highest value in \"groups\"."
+    },
+    "secondary": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "abs",
+       "adductors",
+       "biceps",
+       "calves",
+       "chest",
+       "forearms",
+       "glutes",
+       "hamstrings",
+       "lats",
+       "lower_back",
+       "neck",
+       "obliques",
+       "quads",
+       "shoulders",
+       "tibialis",
+       "traps",
+       "triceps",
+       "upper_back"
+      ]
+     },
+     "uniqueItems": true,
+     "description": "The other groups, from more to less."
+    },
+    "groups": {
+     "type": "object",
+     "description": "How much each group works, 0 to 1. An estimate, not a measurement.",
+     "propertyNames": {
+      "enum": [
+       "abs",
+       "adductors",
+       "biceps",
+       "calves",
+       "chest",
+       "forearms",
+       "glutes",
+       "hamstrings",
+       "lats",
+       "lower_back",
+       "neck",
+       "obliques",
+       "quads",
+       "shoulders",
+       "tibialis",
+       "traps",
+       "triceps",
+       "upper_back"
+      ]
+     },
+     "additionalProperties": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+     }
+    },
+    "shares": {
+     "type": "object",
+     "description": "The same estimate for single muscles. It is what the pictures light.",
+     "propertyNames": {
+      "pattern": "^[a-z_]+$"
+     },
+     "additionalProperties": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+     }
+    },
+    "source_tag": {
+     "type": "object",
+     "properties": {
+      "primary": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "enum": [
+         "abs",
+         "adductors",
+         "biceps",
+         "calves",
+         "chest",
+         "forearms",
+         "glutes",
+         "hamstrings",
+         "lats",
+         "lower_back",
+         "neck",
+         "obliques",
+         "quads",
+         "shoulders",
+         "tibialis",
+         "traps",
+         "triceps",
+         "upper_back"
+        ]
+       },
+       "uniqueItems": true
+      },
+      "secondary": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "enum": [
+         "abs",
+         "adductors",
+         "biceps",
+         "calves",
+         "chest",
+         "forearms",
+         "glutes",
+         "hamstrings",
+         "lats",
+         "lower_back",
+         "neck",
+         "obliques",
+         "quads",
+         "shoulders",
+         "tibialis",
+         "traps",
+         "triceps",
+         "upper_back"
+        ]
+       },
+       "uniqueItems": true
+      }
+     },
+     "required": [
+      "primary",
+      "secondary"
+     ],
+     "additionalProperties": false,
+     "description": "What the source itself says, in the same vocabulary. Coarse, and wrong or empty in places."
+    }
+   },
+   "required": [
+    "primary",
+    "secondary",
+    "groups",
+    "shares",
+    "source_tag"
+   ],
+   "additionalProperties": false
+  },
+  "equipment": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "ball",
+     "band",
+     "barbell",
+     "bench",
+     "bodyweight",
+     "cable",
+     "dumbbell",
+     "ez_bar",
+     "kettlebell",
+     "machine",
+     "mat",
+     "plate",
+     "pullup_bar",
+     "smith_machine"
+    ]
+   },
+   "uniqueItems": true
+  },
+  "machine": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[a-z_]+$"
+  },
+  "region": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "arms",
+     "back",
+     "chest",
+     "core",
+     "legs",
+     "shoulders"
+    ]
+   },
+   "uniqueItems": true
+  },
+  "movement": {
+   "type": "object",
+   "properties": {
+    "kind": {
+     "type": "string",
+     "enum": [
+      "compound",
+      "isolation",
+      "mobility",
+      "cardio"
+     ]
+    },
+    "pattern": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Family of the movement, in English."
+    }
+   },
+   "required": [
+    "kind",
+    "pattern"
+   ],
+   "additionalProperties": false
+  },
+  "similar": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "uniqueItems": true,
+   "description": "Ids of exercises that train the same."
+  },
+  "alternatives": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "uniqueItems": true,
+   "description": "Ids that can replace this one."
+  },
+  "images": {
+   "oneOf": [
+    {
+     "type": "null",
+     "description": "No picture of this exercise passed the review."
+    },
+    {
+     "type": "object",
+     "properties": {
+      "width": {
+       "type": "integer"
+      },
+      "height": {
+       "type": "integer"
+      },
+      "thumb": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "card": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "still": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "start": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "end": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "steps": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+       },
+       "minItems": 1
+      },
+      "between": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+       },
+       "minItems": 1
+      },
+      "animation": {
+       "type": "string",
+       "pattern": "^images/[a-z]+-\\d+/[a-z0-9-]+\\.webp$"
+      },
+      "credit": {
+       "type": "object",
+       "properties": {
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "based_on": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "source": {
+            "type": "string",
+            "minLength": 1
+           },
+           "license": {
+            "type": "string",
+            "enum": [
+             "CC-BY-SA-4.0",
+             "CC-BY-SA-3.0",
+             "CC-BY-4.0",
+             "CC0-1.0",
+             "MIT"
+            ]
+           },
+           "url": {
+            "type": "string",
+            "pattern": "^https://"
+           }
+          },
+          "required": [
+           "source",
+           "license",
+           "url"
+          ],
+          "additionalProperties": false
+         }
+        }
+       },
+       "required": [
+        "author",
+        "license",
+        "source",
+        "based_on"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "width",
+      "height",
+      "thumb",
+      "card",
+      "credit"
+     ],
+     "additionalProperties": false,
+     "oneOf": [
+      {
+       "required": [
+        "still"
+       ]
+      },
+      {
+       "required": [
+        "start",
+        "end",
+        "animation"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "origin": {
+   "type": "object",
+   "properties": {
+    "source": {
+     "type": "string",
+     "enum": [
+      "wger",
+      "everkinetic",
+      "exercises-dataset",
+      "gym-week",
+      "open-exercises-3d",
+      "community"
+     ]
+    },
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "uuid": {
+     "type": "string",
+     "minLength": 1
+    },
+    "url": {
+     "type": "string",
+     "pattern": "^https://"
+    },
+    "author": {
+     "type": "string",
+     "minLength": 1
+    },
+    "license": {
+     "type": "string",
+     "enum": [
+      "CC-BY-SA-4.0",
+      "CC-BY-SA-3.0",
+      "CC-BY-4.0",
+      "CC0-1.0",
+      "MIT"
+     ]
+    }
+   },
+   "required": [
+    "source",
+    "id",
+    "url",
+    "author",
+    "license"
+   ],
+   "additionalProperties": false
+  },
+  "provenance": {
+   "type": "object",
+   "description": "Who wrote each text, by field and language, and under which licence.",
+   "properties": {
+    "name": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    },
+    "steps": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    },
+    "description": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    },
+    "aliases": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    },
+    "notes": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    },
+    "guide": {
+     "type": "object",
+     "description": "",
+     "patternProperties": {
+      "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$": {
+       "type": "object",
+       "properties": {
+        "status": {
+         "type": "string",
+         "enum": [
+          "source",
+          "project",
+          "machine",
+          "community"
+         ],
+         "description": "source: text of the source, as published. project: written for gym-week, with AI help. community: written or corrected by a person who contributed it here. machine: written or translated by an AI model for this database."
+        },
+        "method": {
+         "type": "string",
+         "enum": [
+          "translation",
+          "rewrite",
+          "written"
+         ],
+         "description": "Only for machine. translation: from the language in \"from\". rewrite: steps written from a description of the source. written: no usable text in the source, written from the movement."
+        },
+        "from": {
+         "type": "string",
+         "pattern": "^(en|es|fr|de|it|pt|ar|cs|el|fa|he|hi|hr|id|ko|nl|pl|ru|sv|tr|uk|zh)$",
+         "description": "Language the machine text was made from."
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "wger",
+          "everkinetic",
+          "exercises-dataset",
+          "gym-week",
+          "open-exercises-3d",
+          "community"
+         ]
+        },
+        "author": {
+         "type": "string",
+         "minLength": 1
+        },
+        "license": {
+         "type": "string",
+         "enum": [
+          "CC-BY-SA-4.0",
+          "CC-BY-SA-3.0",
+          "CC-BY-4.0",
+          "CC0-1.0",
+          "MIT"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        },
+        "based_on": {
+         "type": "object",
+         "properties": {
+          "source": {
+           "type": "string",
+           "enum": [
+            "wger",
+            "everkinetic",
+            "exercises-dataset",
+            "gym-week",
+            "open-exercises-3d",
+            "community"
+           ]
+          },
+          "author": {
+           "type": "string",
+           "minLength": 1
+          },
+          "license": {
+           "type": "string",
+           "enum": [
+            "CC-BY-SA-4.0",
+            "CC-BY-SA-3.0",
+            "CC-BY-4.0",
+            "CC0-1.0",
+            "MIT"
+           ]
+          },
+          "url": {
+           "type": "string",
+           "pattern": "^https://"
+          }
+         },
+         "required": [
+          "source",
+          "author",
+          "license"
+         ],
+         "additionalProperties": false,
+         "description": "The work this text adapts."
+        }
+       },
+       "required": [
+        "status",
+        "source",
+        "author",
+        "license"
+       ],
+       "additionalProperties": false,
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "status": {
+            "const": "machine"
+           }
+          }
+         },
+         "then": {
+          "required": [
+           "method"
+          ],
+          "properties": {
+           "source": {
+            "const": "open-exercises-3d"
+           }
+          }
+         },
+         "else": {
+          "not": {
+           "anyOf": [
+            {
+             "required": [
+              "method"
+             ]
+            },
+            {
+             "required": [
+              "from"
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "id",
+  "name",
+  "steps",
+  "description",
+  "muscles",
+  "equipment",
+  "machine",
+  "region",
+  "movement",
+  "similar",
+  "alternatives",
+  "images",
+  "origin",
+  "provenance"
+ ],
+ "additionalProperties": false
+}

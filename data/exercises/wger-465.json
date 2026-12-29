@@ -1,0 +1,361 @@
+{
+ "id": "wger-465",
+ "name": {
+  "en": "Preacher Curls",
+  "es": "Curl en banco Scott",
+  "fr": "Curls au pupitre",
+  "de": "KH an Scottmaschine",
+  "it": "Curl su Panca a 45°",
+  "pt": "Rosca Scott"
+ },
+ "steps": {
+  "en": [
+   "Place an EZ curl bar on the rest handles in front of the preacher bench, lean over the bench and grab the bar with your palms up.",
+   "Sit down so your upper arms rest on top of the pad and your chest is pressed against it.",
+   "Lower the weight until your elbows are extended and your arms are fully stretched out.",
+   "Bring the weight back up to the start by contracting your biceps, and repeat."
+  ],
+  "es": [
+   "Coloca una barra Z en los soportes delante del banco Scott, inclínate sobre el banco y agarra la barra con las palmas hacia arriba.",
+   "Siéntate de modo que la parte superior de los brazos descanse sobre el apoyo y el pecho quede pegado a él.",
+   "Baja el peso hasta que los codos queden extendidos y los brazos totalmente estirados.",
+   "Sube el peso de nuevo a la posición inicial contrayendo los bíceps y repite."
+  ],
+  "fr": [
+   "Place une barre EZ sur les supports devant le banc pupitre, penche-toi sur le banc et saisis la barre en supination.",
+   "Assieds-toi de façon que le haut des bras repose sur le pupitre et que la poitrine soit plaquée contre lui.",
+   "Descends la charge jusqu'à ce que les coudes soient tendus et les bras complètement allongés.",
+   "Remonte la charge à la position de départ en contractant les biceps, puis recommence."
+  ],
+  "de": [
+   "Lege eine SZ-Stange auf die Ablagen vor der Scottbank, beuge dich über die Bank und greife die Stange im Untergriff.",
+   "Setz dich so hin, dass deine Oberarme oben auf dem Polster liegen und die Brust daran gedrückt ist.",
+   "Senke das Gewicht, bis die Ellbogen gestreckt und die Arme ganz lang sind.",
+   "Bringe das Gewicht durch Anspannen des Bizeps zurück nach oben und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Appoggia un bilanciere EZ sui supporti davanti alla panca Scott, piegati sulla panca e afferra il bilanciere con i palmi verso l'alto.",
+   "Siediti in modo che la parte alta delle braccia poggi sul cuscino e il petto sia premuto contro di esso.",
+   "Abbassa il peso finché i gomiti sono estesi e le braccia completamente distese.",
+   "Riporta il peso in alto contraendo i bicipiti e ripeti."
+  ],
+  "pt": [
+   "Coloque uma barra EZ sobre os suportes na frente do banco Scott, incline-se sobre o banco e segure a barra com as palmas voltadas para cima.",
+   "Sente-se de modo que a parte superior dos braços fique apoiada no estofado e o peito encostado nele.",
+   "Abaixe o peso até os cotovelos ficarem estendidos e os braços totalmente esticados.",
+   "Leve o peso de volta para cima contraindo o bíceps e repita."
+  ]
+ },
+ "description": {
+  "en": "Place the EZ curl bar on the rest handles in front of the preacher bench. Lean over the bench and grab the EZ curl bar with palms up. Sit down on the preacher bench seat so your upper arms rest on top of the pad and your chest is pressed against the pad. Lower the weight until your elbows are extended and arms are straight. Bring the weights back up to the starting point by contracting biceps. Repeat",
+  "es": "Coloca la barra Z sobre los soportes situados delante del banco Scott. Inclínate sobre el banco y agarra la barra Z con las palmas hacia arriba. Siéntate en el asiento del banco Scott de modo que la parte superior de los brazos descanse sobre la almohadilla y el pecho quede apoyado contra ella. Baja el peso hasta que los codos queden extendidos y los brazos rectos. Vuelve a subir los pesos hasta el punto inicial contrayendo los bíceps. Repite.",
+  "fr": "Placez la barre EZ sur les supports devant le banc Larry Scott. Penchez-vous au-dessus du banc et saisissez la barre EZ, paumes vers le haut. Asseyez-vous sur le siège du banc Larry Scott de sorte que vos bras reposent sur le coussin et que votre poitrine soit appuyée contre le coussin. Abaissez le poids jusqu'à ce que vos coudes soient déployés et vos bras tendus. Remontez le poids jusqu'au point de départ en contractant les biceps. Répétez.",
+  "de": "Setze dich vor der Scottmaschine, stelle die Höhe so ein, dass die Achselhöhlen auf die Oberkante liegen. Die Oberarme liegen parallel auf der Fläche und bleiben während der Übung auch so. Ziehe die Hanteln so weit wie möglich hoch und bringe sie ohne Pause wieder runter. Strecke dabei die Arme ganz aus.",
+  "it": "Posiziona la barra EZ curl sulle maniglie di riposo davanti alla panca del predicatore. Appoggiati alla panca e afferra la barra EZ curl con i palmi rivolti verso l'alto. Sedersi sulla panca del predicatore in modo che la parte superiore delle braccia poggi sulla parte superiore dell'imbottitura e il petto sia premuto contro l'imbottitura. Abbassa il peso finché i gomiti non sono estesi e le braccia sono dritte. Riporta i pesi al punto di partenza contraendo i bicipiti. Ripetere"
+ },
+ "aliases": {
+  "es": [
+   "Curl predicador"
+  ],
+  "de": [
+   "Scott Curls",
+   "Preacher Curls"
+  ]
+ },
+ "notes": {
+  "de": [
+   "Füße zusammen, nicht wie beim Ausfallschritt",
+   "Arme eher zusammen, direkt unter dem Ellenbogen auf die Bank",
+   "Flüssige Bewegung, keine Pausen oben oder unten",
+   "Arme ganz ausstrecken"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "ez_bar"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-94",
+  "wger-2020",
+  "wger-912",
+  "wger-1290",
+  "wger-1225",
+  "wger-1192"
+ ],
+ "alternatives": [
+  "wger-272",
+  "wger-92",
+  "wger-91",
+  "wger-1289",
+  "wger-1012",
+  "wger-975"
+ ],
+ "images": {
+  "width": 487,
+  "height": 609,
+  "thumb": "images/wger-465/thumb.webp",
+  "card": "images/wger-465/card.webp",
+  "start": "images/wger-465/start.webp",
+  "end": "images/wger-465/end.webp",
+  "between": [
+   "images/wger-465/between-1.webp",
+   "images/wger-465/between-2.webp",
+   "images/wger-465/between-3.webp",
+   "images/wger-465/between-4.webp",
+   "images/wger-465/between-5.webp"
+  ],
+  "animation": "images/wger-465/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "465",
+  "uuid": "dd52fb99-9426-4a78-b446-20a8e3e4ec47",
+  "url": "https://wger.de/en/exercise/465/view/",
+  "author": "cgoob883 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cgoob883 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/465/view/"
+    }
+   }
+  },
+  "aliases": {
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cgoob883 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/465/view/"
+   }
+  }
+ }
+}

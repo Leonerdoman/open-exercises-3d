@@ -1,0 +1,360 @@
+{
+ "id": "wger-1956",
+ "name": {
+  "en": "Single-arm dumbbell shoulder press",
+  "es": "Press de hombro con mancuerna a un brazo",
+  "fr": "Développé épaules unilatéral à l'haltère",
+  "de": "Einarmiges Schulterdrücken mit Kurzhantel",
+  "it": "Shoulder press a un braccio con manubrio",
+  "pt": "Desenvolvimento de ombros unilateral com halter"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in one hand at shoulder height.",
+   "Press the dumbbell vertically overhead in a controlled motion until your arm is fully extended, without locking the elbow.",
+   "Slowly lower the dumbbell back to shoulder height.",
+   "Repeat, then switch arms."
+  ],
+  "es": [
+   "Sujeta una mancuerna en una mano a la altura del hombro.",
+   "Empuja la mancuerna en vertical sobre la cabeza con un movimiento controlado hasta extender del todo el brazo, sin bloquear el codo.",
+   "Baja la mancuerna despacio de nuevo a la altura del hombro.",
+   "Repite y luego cambia de brazo."
+  ],
+  "fr": [
+   "Tiens un haltère dans une main à hauteur d'épaule.",
+   "Pousse l'haltère à la verticale au-dessus de la tête d'un mouvement contrôlé jusqu'à tendre complètement le bras, sans verrouiller le coude.",
+   "Redescends lentement l'haltère à hauteur d'épaule.",
+   "Recommence, puis change de bras."
+  ],
+  "de": [
+   "Halte eine Kurzhantel in einer Hand auf Schulterhöhe.",
+   "Drücke die Kurzhantel kontrolliert senkrecht über den Kopf, bis der Arm vollständig gestreckt ist, ohne den Ellbogen durchzudrücken.",
+   "Senke die Kurzhantel langsam zurück auf Schulterhöhe.",
+   "Wiederhole und wechsle dann den Arm."
+  ],
+  "it": [
+   "Tieni un manubrio in una mano all'altezza della spalla.",
+   "Spingi il manubrio in verticale sopra la testa con un movimento controllato fino a estendere completamente il braccio, senza bloccare il gomito.",
+   "Abbassa lentamente il manubrio all'altezza della spalla.",
+   "Ripeti, poi cambia braccio."
+  ],
+  "pt": [
+   "Segure um halter em uma mão na altura do ombro.",
+   "Empurre o halter na vertical acima da cabeça com um movimento controlado até o braço ficar totalmente estendido, sem travar o cotovelo.",
+   "Baixe o halter devagar de volta à altura do ombro.",
+   "Repita e depois troque de braço."
+  ]
+ },
+ "description": {
+  "en": "Press the dumbbell vertically overhead in a controlled motion until your arm is fully extended, without locking the elbow. Slowly lower the dumbbell back to the starting position at shoulder height.",
+  "es": "Presiona la mancuerna verticalmente por encima de la cabeza con un movimiento controlado hasta que el brazo quede completamente extendido, sin bloquear el codo. Baja la mancuerna lentamente de vuelta a la posición inicial a la altura del hombro.",
+  "fr": "Poussez l'haltère verticalement au-dessus de la tête dans un mouvement contrôlé jusqu'à ce que le bras soit complètement tendu, sans verrouiller le coude. Abaissez lentement l'haltère vers la position de départ, à hauteur d'épaule.",
+  "de": "Drücke die Kurzhantel in einer kontrollierten Bewegung senkrecht über den Kopf, bis dein Arm vollständig gestreckt ist, ohne den Ellbogen durchzudrücken. Senke die Kurzhantel langsam wieder in die Ausgangsposition auf Schulterhöhe ab."
+ },
+ "notes": {
+  "en": [
+   "Keep your core tight throughout the movement to avoid lateral trunk lean",
+   "Do not arch your lower back as you press",
+   "Keep your wrist neutral and aligned with your forearm",
+   "Control the descent — do not drop the weight"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "traps",
+   "obliques",
+   "abs",
+   "lower_back",
+   "glutes"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "triceps": 0.7,
+   "chest": 0.6,
+   "traps": 0.5,
+   "obliques": 0.4,
+   "abs": 0.3,
+   "lower_back": 0.3,
+   "glutes": 0.2
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "pec_upper": 0.5,
+   "traps_upper": 0.5,
+   "triceps_long": 0.5,
+   "external_oblique": 0.4,
+   "supraspinatus": 0.4,
+   "anconeus": 0.3,
+   "erector_spinae": 0.3,
+   "transversus_abdominis": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "abs",
+    "traps",
+    "triceps",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "one-arm overhead press"
+ },
+ "similar": [
+  "everkinetic-167",
+  "everkinetic-137",
+  "everkinetic-170",
+  "wger-567",
+  "wger-1338",
+  "everkinetic-146"
+ ],
+ "alternatives": [
+  "wger-418",
+  "everkinetic-42",
+  "wger-566",
+  "wger-1378",
+  "everkinetic-96",
+  "everkinetic-93"
+ ],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-1956/thumb.webp",
+  "card": "images/wger-1956/card.webp",
+  "start": "images/wger-1956/start.webp",
+  "end": "images/wger-1956/end.webp",
+  "between": [
+   "images/wger-1956/between-1.webp",
+   "images/wger-1956/between-2.webp",
+   "images/wger-1956/between-3.webp",
+   "images/wger-1956/between-4.webp",
+   "images/wger-1956/between-5.webp"
+  ],
+  "animation": "images/wger-1956/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1956",
+  "uuid": "9dfce8f0-39fc-4204-9f84-500ec42074e9",
+  "url": "https://wger.de/en/exercise/1956/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "evtimovgeorg (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1956/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "evtimovgeorg (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1956/view/"
+   }
+  }
+ }
+}

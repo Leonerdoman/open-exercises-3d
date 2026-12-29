@@ -1,0 +1,324 @@
+{
+ "id": "wger-1091",
+ "name": {
+  "en": "Plank Shoulder Taps",
+  "es": "Plancha a una mano alterna",
+  "fr": "Touchers d'épaules en planche",
+  "de": "Plank Shoulder Taps",
+  "it": "Plank shoulder taps",
+  "pt": "Prancha com toque no ombro"
+ },
+ "steps": {
+  "en": [
+   "Get into a correct plank position with your feet slightly wider than shoulder-width apart.",
+   "Lift one hand and touch the opposite shoulder.",
+   "Place the hand back down and repeat with the other hand, alternating."
+  ],
+  "es": [
+   "Colócate en posición de plancha correcta con los pies algo más separados que la anchura de los hombros.",
+   "Levanta una mano y toca el hombro contrario.",
+   "Apoya la mano de nuevo y repite con la otra mano, alternando."
+  ],
+  "fr": [
+   "Mets-toi en position de planche correcte, les pieds un peu plus écartés que la largeur des épaules.",
+   "Lève une main et touche l'épaule opposée.",
+   "Repose la main et recommence avec l'autre main, en alternant."
+  ],
+  "de": [
+   "Gehe in eine saubere Plank-Position, die Füße etwas weiter als schulterbreit auseinander.",
+   "Hebe eine Hand und tippe damit die gegenüberliegende Schulter an.",
+   "Setze die Hand wieder ab und wiederhole die Bewegung im Wechsel mit der anderen Hand."
+  ],
+  "it": [
+   "Mettiti in posizione di plank corretta con i piedi leggermente più larghi delle spalle.",
+   "Solleva una mano e tocca la spalla opposta.",
+   "Riappoggia la mano e ripeti con l'altra mano, alternando."
+  ],
+  "pt": [
+   "Assuma a posição correta de prancha com os pés um pouco mais afastados do que a largura dos ombros.",
+   "Levante uma mão e toque o ombro oposto.",
+   "Apoie a mão de volta e repita com a outra mão, alternando."
+  ]
+ },
+ "description": {
+  "en": "In the correct plank position, place your feet slightly wider than shoulder-width apart. alternately lift and touch the opposite shoulder with one hand.",
+  "es": "En la posición de plancha correcta, coloque los pies a una distancia ligeramente superior a la anchura de los hombros. Levante y toque alternativamente el hombro opuesto con una mano.",
+  "fr": "Dans la position correcte de la planche, placez vos pieds légèrement plus écartés que la largeur des épaules. Levez alternativement une main pour toucher l'épaule opposée.",
+  "de": "Begib dich in die korrekte Plank-Position und stelle deine Füße etwas weiter als schulterbreit auseinander. Hebe abwechselnd eine Hand und berühre damit die gegenüberliegende Schulter.",
+  "it": "Nella posizione di plank corretta divarica leggermente i piedi oltre la larghezza delle spalle. solleva e tocca con la mano la spalla opposta in modo alternato."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "shoulders",
+   "chest",
+   "glutes",
+   "quads",
+   "triceps"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.9,
+   "shoulders": 0.6,
+   "chest": 0.5,
+   "glutes": 0.3,
+   "quads": 0.3,
+   "triceps": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.9,
+   "transversus_abdominis": 0.8,
+   "internal_oblique": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.5,
+   "delt_side": 0.3,
+   "glute_max": 0.3,
+   "glute_med": 0.3,
+   "rectus_femoris": 0.3,
+   "triceps_lateral": 0.3,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "glutes",
+    "abs"
+   ],
+   "secondary": [
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core",
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "plank, shoulder taps"
+ },
+ "similar": [
+  "wger-1194",
+  "wger-1572",
+  "wger-377",
+  "wger-167",
+  "wger-297"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 635,
+  "height": 439,
+  "thumb": "images/wger-1091/thumb.webp",
+  "card": "images/wger-1091/card.webp",
+  "start": "images/wger-1091/start.webp",
+  "end": "images/wger-1091/end.webp",
+  "animation": "images/wger-1091/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1091",
+  "uuid": "75d730d0-3b26-4a25-8f1a-7119a98e02ef",
+  "url": "https://wger.de/en/exercise/1091/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1091/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1091/view/"
+    }
+   }
+  }
+ }
+}

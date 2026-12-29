@@ -1,0 +1,314 @@
+{
+ "id": "wger-1012",
+ "name": {
+  "en": "Alternating bicep curls",
+  "es": "Curl de biceps alterno",
+  "fr": "Curls biceps alternés",
+  "de": "Abwechselnde Bizepscurls",
+  "it": "Curl alternato per bicipiti",
+  "pt": "Rosca bíceps alternada"
+ },
+ "steps": {
+  "en": [
+   "Stand with your back straight, feet hip-width apart and a dumbbell in each hand, arms relaxed pointing down, knees slightly bent, abs tight and shoulders down.",
+   "Bend one arm at the elbow and bring the dumbbell up to your shoulder, keeping your upper arm still.",
+   "Lower the dumbbell until your arm is back in its relaxed starting position.",
+   "Repeat, switching arms."
+  ],
+  "es": [
+   "Colócate de pie con la espalda recta, los pies a la anchura de las caderas y una mancuerna en cada mano, con los brazos relajados hacia abajo, las rodillas ligeramente flexionadas, el abdomen firme y los hombros abajo.",
+   "Flexiona un brazo por el codo y sube la mancuerna hasta el hombro, manteniendo quieta la parte superior del brazo.",
+   "Baja la mancuerna hasta que el brazo vuelva a la posición inicial relajada.",
+   "Repite cambiando de brazo."
+  ],
+  "fr": [
+   "Tiens-toi debout, le dos plat, les pieds écartés à la largeur du bassin et un haltère dans chaque main, les bras relâchés vers le bas, les genoux légèrement fléchis, les abdominaux contractés et les épaules basses.",
+   "Fléchis un bras au niveau du coude et monte l'haltère jusqu'à l'épaule en gardant le haut du bras immobile.",
+   "Redescends l'haltère jusqu'à ce que le bras retrouve sa position de départ relâchée.",
+   "Recommence en changeant de bras."
+  ],
+  "de": [
+   "Stell dich mit geradem Rücken und hüftbreit auseinanderstehenden Füßen hin und nimm in jede Hand eine Kurzhantel, die Arme hängen entspannt nach unten, die Knie sind leicht gebeugt, der Bauch ist angespannt und die Schultern sind unten.",
+   "Beuge einen Arm im Ellbogen und führe die Kurzhantel zur Schulter, der Oberarm bleibt dabei ruhig.",
+   "Senke die Kurzhantel, bis der Arm wieder in der entspannten Ausgangsposition ist.",
+   "Wiederhole die Bewegung im Wechsel mit dem anderen Arm."
+  ],
+  "it": [
+   "Mettiti in piedi con la schiena dritta, i piedi alla larghezza del bacino e un manubrio per mano, le braccia rilassate verso il basso, le ginocchia leggermente piegate, l'addome contratto e le spalle abbassate.",
+   "Piega un braccio al gomito e porta il manubrio alla spalla, tenendo fermo il braccio.",
+   "Abbassa il manubrio finché il braccio torna nella posizione di partenza rilassata.",
+   "Ripeti alternando le braccia."
+  ],
+  "pt": [
+   "Fique em pé com as costas retas, os pés na largura do quadril e um halter em cada mão, os braços relaxados para baixo, os joelhos levemente flexionados, o abdômen contraído e os ombros baixos.",
+   "Flexione um braço no cotovelo e leve o halter até o ombro, mantendo a parte superior do braço parada.",
+   "Abaixe o halter até o braço voltar à posição inicial relaxada.",
+   "Repita alternando os braços."
+  ]
+ },
+ "description": {
+  "en": "Starting position:\nStart standing up with dumbbells in each hand, your back straight and feet hip-width apart. Your arms should be relaxed, pointing down. Your knees should be slightly bent, your abs contracted, and your shoulders down.\nSteps:\nBend one arm at the elbow, bringing the dumbbell up to your shoulder. Your upper arm should remain motionless during this movement.\nBring the dumbbell back down until your arm is in its original relaxed position.\nRepeat, switching arms.",
+  "es": "Posición inicial: Comience de pie con pesas en cada mano, la espalda recta y los pies separados al ancho de las caderas. Tus brazos deben estar relajados, apuntando hacia abajo. Tus rodillas deben estar ligeramente flexionadas, tus abdominales contraídos y tus hombros hacia abajo. Pasos:\nDobla un brazo por el codo, llevando la mancuerna hasta tu hombro. La parte superior del brazo debe permanecer inmóvil durante este movimiento. 2. Lleva la mancuerna hacia abajo hasta que tu brazo esté en su posición original relajada.\nRepita, cambiando de brazo.",
+  "fr": "Position de départ :\nCommencez debout, un haltère dans chaque main, le dos droit et les pieds écartés à la largeur des hanches. Vos bras doivent être détendus et pointer vers le bas. Vos genoux doivent être légèrement fléchis, les abdominaux contractés et les épaules basses.\nÉtapes :\nFléchissez un bras au niveau du coude en ramenant l'haltère vers l'épaule. Le haut de votre bras doit rester immobile pendant ce mouvement.\nAbaissez l'haltère jusqu'à ce que le bras retrouve sa position détendue de départ.\nRépétez en changeant de bras.",
+  "de": "Ausgangsposition:\nBeginnen Sie im Stehen mit Kurzhanteln in jeder Hand, mit geradem Rücken und hüftbreit auseinander stehenden Füßen. Die Arme sind entspannt und zeigen nach unten. Die Knie sollten leicht gebeugt, die Bauchmuskeln angespannt und die Schultern nach unten gerichtet sein.\nDie Schritte:\nBeugen Sie einen Arm am Ellenbogen und führen Sie die Hantel bis zur Schulter. Ihr Oberarm sollte während dieser Bewegung unbeweglich bleiben.\nBringen Sie die Hantel wieder nach unten, bis sich Ihr Arm in seiner ursprünglichen, entspannten Position befindet.\nWiederholen Sie die Übung mit dem anderen Arm."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-1225",
+  "wger-1192",
+  "wger-272",
+  "wger-92",
+  "wger-2046",
+  "wger-1289",
+  "wger-1567",
+  "wger-1226"
+ ],
+ "alternatives": [
+  "wger-465",
+  "wger-94",
+  "wger-91",
+  "wger-975",
+  "wger-912",
+  "wger-1290"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-1012/thumb.webp",
+  "card": "images/wger-1012/card.webp",
+  "start": "images/wger-1012/start.webp",
+  "end": "images/wger-1012/end.webp",
+  "between": [
+   "images/wger-1012/between-1.webp",
+   "images/wger-1012/between-2.webp",
+   "images/wger-1012/between-3.webp",
+   "images/wger-1012/between-4.webp",
+   "images/wger-1012/between-5.webp"
+  ],
+  "animation": "images/wger-1012/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1012",
+  "uuid": "a136959c-b0c8-49d3-99b9-0a5f41abf00e",
+  "url": "https://wger.de/en/exercise/1012/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1012/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1012/view/"
+    }
+   }
+  }
+ }
+}

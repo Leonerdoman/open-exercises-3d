@@ -1,0 +1,320 @@
+{
+ "id": "everkinetic-997",
+ "name": {
+  "en": "Standing One Arm Bicep Curl with Cable",
+  "es": "Curl a un brazo polea",
+  "fr": "Curl biceps un bras debout à la poulie",
+  "de": "Einarmiger Bizepscurl stehend am Kabelzug",
+  "it": "Curl bicipiti a un braccio in piedi ai cavi",
+  "pt": "Rosca bíceps unilateral em pé na polia"
+ },
+ "steps": {
+  "en": [
+   "Stand with feet shoulder-width apart, knees slightly bent and abs drawn in.",
+   "Hold the handle palm up with your arm straight beside your thigh.",
+   "Breathe out and curl the handle towards your chest, bending only your elbow.",
+   "Lower slowly while breathing in. Finish your reps and switch arms."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, las rodillas algo flexionadas y el abdomen metido.",
+   "Agarra el asa con la palma hacia arriba y deja el brazo estirado junto al muslo.",
+   "Suelta el aire y sube el asa hacia el pecho doblando solo el codo.",
+   "Baja despacio mientras coges aire. Termina las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules, les genoux légèrement fléchis et les abdominaux rentrés.",
+   "Tiens la poignée paume vers le haut, le bras tendu le long de la cuisse.",
+   "Expire et monte la poignée vers la poitrine en ne fléchissant que le coude.",
+   "Redescends lentement en inspirant. Termine tes répétitions puis change de bras."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin, die Knie leicht gebeugt und den Bauch angespannt.",
+   "Halte den Griff mit der Handfläche nach oben, der Arm hängt gestreckt neben dem Oberschenkel.",
+   "Atme aus und curle den Griff zur Brust, indem du nur den Ellbogen beugst.",
+   "Senke den Griff beim Einatmen langsam ab. Beende deine Wiederholungen und wechsle dann den Arm."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente piegate e l'addome contratto.",
+   "Tieni la maniglia con il palmo verso l'alto e il braccio disteso accanto alla coscia.",
+   "Espira e porta la maniglia verso il petto piegando solo il gomito.",
+   "Abbassa lentamente mentre inspiri. Completa le ripetizioni e poi cambia braccio."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, os joelhos levemente flexionados e o abdômen contraído.",
+   "Segure a alça com a palma voltada para cima e o braço estendido ao lado da coxa.",
+   "Expire e suba a alça em direção ao peito flexionando apenas o cotovelo.",
+   "Desça devagar enquanto inspira. Termine as repetições e troque de braço."
+  ]
+ },
+ "description": {
+  "en": "This is a single arm version of a bicep cable curl. Cable machines are great for helping you learn proper form while building muscle. Attach a stirrup bar to a low cable pulley. Stand of the side of the weight stack with your legs shoulder width apart and your knees slightly bent and your abs drawn in. Grasp the stirrup in one hand with an palms facing up. Lower the stirrup to the top of your thighs. Keeping your elbows still, curl the stirrup up towards your chest. Slowly lower the stirrup to the starting position."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un asa en la polea baja. Colócate de lado a la torre y agarra el asa con la mano más cercana, con poco peso.",
+   "feel": "En la parte delantera del brazo (bíceps).",
+   "mistakes": [
+    "Mover el codo hacia delante.",
+    "Balancear el cuerpo.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén la espalda recta y el codo pegado al cuerpo."
+  },
+  "en": {
+   "setup": "Attach a handle to the low pulley. Stand side-on to the stack and take the handle with your nearest hand, using a light weight.",
+   "feel": "In the front of your arm (biceps).",
+   "mistakes": [
+    "Letting your elbow drift forward.",
+    "Swinging your body.",
+    "Using too much weight."
+   ],
+   "safety": "Keep your back straight and your elbow against your body."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "forearms"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "everkinetic-982",
+  "everkinetic-967",
+  "everkinetic-962",
+  "everkinetic-988",
+  "everkinetic-1000",
+  "everkinetic-989",
+  "everkinetic-976",
+  "everkinetic-972"
+ ],
+ "alternatives": [
+  "everkinetic-1005",
+  "everkinetic-998",
+  "everkinetic-987",
+  "everkinetic-1009",
+  "everkinetic-999",
+  "everkinetic-996"
+ ],
+ "images": {
+  "width": 487,
+  "height": 609,
+  "thumb": "images/everkinetic-997/thumb.webp",
+  "card": "images/everkinetic-997/card.webp",
+  "start": "images/everkinetic-997/start.webp",
+  "end": "images/everkinetic-997/end.webp",
+  "between": [
+   "images/everkinetic-997/between-1.webp",
+   "images/everkinetic-997/between-2.webp",
+   "images/everkinetic-997/between-3.webp",
+   "images/everkinetic-997/between-4.webp",
+   "images/everkinetic-997/between-5.webp"
+  ],
+  "animation": "images/everkinetic-997/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "997",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

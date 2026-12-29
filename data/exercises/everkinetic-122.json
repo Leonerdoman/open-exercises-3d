@@ -1,0 +1,279 @@
+{
+ "id": "everkinetic-122",
+ "name": {
+  "en": "Stationary Abdominal Draw In",
+  "es": "Contracción abdominal estática en cuadrupedia",
+  "fr": "Rentrée abdominale statique à quatre pattes",
+  "de": "Statisches Bauch-Einziehen im Vierfüßlerstand",
+  "it": "Retrazione addominale statica in quadrupedia",
+  "pt": "Contração abdominal estática em quatro apoios"
+ },
+ "steps": {
+  "en": [
+   "Get down on a mat on your hands and knees, forming a four-point rectangle or square shape.",
+   "Keep your back straight and your hips and pelvis in a neutral position.",
+   "Draw your abs in, tightening your abs while keeping your back still.",
+   "Hold for a moment, then release back to the starting position and repeat."
+  ],
+  "es": [
+   "Colócate sobre una esterilla a cuatro apoyos, manos y rodillas, formando un rectángulo o cuadrado de cuatro puntos.",
+   "Mantén la espalda recta y las caderas y la pelvis en posición neutra.",
+   "Mete el abdomen, contrayéndolo mientras mantienes la espalda quieta.",
+   "Mantén un momento, suelta volviendo a la posición inicial y repite."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes sur un tapis, mains et genoux au sol, en formant un rectangle ou un carré à quatre points.",
+   "Garde le dos plat et les hanches et le bassin en position neutre.",
+   "Rentre le ventre en contractant les abdominaux, sans bouger le dos.",
+   "Maintiens un instant, puis relâche pour revenir à la position de départ et recommence."
+  ],
+  "de": [
+   "Gehe auf einer Matte in den Vierfüßlerstand, auf Händen und Knien, sodass die vier Auflagepunkte ein Rechteck oder Quadrat bilden.",
+   "Halte den Rücken gerade und Hüfte und Becken in neutraler Position.",
+   "Ziehe den Bauch ein und spanne die Bauchmuskeln an, während der Rücken ruhig bleibt.",
+   "Halte kurz, lasse dann los, kehre in die Ausgangsposition zurück und wiederhole."
+  ],
+  "it": [
+   "Mettiti su un tappetino a quattro zampe, su mani e ginocchia, formando un rettangolo o un quadrato a quattro punti.",
+   "Mantieni la schiena dritta e anche e bacino in posizione neutra.",
+   "Tira dentro l'addome contraendolo, tenendo ferma la schiena.",
+   "Mantieni per un momento, poi rilascia tornando alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Fique sobre um tapete de quatro apoios, sobre as mãos e os joelhos, formando um retângulo ou quadrado de quatro pontos.",
+   "Mantenha as costas retas e o quadril e a pelve em posição neutra.",
+   "Puxe o abdômen para dentro, contraindo-o, mantendo as costas paradas.",
+   "Mantenha por um momento, depois solte voltando à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Get down on a mat on your hands and knees, forming a four point rectangle or square shape. Keep your back straight and your hips and pelvis in a neutral position. Draw your abs in, crunching your abs while keeping your back still. Hold for a moment and then release returning to the starting position. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [],
+  "groups": {
+   "abs": 1,
+   "obliques": 1
+  },
+  "shares": {
+   "internal_oblique": 1,
+   "transversus_abdominis": 1,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "draw-in"
+ },
+ "similar": [
+  "everkinetic-1047",
+  "everkinetic-1048",
+  "everkinetic-1045",
+  "everkinetic-1044",
+  "everkinetic-1041",
+  "everkinetic-1039",
+  "everkinetic-1036"
+ ],
+ "alternatives": [
+  "everkinetic-1042",
+  "everkinetic-1040",
+  "everkinetic-1038",
+  "wger-978"
+ ],
+ "images": {
+  "width": 619,
+  "height": 413,
+  "thumb": "images/everkinetic-122/thumb.webp",
+  "card": "images/everkinetic-122/card.webp",
+  "still": "images/everkinetic-122/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "122",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

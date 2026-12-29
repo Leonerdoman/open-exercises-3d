@@ -1,0 +1,316 @@
+{
+ "id": "wger-1983",
+ "name": {
+  "en": "Russian Push Ups",
+  "es": "Flexiones rusas",
+  "fr": "Pompes russes",
+  "de": "Russische Liegestütze",
+  "it": "Flessioni russe",
+  "pt": "Flexões russas"
+ },
+ "steps": {
+  "en": [
+   "Start in a standard push-up position with your hands slightly wider than shoulder-width apart.",
+   "Lower your chest towards the floor, then shift your body forward while keeping your chest close to the ground.",
+   "Extend your arms to return to the starting position, then reverse the movement smoothly.",
+   "Keep your core tight and your movement controlled throughout."
+  ],
+  "es": [
+   "Colócate en posición de flexión estándar con las manos algo más separadas que la anchura de los hombros.",
+   "Baja el pecho hacia el suelo y luego desplaza el cuerpo hacia delante, manteniendo el pecho cerca del suelo.",
+   "Extiende los brazos para volver a la posición inicial y luego invierte el movimiento con suavidad.",
+   "Mantén el abdomen firme y el movimiento controlado en todo momento."
+  ],
+  "fr": [
+   "Mets-toi en position de pompe standard, les mains un peu plus écartées que la largeur des épaules.",
+   "Descends la poitrine vers le sol, puis déplace le corps vers l'avant en gardant la poitrine près du sol.",
+   "Tends les bras pour revenir à la position de départ, puis inverse le mouvement en douceur.",
+   "Garde les abdominaux gainés et le mouvement contrôlé du début à la fin."
+  ],
+  "de": [
+   "Gehe in die normale Liegestütz-Position, die Hände etwas weiter als schulterbreit auseinander.",
+   "Senke die Brust Richtung Boden und schiebe den Körper dann nach vorn, während die Brust nah am Boden bleibt.",
+   "Strecke die Arme, um in die Ausgangsposition zurückzukehren, und kehre die Bewegung dann sanft um.",
+   "Halte die Körpermitte fest und die Bewegung die ganze Zeit kontrolliert."
+  ],
+  "it": [
+   "Mettiti in posizione di flessione standard con le mani leggermente più larghe delle spalle.",
+   "Abbassa il petto verso il pavimento, poi sposta il corpo in avanti mantenendo il petto vicino al suolo.",
+   "Distendi le braccia per tornare alla posizione di partenza, poi inverti il movimento con fluidità.",
+   "Mantieni l'addome contratto e il movimento controllato per tutto l'esercizio."
+  ],
+  "pt": [
+   "Comece na posição de flexão padrão, com as mãos um pouco mais afastadas do que a largura dos ombros.",
+   "Abaixe o peito em direção ao chão e depois desloque o corpo para a frente, mantendo o peito perto do chão.",
+   "Estenda os braços para voltar à posição inicial e depois inverta o movimento com suavidade.",
+   "Mantenha o abdômen firme e o movimento controlado durante todo o exercício."
+  ]
+ },
+ "description": {
+  "en": "Russian Push-Ups\nStart in a standard push-up position with your hands slightly wider than shoulder-width apart. Lower your chest toward the floor, then shift your body forward while keeping your chest close to the ground. Extend your arms to return to the starting position, then reverse the movement smoothly. Keep your core tight and maintain controlled movement throughout the exercise."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs",
+   "biceps",
+   "obliques",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push-up"
+ },
+ "similar": [
+  "wger-1551",
+  "everkinetic-340",
+  "wger-1554",
+  "wger-1982",
+  "wger-1902",
+  "everkinetic-337",
+  "wger-1112"
+ ],
+ "alternatives": [
+  "everkinetic-315",
+  "everkinetic-324",
+  "wger-75",
+  "wger-73",
+  "wger-538",
+  "wger-537"
+ ],
+ "images": {
+  "width": 627,
+  "height": 418,
+  "thumb": "images/wger-1983/thumb.webp",
+  "card": "images/wger-1983/card.webp",
+  "start": "images/wger-1983/start.webp",
+  "end": "images/wger-1983/end.webp",
+  "steps": [
+   "images/wger-1983/step-1.webp"
+  ],
+  "animation": "images/wger-1983/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1983",
+  "uuid": "58ba2ce1-c140-4a9f-9bbc-d99776909690",
+  "url": "https://wger.de/en/exercise/1983/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ege (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1983/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ege (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1983/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1983/view/"
+    }
+   }
+  }
+ }
+}

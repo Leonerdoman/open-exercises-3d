@@ -1,0 +1,340 @@
+{
+ "id": "wger-1084",
+ "name": {
+  "en": "Dumbbell Floor Press",
+  "es": "Press de suelo con mancuernas",
+  "fr": "Développé au sol avec haltères",
+  "de": "Kurzhantel-Bodendrücken",
+  "it": "Floor press con manubri",
+  "pt": "Supino no chão com halteres"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back on the floor with your knees bent and your feet flat on the ground, holding a dumbbell in each hand.",
+   "Press the dumbbells up until your elbows are straight.",
+   "Lower them slowly until your upper arms rest on the floor close to your body, and pause.",
+   "Press back up with power, squeezing your chest hard, and repeat."
+  ],
+  "es": [
+   "Túmbate boca arriba en el suelo con las rodillas flexionadas y los pies apoyados en el suelo, con una mancuerna en cada mano.",
+   "Empuja las mancuernas hacia arriba hasta estirar los codos.",
+   "Bájalas despacio hasta que la parte alta de los brazos descanse en el suelo, cerca del cuerpo, y haz una pausa.",
+   "Empuja de nuevo hacia arriba con fuerza, apretando el pecho, y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos au sol, les genoux fléchis et les pieds à plat, un haltère dans chaque main.",
+   "Pousse les haltères vers le haut jusqu'à ce que tes coudes soient tendus.",
+   "Redescends-les lentement jusqu'à ce que le haut de tes bras repose au sol, près du corps, et marque une pause.",
+   "Repousse vers le haut avec puissance en contractant fort les pectoraux, puis recommence."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken auf den Boden, die Knie gebeugt und die Füße flach auf dem Boden, in jeder Hand eine Kurzhantel.",
+   "Drücke die Kurzhanteln nach oben, bis die Ellbogen gestreckt sind.",
+   "Senke sie langsam ab, bis deine Oberarme nah am Körper auf dem Boden liegen, und halte kurz inne.",
+   "Drücke kraftvoll wieder nach oben und spanne die Brust fest an. Wiederhole."
+  ],
+  "it": [
+   "Sdraiati supino a terra con le ginocchia flesse e i piedi appoggiati al suolo, con un manubrio per mano.",
+   "Spingi i manubri verso l'alto finché i gomiti sono distesi.",
+   "Abbassali lentamente finché la parte alta delle braccia poggia a terra, vicino al corpo, e fai una pausa.",
+   "Spingi di nuovo verso l'alto con forza, contraendo bene il petto, e ripeti."
+  ],
+  "pt": [
+   "Deite-se de costas no chão, com os joelhos flexionados e os pés apoiados no chão, segurando um halter em cada mão.",
+   "Empurre os halteres para cima até os cotovelos ficarem estendidos.",
+   "Abaixe-os devagar até a parte superior dos braços descansar no chão, junto ao corpo, e faça uma pausa.",
+   "Empurre de novo para cima com força, contraindo bem o peito, e repita."
+  ]
+ },
+ "description": {
+  "en": "Grab your dumbbells and lay flat on your back with your knees bent and your feet flat on the ground (use a bench if you have one). Press the weights up, locking out your elbows (A). Lower them slowly until your upper arms are resting on the floor (B) close to your body. Pause here before explosively pressing back up. Squeeze your chest hard and repeat.",
+  "es": "Coge tus mancuernas y túmbate boca arriba con las rodillas flexionadas y los pies apoyados en el suelo (usa un banco si tienes uno). Empuja los pesos hacia arriba, extendiendo por completo los codos (A). Bájalos lentamente hasta que los brazos superiores descansen en el suelo (B) cerca del cuerpo. Haz una pausa aquí antes de empujar de forma explosiva hacia arriba. Aprieta el pecho con fuerza y repite.",
+  "fr": "Prenez vos haltères et allongez-vous à plat sur le dos, les genoux fléchis et les pieds bien à plat au sol (utilisez un banc si vous en avez un). Poussez les poids vers le haut en verrouillant les coudes (A). Abaissez-les lentement jusqu'à ce que le haut de vos bras repose au sol (B), près du corps. Marquez une pause ici avant de pousser à nouveau vers le haut de manière explosive. Contractez fortement les pectoraux et répétez.",
+  "de": "Nimm deine Kurzhanteln und lege dich flach auf den Rücken, die Knie angewinkelt und die Füße flach auf dem Boden (benutze eine Bank, falls du eine hast). Drücke die Gewichte nach oben und strecke die Ellbogen durch (A). Senke sie langsam ab, bis deine Oberarme nah am Körper auf dem Boden ruhen (B). Halte hier kurz inne, bevor du sie explosiv wieder nach oben drückst. Spanne die Brust kräftig an und wiederhole."
+ },
+ "notes": {
+  "en": [
+   "Do not bounce your elbows off the floor. Control the movement"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "biceps",
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "everkinetic-350",
+  "wger-537",
+  "everkinetic-312",
+  "everkinetic-282",
+  "wger-75",
+  "everkinetic-346",
+  "everkinetic-228"
+ ],
+ "alternatives": [
+  "wger-73",
+  "everkinetic-305",
+  "wger-538",
+  "everkinetic-358",
+  "everkinetic-343",
+  "everkinetic-362"
+ ],
+ "images": {
+  "width": 617,
+  "height": 411,
+  "thumb": "images/wger-1084/thumb.webp",
+  "card": "images/wger-1084/card.webp",
+  "start": "images/wger-1084/start.webp",
+  "end": "images/wger-1084/end.webp",
+  "between": [
+   "images/wger-1084/between-1.webp",
+   "images/wger-1084/between-2.webp",
+   "images/wger-1084/between-3.webp",
+   "images/wger-1084/between-4.webp",
+   "images/wger-1084/between-5.webp"
+  ],
+  "animation": "images/wger-1084/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1084",
+  "uuid": "e4966cb8-9089-4595-9c78-99a27821e6ff",
+  "url": "https://wger.de/en/exercise/1084/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "admin (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1084/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "admin (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1084/view/"
+   }
+  }
+ }
+}

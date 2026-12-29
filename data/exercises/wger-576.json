@@ -1,0 +1,283 @@
+{
+ "id": "wger-576",
+ "name": {
+  "en": "Side Crunch",
+  "es": "Crunch lateral",
+  "fr": "Crunch latéral",
+  "de": "Seitlicher Crunch",
+  "it": "Crunch laterale",
+  "pt": "Abdominal lateral"
+ },
+ "steps": {
+  "en": [
+   "Hold a weight in one hand.",
+   "Bend sideways, lowering the weight towards your knee on that side.",
+   "Pull back up to the upright position using your obliques.",
+   "Repeat, then switch sides."
+  ],
+  "es": [
+   "Sujeta un peso en una mano.",
+   "Inclínate hacia un lado, bajando el peso hacia la rodilla de ese lado.",
+   "Vuelve a subir a la posición erguida usando los oblicuos.",
+   "Repite y luego cambia de lado."
+  ],
+  "fr": [
+   "Tiens une charge dans une main.",
+   "Penche-toi sur le côté en descendant la charge vers le genou de ce côté.",
+   "Remonte en position verticale en utilisant les obliques.",
+   "Recommence, puis change de côté."
+  ],
+  "de": [
+   "Halte ein Gewicht in einer Hand.",
+   "Neige dich zur Seite und senke das Gewicht Richtung Knie auf dieser Seite.",
+   "Richte dich mit den schrägen Bauchmuskeln wieder in die aufrechte Position auf.",
+   "Wiederhole und wechsle dann die Seite."
+  ],
+  "it": [
+   "Tieni un peso in una mano.",
+   "Piegati di lato, abbassando il peso verso il ginocchio di quel lato.",
+   "Torna in posizione eretta usando gli obliqui.",
+   "Ripeti, poi cambia lato."
+  ],
+  "pt": [
+   "Segure um peso em uma mão.",
+   "Incline-se para o lado, baixando o peso em direção ao joelho desse lado.",
+   "Volte à posição ereta usando os oblíquos.",
+   "Repita e depois troque de lado."
+  ]
+ },
+ "description": {
+  "en": "Hold weight in one hand. Bend side ways to the knee. Pull upo to upright position using your obliquus."
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "groups": {
+   "obliques": 1,
+   "abs": 0.4
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 0.7,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "side crunch"
+ },
+ "similar": [
+  "wger-1188",
+  "wger-1648"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-576/thumb.webp",
+  "card": "images/wger-576/card.webp",
+  "start": "images/wger-576/start.webp",
+  "end": "images/wger-576/end.webp",
+  "between": [
+   "images/wger-576/between-1.webp",
+   "images/wger-576/between-2.webp",
+   "images/wger-576/between-3.webp",
+   "images/wger-576/between-4.webp",
+   "images/wger-576/between-5.webp"
+  ],
+  "animation": "images/wger-576/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "576",
+  "uuid": "2f8ee51b-f493-47f7-8b2a-1da16c128f73",
+  "url": "https://wger.de/en/exercise/576/view/",
+  "author": "kwrindy (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "kwrindy (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/576/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "kwrindy (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/576/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "kwrindy (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/576/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "id": "everkinetic-1034",
+ "name": {
+  "en": "Standing Calf Raises using Machine",
+  "es": "Gemelos de pie en máquina",
+  "fr": "Extension mollets debout à la machine",
+  "de": "Stehendes Wadenheben an der Maschine",
+  "it": "Calf raise in piedi alla macchina",
+  "pt": "Elevação de panturrilha em pé na máquina"
+ },
+ "steps": {
+  "en": [
+   "Stand under the pads with the balls of your feet on the platform and your heels hanging free.",
+   "Lower your heels slowly until you feel a stretch in your calves.",
+   "Breathe out and rise onto the balls of your feet as high as you can.",
+   "Pause for 1 second at the top, then lower slowly while you breathe in."
+  ],
+  "es": [
+   "Colócate bajo las almohadillas, con la punta de los pies en la plataforma y los talones al aire.",
+   "Baja los talones despacio hasta notar el estiramiento en las pantorrillas.",
+   "Suelta el aire y sube sobre la punta de los pies lo más alto que puedas.",
+   "Haz una pausa de 1 segundo arriba y vuelve a bajar despacio mientras coges aire."
+  ],
+  "fr": [
+   "Place-toi sous les coussins, l'avant des pieds sur la plateforme et les talons dans le vide.",
+   "Descends lentement les talons jusqu'à sentir un étirement dans les mollets.",
+   "Expire et monte sur la pointe des pieds aussi haut que possible.",
+   "Marque une pause de 1 seconde en haut, puis redescends lentement en inspirant."
+  ],
+  "de": [
+   "Stelle dich unter die Polster, die Fußballen stehen auf der Plattform und die Fersen hängen frei.",
+   "Senke die Fersen langsam ab, bis du eine Dehnung in den Waden spürst.",
+   "Atme aus und steige so hoch wie möglich auf die Fußballen.",
+   "Halte oben 1 Sekunde lang und senke dich dann langsam ab, während du einatmest."
+  ],
+  "it": [
+   "Posizionati sotto i cuscinetti con l'avampiede sulla piattaforma e i talloni liberi.",
+   "Abbassa lentamente i talloni finché senti uno stiramento nei polpacci.",
+   "Espira e sollevati sull'avampiede il più in alto possibile.",
+   "Fai una pausa di 1 secondo in alto, poi scendi lentamente inspirando."
+  ],
+  "pt": [
+   "Fique sob as almofadas, com a parte da frente dos pés na plataforma e os calcanhares soltos.",
+   "Baixe os calcanhares devagar até sentir um alongamento nas panturrilhas.",
+   "Expire e suba na ponta dos pés o mais alto que conseguir.",
+   "Faça uma pausa de 1 segundo no alto e depois desça devagar enquanto inspira."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses a machine to allow for proper form. Stand with your toes on the footpad of the machine and adjust your shoulders under the upper pads. Raise up on the balls of your feet, lifting your heels off the pad. Hold for a moment and then return to the starting position."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta las almohadillas para que queden sobre los hombros con las rodillas casi estiradas. Apoya la punta de los pies en la plataforma.",
+   "feel": "En las pantorrillas.",
+   "mistakes": [
+    "Rebotar abajo sin controlar.",
+    "Hacer recorridos cortos sin subir del todo.",
+    "Doblar las rodillas para ayudarte."
+   ],
+   "safety": "Mantén la espalda recta y no bloquees las rodillas del todo."
+  },
+  "en": {
+   "setup": "Set the pads so they rest on your shoulders with your knees almost straight. Put the balls of your feet on the footpad.",
+   "feel": "In your calves.",
+   "mistakes": [
+    "Bouncing at the bottom without control.",
+    "Short reps that do not go all the way up.",
+    "Bending your knees to help."
+   ],
+   "safety": "Keep your back straight and do not fully lock your knees."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "calf",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1025",
+  "wger-622",
+  "wger-146",
+  "wger-2015",
+  "everkinetic-1024",
+  "everkinetic-1028",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "everkinetic-1032",
+  "everkinetic-1027",
+  "everkinetic-1026",
+  "everkinetic-1033",
+  "everkinetic-1030",
+  "wger-1620"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/everkinetic-1034/thumb.webp",
+  "card": "images/everkinetic-1034/card.webp",
+  "start": "images/everkinetic-1034/start.webp",
+  "end": "images/everkinetic-1034/end.webp",
+  "between": [
+   "images/everkinetic-1034/between-1.webp",
+   "images/everkinetic-1034/between-2.webp",
+   "images/everkinetic-1034/between-3.webp",
+   "images/everkinetic-1034/between-4.webp",
+   "images/everkinetic-1034/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1034/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1034",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "id": "wger-1353",
+ "name": {
+  "en": "Dumbbell Hex Press",
+  "es": "Press hex con mancuernas",
+  "fr": "Développé serré aux haltères (hex press)",
+  "de": "Hex Press mit Kurzhanteln",
+  "it": "Hex press con manubri",
+  "pt": "Hex press com halteres"
+ },
+ "steps": {
+  "en": [
+   "Lie back on a bench with your feet planted wide and your abs braced, holding two dumbbells pressed together over your chest, palms facing each other.",
+   "Keep squeezing the dumbbells together throughout the whole movement.",
+   "Press the dumbbells up and away from your chest in a slow, controlled motion until your arms are straight.",
+   "Lower them slowly back toward your lower chest and repeat."
+  ],
+  "es": [
+   "Túmbate en un banco con los pies bien separados y firmes y el abdomen contraído, con dos mancuernas juntas sobre el pecho, con las palmas enfrentadas.",
+   "Mantén las mancuernas apretadas una contra otra durante todo el movimiento.",
+   "Empuja las mancuernas hacia arriba y lejos del pecho con un movimiento lento y controlado hasta estirar los brazos.",
+   "Bájalas despacio hacia la parte baja del pecho y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc, les pieds posés écartés et le ventre gainé, deux haltères collés l'un à l'autre au-dessus de la poitrine, paumes face à face.",
+   "Garde les haltères serrés l'un contre l'autre pendant tout le mouvement.",
+   "Pousse les haltères vers le haut en les éloignant de la poitrine, lentement et de façon contrôlée, jusqu'à ce que tes bras soient tendus.",
+   "Redescends-les lentement vers le bas de la poitrine et recommence."
+  ],
+  "de": [
+   "Lege dich auf eine Bank, die Füße stehen weit auseinander und der Bauch ist angespannt. Halte zwei Kurzhanteln aneinandergepresst über der Brust, die Handflächen zeigen zueinander.",
+   "Drücke die Kurzhanteln während der ganzen Bewegung zusammen.",
+   "Drücke die Kurzhanteln langsam und kontrolliert nach oben, weg von der Brust, bis deine Arme gestreckt sind.",
+   "Senke sie langsam wieder zur unteren Brust ab und wiederhole."
+  ],
+  "it": [
+   "Sdraiati su una panca con i piedi ben larghi e saldi e l'addome contratto, tenendo due manubri uniti sopra il petto, con i palmi uno di fronte all'altro.",
+   "Continua a stringere i manubri l'uno contro l'altro durante tutto il movimento.",
+   "Spingi i manubri verso l'alto, lontano dal petto, con un movimento lento e controllato finché le braccia sono tese.",
+   "Riportali lentamente verso la parte bassa del petto e ripeti."
+  ],
+  "pt": [
+   "Deite-se em um banco com os pés bem afastados e firmes e o abdômen contraído, segurando dois halteres juntos acima do peito, com as palmas voltadas uma para a outra.",
+   "Continue pressionando os halteres um contra o outro durante todo o movimento.",
+   "Empurre os halteres para cima, afastando-os do peito, com um movimento lento e controlado até os braços ficarem estendidos.",
+   "Abaixe-os devagar em direção à parte inferior do peito e repita."
+  ]
+ },
+ "description": {
+  "en": "Engage the muscles\nPosition your feet wide\nControlled movement\nSlow movement\nBring the weights toward your lower chest/stomach",
+  "es": "Activa la musculatura\nColoca los pies en posición amplia\nMovimiento controlado\nMovimiento lento\nLleva los pesos hacia la parte baja del pecho/el abdomen",
+  "fr": "Engagez les muscles\nPlacez vos pieds bien écartés\nMouvement contrôlé\nMouvement lent\nRamenez les charges vers le bas de votre poitrine / votre ventre",
+  "de": "Muskulatur anspannen\nFüße breit positionieren\nKontrollierte Bewegung\nLangsame Bewegung\nGewichte zur unteren Brust/zum Bauch führen"
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "wger-1084",
+  "everkinetic-350",
+  "wger-537",
+  "everkinetic-312",
+  "everkinetic-282"
+ ],
+ "alternatives": [
+  "wger-194",
+  "wger-73",
+  "everkinetic-305",
+  "wger-538"
+ ],
+ "images": {
+  "width": 490,
+  "height": 598,
+  "thumb": "images/wger-1353/thumb.webp",
+  "card": "images/wger-1353/card.webp",
+  "start": "images/wger-1353/start.webp",
+  "end": "images/wger-1353/end.webp",
+  "between": [
+   "images/wger-1353/between-1.webp",
+   "images/wger-1353/between-2.webp",
+   "images/wger-1353/between-3.webp",
+   "images/wger-1353/between-4.webp",
+   "images/wger-1353/between-5.webp"
+  ],
+  "animation": "images/wger-1353/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1353",
+  "uuid": "587af8f1-516b-44c3-8660-70f262e1bef8",
+  "url": "https://wger.de/en/exercise/1353/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1353/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

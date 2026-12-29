@@ -1,0 +1,313 @@
+{
+ "id": "wger-237",
+ "name": {
+  "en": "Fly With Cable",
+  "es": "Cruce de Poleas para Pecho",
+  "fr": "Écartés à la poulie",
+  "de": "Fliegende am Kabelzug",
+  "it": "Croci ai cavi",
+  "pt": "Crucifixo na polia"
+ },
+ "steps": {
+  "en": [
+   "Set both cable pulleys to about chest height and stand between them, holding a handle in each hand.",
+   "Take a step forward, one foot ahead of the other, with your back straight and your elbows slightly bent.",
+   "Bring your hands together in front of your chest in a wide arc, squeezing your chest.",
+   "Open your arms slowly back to the sides, keeping control of the weight."
+  ],
+  "es": [
+   "Ajusta las dos poleas del cable a la altura del pecho y colócate entre ellas, con un asa en cada mano.",
+   "Da un paso adelante, con un pie por delante del otro, la espalda recta y los codos ligeramente flexionados.",
+   "Junta las manos delante del pecho en un arco amplio, apretando el pecho.",
+   "Abre los brazos despacio hacia los lados, controlando el peso."
+  ],
+  "fr": [
+   "Règle les deux poulies à hauteur de poitrine et place-toi entre elles, une poignée dans chaque main.",
+   "Fais un pas en avant, un pied devant l'autre, le dos plat et les coudes légèrement fléchis.",
+   "Rapproche les mains devant ta poitrine en un large arc, en contractant les pectoraux.",
+   "Rouvre lentement les bras sur les côtés en contrôlant la charge."
+  ],
+  "de": [
+   "Stelle beide Kabelzüge auf etwa Brusthöhe ein und stelle dich dazwischen, in jeder Hand einen Griff.",
+   "Mache einen Schritt nach vorn, ein Fuß vor dem anderen, mit geradem Rücken und leicht gebeugten Ellbogen.",
+   "Führe die Hände in einem weiten Bogen vor der Brust zusammen und spanne dabei die Brust an.",
+   "Öffne die Arme langsam wieder zur Seite und kontrolliere dabei das Gewicht."
+  ],
+  "it": [
+   "Regola entrambe le carrucole all'altezza del petto e mettiti in mezzo, con una maniglia per mano.",
+   "Fai un passo avanti, un piede davanti all'altro, con la schiena dritta e i gomiti leggermente flessi.",
+   "Porta le mani insieme davanti al petto in un ampio arco, contraendo il petto.",
+   "Riapri lentamente le braccia ai lati, controllando il peso."
+  ],
+  "pt": [
+   "Ajuste as duas polias na altura do peito e fique entre elas, com uma pegada em cada mão.",
+   "Dê um passo à frente, com um pé na frente do outro, as costas retas e os cotovelos levemente flexionados.",
+   "Junte as mãos à frente do peito em um arco amplo, contraindo o peito.",
+   "Abra os braços devagar para os lados, controlando o peso."
+  ]
+ },
+ "description": {
+  "en": "cable machine, two steps forward, straight back",
+  "es": "Este ejercicio de aislamiento es excelente para lograr una fuerte contracción y estiramiento en los músculos pectorales, enfocándose en la parte interna del pecho.\nInstrucciones\nPosición: En una estación de poleas, ajusta ambas poleas a una posición alta. Toma un agarre en cada mano, da un paso al frente para generar tensión y mantén el torso ligeramente inclinado hacia adelante.\nMovimiento: Con una ligera pero constante flexión en los codos, junta las manos al frente y abajo de tu cuerpo en un movimiento de arco amplio, como si estuvieras abrazando un árbol.\nContracción: Aprieta el pecho con fuerza en el punto de máxima contracción. Regresa de forma lenta y controlada a la posición inicial, sintiendo cómo se estira el pectoral."
+ },
+ "guide": {
+  "es": {
+   "setup": "Coloca un banco inclinado entre las dos poleas bajas, con un asa en cada una. Elige un peso ligero para empezar.",
+   "feel": "Notarás el trabajo en el pecho, sobre todo en el centro y la parte alta.",
+   "mistakes": [
+    "Doblar y estirar los codos como en un press",
+    "Echar los hombros hacia delante",
+    "Soltar el peso de golpe al abrir"
+   ],
+   "safety": "No abras los brazos más allá de lo cómodo para los hombros.",
+   "steps": [
+    "Túmbate en el banco inclinado, con la espalda apoyada y los pies firmes.",
+    "Agarra las asas con los brazos abiertos a los lados y los codos algo flexionados.",
+    "Suelta el aire y sube las manos en arco hasta juntarlas encima del pecho.",
+    "Aprieta el pecho un segundo.",
+    "Coge aire y abre los brazos despacio hasta notar el estiramiento."
+   ]
+  },
+  "en": {
+   "setup": "Place an incline bench between the two low pulleys, with a handle on each. Start with light weight.",
+   "feel": "You should feel it in your chest, mostly the middle and upper part.",
+   "mistakes": [
+    "Bending and straightening the elbows like a press",
+    "Rolling the shoulders forward",
+    "Letting the weight drop as you open"
+   ],
+   "safety": "Do not open your arms past what is comfortable for your shoulders.",
+   "steps": [
+    "Lie back on the incline bench with your back supported and your feet firm.",
+    "Hold the handles with your arms open to the sides and slightly bent elbows.",
+    "Breathe out and raise your hands in an arc until they meet above your chest.",
+    "Squeeze your chest for a second.",
+    "Breathe in and open your arms slowly until you feel a stretch."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "wger-1922",
+  "everkinetic-234",
+  "wger-926",
+  "wger-323"
+ ],
+ "alternatives": [
+  "wger-238",
+  "wger-308",
+  "everkinetic-321",
+  "wger-186",
+  "wger-185",
+  "everkinetic-302"
+ ],
+ "images": {
+  "width": 604,
+  "height": 403,
+  "thumb": "images/wger-237/thumb.webp",
+  "card": "images/wger-237/card.webp",
+  "start": "images/wger-237/start.webp",
+  "end": "images/wger-237/end.webp",
+  "between": [
+   "images/wger-237/between-1.webp",
+   "images/wger-237/between-2.webp",
+   "images/wger-237/between-3.webp",
+   "images/wger-237/between-4.webp",
+   "images/wger-237/between-5.webp"
+  ],
+  "animation": "images/wger-237/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "237",
+  "uuid": "07c5b9f4-2be5-4a3d-b6d2-16235da1ae3a",
+  "url": "https://wger.de/en/exercise/237/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/237/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/237/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/237/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/237/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

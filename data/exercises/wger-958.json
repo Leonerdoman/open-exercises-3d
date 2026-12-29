@@ -1,0 +1,329 @@
+{
+ "id": "wger-958",
+ "name": {
+  "en": "Biceps with TRX",
+  "es": "Biceps con TRX",
+  "fr": "Biceps au TRX",
+  "de": "Bizeps mit TRX",
+  "it": "Bicipiti al trx",
+  "pt": "Bíceps com TRX"
+ },
+ "steps": {
+  "en": [
+   "Grab the handles of the TRX straps with your palms facing up and lean your body back, with your arms and legs extended and your body in a single straight line.",
+   "Bend your elbows to pull your hands toward your head, keeping your body in that straight line.",
+   "Extend your arms to lower yourself back to the starting position and repeat.",
+   "This is an arm exercise, not an abdominal one."
+  ],
+  "es": [
+   "Agarra las asas de las correas TRX con las palmas hacia arriba e inclina el cuerpo hacia atrás, con brazos y piernas extendidos y el cuerpo en una sola línea recta.",
+   "Flexiona los codos para llevar las manos hacia la cabeza, manteniendo el cuerpo en esa línea recta.",
+   "Extiende los brazos para volver a la posición inicial y repite.",
+   "Es un ejercicio de brazos, no de abdomen."
+  ],
+  "fr": [
+   "Saisis les poignées des sangles TRX, paumes vers le haut, et penche le corps en arrière, bras et jambes tendus et corps aligné en une seule ligne.",
+   "Fléchis les coudes pour amener les mains vers la tête, en gardant le corps sur cette ligne.",
+   "Tends les bras pour revenir à la position de départ et recommence.",
+   "C'est un exercice pour les bras, pas pour les abdominaux."
+  ],
+  "de": [
+   "Greife die Griffe der TRX-Bänder mit nach oben zeigenden Handflächen und lehne den Körper zurück, Arme und Beine gestreckt und der Körper in einer geraden Linie.",
+   "Beuge die Ellbogen, um die Hände zum Kopf zu ziehen, und halte den Körper dabei in dieser geraden Linie.",
+   "Strecke die Arme, um dich zurück in die Ausgangsposition abzusenken, und wiederhole.",
+   "Das ist eine Armübung, keine Bauchübung."
+  ],
+  "it": [
+   "Afferra le maniglie delle cinghie TRX con i palmi rivolti verso l'alto e inclina il corpo all'indietro, con braccia e gambe tese e il corpo in un'unica linea retta.",
+   "Fletti i gomiti per portare le mani verso la testa, mantenendo il corpo su quella linea retta.",
+   "Estendi le braccia per tornare alla posizione di partenza e ripeti.",
+   "È un esercizio per le braccia, non per gli addominali."
+  ],
+  "pt": [
+   "Segure as alças das fitas TRX com as palmas voltadas para cima e incline o corpo para trás, com os braços e as pernas estendidos e o corpo em uma única linha reta.",
+   "Flexione os cotovelos para puxar as mãos em direção à cabeça, mantendo o corpo nessa linha reta.",
+   "Estenda os braços para voltar à posição inicial e repita.",
+   "É um exercício de braços, não de abdômen."
+  ]
+ },
+ "description": {
+  "en": "Grab the handles of the TRX straps, lean your body back, arms and legs extended, with your body positioned in a single straight line. (This is an arm exercise, not an abdominal one.)",
+  "es": "músculos implicados: bíceps Agarre las asas de las correas TRX, incline el cuerpo hacia atrás, brazos y piernas extendidos, cuerpo posicionado en una sola línea. (no es de abdominales, es de brazos)",
+  "fr": "Saisissez les poignées des sangles TRX, inclinez le corps vers l'arrière, bras et jambes tendus, le corps aligné sur une seule ligne droite. (Il s'agit d'un exercice pour les bras, et non pour les abdominaux.)",
+  "de": "Greife die Griffe der TRX-Schlaufen, lehne deinen Körper nach hinten, Arme und Beine gestreckt, wobei dein Körper eine einzige gerade Linie bildet. (Dies ist eine Übung für die Arme, nicht für die Bauchmuskulatur.)",
+  "it": "muscoli coinvolti: bicipitiAfferrare le maniglie delle cinghie TRX, inclinare il corpo all’indietro.Braccia e gambe distese, corpo disposto su un’unica linea."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms",
+   "abs",
+   "glutes",
+   "shoulders"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5,
+   "abs": 0.3,
+   "glutes": 0.2,
+   "shoulders": 0.2
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "wrist_flexors": 0.3,
+   "delt_rear": 0.2,
+   "finger_flexors": 0.2,
+   "glute_max": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "TRX curl"
+ },
+ "similar": [
+  "wger-1424",
+  "wger-912",
+  "wger-465",
+  "wger-275",
+  "wger-272",
+  "wger-2046"
+ ],
+ "alternatives": [
+  "wger-95",
+  "wger-94",
+  "wger-92",
+  "wger-91",
+  "wger-1192",
+  "wger-975"
+ ],
+ "images": {
+  "width": 568,
+  "height": 612,
+  "thumb": "images/wger-958/thumb.webp",
+  "card": "images/wger-958/card.webp",
+  "start": "images/wger-958/start.webp",
+  "end": "images/wger-958/end.webp",
+  "between": [
+   "images/wger-958/between-1.webp",
+   "images/wger-958/between-2.webp",
+   "images/wger-958/between-3.webp",
+   "images/wger-958/between-4.webp",
+   "images/wger-958/between-5.webp"
+  ],
+  "animation": "images/wger-958/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "958",
+  "uuid": "596b9d2d-0f01-41a0-97e1-1839ffdb824d",
+  "url": "https://wger.de/en/exercise/958/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/958/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/958/view/"
+    }
+   }
+  }
+ }
+}

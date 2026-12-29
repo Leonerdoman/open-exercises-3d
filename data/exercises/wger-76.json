@@ -1,0 +1,338 @@
+{
+ "id": "wger-76",
+ "name": {
+  "en": "Bench Press Narrow Grip",
+  "es": "Press de Banca con Agarre Cerrado",
+  "fr": "Développé couché prise serrée",
+  "de": "Bankdrücken Eng",
+  "it": "Panca piana con presa srtetta",
+  "pt": "Supino com pegada estreita"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on the bench and grip the bar at shoulder width, closer than for a standard bench press.",
+   "Lower the bar with control to your lower chest.",
+   "Keep your elbows tucked in tight against your torso and do not let them flare out.",
+   "Press the bar straight back up, squeezing your triceps at the top."
+  ],
+  "es": [
+   "Túmbate en el banco y agarra la barra a la anchura de los hombros, más cerrado que en un press de banca normal.",
+   "Baja la barra con control hasta la parte baja del pecho.",
+   "Mantén los codos pegados al torso y no dejes que se abran hacia fuera.",
+   "Empuja la barra en vertical hacia arriba, apretando los tríceps arriba."
+  ],
+  "fr": [
+   "Allonge-toi à plat sur le banc et saisis la barre à la largeur des épaules, plus serré que pour un développé couché classique.",
+   "Descends la barre de façon contrôlée vers le bas de la poitrine.",
+   "Garde les coudes bien serrés contre le buste et ne les laisse pas s'écarter.",
+   "Repousse la barre à la verticale en contractant les triceps en haut."
+  ],
+  "de": [
+   "Lege dich flach auf die Bank und greife die Stange schulterbreit, enger als beim normalen Bankdrücken.",
+   "Senke die Stange kontrolliert zur unteren Brust.",
+   "Halte die Ellbogen eng am Oberkörper und lass sie nicht nach außen ausbrechen.",
+   "Drücke die Stange gerade nach oben und spanne oben den Trizeps an."
+  ],
+  "it": [
+   "Sdraiati supino sulla panca e impugna il bilanciere alla larghezza delle spalle, più stretto che nella panca piana standard.",
+   "Abbassa il bilanciere con controllo verso la parte bassa del petto.",
+   "Tieni i gomiti ben stretti al busto e non lasciarli aprire verso l'esterno.",
+   "Rispingi il bilanciere in verticale, contraendo i tricipiti in alto."
+  ],
+  "pt": [
+   "Deite-se no banco e segure a barra na largura dos ombros, mais fechado que em um supino comum.",
+   "Abaixe a barra com controle até a parte inferior do peito.",
+   "Mantenha os cotovelos bem junto ao tronco e não deixe que se abram para fora.",
+   "Empurre a barra para cima em linha reta, contraindo os tríceps no alto."
+  ]
+ },
+ "description": {
+  "en": "Setup: Lie flat on the bench and grip the bar at shoulder-width (closer than a standard bench press).\nDescent: Lower the bar with control to your lower chest.\nForm: Keep your elbows tucked in tight against your torso—do not let them flare out.\nAscent: Press the bar straight back up, squeezing your triceps at the top.",
+  "es": "Esta variante del press de banca pone un mayor énfasis en los tríceps y la parte interna del pecho. La posición inicial en el banco es la misma que en un press normal, pero con estas diferencias clave:\nAgarre: Sujeta la barra con un agarre cerrado, aproximadamente al ancho de los hombros (unos 20-30 cm de separación entre las manos).\nMovimiento: Baja la barra de forma controlada hacia la parte baja de tu pecho o el esternón (más abajo que en el press convencional), manteniendo los codos cerca de tu cuerpo. Desde ahí, empuja con fuerza hacia arriba hasta extender los brazos, enfocándote en la contracción de los tríceps.",
+  "fr": "Mise en place : Allongez-vous à plat sur le banc et saisissez la barre à la largeur des épaules (plus serré qu'un développé couché classique).\nDescente : Abaissez la barre de façon contrôlée vers le bas de la poitrine.\nTechnique : Gardez les coudes bien serrés contre le torse, ne les laissez pas s'écarter.\nMontée : Poussez la barre droit vers le haut en contractant vos triceps en fin de mouvement.",
+  "de": "Aufbau: Lege dich flach auf die Bank und greife die Stange schulterbreit (enger als beim normalen Bankdrücken).\nAbwärtsbewegung: Senke die Stange kontrolliert zu deiner unteren Brust.\nTechnik: Halte deine Ellbogen eng am Oberkörper, lass sie nicht nach außen wandern.\nAufwärtsbewegung: Drücke die Stange gerade nach oben und spanne oben deinen Trizeps an.",
+  "it": "Sdraiatevi su una panca, il bilanciere è direttamente sopra gli occhi, le ginocchia formano un leggero angolo e i piedi sono ben saldi a terra. Impugnare la sbarra con una presa stretta (circa 20 cm). Portare il peso lentamente verso il basso fino a quando le braccia sono parallele al pavimento (gomito: angolo retto), premere poi il bilanciere verso l'alto. Quando si porta il bilanciere verso il basso, non farlo scendere sui capezzoli come nel normale esercizio di panca, ma un po' più in basso."
+ },
+ "aliases": {
+  "en": [
+   "Close-Grip Bench Press"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "triceps": 1,
+   "chest": 0.7,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "pec_lower": 0.7,
+   "triceps_long": 0.7,
+   "pec_abdominal": 0.6,
+   "pec_upper": 0.6,
+   "delt_front": 0.5,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "chest",
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "close-grip press"
+ },
+ "similar": [
+  "wger-50",
+  "wger-598",
+  "wger-1302",
+  "wger-197",
+  "everkinetic-939"
+ ],
+ "alternatives": [
+  "wger-1000",
+  "wger-246",
+  "wger-805"
+ ],
+ "images": {
+  "width": 559,
+  "height": 610,
+  "thumb": "images/wger-76/thumb.webp",
+  "card": "images/wger-76/card.webp",
+  "start": "images/wger-76/start.webp",
+  "end": "images/wger-76/end.webp",
+  "between": [
+   "images/wger-76/between-1.webp",
+   "images/wger-76/between-2.webp",
+   "images/wger-76/between-3.webp",
+   "images/wger-76/between-4.webp",
+   "images/wger-76/between-5.webp"
+  ],
+  "animation": "images/wger-76/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "76",
+  "uuid": "3db63138-a047-4a4d-b616-1a0b7dfca105",
+  "url": "https://wger.de/en/exercise/76/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/76/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/76/view/"
+   }
+  }
+ }
+}

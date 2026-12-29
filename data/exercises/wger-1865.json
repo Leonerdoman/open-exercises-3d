@@ -1,0 +1,139 @@
+{
+ "id": "wger-1865",
+ "name": {
+  "en": "Banded Ankle Mobility",
+  "es": "Movilidad de tobillo con banda",
+  "fr": "Mobilité de cheville avec élastique",
+  "de": "Sprunggelenkmobilisation mit Band",
+  "it": "Mobilità della caviglia con elastico",
+  "pt": "Mobilidade de tornozelo com elástico"
+ },
+ "steps": {},
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 640,
+  "height": 483,
+  "thumb": "images/wger-1865/thumb.webp",
+  "card": "images/wger-1865/card.webp",
+  "start": "images/wger-1865/start.webp",
+  "end": "images/wger-1865/end.webp",
+  "between": [
+   "images/wger-1865/between-1.webp",
+   "images/wger-1865/between-2.webp",
+   "images/wger-1865/between-3.webp",
+   "images/wger-1865/between-4.webp",
+   "images/wger-1865/between-5.webp"
+  ],
+  "animation": "images/wger-1865/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1865",
+  "uuid": "fcdc26c0-a20d-4b93-a629-2a3a15eae426",
+  "url": "https://wger.de/en/exercise/1865/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1865/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1865/view/"
+   }
+  }
+ }
+}

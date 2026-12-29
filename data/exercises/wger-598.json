@@ -1,0 +1,311 @@
+{
+ "id": "wger-598",
+ "name": {
+  "en": "Smith Machine Close-grip Bench Press",
+  "es": "Press de banca con agarre cerrado en multipower",
+  "fr": "Développé couché prise serrée à la machine Smith",
+  "de": "Enges Bankdrücken an der Multipresse",
+  "it": "Panca piana presa stretta al multipower",
+  "pt": "Supino com pegada fechada no Smith"
+ },
+ "steps": {
+  "en": [
+   "Lie on a bench inside the Smith machine, with the bar over your chest.",
+   "Grip the bar with your hands about shoulder-width apart and unlatch it.",
+   "Lower the bar to your chest, keeping your elbows close to your body.",
+   "Press the bar back up to the starting position and repeat."
+  ],
+  "es": [
+   "Túmbate en un banco dentro de la máquina Smith, con la barra sobre el pecho.",
+   "Agarra la barra con las manos separadas aproximadamente a la anchura de los hombros y desbloquéala.",
+   "Baja la barra hasta el pecho, con los codos cerca del cuerpo.",
+   "Empuja la barra de vuelta a la posición inicial y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc dans la machine Smith, la barre au-dessus de la poitrine.",
+   "Saisis la barre, les mains écartées à peu près à la largeur des épaules, et décroche-la.",
+   "Descends la barre jusqu'à la poitrine en gardant les coudes près du corps.",
+   "Repousse la barre à la position de départ et recommence."
+  ],
+  "de": [
+   "Lege dich auf eine Bank in der Multipresse, die Stange über der Brust.",
+   "Greife die Stange etwa schulterbreit und entriegle sie.",
+   "Senke die Stange zur Brust ab und halte die Ellbogen nah am Körper.",
+   "Drücke die Stange zurück in die Ausgangsposition und wiederhole."
+  ],
+  "it": [
+   "Sdraiati su una panca dentro il multipower, con il bilanciere sopra il petto.",
+   "Impugna il bilanciere con le mani a circa la larghezza delle spalle e sganciane i fermi.",
+   "Abbassa il bilanciere fino al petto, tenendo i gomiti vicini al corpo.",
+   "Rispingi il bilanciere alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Deite-se em um banco dentro do Smith, com a barra sobre o peito.",
+   "Segure a barra com as mãos afastadas cerca da largura dos ombros e destrave-a.",
+   "Abaixe a barra até o peito, mantendo os cotovelos junto ao corpo.",
+   "Empurre a barra de volta à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Perform a standard bench press on the smith machine, but have your hands on the bar about shoulder width apart, and keep your elbows close to your body.",
+  "es": "Realiza un press de banca estándar en la máquina multipower, pero coloca las manos en la barra aproximadamente al ancho de los hombros y mantén los codos cerca del cuerpo.",
+  "fr": "Effectuez un développé couché classique sur la machine Smith, mais placez vos mains sur la barre à environ la largeur des épaules, et gardez vos coudes près du corps.",
+  "de": "Führe an der Multipresse ein normales Bankdrücken aus, aber halte deine Hände etwa schulterbreit an der Stange und halte die Ellbogen nah am Körper."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "triceps": 1,
+   "chest": 0.7,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "pec_lower": 0.7,
+   "triceps_long": 0.7,
+   "pec_abdominal": 0.6,
+   "pec_upper": 0.6,
+   "delt_front": 0.5,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "chest"
+   ]
+  }
+ },
+ "equipment": [
+  "smith_machine",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "close-grip press"
+ },
+ "similar": [
+  "wger-76",
+  "wger-1302",
+  "wger-50",
+  "wger-1000"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 526,
+  "height": 608,
+  "thumb": "images/wger-598/thumb.webp",
+  "card": "images/wger-598/card.webp",
+  "start": "images/wger-598/start.webp",
+  "end": "images/wger-598/end.webp",
+  "between": [
+   "images/wger-598/between-1.webp",
+   "images/wger-598/between-2.webp",
+   "images/wger-598/between-3.webp",
+   "images/wger-598/between-4.webp",
+   "images/wger-598/between-5.webp"
+  ],
+  "animation": "images/wger-598/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "598",
+  "uuid": "092d0fbb-0409-470e-a087-beb9a378f3f7",
+  "url": "https://wger.de/en/exercise/598/view/",
+  "author": "tuckerm (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "tuckerm (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/598/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "tuckerm (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/598/view/"
+    }
+   }
+  }
+ }
+}

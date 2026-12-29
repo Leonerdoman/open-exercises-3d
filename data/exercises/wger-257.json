@@ -1,0 +1,295 @@
+{
+ "id": "wger-257",
+ "name": {
+  "en": "Front Squats",
+  "es": "Sentadilla Frontal",
+  "fr": "Squat avant",
+  "de": "Front Kniebeuge",
+  "it": "Front squat",
+  "pt": "Agachamento frontal"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, with a barbell resting across the front of your shoulders and your elbows pointing forward.",
+   "Keep your chest up and your core engaged.",
+   "Squat down by bending your knees and hips, as low as you can with control.",
+   "Push through your heels to stand back up."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, con una barra apoyada en la parte delantera de los hombros y los codos apuntando hacia delante.",
+   "Mantén el pecho alto y el abdomen activo.",
+   "Baja en sentadilla flexionando rodillas y caderas, tan abajo como puedas con control.",
+   "Empuja con los talones para volver a ponerte de pie."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des épaules, une barre posée sur l'avant des épaules et les coudes pointés vers l'avant.",
+   "Garde la poitrine haute et les abdominaux gainés.",
+   "Descends en squat en fléchissant les genoux et les hanches, aussi bas que tu peux en contrôle.",
+   "Pousse à travers les talons pour te relever."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Langhantel liegt vorn auf den Schultern und die Ellbogen zeigen nach vorn.",
+   "Halte die Brust oben und die Körpermitte angespannt.",
+   "Gehe in die Kniebeuge, indem du Knie und Hüfte beugst, so tief du kontrolliert kannst.",
+   "Drücke dich über die Fersen wieder nach oben."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, con un bilanciere appoggiato sulla parte anteriore delle spalle e i gomiti rivolti in avanti.",
+   "Tieni il petto alto e il core attivo.",
+   "Scendi in squat flettendo ginocchia e anche, il più in basso possibile con controllo.",
+   "Spingi attraverso i talloni per rialzarti."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, com uma barra apoiada na frente dos ombros e os cotovelos apontando para a frente.",
+   "Mantenha o peito erguido e o abdômen ativo.",
+   "Agache flexionando joelhos e quadris, o mais baixo que conseguir com controle.",
+   "Empurre pelos calcanhares para voltar a ficar em pé."
+  ]
+ },
+ "description": {
+  "en": "This variation of the squat trains the hamstrings and gluteus maximus. It also works the back extensors and abductors.",
+  "es": "Contrario a la creencia popular, esta variante de la sentadilla pone un énfasis mucho mayor en los cuádriceps y en la fuerza del core (abdominales y espalda alta), ya que la posición de la barra obliga a mantener el torso extremadamente erguido.\nInstrucciones\nPosición: Sostén la barra sobre la parte frontal de tus hombros (deltoides). Puedes usar un agarre de levantamiento olímpico (\"clean grip\", con los codos apuntando al frente) o cruzando los brazos para estabilizar la barra.\nDescenso: Manteniendo el pecho y los codos elevados en todo momento, baja a una sentadilla profunda. El torso debe permanecer lo más vertical posible durante todo el recorrido.\nAscenso: Empuja con fuerza a través de tus piernas (enfocándote en los cuádriceps) para volver a la posición inicial.",
+  "de": "Bei dieser Variante des Kniebeugens werden der Beinbizeps und der Große Gesäßmuskel trainiert.\nDaneben werden die Rückenstrecker und die Abduktoren beansprucht."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "abs",
+   "calves",
+   "obliques",
+   "traps",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.6,
+   "lower_back": 0.5,
+   "abs": 0.3,
+   "calves": 0.3,
+   "obliques": 0.3,
+   "traps": 0.3,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "adductor_magnus": 0.6,
+   "erector_spinae": 0.5,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "soleus": 0.3,
+   "traps_upper": 0.3,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "front squat"
+ },
+ "similar": [
+  "wger-1748",
+  "wger-12",
+  "wger-265",
+  "wger-1452",
+  "everkinetic-447"
+ ],
+ "alternatives": [
+  "wger-1859",
+  "wger-1641",
+  "wger-1613",
+  "wger-1131",
+  "wger-990"
+ ],
+ "images": {
+  "width": 592,
+  "height": 613,
+  "thumb": "images/wger-257/thumb.webp",
+  "card": "images/wger-257/card.webp",
+  "start": "images/wger-257/start.webp",
+  "end": "images/wger-257/end.webp",
+  "between": [
+   "images/wger-257/between-1.webp",
+   "images/wger-257/between-2.webp",
+   "images/wger-257/between-3.webp",
+   "images/wger-257/between-4.webp",
+   "images/wger-257/between-5.webp"
+  ],
+  "animation": "images/wger-257/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "257",
+  "uuid": "d677de4c-5bd9-412a-91f1-857116a666a2",
+  "url": "https://wger.de/en/exercise/257/view/",
+  "author": "sistab2 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/257/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

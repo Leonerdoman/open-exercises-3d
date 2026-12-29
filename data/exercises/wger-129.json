@@ -1,0 +1,364 @@
+{
+ "id": "wger-129",
+ "name": {
+  "en": "Chest Press",
+  "es": "Press de Pecho en Máquina",
+  "fr": "Exercice de développé pectoral à la machine",
+  "de": "Brustpresse",
+  "it": "Chest press",
+  "pt": "Chest press"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back and head against the pad and your feet firm on the floor or footrest.",
+   "Grip the handles at chest level with your elbows slightly below shoulder height.",
+   "Breathe out and push the handles forward until your arms are extended without locking your elbows.",
+   "Breathe in and return slowly until you feel a chest stretch, without letting the weights rest."
+  ],
+  "es": [
+   "Siéntate con la espalda y la cabeza apoyadas y los pies firmes en el suelo o en el reposapiés.",
+   "Agarra las asas con las manos a la altura del pecho y los codos algo por debajo de los hombros.",
+   "Suelta el aire y empuja las asas hacia delante hasta estirar los brazos sin bloquear los codos.",
+   "Coge aire y vuelve despacio hasta notar el pecho estirado, sin que las pesas se apoyen."
+  ],
+  "fr": [
+   "Assieds-toi, le dos et la tête contre le dossier et les pieds bien posés au sol ou sur le repose-pieds.",
+   "Attrape les poignées à hauteur de poitrine, les coudes légèrement sous la hauteur des épaules.",
+   "Expire et pousse les poignées vers l'avant jusqu'à ce que tes bras soient tendus, sans verrouiller les coudes.",
+   "Inspire et reviens lentement jusqu'à sentir un étirement des pectoraux, sans poser les charges."
+  ],
+  "de": [
+   "Setze dich mit Rücken und Kopf an das Polster, die Füße stehen fest auf dem Boden oder der Fußstütze.",
+   "Greife die Griffe auf Brusthöhe, die Ellbogen leicht unterhalb der Schulterhöhe.",
+   "Atme aus und drücke die Griffe nach vorn, bis deine Arme gestreckt sind, ohne die Ellbogen durchzudrücken.",
+   "Atme ein und führe die Griffe langsam zurück, bis du eine Dehnung in der Brust spürst, ohne die Gewichte abzulegen."
+  ],
+  "it": [
+   "Siediti con la schiena e la testa contro l'imbottitura e i piedi saldi a terra o sul poggiapiedi.",
+   "Impugna le maniglie all'altezza del petto, con i gomiti leggermente sotto l'altezza delle spalle.",
+   "Espira e spingi le maniglie in avanti finché le braccia sono distese, senza bloccare i gomiti.",
+   "Inspira e ritorna lentamente finché senti uno stiramento al petto, senza appoggiare i pesi."
+  ],
+  "pt": [
+   "Sente-se com as costas e a cabeça apoiadas no encosto e os pés firmes no chão ou no apoio para os pés.",
+   "Segure as pegadas na altura do peito, com os cotovelos um pouco abaixo da altura dos ombros.",
+   "Expire e empurre as pegadas para a frente até os braços ficarem estendidos, sem travar os cotovelos.",
+   "Inspire e volte devagar até sentir um alongamento no peito, sem apoiar os pesos."
+  ]
+ },
+ "description": {
+  "en": "Adjust the seat height so that the grips are parallel to your chest.\nUse your legs to push the foot forward pedal.\nBring the handles to the start position.\nKeep your back in contact with the back pad, press outwards.\nPress the handles away from your chest and exhale.\nAllow the handles to come in gently until they reach your chest.\nAllow the handles to return to your chest as you inhale.",
+  "es": "Este ejercicio es excelente para trabajar los músculos pectorales de forma segura y controlada, ideal para principiantes o para aislar el músculo al final de una rutina.\nInstrucciones:\nSiéntate en la máquina con la espalda firmemente apoyada en el respaldo. Ajusta la altura del asiento para que los agarres queden a la altura de la parte media de tu pecho.\nEmpuja los agarres hacia adelante hasta que tus brazos estén extendidos (pero sin bloquear los codos), enfocándote en apretar los músculos del pecho en la contracción final. Regresa de forma lenta y controlada a la posición inicial.",
+  "fr": "Il offre un moyen efficace mais simple de travailler le haut du corps. Sans poids à équilibrer ni technique complexe à maîtriser, le développé pectoral vous laisse libre de vous concentrer sur votre entraînement.",
+  "de": "Stelle die Sitzhöhe so ein, dass sich die Griffe auf Höhe deiner Brust befinden.\nDrücke mit deinen Beinen das Fußpedal nach vorne.\nBringe die Griffe in die Ausgangsposition.\nHalte deinen Rücken in Kontakt mit dem Polster und drücke nach außen.\nDrücke die Griffe von deiner Brust weg und atme aus.\nLasse die Griffe sanft zurückkommen, bis sie deine Brust erreichen.\nLasse die Griffe zu deiner Brust zurückkehren, während du einatmest."
+ },
+ "aliases": {
+  "en": [
+   "Machine Chest Press"
+  ],
+  "de": [
+   "Brustpresse an der Maschine"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el asiento para que las asas queden a la altura del pecho. Apoya la espalda en el respaldo.",
+   "feel": "En el pecho, y también en el hombro y la parte de atrás del brazo.",
+   "mistakes": [
+    "Despegar la espalda del respaldo.",
+    "Encoger los hombros hacia las orejas.",
+    "Bloquear los codos de golpe arriba."
+   ],
+   "safety": "No dejes que los codos pasen mucho por detrás del pecho al volver."
+  },
+  "en": {
+   "setup": "Adjust the seat so the handles are at chest height. Rest your back on the back pad.",
+   "feel": "In your chest, and also in your shoulders and the back of your arms.",
+   "mistakes": [
+    "Lifting your back off the pad.",
+    "Shrugging your shoulders towards your ears.",
+    "Snapping your elbows locked at the top."
+   ],
+   "safety": "Do not let your elbows travel far behind your chest on the way back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "triceps": 0.5,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "triceps_lateral": 0.5,
+   "triceps_medial": 0.5,
+   "delt_front": 0.4,
+   "triceps_long": 0.333,
+   "serratus_anterior": 0.3,
+   "anconeus": 0.25
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "chest_press",
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "wger-926",
+  "wger-1922",
+  "wger-186",
+  "wger-185",
+  "wger-925",
+  "wger-308",
+  "wger-238"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 489,
+  "height": 612,
+  "thumb": "images/wger-129/thumb.webp",
+  "card": "images/wger-129/card.webp",
+  "start": "images/wger-129/start.webp",
+  "end": "images/wger-129/end.webp",
+  "between": [
+   "images/wger-129/between-1.webp",
+   "images/wger-129/between-2.webp",
+   "images/wger-129/between-3.webp",
+   "images/wger-129/between-4.webp",
+   "images/wger-129/between-5.webp"
+  ],
+  "animation": "images/wger-129/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "129",
+  "uuid": "5c414175-fe72-455a-ba8f-a0575cf792bd",
+  "url": "https://wger.de/en/exercise/129/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/129/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/129/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/129/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

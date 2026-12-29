@@ -1,0 +1,444 @@
+{
+ "id": "wger-990",
+ "name": {
+  "en": "Kneeling kickbacks",
+  "es": "Patada de rodilla",
+  "fr": "Extensions de la hanche",
+  "de": "Kniende Rückschläge",
+  "it": "Contraccolpi in ginocchio",
+  "pt": "Coice",
+  "ar": "الركل الى الخلف من الركوع",
+  "cs": "Kickbacky v kleku",
+  "el": "Γονατιστές κλωτσιές",
+  "id": "Kickbacks berlutut",
+  "nl": "Geknielde terugtrap",
+  "tr": "Diz çöküp geri tepme",
+  "zh": "跪姿屈膝抬腿"
+ },
+ "steps": {
+  "en": [
+   "Get down on all fours.",
+   "Push one foot back until your leg is fully extended, concentrating on your glutes.",
+   "Stay there for one second, then return to the starting position.",
+   "Repeat, alternating feet."
+  ],
+  "es": [
+   "Ponte a cuatro apoyos.",
+   "Empuja un pie hacia atrás hasta extender del todo la pierna, concentrándote en los glúteos.",
+   "Mantén un segundo y vuelve a la posición inicial.",
+   "Repite, alternando los pies."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes.",
+   "Pousse un pied vers l'arrière jusqu'à tendre complètement la jambe, en te concentrant sur les fessiers.",
+   "Reste une seconde, puis reviens à la position de départ.",
+   "Recommence en alternant les pieds."
+  ],
+  "de": [
+   "Gehe in den Vierfüßlerstand.",
+   "Schiebe einen Fuß nach hinten, bis das Bein vollständig gestreckt ist, und konzentriere dich auf das Gesäß.",
+   "Bleibe eine Sekunde so und kehre dann in die Ausgangsposition zurück.",
+   "Wiederhole und wechsle dabei die Beine."
+  ],
+  "it": [
+   "Mettiti a quattro zampe.",
+   "Spingi un piede all'indietro fino a distendere completamente la gamba, concentrandoti sui glutei.",
+   "Resta così per un secondo, poi torna alla posizione di partenza.",
+   "Ripeti, alternando i piedi."
+  ],
+  "pt": [
+   "Fique de quatro apoios.",
+   "Empurre um pé para trás até a perna ficar totalmente estendida, concentrando-se no glúteo.",
+   "Fique assim por um segundo e depois volte à posição inicial.",
+   "Repita, alternando os pés."
+  ]
+ },
+ "description": {
+  "en": "Starting position:\nGet down on all fours.\nSteps:\nPush one foot back until fully extended, concentrating on the gluteus muscles.\nStay for one second, then return to the initial position.\nRepeat, alternating feet.",
+  "es": "Ponga a cuatro patas\nEmpuje un pie hacia atrás hasta que se extienda completamente, concentrándose en los músculos de los glúteos\nQuédese un segundo, y luego vuelva a la posición inicial\nRepita, alternando los pies",
+  "fr": "Mettez-vous à quatre pattes\nPoussez un pied en arrière jusqu'à ce qu'il soit complètement étendu, en vous concentrant sur les muscles fessiers\nRestez une seconde, puis revenez à la position initiale\nRépétez, en alternant les pieds",
+  "de": "Ausgangsposition:\nGehen Sie auf alle Viere.\nSchritte:\nDrücken Sie einen Fuß nach hinten, bis er ganz gestreckt ist, und konzentrieren Sie sich dabei auf die Gesäßmuskeln.\nVerweilen Sie eine Sekunde lang und kehren Sie dann in die Ausgangsposition zurück.\nWiederholen Sie den Vorgang, indem Sie die Füße abwechseln.",
+  "it": "Mettiti a quattro zampe.\nSpingete un piede indietro fino alla completa estensione, concentrandovi sui muscoli glutei.\nRimanete per un secondo, poi tornate alla posizione iniziale.\nRipetere, alternando i piedi",
+  "pt": "Fique em posição de quatro.\nEmpurre um pé para trás até que esteja totalmente estendido, concentrando-se nos músculos dos glúteos.\nFique por um segundo depois retorne à posição inicial.\nRepita, alternando os pés",
+  "ar": "انزل على أربع.\nادفع قدمًا واحدة للخلف حتى تمتد تمامًا ، مع التركيز على عضلات الألوية.\nالبقاء لمدة ثانية واحدة ، ثم العودة إلى الوضع الأولي.\nكرر ، بالتناوب القدمين",
+  "cs": "Dolů na všech čtyřech.\nZatlačte jednu nohu zpět až do úplného prodloužení a soustřeďte se na gluteusové svaly.\nZůstaňte jednu sekundu a pak se vraťte do výchozí polohy.\nOpakujte, střídavé nohy",
+  "el": "Σταθείτε στα τέσσερα.\nΣπρώξτε το ένα πόδι προς τα πίσω μέχρι να εκταθεί πλήρως, εστιάζοντας στους γλουτιαίους μύες.\nΜείνετε για ένα δευτερόλεπτο και, στη συνέχεια, επιστρέψτε στην αρχική θέση.\nΕπαναλάβετε, εναλλάσσοντας τα πόδια",
+  "id": "Merangkak turun.\nDorong satu kaki ke belakang hingga diperluas, konsentrasi pada otot gluteus.\nTunggu sebentar, kemudian kembali ke posisi awal.\nUlangi, alternating feet",
+  "nl": "Ga op zijn hondjes zitten en plaats één voet tegen iets met weerstand, zoals een kabel.\nDuw je voet naar achteren, zo ver totdat je been volledig gestrekt is.\nHoud één seconde vol en keer terug naar de startpositie.\nHerhaal, en wissel steeds van voet",
+  "tr": "Dört ayak üzerine eğilin.\nKalça kaslarına odaklanarak bir ayağınızı tamamen uzayıncaya kadar geriye doğru itin.\nBir saniye kalın, ardından başlangıç durumuna geri dönün.\nAyakları değiştirerek tekrarlayın",
+  "zh": "起始姿势：四肢着地。\n步骤：\n将一只脚向后推，直到完全伸展，专注于臀肌。2.停留一秒钟，然后回到初始姿势。\n重复，交替双脚。"
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.6,
+   "adductors": 0.4,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "adductor_magnus": 0.4,
+   "glute_med": 0.4,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute kickback"
+ },
+ "similar": [
+  "wger-1452",
+  "wger-265",
+  "wger-1859",
+  "everkinetic-450"
+ ],
+ "alternatives": [
+  "wger-1641",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-990/thumb.webp",
+  "card": "images/wger-990/card.webp",
+  "start": "images/wger-990/start.webp",
+  "end": "images/wger-990/end.webp",
+  "between": [
+   "images/wger-990/between-1.webp",
+   "images/wger-990/between-2.webp",
+   "images/wger-990/between-3.webp",
+   "images/wger-990/between-4.webp",
+   "images/wger-990/between-5.webp"
+  ],
+  "animation": "images/wger-990/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "990",
+  "uuid": "6ddea666-5a57-4ac0-926f-01f8cfdaa4fd",
+  "url": "https://wger.de/en/exercise/990/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/990/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/990/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "id": "wger-919",
+ "name": {
+  "en": "T-Bar row",
+  "es": "Remo con barra T",
+  "fr": "Rowing à la barre en T",
+  "de": "T-Bar-Rudern",
+  "it": "Rematore con T-bar",
+  "pt": "Remada cavalinho"
+ },
+ "steps": {
+  "en": [
+   "Straddle the bar and bend your knees slightly.",
+   "Bend forward at the hips with a flat back and take hold of the triangle handle.",
+   "Pull the bar up towards your torso, squeezing your shoulder blades together.",
+   "Lower the bar slowly back to the starting position."
+  ],
+  "es": [
+   "Colócate a horcajadas sobre la barra con las rodillas ligeramente flexionadas.",
+   "Inclínate hacia delante desde las caderas con la espalda plana y agarra el agarre triangular.",
+   "Tira de la barra hacia el torso, juntando los omóplatos.",
+   "Baja la barra despacio hasta la posición inicial."
+  ],
+  "fr": [
+   "Place-toi à cheval au-dessus de la barre, les genoux légèrement fléchis.",
+   "Penche-toi en avant depuis les hanches, le dos plat, et saisis la poignée triangle.",
+   "Tire la barre vers le buste en serrant les omoplates.",
+   "Redescends lentement la barre à la position de départ."
+  ],
+  "de": [
+   "Stell dich breitbeinig über die Stange und beuge die Knie leicht.",
+   "Beuge dich aus der Hüfte mit geradem Rücken nach vorn und greife den Dreiecksgriff.",
+   "Ziehe die Stange zum Oberkörper und drücke dabei die Schulterblätter zusammen.",
+   "Senke die Stange langsam zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Mettiti a cavallo della barra con le ginocchia leggermente piegate.",
+   "Inclinati in avanti dai fianchi con la schiena piatta e afferra la maniglia a triangolo.",
+   "Tira la barra verso il busto stringendo le scapole.",
+   "Abbassa lentamente la barra fino alla posizione di partenza."
+  ],
+  "pt": [
+   "Fique com as pernas afastadas sobre a barra e flexione levemente os joelhos.",
+   "Incline o tronco para a frente a partir do quadril, com as costas planas, e segure a alça triangular.",
+   "Puxe a barra em direção ao tronco, juntando as escápulas.",
+   "Abaixe a barra devagar até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "bent over with triangle grip, slightly bent knees"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "lower_back",
+   "biceps",
+   "forearms",
+   "glutes",
+   "hamstrings",
+   "adductors"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "lower_back": 0.6,
+   "biceps": 0.5,
+   "forearms": 0.5,
+   "glutes": 0.3,
+   "hamstrings": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "erector_spinae": 0.6,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "transversospinales": 0.4,
+   "biceps_femoris": 0.3,
+   "finger_flexors": 0.3,
+   "glute_max": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "traps_upper": 0.3,
+   "adductor_magnus": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back",
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell",
+  "plate"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bent-over row"
+ },
+ "similar": [
+  "wger-1283",
+  "wger-1732"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 625,
+  "height": 510,
+  "thumb": "images/wger-919/thumb.webp",
+  "card": "images/wger-919/card.webp",
+  "start": "images/wger-919/start.webp",
+  "end": "images/wger-919/end.webp",
+  "between": [
+   "images/wger-919/between-1.webp",
+   "images/wger-919/between-2.webp",
+   "images/wger-919/between-3.webp",
+   "images/wger-919/between-4.webp",
+   "images/wger-919/between-5.webp"
+  ],
+  "animation": "images/wger-919/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "919",
+  "uuid": "1eeccede-29c5-4f38-9ba7-d77c7c47993d",
+  "url": "https://wger.de/en/exercise/919/view/",
+  "author": "novadani (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/919/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/919/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/919/view/"
+    }
+   }
+  }
+ }
+}

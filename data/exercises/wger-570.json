@@ -1,0 +1,389 @@
+{
+ "id": "wger-570",
+ "name": {
+  "en": "Shoulder Shrug",
+  "es": "Encogimiento de hombros",
+  "fr": "Haussement d'épaules",
+  "de": "Schulterzucken",
+  "it": "Scrollate di spalle",
+  "pt": "Encolher os ombros",
+  "ar": "هز الكتفين",
+  "el": "Ανασηκώσεις ώμων",
+  "id": "Mengangkat bahu",
+  "nl": "Schouders ophalen",
+  "zh": "耸肩运动"
+ },
+ "steps": {
+  "en": [
+   "Stand upright with your arms hanging down, hands about shoulder-width apart.",
+   "Raise your shoulders as high as possible, aiming for a level shoulder line at the top.",
+   "Lower your shoulders back down without bending your elbows or moving your body."
+  ],
+  "es": [
+   "Colócate erguido con los brazos colgando y las manos separadas aproximadamente a la anchura de los hombros.",
+   "Sube los hombros lo más alto posible, buscando que la línea de los hombros quede horizontal arriba.",
+   "Baja los hombros sin flexionar los codos ni mover el cuerpo."
+  ],
+  "fr": [
+   "Tiens-toi bien debout, les bras le long du corps, les mains à peu près à la largeur des épaules.",
+   "Monte les épaules le plus haut possible, en visant une ligne d'épaules horizontale en haut.",
+   "Redescends les épaules sans fléchir les coudes ni bouger le corps."
+  ],
+  "de": [
+   "Stell dich aufrecht hin, die Arme hängen nach unten, die Hände etwa schulterbreit auseinander.",
+   "Ziehe die Schultern so hoch wie möglich, oben soll die Schulterlinie waagerecht sein.",
+   "Senke die Schultern wieder ab, ohne die Ellbogen zu beugen oder den Körper zu bewegen."
+  ],
+  "it": [
+   "Mettiti in piedi eretto con le braccia lungo il corpo e le mani a circa la larghezza delle spalle.",
+   "Solleva le spalle il più in alto possibile, cercando una linea delle spalle orizzontale in alto.",
+   "Riabbassa le spalle senza piegare i gomiti né muovere il corpo."
+  ],
+  "pt": [
+   "Fique em pé, ereto, com os braços pendurados e as mãos aproximadamente na largura dos ombros.",
+   "Eleve os ombros o mais alto possível, buscando uma linha dos ombros horizontal no alto.",
+   "Abaixe os ombros novamente sem flexionar os cotovelos nem mover o corpo."
+  ]
+ },
+ "description": {
+  "en": "The shoulder shrug (usually called simply the shrug) is an exercise in weight training used to develop the upper trapezius muscle. The lifter stands erect, hands about shoulder width apart, and raises the shoulders as high as possible, and then lowers them, while not bending the elbows, or moving the body at all. The lifter may not have as large a range of motion as in a normal shrug done for active flexibility. It is usually considered good form if the slope of the shoulders is horizontal in the elevated position.",
+  "es": "El encogimiento de hombros (normalmente llamado simplemente encogimiento) es un ejercicio de entrenamiento con pesas usado para desarrollar el trapecio superior. Quien levanta el peso se mantiene erguido, con las manos aproximadamente al ancho de los hombros, eleva los hombros lo más alto posible y luego los baja, sin flexionar los codos ni mover el cuerpo en absoluto. Es posible que no se tenga un rango de movimiento tan amplio como en un encogimiento normal realizado para flexibilidad activa. Suele considerarse buena técnica si la línea de los hombros queda horizontal en la posición elevada.",
+  "de": "Ausgangsposition:\nSitzen oder stehen Sie mit geradem Rücken.\nSchritte:\nHeben Sie die Schultern so weit wie möglich gerade nach oben und halten Sie sie 5 Sekunden lang.\nLassen Sie die Schultern wieder in eine entspannte Position sinken.\nWiederholen Sie die Übung.",
+  "it": "Posizione di partenza:\nSeduti o in piedi con la schiena dritta.\nPassi:\nSollevare le spalle in alto il più possibile e tenere premuto per 5 secondi.\nRilasciare le spalle verso il basso in una posizione rilassata.\nRipetere.",
+  "pt": "Posicão inicial:\nSente-se ou fique de pé com as costas retas.\nPassos:\nLevante os ombros o máximo possível e segure por 5 segundos.\nSolte os ombros de volta para uma posição relaxada.\nRepita.",
+  "ar": "وضع البداية:\nاجلس أو قف وظهرك مستقيم.\nخطوات:\nارفع الكتفين بشكل مستقيم إلى أقصى حد ممكن واستمر لمدة 5 ثوانٍ.\nحرر الكتفين لأسفل إلى وضع مريح.\nكرر.",
+  "el": "Θέση εκκίνησης:\nΚαθίστε ή σταθείτε με την πλάτη σας ίσια.\nΒήματα:\nΣηκώστε τους ώμους πιο ψηλά όσο το δυνατόν περισσότερο και κρατήστε για 5 δευτερόλεπτα.\nΑφήστε τους ώμους προς τα κάτω σε χαλαρή θέση.\nΕπαναλάβετε.",
+  "id": "Posisi awal:\nDuduk atau berdiri dengan punggung lurus.\nLangkah:\nAngkat bahu lurus ke atas sejauh mungkin dan tahan selama 5 detik.\nLepaskan bahu kembali ke posisi santai.\nUlangi.",
+  "nl": "Beginpositie:\nZit of sta met rechte rug.\nStappen:\nTil de schouders zo ver mogelijk recht omhoog en houd ze 5 sec. vast.\nLaat de schouders weer zakken naar een ontspannen positie.\nHerhaal.",
+  "zh": "起始位置：坐位或站位，背部挺直。\n步骤：\n将肩膀尽可能地向上抬起，保持 5 秒。\n肩膀回到放松的位置。\n重复。"
+ },
+ "muscles": {
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "traps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "traps_upper": 1,
+   "levator_scapulae": 0.7,
+   "finger_flexors": 0.5,
+   "traps_middle": 0.4,
+   "hand": 0.3,
+   "rhomboids": 0.3,
+   "wrist_flexors": 0.3,
+   "splenius": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "shrug"
+ },
+ "similar": [
+  "wger-478",
+  "wger-301",
+  "wger-1519"
+ ],
+ "alternatives": [
+  "wger-79",
+  "wger-1582",
+  "wger-1581"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-570/thumb.webp",
+  "card": "images/wger-570/card.webp",
+  "start": "images/wger-570/start.webp",
+  "end": "images/wger-570/end.webp",
+  "between": [
+   "images/wger-570/between-1.webp",
+   "images/wger-570/between-2.webp",
+   "images/wger-570/between-3.webp",
+   "images/wger-570/between-4.webp",
+   "images/wger-570/between-5.webp"
+  ],
+  "animation": "images/wger-570/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "570",
+  "uuid": "f956977e-cc05-4db2-a387-ba6140b1ef34",
+  "url": "https://wger.de/en/exercise/570/view/",
+  "author": "BFad07 (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/570/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/570/view/"
+    }
+   }
+  }
+ }
+}

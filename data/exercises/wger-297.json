@@ -1,0 +1,300 @@
+{
+ "id": "wger-297",
+ "name": {
+  "en": "Hollow Hold",
+  "es": "Hollow hold",
+  "fr": "Hollow hold",
+  "de": "Hollow Hold",
+  "it": "Barchetta",
+  "pt": "Hollow hold"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back on a mat.",
+   "Contract your abs, stretch your arms and legs and raise them, lifting your head and shoulders too.",
+   "Keep your lower back in contact with the mat and hold the position."
+  ],
+  "es": [
+   "Túmbate boca arriba sobre una colchoneta.",
+   "Contrae el abdomen, estira brazos y piernas y levántalos, levantando también la cabeza y los hombros.",
+   "Mantén la zona lumbar en contacto con la colchoneta y sostén la posición."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos sur un tapis.",
+   "Contracte les abdominaux, étire les bras et les jambes et lève-les, en décollant aussi la tête et les épaules.",
+   "Garde le bas du dos au contact du tapis et maintiens la position."
+  ],
+  "de": [
+   "Lege dich auf einer Matte auf den Rücken.",
+   "Spanne den Bauch an, strecke Arme und Beine aus und hebe sie an, dabei hebst du auch Kopf und Schultern an.",
+   "Halte den unteren Rücken in Kontakt mit der Matte und halte die Position."
+  ],
+  "it": [
+   "Sdraiati sulla schiena su un tappetino.",
+   "Contrai gli addominali, estendi braccia e gambe e sollevale, sollevando anche la testa e le spalle.",
+   "Mantieni la zona lombare a contatto con il tappetino e resta in posizione."
+  ],
+  "pt": [
+   "Deite-se de costas em um tapete.",
+   "Contraia o abdômen, estique braços e pernas e levante-os, levantando também a cabeça e os ombros.",
+   "Mantenha a lombar em contato com o tapete e sustente a posição."
+  ]
+ },
+ "description": {
+  "en": "Get on a mat and lie on your back. Contract your abs, stretch your arms and legs and raise them (your head and shoulders are also be raised). Make sure your lower back remains in contact with the mat.",
+  "es": "Colócate sobre una esterilla y túmbate boca arriba. Contrae los abdominales, estira los brazos y las piernas y elévalos (la cabeza y los hombros también se elevan). Asegúrate de que la zona lumbar permanezca en contacto con la esterilla.",
+  "fr": "Installez-vous sur un tapis et allongez-vous sur le dos. Contractez les abdominaux, tendez les bras et les jambes et levez-les (votre tête et vos épaules sont également relevées). Veillez à ce que le bas de votre dos reste en contact avec le tapis.",
+  "de": "Lege dich auf eine Matte auf den Rücken. Spanne deine Bauchmuskulatur an, strecke deine Arme und Beine und hebe sie an (auch Kopf und Schultern werden angehoben). Achte darauf, dass dein unterer Rücken in Kontakt mit der Matte bleibt.",
+  "it": "Descrizione\nSali su un tappetino e sdraiati sulla schiena. Contrai gli addominali, allunga il sollevamento e le gambe e sollevali (anche la testa e le spalle vengono sollevate). Assicurati che la parte bassa della schiena rimanga a contatto con il tappetino."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.6,
+   "quads": 0.6
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.6,
+   "iliopsoas": 0.6,
+   "internal_oblique": 0.6,
+   "transversus_abdominis": 0.6,
+   "rectus_femoris": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "obliques",
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hollow hold"
+ },
+ "similar": [
+  "wger-235",
+  "wger-1479",
+  "wger-1089"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 619,
+  "height": 412,
+  "thumb": "images/wger-297/thumb.webp",
+  "card": "images/wger-297/card.webp",
+  "still": "images/wger-297/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "297",
+  "uuid": "d059c63d-0a81-48a3-912a-44070c0def2e",
+  "url": "https://wger.de/en/exercise/297/view/",
+  "author": "Behrooz (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "Behrooz (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/297/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Behrooz (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/297/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "id": "wger-1982",
+ "name": {
+  "en": "explosive push ups",
+  "es": "Flexiones explosivas",
+  "fr": "Pompes explosives",
+  "de": "Explosive Liegestütze",
+  "it": "Flessioni esplosive",
+  "pt": "Flexões explosivas"
+ },
+ "steps": {
+  "en": [
+   "Start in a standard push-up position.",
+   "Lower your chest towards the floor.",
+   "Push off the ground explosively so that your hands leave the floor.",
+   "Land softly and immediately go into the next repetition."
+  ],
+  "es": [
+   "Colócate en posición de flexión estándar.",
+   "Baja el pecho hacia el suelo.",
+   "Empuja contra el suelo de forma explosiva para que las manos se despeguen.",
+   "Aterriza con suavidad y pasa de inmediato a la siguiente repetición."
+  ],
+  "fr": [
+   "Mets-toi en position de pompe standard.",
+   "Descends la poitrine vers le sol.",
+   "Pousse sur le sol de façon explosive pour que les mains décollent.",
+   "Réceptionne-toi en douceur et enchaîne aussitôt la répétition suivante."
+  ],
+  "de": [
+   "Gehe in die normale Liegestütz-Position.",
+   "Senke die Brust Richtung Boden.",
+   "Drücke dich explosiv vom Boden ab, sodass sich die Hände lösen.",
+   "Lande weich und gehe sofort in die nächste Wiederholung."
+  ],
+  "it": [
+   "Mettiti in posizione di flessione standard.",
+   "Abbassa il petto verso il pavimento.",
+   "Spingi con forza esplosiva contro il pavimento in modo che le mani si stacchino.",
+   "Atterra dolcemente e passa subito alla ripetizione successiva."
+  ],
+  "pt": [
+   "Comece na posição de flexão padrão.",
+   "Abaixe o peito em direção ao chão.",
+   "Empurre o chão de forma explosiva para que as mãos saiam do chão.",
+   "Aterrisse suavemente e passe imediatamente para a próxima repetição."
+  ]
+ },
+ "description": {
+  "en": "Explosive Push-Ups\nStart in a standard push-up position, lower your chest, then explosively push off the ground so your hands leave the floor. Land softly and immediately repeat."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs",
+   "biceps",
+   "obliques",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push-up"
+ },
+ "similar": [
+  "everkinetic-340",
+  "wger-1983",
+  "wger-1902",
+  "wger-1551",
+  "everkinetic-337",
+  "wger-1554",
+  "wger-1112",
+  "everkinetic-263"
+ ],
+ "alternatives": [
+  "wger-75",
+  "wger-73",
+  "wger-538",
+  "wger-537",
+  "everkinetic-362",
+  "everkinetic-358"
+ ],
+ "images": {
+  "width": 633,
+  "height": 429,
+  "thumb": "images/wger-1982/thumb.webp",
+  "card": "images/wger-1982/card.webp",
+  "start": "images/wger-1982/start.webp",
+  "end": "images/wger-1982/end.webp",
+  "animation": "images/wger-1982/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1982",
+  "uuid": "253813a0-b33f-48b3-991e-ca66116e053f",
+  "url": "https://wger.de/en/exercise/1982/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ege (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1982/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ege (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1982/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "ege (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1982/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "id": "wger-1893",
+ "name": {
+  "en": "Overhead Barbell Press",
+  "es": "Press de barra por encima de la cabeza",
+  "fr": "Développé militaire à la barre",
+  "de": "Langhantel-Überkopfdrücken",
+  "it": "Lento avanti con bilanciere",
+  "pt": "Desenvolvimento com barra acima da cabeça"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet together and grip the bar slightly wider than your shoulders.",
+   "Rest the bar on your upper chest.",
+   "Brace your core and push the bar straight up until your arms lock out.",
+   "Control the bar back down to your chest."
+  ],
+  "es": [
+   "Colócate de pie con los pies juntos y agarra la barra con las manos algo más separadas que los hombros.",
+   "Apoya la barra en la parte alta del pecho.",
+   "Activa el abdomen y empuja la barra en vertical hasta extender del todo los brazos.",
+   "Baja la barra con control hasta el pecho."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds joints, et saisis la barre un peu plus large que les épaules.",
+   "Pose la barre sur le haut de la poitrine.",
+   "Gaine les abdominaux et pousse la barre à la verticale jusqu'à verrouiller les bras.",
+   "Redescends la barre avec contrôle jusqu'à la poitrine."
+  ],
+  "de": [
+   "Stell dich mit geschlossenen Füßen hin und greife die Stange etwas weiter als schulterbreit.",
+   "Lege die Stange auf den oberen Brustbereich.",
+   "Spanne die Körpermitte an und drücke die Stange senkrecht nach oben, bis die Arme durchgestreckt sind.",
+   "Senke die Stange kontrolliert zurück zur Brust."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi uniti e impugna il bilanciere un po' più largo delle spalle.",
+   "Appoggia il bilanciere sulla parte alta del petto.",
+   "Contrai l'addome e spingi il bilanciere in verticale finché le braccia sono completamente distese.",
+   "Riporta il bilanciere al petto con controllo."
+  ],
+  "pt": [
+   "Fique em pé com os pés juntos e segure a barra um pouco mais afastada do que a largura dos ombros.",
+   "Apoie a barra na parte superior do peito.",
+   "Contraia o abdômen e empurre a barra na vertical até os braços ficarem estendidos.",
+   "Abaixe a barra com controle até o peito."
+  ]
+ },
+ "description": {
+  "en": "Setup: Stand with feet together and grip the bar slightly wider than shoulders.\nPosition: Rest the bar on your upper chest.\nPress: Brace your core and push the bar straight up until your arms lock out.\nFinish: Control the bar back down to your chest.\nhttps://youtu.be/ZXpdJOLNoWw?si=u27cGyODoblXHBu1",
+  "es": "Preparación: Ponte de pie con los pies juntos y agarra la barra un poco más ancha que los hombros.\nPosición: Apoya la barra sobre la parte superior del pecho.\nEmpuje: Activa el core y empuja la barra recta hacia arriba hasta que los brazos queden completamente estirados.\nFinal: Baja la barra de forma controlada de vuelta al pecho.\nhttps://youtu.be/ZXpdJOLNoWw?si=u27cGyODoblXHBu1",
+  "fr": "Mise en place : Tenez-vous debout, les pieds joints, et saisissez la barre un peu plus large que la largeur des épaules.\nPosition : Posez la barre sur le haut de la poitrine.\nPoussée : Gainez la sangle abdominale et poussez la barre droit vers le haut jusqu'à ce que vos bras soient tendus.\nFin : Contrôlez la descente de la barre jusqu'à votre poitrine.\nhttps://youtu.be/ZXpdJOLNoWw?si=u27cGyODoblXHBu1",
+  "de": "Aufbau: Stelle dich mit geschlossenen Füßen hin und greife die Stange etwas weiter als schulterbreit.\nPosition: Lege die Stange auf deinem oberen Brustkorb ab.\nDrücken: Spanne deinen Rumpf an und drücke die Stange gerade nach oben, bis deine Arme durchgestreckt sind.\nAbschluss: Führe die Stange kontrolliert zurück zu deiner Brust.\nhttps://youtu.be/ZXpdJOLNoWw?si=u27cGyODoblXHBu1"
+ },
+ "aliases": {
+  "en": [
+   "Military Press"
+  ],
+  "de": [
+   "Schulterdrücken"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "traps",
+   "abs",
+   "lower_back",
+   "obliques",
+   "glutes"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "triceps": 0.7,
+   "chest": 0.6,
+   "traps": 0.5,
+   "abs": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "pec_upper": 0.5,
+   "traps_upper": 0.5,
+   "triceps_long": 0.5,
+   "supraspinatus": 0.4,
+   "anconeus": 0.3,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.3,
+   "transversus_abdominis": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "overhead press"
+ },
+ "similar": [
+  "wger-566",
+  "wger-571",
+  "wger-256",
+  "wger-916",
+  "wger-1901",
+  "everkinetic-75",
+  "everkinetic-126"
+ ],
+ "alternatives": [
+  "wger-567",
+  "everkinetic-137",
+  "wger-572",
+  "wger-349",
+  "wger-348",
+  "wger-1745"
+ ],
+ "images": {
+  "width": 494,
+  "height": 616,
+  "thumb": "images/wger-1893/thumb.webp",
+  "card": "images/wger-1893/card.webp",
+  "start": "images/wger-1893/start.webp",
+  "end": "images/wger-1893/end.webp",
+  "between": [
+   "images/wger-1893/between-1.webp",
+   "images/wger-1893/between-2.webp",
+   "images/wger-1893/between-3.webp",
+   "images/wger-1893/between-4.webp",
+   "images/wger-1893/between-5.webp"
+  ],
+  "animation": "images/wger-1893/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1893",
+  "uuid": "2500c212-6f14-4a8d-a997-04e9e7c04116",
+  "url": "https://wger.de/en/exercise/1893/view/",
+  "author": "nishant0712 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1893/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1893/view/"
+   }
+  }
+ }
+}

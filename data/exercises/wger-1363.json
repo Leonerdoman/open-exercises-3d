@@ -1,0 +1,225 @@
+{
+ "id": "wger-1363",
+ "name": {
+  "en": "Blackroll",
+  "es": "Blackroll",
+  "fr": "Blackroll",
+  "de": "Blackroll",
+  "it": "Blackroll",
+  "pt": "Blackroll"
+ },
+ "steps": {
+  "en": [
+   "Place the foam roller under the muscle you want to release and support your weight with your hands or arms.",
+   "Roll slowly back and forth over the muscle with controlled movements.",
+   "Do not use momentum.",
+   "When you find a tender spot, pause on it for a moment and breathe, then move on."
+  ],
+  "es": [
+   "Coloca el rodillo de espuma bajo el músculo que quieras liberar y apoya el peso con las manos o los brazos.",
+   "Rueda despacio de un lado a otro sobre el músculo con movimientos controlados.",
+   "No uses el impulso.",
+   "Cuando encuentres un punto sensible, detente un momento sobre él y respira, y sigue adelante."
+  ],
+  "fr": [
+   "Place le rouleau de massage sous le muscle que tu veux relâcher et soutiens ton poids avec les mains ou les bras.",
+   "Fais rouler lentement le rouleau d'avant en arrière sur le muscle, avec des mouvements contrôlés.",
+   "N'utilise pas l'élan.",
+   "Quand tu trouves un point sensible, marque une pause dessus et respire, puis continue."
+  ],
+  "de": [
+   "Lege die Faszienrolle unter den Muskel, den du lösen willst, und stütze dein Gewicht mit Händen oder Armen ab.",
+   "Rolle langsam und mit kontrollierten Bewegungen über den Muskel hin und her.",
+   "Nutze keinen Schwung.",
+   "Wenn du eine empfindliche Stelle findest, bleibe kurz darauf und atme, dann rolle weiter."
+  ],
+  "it": [
+   "Posiziona il foam roller sotto il muscolo che vuoi rilasciare e sostieni il peso con le mani o le braccia.",
+   "Rotola lentamente avanti e indietro sul muscolo con movimenti controllati.",
+   "Non usare lo slancio.",
+   "Quando trovi un punto dolente, fermati un momento e respira, poi prosegui."
+  ],
+  "pt": [
+   "Coloque o rolo de espuma sob o músculo que quer liberar e apoie o peso com as mãos ou os braços.",
+   "Role devagar para a frente e para trás sobre o músculo, com movimentos controlados.",
+   "Não use impulso.",
+   "Quando encontrar um ponto sensível, pare um momento sobre ele e respire, depois continue."
+  ]
+ },
+ "description": {
+  "en": "Controlled movements\nSlow movements\nDon't use momentum"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 620,
+  "height": 414,
+  "thumb": "images/wger-1363/thumb.webp",
+  "card": "images/wger-1363/card.webp",
+  "start": "images/wger-1363/start.webp",
+  "end": "images/wger-1363/end.webp",
+  "between": [
+   "images/wger-1363/between-1.webp",
+   "images/wger-1363/between-2.webp",
+   "images/wger-1363/between-3.webp",
+   "images/wger-1363/between-4.webp",
+   "images/wger-1363/between-5.webp"
+  ],
+  "animation": "images/wger-1363/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1363",
+  "uuid": "1fe103e2-1def-41de-8eab-e2e11296446d",
+  "url": "https://wger.de/en/exercise/1363/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1363/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1363/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

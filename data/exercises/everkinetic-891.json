@@ -1,0 +1,334 @@
+{
+ "id": "everkinetic-891",
+ "name": {
+  "en": "Iron Cross with Dumbbells",
+  "es": "Cruz de hierro con mancuernas",
+  "fr": "Croix de fer aux haltères",
+  "de": "Iron Cross mit Kurzhanteln",
+  "it": "Croce di ferro con manubri",
+  "pt": "Cruz de ferro com halteres"
+ },
+ "steps": {
+  "en": [
+   "With a dumbbell in each hand, stand in a low squat position with your feet shoulder-width apart and your arms held out in front of you, palms facing in.",
+   "Stand upright and, at the same time, move your arms out and away from your body to form a T, or cross.",
+   "Lower back into the squat and repeat.",
+   "Use light weights until you are comfortable with the movement."
+  ],
+  "es": [
+   "Con una mancuerna en cada mano, ponte en una sentadilla baja con los pies a la anchura de los hombros y los brazos extendidos delante de ti, con las palmas hacia dentro.",
+   "Ponte de pie y, a la vez, abre los brazos hacia fuera y lejos del cuerpo formando una T o una cruz.",
+   "Vuelve a bajar a la sentadilla y repite.",
+   "Usa pesos ligeros hasta que te sientas cómodo con el movimiento."
+  ],
+  "fr": [
+   "Un haltère dans chaque main, mets-toi en squat bas, les pieds à la largeur des épaules et les bras tendus devant toi, paumes tournées vers l'intérieur.",
+   "Redresse-toi et, en même temps, écarte les bras vers l'extérieur pour former un T, ou une croix.",
+   "Redescends en squat et recommence.",
+   "Utilise des charges légères jusqu'à ce que tu sois à l'aise avec le mouvement."
+  ],
+  "de": [
+   "Nimm in jede Hand eine Kurzhantel und gehe in eine tiefe Kniebeuge, die Füße stehen schulterbreit und die Arme sind vor dir ausgestreckt, die Handflächen zeigen zueinander.",
+   "Richte dich auf und führe gleichzeitig die Arme nach außen vom Körper weg, sodass sie ein T oder Kreuz bilden.",
+   "Gehe zurück in die Kniebeuge und wiederhole die Bewegung.",
+   "Nutze leichte Gewichte, bis du dich mit der Bewegung wohlfühlst."
+  ],
+  "it": [
+   "Con un manubrio per mano, mettiti in uno squat basso con i piedi alla larghezza delle spalle e le braccia tese davanti a te, con i palmi rivolti verso l'interno.",
+   "Rialzati in piedi e, allo stesso tempo, porta le braccia verso l'esterno, lontano dal corpo, formando una T o una croce.",
+   "Torna nello squat e ripeti.",
+   "Usa pesi leggeri finché ti senti a tuo agio con il movimento."
+  ],
+  "pt": [
+   "Com um halter em cada mão, fique em um agachamento baixo com os pés na largura dos ombros e os braços estendidos à sua frente, com as palmas voltadas para dentro.",
+   "Levante-se e, ao mesmo tempo, abra os braços para fora, afastando-os do corpo, formando um T ou uma cruz.",
+   "Volte ao agachamento e repita.",
+   "Use pesos leves até se sentir confortável com o movimento."
+  ]
+ },
+ "description": {
+  "en": "With a dumbbell in each hand, stand in a low squat stance, your feet shoulder width arms held out in front of you with your palms facing in. Standing upright, move your arms out and away from your body forming a “T” or “cross”. Note: Do this exercise with light weights until you are comfortable with the movements."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "quads",
+   "traps",
+   "glutes",
+   "adductors",
+   "lower_back",
+   "abs",
+   "calves",
+   "hamstrings",
+   "obliques"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "quads": 0.6,
+   "traps": 0.6,
+   "glutes": 0.54,
+   "adductors": 0.48,
+   "lower_back": 0.36,
+   "abs": 0.18,
+   "calves": 0.18,
+   "hamstrings": 0.18,
+   "obliques": 0.18
+  },
+  "shares": {
+   "delt_rear": 1,
+   "delt_side": 0.7,
+   "traps_middle": 0.6,
+   "vastus_intermedius": 0.6,
+   "vastus_lateralis": 0.6,
+   "vastus_medialis": 0.6,
+   "glute_max": 0.54,
+   "infraspinatus": 0.5,
+   "rhomboids": 0.5,
+   "adductor_magnus": 0.48,
+   "erector_spinae": 0.36,
+   "rectus_femoris": 0.3,
+   "transversospinales": 0.24,
+   "adductor_longus": 0.18,
+   "biceps_femoris": 0.18,
+   "external_oblique": 0.18,
+   "glute_med": 0.18,
+   "rectus_lower": 0.18,
+   "rectus_upper": 0.18,
+   "semimembranosus": 0.18,
+   "semitendinosus": 0.18,
+   "soleus": 0.18,
+   "gastrocnemius": 0.12,
+   "internal_oblique": 0.12,
+   "transversus_abdominis": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "shoulders",
+    "glutes",
+    "hamstrings",
+    "lower_back",
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "iron cross"
+ },
+ "similar": [
+  "everkinetic-887",
+  "everkinetic-888",
+  "everkinetic-881",
+  "everkinetic-902",
+  "everkinetic-898",
+  "everkinetic-897",
+  "everkinetic-884",
+  "everkinetic-879"
+ ],
+ "alternatives": [
+  "everkinetic-901",
+  "everkinetic-899",
+  "everkinetic-877",
+  "everkinetic-909",
+  "everkinetic-904",
+  "everkinetic-903"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-891/thumb.webp",
+  "card": "images/everkinetic-891/card.webp",
+  "start": "images/everkinetic-891/start.webp",
+  "end": "images/everkinetic-891/end.webp",
+  "between": [
+   "images/everkinetic-891/between-1.webp",
+   "images/everkinetic-891/between-2.webp",
+   "images/everkinetic-891/between-3.webp",
+   "images/everkinetic-891/between-4.webp",
+   "images/everkinetic-891/between-5.webp"
+  ],
+  "animation": "images/everkinetic-891/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "891",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

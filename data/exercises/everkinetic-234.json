@@ -1,0 +1,320 @@
+{
+ "id": "everkinetic-234",
+ "name": {
+  "en": "Cable Crossover",
+  "es": "Cruce de poleas",
+  "fr": "Croisés à la poulie",
+  "de": "Cable Crossover",
+  "it": "Cable crossover",
+  "pt": "Crossover na polia"
+ },
+ "steps": {
+  "en": [
+   "Take a handle in each hand and step forward, one foot slightly ahead of the other.",
+   "Lean your torso forward slightly and open your arms with your elbows slightly bent.",
+   "Breathe out and bring your hands together in front of you, on a downward diagonal, at stomach or chest height.",
+   "Squeeze your chest for 1 second and return slowly while breathing in."
+  ],
+  "es": [
+   "Agarra un asa con cada mano y da un paso adelante, con un pie ligeramente delante del otro.",
+   "Inclina un poco el tronco hacia delante y abre los brazos con los codos algo flexionados.",
+   "Suelta el aire y junta las manos delante de ti, en diagonal hacia abajo, a la altura del abdomen o el pecho.",
+   "Aprieta el pecho 1 segundo y vuelve despacio mientras coges aire."
+  ],
+  "fr": [
+   "Prends une poignée dans chaque main et fais un pas en avant, un pied légèrement devant l'autre.",
+   "Penche légèrement le buste vers l'avant et ouvre les bras, les coudes légèrement fléchis.",
+   "Expire et ramène les mains l'une vers l'autre devant toi, en diagonale descendante, à hauteur de ventre ou de poitrine.",
+   "Contracte les pectoraux pendant 1 seconde et reviens lentement en inspirant."
+  ],
+  "de": [
+   "Nimm in jede Hand einen Griff und mache einen Schritt nach vorn, ein Fuß leicht vor dem anderen.",
+   "Neige den Oberkörper leicht nach vorn und öffne die Arme mit leicht gebeugten Ellbogen.",
+   "Atme aus und führe die Hände vor dir diagonal nach unten zusammen, auf Bauch- oder Brusthöhe.",
+   "Spanne die Brust 1 Sekunde lang an und kehre langsam zurück, während du einatmest."
+  ],
+  "it": [
+   "Prendi una maniglia per mano e fai un passo avanti, un piede leggermente davanti all'altro.",
+   "Inclina leggermente il busto in avanti e apri le braccia, con i gomiti leggermente flessi.",
+   "Espira e porta le mani una verso l'altra davanti a te, in diagonale verso il basso, all'altezza dello stomaco o del petto.",
+   "Contrai il petto per 1 secondo e ritorna lentamente inspirando."
+  ],
+  "pt": [
+   "Segure uma pegada em cada mão e dê um passo à frente, com um pé um pouco à frente do outro.",
+   "Incline o tronco levemente para a frente e abra os braços, com os cotovelos levemente flexionados.",
+   "Expire e junte as mãos à sua frente, em diagonal para baixo, na altura do abdômen ou do peito.",
+   "Contraia o peito por 1 segundo e volte devagar enquanto inspira."
+  ]
+ },
+ "description": {
+  "en": "Attach the cable pulley to shoulder height. Grasp the pulley in both hands and stand approximately one foot in front of the weight stacks, with one foot slightly in front of the other. With a slight bend in your elbows bring your hand together in front of your chest on downward angle. When your hands meet at the midpoint of your chest, hold for a moment. With a slow controlled motion return to starting position."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon las dos poleas a la altura de los hombros o algo más altas, con un asa en cada una. Colócate en el centro, un paso por delante de las torres.",
+   "feel": "En el pecho.",
+   "mistakes": [
+    "Doblar y estirar los codos como en un press.",
+    "Usar demasiado peso y balancear el tronco.",
+    "Abrir demasiado los brazos hacia atrás."
+   ],
+   "safety": "Mantén los codos ligeramente flexionados y no abras más allá de lo cómodo para el hombro."
+  },
+  "en": {
+   "setup": "Set both pulleys at shoulder height or a bit higher with a handle on each. Stand in the middle, a step in front of the stacks.",
+   "feel": "In your chest.",
+   "mistakes": [
+    "Bending and straightening your elbows like a press.",
+    "Using too much weight and rocking your torso.",
+    "Opening your arms too far back."
+   ],
+   "safety": "Keep a slight bend in your elbows and do not open beyond what feels comfortable for your shoulders."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "wger-323",
+  "wger-1296",
+  "everkinetic-273",
+  "wger-237",
+  "wger-1922",
+  "wger-135"
+ ],
+ "alternatives": [
+  "everkinetic-299",
+  "everkinetic-260",
+  "everkinetic-249",
+  "wger-75"
+ ],
+ "images": {
+  "width": 612,
+  "height": 504,
+  "thumb": "images/everkinetic-234/thumb.webp",
+  "card": "images/everkinetic-234/card.webp",
+  "start": "images/everkinetic-234/start.webp",
+  "end": "images/everkinetic-234/end.webp",
+  "between": [
+   "images/everkinetic-234/between-1.webp",
+   "images/everkinetic-234/between-2.webp",
+   "images/everkinetic-234/between-3.webp",
+   "images/everkinetic-234/between-4.webp",
+   "images/everkinetic-234/between-5.webp"
+  ],
+  "animation": "images/everkinetic-234/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "234",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "id": "wger-206",
+ "name": {
+  "en": "Dumbbell Lunges Walking",
+  "es": "Zancadas Caminando con Mancuernas",
+  "fr": "Fentes marchées avec haltères",
+  "de": "Ausfallschritte im Gehen",
+  "it": "Affondi camminati con manubri",
+  "pt": "Avanço caminhando com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet hip-width apart, with your hands on your hips or holding dumbbells at your sides.",
+   "Take a wide step forward with your right leg.",
+   "Lower your hips until both knees are bent at about 90 degrees.",
+   "Drive through your front heel to stand up, bringing your back foot forward to step directly into the next lunge."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de las caderas, con las manos en la cintura o sujetando mancuernas a los lados.",
+   "Da un paso amplio hacia delante con la pierna derecha.",
+   "Baja las caderas hasta que ambas rodillas estén flexionadas a unos 90 grados.",
+   "Empuja con el talón delantero para ponerte de pie, llevando el pie trasero hacia delante para pasar directamente a la siguiente zancada."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des hanches, les mains sur les hanches ou des haltères le long du corps.",
+   "Fais un grand pas en avant avec la jambe droite.",
+   "Abaisse les hanches jusqu'à ce que les deux genoux soient fléchis à environ 90 degrés.",
+   "Pousse dans le talon avant pour te relever, en amenant le pied arrière vers l'avant pour enchaîner directement la fente suivante."
+  ],
+  "de": [
+   "Stelle dich hüftbreit hin, die Hände an den Hüften oder mit Kurzhanteln an den Seiten.",
+   "Mache mit dem rechten Bein einen großen Schritt nach vorn.",
+   "Senke die Hüfte, bis beide Knie etwa 90 Grad gebeugt sind.",
+   "Drücke dich über die vordere Ferse nach oben und bringe den hinteren Fuß nach vorn, direkt in den nächsten Ausfallschritt."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle anche, con le mani sui fianchi oppure con dei manubri lungo i fianchi.",
+   "Fai un ampio passo avanti con la gamba destra.",
+   "Abbassa i fianchi finché entrambe le ginocchia sono flesse a circa 90 gradi.",
+   "Spingi sul tallone davanti per rialzarti, portando il piede dietro in avanti per passare direttamente all'affondo successivo."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura do quadril, com as mãos na cintura ou segurando halteres ao lado do corpo.",
+   "Dê um passo amplo para a frente com a perna direita.",
+   "Abaixe o quadril até os dois joelhos ficarem flexionados a cerca de 90 graus.",
+   "Empurre pelo calcanhar da frente para ficar em pé, levando o pé de trás à frente para passar direto ao próximo avanço."
+  ]
+ },
+ "description": {
+  "en": "Starting Position: Stand with feet hip-width apart and hands either on your hips or holding dumbbells at your sides.\nThe Stride: Take a wide step forward with your right leg.\nThe Descent: Lower your hips until both knees are bent at approximately 90-degree angles.\nThe Transition: Drive through your front heel to stand up, bringing your back foot forward to step directly into the next lunge.",
+  "es": "Esta es la variante dinámica de las zancadas. Al avanzar con cada paso en lugar de permanecer en el mismo sitio, se incrementa el trabajo de estabilización, equilibrio y coordinación.\nInstrucciones\nPosición: De pie, con la espalda recta, sostén una mancuerna en cada mano a los costados de tu cuerpo.\nZancada: Da un paso largo hacia adelante. Baja la cadera de forma controlada hasta que ambas rodillas se flexionen en un ángulo de aproximadamente 90 grados. La rodilla de atrás debe quedar cerca del suelo, sin tocarlo.\nAvance: Manteniendo el torso erguido, impúlsate hacia adelante: presiona con el talón del pie delantero para ponerte de pie y dar inmediatamente el siguiente paso con la otra pierna. Continúa \"caminando\" con zancadas de forma fluida.",
+  "fr": "Position de départ : Tenez-vous debout, les pieds écartés de la largeur des hanches, les mains sur les hanches ou tenant des haltères le long du corps.\nLe pas : Faites un grand pas en avant avec la jambe droite.\nLa descente : Abaissez vos hanches jusqu'à ce que les deux genoux soient pliés à environ 90 degrés.\nLa transition : Poussez à travers le talon avant pour vous redresser, en ramenant le pied arrière vers l'avant pour enchaîner directement sur la fente suivante.",
+  "de": "Ausgangsposition: Stelle dich hüftbreit hin, die Hände entweder in der Hüfte oder mit Kurzhanteln seitlich am Körper.\nDer Schritt: Mache mit deinem rechten Bein einen weiten Schritt nach vorne.\nDie Abwärtsbewegung: Senke deine Hüfte, bis beide Knie etwa im 90-Grad-Winkel gebeugt sind.\nDer Übergang: Drücke dich über die vordere Ferse nach oben und führe den hinteren Fuß direkt nach vorne in den nächsten Ausfallschritt."
+ },
+ "aliases": {
+  "en": [
+   "Walking Lunges"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "wger-203",
+  "wger-374",
+  "wger-373"
+ ],
+ "alternatives": [
+  "wger-43",
+  "wger-1976",
+  "wger-1953",
+  "wger-1951"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-206/thumb.webp",
+  "card": "images/wger-206/card.webp",
+  "start": "images/wger-206/start.webp",
+  "end": "images/wger-206/end.webp",
+  "steps": [
+   "images/wger-206/step-1.webp"
+  ],
+  "animation": "images/wger-206/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "206",
+  "uuid": "dcc6e237-a8bb-4eca-bbc5-7fb852636f6a",
+  "url": "https://wger.de/en/exercise/206/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/206/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/206/view/"
+   }
+  }
+ }
+}

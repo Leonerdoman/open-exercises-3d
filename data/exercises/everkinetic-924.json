@@ -1,0 +1,318 @@
+{
+ "id": "everkinetic-924",
+ "name": {
+  "en": "Kneeling Triceps Concentration Extension with Cable",
+  "es": "Tríceps concentrado polea",
+  "fr": "Extension triceps concentrée à genoux à la poulie",
+  "de": "Kniende Konzentrations-Trizepsstrecken am Kabelzug",
+  "it": "Estensione tricipiti concentrata in ginocchio al cavo",
+  "pt": "Extensão de tríceps concentrada ajoelhado na polia"
+ },
+ "steps": {
+  "en": [
+   "Kneel on one knee, side-on to the stack. Keep the other leg bent in front, thigh parallel to the floor.",
+   "Take the handle with the hand of the front-leg side and rest that elbow on the thigh above the knee.",
+   "Breathe out and straighten the arm, bringing the handle down towards the floor in a small arc.",
+   "Return slowly while breathing in. Finish your reps and switch arms."
+  ],
+  "es": [
+   "Ponte de rodillas sobre una rodilla, de lado a la torre. La otra pierna dobla delante, con el muslo paralelo al suelo.",
+   "Agarra el asa con la mano del lado de la pierna adelantada y apoya el codo en el muslo, encima de la rodilla.",
+   "Suelta el aire y estira el brazo bajando el asa hacia el suelo en un pequeño arco.",
+   "Vuelve despacio mientras coges aire. Termina las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Mets un genou au sol, de côté par rapport au stack. Garde l'autre jambe fléchie devant toi, la cuisse parallèle au sol.",
+   "Prends la poignée avec la main du côté de la jambe avant et pose ce coude sur la cuisse, au-dessus du genou.",
+   "Expire et tends le bras en amenant la poignée vers le sol en un petit arc.",
+   "Reviens lentement en inspirant. Termine tes répétitions, puis change de bras."
+  ],
+  "de": [
+   "Knie dich auf ein Knie, seitlich zum Gewichtsblock. Halte das andere Bein vorn gebeugt, der Oberschenkel ist parallel zum Boden.",
+   "Nimm den Griff mit der Hand auf der Seite des vorderen Beins und stütze diesen Ellbogen auf dem Oberschenkel über dem Knie ab.",
+   "Atme aus und strecke den Arm, dabei führst du den Griff in einem kleinen Bogen Richtung Boden.",
+   "Kehre langsam zurück und atme dabei ein. Beende deine Wiederholungen und wechsle dann den Arm."
+  ],
+  "it": [
+   "Inginocchiati su un ginocchio, di lato rispetto al blocco dei pesi. Tieni l'altra gamba piegata davanti, con la coscia parallela al pavimento.",
+   "Prendi la maniglia con la mano del lato della gamba avanti e appoggia quel gomito sulla coscia, sopra il ginocchio.",
+   "Espira ed estendi il braccio, portando la maniglia verso il pavimento con un piccolo arco.",
+   "Torna lentamente inspirando. Finisci le ripetizioni, poi cambia braccio."
+  ],
+  "pt": [
+   "Ajoelhe-se sobre um joelho, de lado para a pilha de pesos. Mantenha a outra perna dobrada à frente, com a coxa paralela ao chão.",
+   "Pegue o puxador com a mão do lado da perna da frente e apoie esse cotovelo na coxa, acima do joelho.",
+   "Expire e estenda o braço, levando o puxador em direção ao chão em um pequeno arco.",
+   "Volte devagar enquanto inspira. Termine as repetições e troque de braço."
+  ]
+ },
+ "description": {
+  "en": "Attach a stirrup handle to a cable pulley and adjust the pulley up high. Kneeling on your left knee, with the left side of your body turned towards the machine, keep your right leg bent and the upper portion of your thigh parallel to the floor. With your right elbow and upper arm pressed against your inner thigh just above your knee, pull the cable down towards the floor in a slight arcing motion. Slowly to return to starting position. Repeat and switch arms. Note: Keep all of your body still except the arm you are exercising."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un asa en la polea alta. Colócate de rodillas, de lado a la torre, con el codo apoyado en el muslo de la pierna adelantada.",
+   "feel": "En la parte de atrás del brazo (tríceps).",
+   "mistakes": [
+    "Mover el cuerpo para ayudar al brazo.",
+    "Separar el codo del muslo.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén el resto del cuerpo quieto y la espalda recta."
+  },
+  "en": {
+   "setup": "Attach a handle to the high pulley. Kneel side-on to the stack with your elbow resting against the thigh of the front leg.",
+   "feel": "In the back of your arm (triceps).",
+   "mistakes": [
+    "Moving your body to help the arm.",
+    "Letting your elbow leave your thigh.",
+    "Using too much weight."
+   ],
+   "safety": "Keep the rest of your body still and your back straight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "triceps": 1,
+   "forearms": 0.2
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.7,
+   "anconeus": 0.5,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pushdown"
+ },
+ "similar": [
+  "everkinetic-925",
+  "everkinetic-926",
+  "everkinetic-912",
+  "everkinetic-948",
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-913",
+  "everkinetic-911"
+ ],
+ "alternatives": [
+  "everkinetic-947",
+  "everkinetic-951",
+  "everkinetic-929",
+  "everkinetic-922",
+  "everkinetic-917",
+  "everkinetic-950"
+ ],
+ "images": {
+  "width": 488,
+  "height": 611,
+  "thumb": "images/everkinetic-924/thumb.webp",
+  "card": "images/everkinetic-924/card.webp",
+  "start": "images/everkinetic-924/start.webp",
+  "end": "images/everkinetic-924/end.webp",
+  "between": [
+   "images/everkinetic-924/between-1.webp",
+   "images/everkinetic-924/between-2.webp",
+   "images/everkinetic-924/between-3.webp",
+   "images/everkinetic-924/between-4.webp",
+   "images/everkinetic-924/between-5.webp"
+  ],
+  "animation": "images/everkinetic-924/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "924",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

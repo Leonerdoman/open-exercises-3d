@@ -1,0 +1,279 @@
+{
+ "id": "wger-1858",
+ "name": {
+  "en": "Foam Roller quadriceps",
+  "es": "Foam Roller cuadriceps",
+  "fr": "Rouleau de massage quadriceps",
+  "de": "Faszienrolle Quadrizeps",
+  "it": "Foam roller per i quadricipiti",
+  "pt": "Rolo de espuma para quadríceps"
+ },
+ "steps": {
+  "en": [
+   "Lie face down with a foam roller under your thighs, supporting yourself on your forearms.",
+   "Slide the foam roller over your quadriceps by moving your body forward and back.",
+   "Roll slowly, from just above your knees to your hips."
+  ],
+  "es": [
+   "Túmbate boca abajo con un foam roller bajo los muslos, apoyándote en los antebrazos.",
+   "Desliza el foam roller sobre los cuádriceps moviendo el cuerpo hacia delante y hacia atrás.",
+   "Rueda despacio, desde justo encima de las rodillas hasta las caderas."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre avec un rouleau de massage sous les cuisses, en t'appuyant sur les avant-bras.",
+   "Fais glisser le rouleau sur les quadriceps en déplaçant ton corps vers l'avant et vers l'arrière.",
+   "Roule lentement, de juste au-dessus des genoux jusqu'aux hanches."
+  ],
+  "de": [
+   "Lege dich auf den Bauch, die Faszienrolle liegt unter den Oberschenkeln, und stütze dich auf den Unterarmen ab.",
+   "Schiebe die Faszienrolle über den Quadrizeps, indem du den Körper vor und zurück bewegst.",
+   "Rolle langsam, von knapp über den Knien bis zu den Hüften."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù con un foam roller sotto le cosce, sostenendoti sugli avambracci.",
+   "Fai scorrere il foam roller sui quadricipiti spostando il corpo avanti e indietro.",
+   "Rotola lentamente, da appena sopra le ginocchia fino ai fianchi."
+  ],
+  "pt": [
+   "Deite-se de bruços com um rolo de espuma sob as coxas, apoiando-se sobre os antebraços.",
+   "Deslize o rolo sobre os quadríceps movendo o corpo para a frente e para trás.",
+   "Role devagar, de logo acima dos joelhos até os quadris."
+  ]
+ },
+ "description": {
+  "en": "Slide the Foam Roller over your quadriceps. Is english, please",
+  "es": "Deslizate sobre el Foam Roller sobre tus cuadriceps"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1857",
+  "wger-375",
+  "wger-369",
+  "wger-320",
+  "wger-1953",
+  "wger-1951"
+ ],
+ "alternatives": [
+  "wger-203",
+  "wger-1976",
+  "wger-1830",
+  "wger-206",
+  "wger-43",
+  "everkinetic-907"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-1858/thumb.webp",
+  "card": "images/wger-1858/card.webp",
+  "start": "images/wger-1858/start.webp",
+  "end": "images/wger-1858/end.webp",
+  "between": [
+   "images/wger-1858/between-1.webp",
+   "images/wger-1858/between-2.webp",
+   "images/wger-1858/between-3.webp",
+   "images/wger-1858/between-4.webp",
+   "images/wger-1858/between-5.webp"
+  ],
+  "animation": "images/wger-1858/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1858",
+  "uuid": "b8ffa641-55e7-4761-ad5d-8336bb3ab3d4",
+  "url": "https://wger.de/en/exercise/1858/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1858/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1858/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1858/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1858/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1858/view/"
+    }
+   }
+  }
+ }
+}

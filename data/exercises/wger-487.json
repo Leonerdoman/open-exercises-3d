@@ -1,0 +1,299 @@
+{
+ "id": "wger-487",
+ "name": {
+  "en": "Rear Delt Raises",
+  "es": "Elevaciones de deltoides posterior",
+  "fr": "Élévations pour deltoïdes postérieurs",
+  "de": "Reverse Flys (hintere Schulter)",
+  "it": "Alzate per deltoidi posteriori",
+  "pt": "Elevação de deltoide posterior"
+ },
+ "steps": {
+  "en": [
+   "Sit on a bench with the dumbbells on the floor, then bend over at 45 degrees and take the dumbbells.",
+   "Slowly raise the dumbbells out to the sides up to shoulder height.",
+   "Hold for a couple of seconds at the top.",
+   "Lower to the starting position and repeat."
+  ],
+  "es": [
+   "Siéntate en un banco con las mancuernas en el suelo, inclínate 45 grados y coge las mancuernas.",
+   "Sube despacio las mancuernas hacia los lados hasta la altura de los hombros.",
+   "Mantén un par de segundos arriba.",
+   "Baja a la posición inicial y repite."
+  ],
+  "fr": [
+   "Assieds-toi sur un banc avec les haltères au sol, penche-toi à 45 degrés et saisis les haltères.",
+   "Lève lentement les haltères sur les côtés jusqu'à la hauteur des épaules.",
+   "Maintiens la position quelques secondes en haut.",
+   "Redescends à la position de départ et recommence."
+  ],
+  "de": [
+   "Setze dich auf eine Bank, die Kurzhanteln stehen auf dem Boden. Beuge dich 45 Grad nach vorn und nimm die Kurzhanteln auf.",
+   "Hebe die Kurzhanteln langsam seitlich bis auf Schulterhöhe.",
+   "Halte oben ein paar Sekunden.",
+   "Senke sie in die Ausgangsposition ab und wiederhole."
+  ],
+  "it": [
+   "Siediti su una panca con i manubri a terra, piegati in avanti di 45 gradi e prendi i manubri.",
+   "Solleva lentamente i manubri di lato fino all'altezza delle spalle.",
+   "Mantieni la posizione per un paio di secondi in alto.",
+   "Abbassa alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Sente-se em um banco com os halteres no chão, incline-se 45 graus para a frente e pegue os halteres.",
+   "Eleve os halteres devagar para os lados até a altura dos ombros.",
+   "Mantenha por alguns segundos no alto.",
+   "Abaixe até a posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Seated on a bench with the dumbbells on the floor bend over at 45 Degrees and then slowly raise each dumbbell to shoulder height and hold for a couple seconds before lowering to the starting position.",
+  "es": "Sentado en un banco con las mancuernas en el suelo, inclínate 45 grados hacia delante y luego eleva lentamente cada mancuerna hasta la altura de los hombros, manteniéndola un par de segundos antes de bajarla a la posición inicial.",
+  "fr": "Assis sur un banc, les haltères au sol, penchez-vous en avant à 45 degrés, puis levez lentement chaque haltère jusqu'à la hauteur des épaules et maintenez quelques secondes avant de redescendre à la position de départ.",
+  "de": "Sitze auf einer Bank mit den Kurzhanteln auf dem Boden, beuge dich um 45 Grad nach vorne und hebe dann langsam jede Kurzhantel auf Schulterhöhe an. Halte sie ein paar Sekunden, bevor du sie wieder in die Ausgangsposition absenkst."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.4
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "teres_minor": 0.6,
+   "traps_middle": 0.4,
+   "rhomboids": 0.343,
+   "delt_side": 0.3,
+   "traps_lower": 0.229,
+   "traps_upper": 0.114
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 622,
+  "height": 414,
+  "thumb": "images/wger-487/thumb.webp",
+  "card": "images/wger-487/card.webp",
+  "start": "images/wger-487/start.webp",
+  "end": "images/wger-487/end.webp",
+  "between": [
+   "images/wger-487/between-1.webp",
+   "images/wger-487/between-2.webp",
+   "images/wger-487/between-3.webp",
+   "images/wger-487/between-4.webp",
+   "images/wger-487/between-5.webp"
+  ],
+  "animation": "images/wger-487/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "487",
+  "uuid": "3f93459a-d06e-465c-85db-2137da759440",
+  "url": "https://wger.de/en/exercise/487/view/",
+  "author": "YYCfit (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/487/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/487/view/"
+    }
+   }
+  }
+ }
+}

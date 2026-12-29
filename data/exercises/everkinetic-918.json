@@ -1,0 +1,362 @@
+{
+ "id": "everkinetic-918",
+ "name": {
+  "en": "Decline EZ Bar Triceps Extension with Barbell",
+  "es": "Extensión de tríceps con barra Z en banco declinado",
+  "fr": "Extension triceps à la barre EZ sur banc décliné",
+  "de": "Trizepsstrecken mit SZ-Stange auf der Negativbank",
+  "it": "Estensione tricipiti con bilanciere EZ su panca declinata",
+  "pt": "Extensão de tríceps com barra W em banco declinado"
+ },
+ "steps": {
+  "en": [
+   "Lie on a decline bench with your head lower than your feet and your feet secured.",
+   "Hold the ez barbell with an overhand grip, hands shoulder-width apart.",
+   "Extend your arms fully, keeping your elbows close to your head.",
+   "Lower the barbell slowly towards your forehead, bending your elbows.",
+   "Pause for a moment, then extend your arms back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate en un banco declinado con la cabeza más baja que los pies y los pies asegurados.",
+   "Sostén la barra EZ con agarre prono, manos separadas a la altura de los hombros.",
+   "Extiende completamente los brazos, manteniendo los codos cerca de la cabeza.",
+   "Baja la barra lentamente hacia la frente, doblando los codos.",
+   "Haz una pausa por un momento y luego extiende los brazos de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc décliné, la tête plus basse que les pieds et les pieds bloqués.",
+   "Tiens la barre EZ en prise pronation, les mains écartées à la largeur des épaules.",
+   "Étends complètement tes bras, en gardant tes coudes près de ta tête.",
+   "Abaisse lentement la barre vers ton front, en fléchissant tes coudes.",
+   "Marque une pause, puis étends tes bras pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich auf eine Negativbank, der Kopf liegt tiefer als die Füße, und sichere deine Füße.",
+   "Halte die SZ-Stange im Obergriff, die Hände schulterbreit auseinander.",
+   "Strecke die Arme vollständig und halte die Ellbogen nah am Kopf.",
+   "Senke die Stange langsam Richtung Stirn, indem du die Ellbogen beugst.",
+   "Halte kurz inne und strecke die Arme wieder in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Sdraiati su una panca declinata con la testa più in basso dei piedi e i piedi fissati.",
+   "Tieni il bilanciere ez con una presa prona, le mani alla larghezza delle spalle.",
+   "Estendi completamente le braccia, mantenendo i gomiti vicini alla testa.",
+   "Abbassa lentamente il bilanciere verso la fronte, piegando i gomiti.",
+   "Fai una pausa per un momento, quindi stendi le braccia nella posizione iniziale.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Deite-se em um banco declinado, com a cabeça mais baixa que os pés e os pés presos.",
+   "Segure a barra W com pegada pronada, com as mãos na largura dos ombros.",
+   "Estenda os braços por completo, mantendo os cotovelos perto da cabeça.",
+   "Baixe a barra devagar em direção à testa, dobrando os cotovelos.",
+   "Faça uma pausa e estenda os braços de volta à posição inicial.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "अपने सिर को अपने पैरों से नीचे करके और अपने पैरों को सुरक्षित रखते हुए एक डिक्लाइन बेंच पर लेटें।",
+   "हाथों को कंधे की चौड़ाई से अलग रखते हुए ईज़ बारबेल को ओवरहैंड ग्रिप से पकड़ें।",
+   "अपनी कोहनियों को अपने सिर के पास रखते हुए, अपनी भुजाओं को पूरी तरह फैलाएँ।",
+   "अपनी कोहनियों को मोड़ते हुए बारबेल को धीरे-धीरे अपने माथे की ओर नीचे करें।",
+   "एक पल के लिए रुकें, फिर अपनी भुजाओं को वापस प्रारंभिक स्थिति में फैलाएँ।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "헤드가 발보다 낮게 하여 인클라인 벤치에 누우면서 발을 고정합니다.",
+   "오버핸드 그립으로 EZ바벨을 어깨 너비만큼 벌려서 잡습니다.",
+   "팔꿈치를 머리에 가깝게 유지한 채 팔을 완전히 펴줍니다.",
+   "팔꿈치를 구부려 바벨을 천천히 이마 쪽으로 내립니다.",
+   "잠깐 멈춘 후 팔을 펼쳐 시작 위치로 돌아갑니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Połóż się na ławce skośnej głową w dół, poniżej stóp, ze stopami zabezpieczonymi.",
+   "Chwyć gryf EZ nachwytem, dłonie ustaw na szerokość barków.",
+   "W pełni wyprostuj ramiona, trzymając łokcie blisko głowy.",
+   "Powoli opuść sztangę w stronę czoła, zginając łokcie.",
+   "Zatrzymaj się na chwilę, a następnie wyprostuj ramiona z powrotem do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę razy."
+  ],
+  "ru": [
+   "Лягте на наклонную скамью, опустив голову ниже ног и закрепив ступни.",
+   "Держите штангу ez хватом сверху, руки на ширине плеч.",
+   "Полностью выпрямите руки, держа локти близко к голове.",
+   "Медленно опустите штангу ко лбу, сгибая локти.",
+   "Сделайте паузу на мгновение, затем вытяните руки обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Başınız ayaklarınızdan aşağıda ve ayaklarınız sağlam olacak şekilde bir iniş bankına uzanın.",
+   "Ez halterini üstten kavrayarak, ellerinizi omuz genişliğinde açarak tutun.",
+   "Dirseklerinizi başınıza yakın tutarak kollarınızı tamamen uzatın.",
+   "Dirseklerinizi bükerek halteri yavaşça alnınıza doğru indirin.",
+   "Bir an duraklayın, ardından kollarınızı başlangıç pozisyonuna geri uzatın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "躺在倾斜的长凳上，头低于脚，双脚固定。",
+   "正手握住 ez 杠铃，双手与肩同宽。",
+   "充分伸展双臂，保持肘部靠近头部。",
+   "将杠铃慢慢降低到前额，弯曲肘部。",
+   "暂停片刻，然后将手臂伸回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Lay face up on a decline bench and grasp an EZ Bar (Curved Barbell). Extend your arms so they are perpendicular to your chest, and keeping your elbows in one place, lower the bar toward your head. Slowly return to the starting position."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.9,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lying extension"
+ },
+ "similar": [
+  "everkinetic-922",
+  "everkinetic-950",
+  "everkinetic-942",
+  "everkinetic-927",
+  "everkinetic-928",
+  "everkinetic-933",
+  "everkinetic-931",
+  "everkinetic-925"
+ ],
+ "alternatives": [
+  "everkinetic-917",
+  "everkinetic-947",
+  "everkinetic-956",
+  "everkinetic-951",
+  "everkinetic-929",
+  "everkinetic-926"
+ ],
+ "images": {
+  "width": 616,
+  "height": 533,
+  "thumb": "images/everkinetic-918/thumb.webp",
+  "card": "images/everkinetic-918/card.webp",
+  "start": "images/everkinetic-918/start.webp",
+  "end": "images/everkinetic-918/end.webp",
+  "between": [
+   "images/everkinetic-918/between-1.webp",
+   "images/everkinetic-918/between-2.webp",
+   "images/everkinetic-918/between-3.webp",
+   "images/everkinetic-918/between-4.webp",
+   "images/everkinetic-918/between-5.webp"
+  ],
+  "animation": "images/everkinetic-918/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "918",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

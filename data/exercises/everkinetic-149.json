@@ -1,0 +1,292 @@
+{
+ "id": "everkinetic-149",
+ "name": {
+  "en": "Internal Cable Rotation",
+  "es": "Rotación interna en polea",
+  "fr": "Rotation interne à la poulie",
+  "de": "Innenrotation am Kabelzug",
+  "it": "Rotazione interna ai cavi",
+  "pt": "Rotação interna na polia"
+ },
+ "steps": {
+  "en": [
+   "Sit on the floor with your body close to a low cable pulley.",
+   "Hold the handle with your left arm, with your elbow bent at 90 degrees.",
+   "Pull the cable towards your body, rotating your shoulder inwards until your forearm is across your abs.",
+   "Return to the starting position, then repeat with your right arm."
+  ],
+  "es": [
+   "Siéntate en el suelo con el cuerpo cerca de una polea baja.",
+   "Sujeta el asa con el brazo izquierdo, con el codo flexionado a 90 grados.",
+   "Tira del cable hacia el cuerpo, rotando el hombro hacia dentro hasta que el antebrazo cruce el abdomen.",
+   "Vuelve a la posición inicial y repite con el brazo derecho."
+  ],
+  "fr": [
+   "Assieds-toi au sol, le corps près d'une poulie basse.",
+   "Saisis la poignée avec le bras gauche, le coude fléchi à 90 degrés.",
+   "Tire le câble vers ton corps en effectuant une rotation interne de l'épaule jusqu'à ce que l'avant-bras passe devant les abdominaux.",
+   "Reviens à la position de départ, puis recommence avec le bras droit."
+  ],
+  "de": [
+   "Setz dich auf den Boden, dein Körper ist nah an einer unteren Kabelrolle.",
+   "Halte den Griff mit dem linken Arm, der Ellbogen ist im 90-Grad-Winkel gebeugt.",
+   "Ziehe das Kabel zum Körper und drehe die Schulter nach innen, bis dein Unterarm quer vor dem Bauch liegt.",
+   "Kehre in die Ausgangsposition zurück und wiederhole die Bewegung mit dem rechten Arm."
+  ],
+  "it": [
+   "Siediti a terra con il corpo vicino a una carrucola bassa.",
+   "Impugna la maniglia con il braccio sinistro, con il gomito piegato a 90 gradi.",
+   "Tira il cavo verso il corpo ruotando la spalla verso l'interno finché l'avambraccio passa davanti all'addome.",
+   "Torna alla posizione di partenza e ripeti con il braccio destro."
+  ],
+  "pt": [
+   "Sente-se no chão com o corpo perto de uma polia baixa.",
+   "Segure a alça com o braço esquerdo, com o cotovelo flexionado a 90 graus.",
+   "Puxe o cabo em direção ao corpo, girando o ombro para dentro até o antebraço ficar à frente do abdômen.",
+   "Volte à posição inicial e repita com o braço direito."
+  ]
+ },
+ "description": {
+  "en": "Sit on the floor with your body close to low cable pulley. Grasp the pulley with your left arm and position your elbow bent at 90 degree angle. Pull the cable towards your body and internally rotate your shoulder until your forearm is across your abs. Return to starting position. Repeat with right arm."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "chest": 0.3,
+   "lats": 0.3
+  },
+  "shares": {
+   "subscapularis": 1,
+   "latissimus": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "teres_major": 0.3,
+   "delt_front": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "biceps"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "internal rotation"
+ },
+ "similar": [
+  "everkinetic-79",
+  "wger-349",
+  "wger-1745",
+  "wger-1378",
+  "everkinetic-152"
+ ],
+ "alternatives": [
+  "everkinetic-75",
+  "everkinetic-72",
+  "everkinetic-126",
+  "everkinetic-93",
+  "everkinetic-167",
+  "wger-572"
+ ],
+ "images": {
+  "width": 619,
+  "height": 456,
+  "thumb": "images/everkinetic-149/thumb.webp",
+  "card": "images/everkinetic-149/card.webp",
+  "start": "images/everkinetic-149/start.webp",
+  "end": "images/everkinetic-149/end.webp",
+  "between": [
+   "images/everkinetic-149/between-1.webp",
+   "images/everkinetic-149/between-2.webp",
+   "images/everkinetic-149/between-3.webp",
+   "images/everkinetic-149/between-4.webp",
+   "images/everkinetic-149/between-5.webp"
+  ],
+  "animation": "images/everkinetic-149/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "149",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

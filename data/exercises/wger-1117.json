@@ -1,0 +1,444 @@
+{
+ "id": "wger-1117",
+ "name": {
+  "en": "Seated Cable Row",
+  "es": "Remo gironda agarre cerrado",
+  "fr": "Rowing assis à la poulie",
+  "de": "Sitzendes Rudern am Kabelzug",
+  "it": "Rematore seduto al cavo",
+  "pt": "Remada sentada na polia"
+ },
+ "steps": {
+  "en": [
+   "Sit on the cable row machine with your feet flat on the footrests and your knees slightly bent.",
+   "Grasp the handles with an overhand grip, keeping your back straight and your shoulders relaxed.",
+   "Pull the handles towards your body, squeezing your shoulder blades together.",
+   "Pause for a moment at the peak of the movement, then slowly release the handles back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Siéntate en la máquina de remo con cable con los pies planos sobre los apoyapiés y las rodillas ligeramente flexionadas.",
+   "Sujeta las agarraderas con un agarre prono, manteniendo la espalda recta y los hombros relajados.",
+   "Jala las agarraderas hacia el cuerpo, apretando los omóplatos entre sí.",
+   "Haz una pausa por un momento en el punto máximo del movimiento, luego suelta lentamente las agarraderas de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Assieds-toi sur la machine de tirage horizontal, les pieds à plat sur les repose-pieds et les genoux légèrement fléchis.",
+   "Saisis les poignées avec une prise en pronation, en gardant le dos droit et les épaules relâchées.",
+   "Tire les poignées vers ton corps en contractant tes omoplates l'une vers l'autre.",
+   "Marque une pause au sommet du mouvement, puis relâche lentement les poignées pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Setz dich an die Kabelrudermaschine, die Füße stehen flach auf den Fußstützen und die Knie sind leicht gebeugt.",
+   "Greife die Griffe im Obergriff, halte den Rücken gerade und die Schultern entspannt.",
+   "Ziehe die Griffe zum Körper und drücke dabei die Schulterblätter zusammen.",
+   "Halte am höchsten Punkt der Bewegung kurz inne und lass die Griffe dann langsam zurück in die Ausgangsposition gleiten.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Siediti sulla macchina a remi con i piedi piatti sui piedi e le ginocchia leggermente piegate.",
+   "Afferra le maniglie con una presa sopra la mano, tenendo la schiena dritta e le spalle rilassate.",
+   "Tira le maniglie verso il corpo, stringendo le scapole insieme.",
+   "Fermati un attimo al picco del movimento, poi rilasci lentamente le maniglie alla posizione iniziale.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Sente-se na máquina de remada na polia com os pés apoiados sobre os suportes e os joelhos levemente flexionados.",
+   "Segure as alças com pegada pronada, mantendo as costas retas e os ombros relaxados.",
+   "Puxe as alças em direção ao corpo, juntando as escápulas.",
+   "Faça uma breve pausa no ponto máximo do movimento e depois solte as alças devagar até a posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "केबल रो मशीन पर अपने पैरों को फ़ुटरेस्ट पर सपाट करके और अपने घुटनों को थोड़ा मोड़कर बैठें।",
+   "अपनी पीठ को सीधा रखते हुए और अपने कंधों को आराम से रखते हुए, हैंडल को ओवरहैंड ग्रिप से पकड़ें।",
+   "अपने कंधे के ब्लेड को एक साथ निचोड़ते हुए, हैंडल को अपने शरीर की ओर खींचें।",
+   "गति के चरम पर एक पल के लिए रुकें, फिर धीरे-धीरे हैंडल को प्रारंभिक स्थिति में वापस छोड़ दें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "케이블 로우 머신에 앉아 발을 풋레스트에 평평하게 놓고 무릎을 약간 구부립니다.",
+   "오버핸드 그립으로 핸들을 잡고 등을 곧게 펴고 어깨를 이완합니다.",
+   "핸들을 몸 쪽으로 당기며 견갑골을 함께 조입니다.",
+   "운동의 최고점에서 잠시 멈춘 후 천천히 핸들을 처음 위치로 돌려놓습니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Usiądź na wioślarzu z wyciągiem, stopy płasko na podnóżkach, kolana lekko ugięte.",
+   "Chwyć uchwyty nachwytem, utrzymując proste plecy i rozluźnione barki.",
+   "Przyciągnij uchwyty do ciała, ściągając łopatki.",
+   "Zatrzymaj się na moment w szczytowym punkcie ruchu, a następnie powoli wróć z uchwytami do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Сядьте на тренажер для тяги тросов, поставьте ноги на подножки и слегка согните колени.",
+   "Возьмитесь за рукоятки верхним хватом, сохраняя спину прямой, а плечи расслабленными.",
+   "Потяните ручки к телу, сведя лопатки вместе.",
+   "Задержитесь на мгновение на пике движения, затем медленно отпустите ручки обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız ayaklıkların üzerinde düz ve dizleriniz hafifçe bükülmüş şekilde kablo kürek makinesine oturun.",
+   "Sırtınızı dik ve omuzlarınızı rahat tutarak kolları üstten kavrayın.",
+   "Kürek kemiklerinizi birbirine sıkıştırarak kolları vücudunuza doğru çekin.",
+   "Hareketin zirvesinde bir an duraklayın, ardından kolları yavaşça başlangıç pozisyonuna bırakın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "坐在电缆划船机上，双脚平放在脚踏板上，膝盖稍微弯曲。",
+   "正手握住手柄，保持背部挺直，肩膀放松。",
+   "将手柄拉向身体，将肩胛骨挤压在一起。",
+   "在动作的最高点暂停片刻，然后慢慢松开手柄回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Take a seat on the machine with your feet planted, a little wider than shoulder width. Drive the heels, and squeeze the glutes. Grab onto the cable handle.\nSit up tall with a slight bend through the knees. Tighten up the abs and low back to maintain a perpendicular angle to the floor with your torso.\nRoll the shoulders back and down. Squeeze them together as you row, thinking about pinching a pencil in between them. As you do this, pull the handle back towards you, landing right above your belly button.\nPause here for a moment before returning the handle, still squeezing the shoulder blades. Once you've returned the weight to the stack, then allow the shoulder blades to relax, without pulling the torso forward.\nRepeat the movement.",
+  "es": "Siéntate en la máquina con los pies bien plantados, separados un poco más que la anchura de los hombros. Impulsa los talones y aprieta los glúteos. Sujétate al mango del cable.\nSiéntate erguido con las rodillas ligeramente flexionadas. Contrae los abdominales y la zona lumbar para mantener un ángulo perpendicular al suelo con el torso.\nMueve los hombros hacia atrás y hacia abajo. Apriétalos mientras remas, pensando en sujetar un lápiz entre ellos. Al hacerlo, tira del mango hacia ti, aterrizando justo encima del ombligo.\nHaz una pausa antes de volver a colocar el mango, apretando los omóplatos. Una vez que hayas devuelto el peso a la pila, deja que los omóplatos se relajen, sin tirar del torso hacia adelante.\nRepite el movimiento.",
+  "fr": "Asseyez-vous sur la machine, les pieds bien posés, un peu plus écartés que la largeur des épaules. Poussez sur les talons et contractez les fessiers. Saisissez la poignée du câble.\nRedressez-vous bien droit, les genoux légèrement fléchis. Contractez les abdominaux et le bas du dos afin de maintenir votre torse perpendiculaire au sol.\nRoulez les épaules vers l'arrière et vers le bas. Resserrez-les l'une vers l'autre pendant le tirage, comme si vous pinciez un crayon entre vos omoplates. En faisant cela, tirez la poignée vers vous jusqu'à ce qu'elle arrive juste au-dessus de votre nombril.\nMarquez ici une pause un instant avant de relâcher la poignée, en continuant de serrer les omoplates. Une fois que vous avez ramené le poids à la pile, laissez les omoplates se détendre sans tirer le torse vers l'avant.\nRépétez le mouvement.",
+  "de": "Setze dich auf die Maschine, die Füße fest aufgesetzt und etwas mehr als schulterbreit. Drücke über die Fersen und spanne die Gesäßmuskulatur an. Greife den Kabelgriff.\nSitze aufrecht mit leicht gebeugten Knien. Spanne Bauch und unteren Rücken an, um mit deinem Oberkörper einen rechten Winkel zum Boden zu halten.\nRolle die Schultern nach hinten und unten. Ziehe sie beim Rudern zusammen und stelle dir vor, du würdest einen Stift zwischen ihnen einklemmen. Ziehe dabei den Griff zu dir heran, bis er knapp oberhalb deines Bauchnabels ankommt.\nHalte hier einen Moment inne, bevor du den Griff zurückführst, während du die Schulterblätter weiterhin zusammendrückst. Sobald du das Gewicht zum Stapel zurückgeführt hast, lass die Schulterblätter entspannen, ohne den Oberkörper nach vorne zu ziehen.\nWiederhole die Bewegung.",
+  "it": "Sedetevi sulla macchina con i piedi ben piantati, un po' più larghi della larghezza delle spalle. Spingete i talloni e stringete i glutei. Afferrate la maniglia del cavo.\nSedetevi in alto con una leggera flessione delle ginocchia. Stringete gli addominali e la schiena per mantenere un angolo perpendicolare al pavimento con il busto.\nPortare le spalle all'indietro e verso il basso. Stringetele tra loro mentre remate, pensando di stringere una matita tra di esse. Mentre lo fate, tirate la maniglia all'indietro verso di voi, arrivando proprio sopra l'ombelico.\nFermatevi qui per un momento prima di restituire la maniglia, sempre stringendo le scapole. Una volta riportato il peso sulla pila, lasciate che le scapole si rilassino, senza tirare il busto in avanti.\nRipetere il movimento"
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el reposapiés para que las rodillas queden algo dobladas. Engancha el asa que vayas a usar en la polea baja.",
+   "feel": "En la espalda, entre los omóplatos y en la espalda ancha.",
+   "mistakes": [
+    "Echar el cuerpo hacia atrás para tirar.",
+    "Encoger los hombros hacia las orejas.",
+    "Redondear la espalda al volver."
+   ],
+   "safety": "Mantén la espalda recta y no te dejes arrastrar hacia delante con el peso.",
+   "steps": [
+    "Siéntate con los pies en los reposapiés y las rodillas algo dobladas. Inclínate y agarra el asa con los brazos estirados.",
+    "Siéntate derecho con la espalda recta, el pecho alto y el abdomen metido.",
+    "Suelta el aire y tira del asa hacia el abdomen, con los codos pegados al cuerpo.",
+    "Pausa 1 segundo juntando los omóplatos y vuelve despacio mientras coges aire."
+   ]
+  },
+  "en": {
+   "setup": "Adjust the footrest so your knees are slightly bent. Attach the handle you will use to the low pulley.",
+   "feel": "In your back, between the shoulder blades and in your lats.",
+   "mistakes": [
+    "Leaning far back to pull.",
+    "Shrugging your shoulders to your ears.",
+    "Rounding your back on the way forward."
+   ],
+   "safety": "Keep your back straight and do not let the weight drag you forward.",
+   "steps": [
+    "Sit with your feet on the footrests and your knees slightly bent. Lean forward and take the handle with straight arms.",
+    "Sit upright with a straight back, chest up and abs drawn in.",
+    "Breathe out and pull the handle towards your abdomen, keeping your elbows close to your body.",
+    "Pause for 1 second squeezing your shoulder blades together and return slowly while breathing in."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "finger_flexors": 0.3,
+   "traps_upper": 0.3,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps",
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": "seated_row",
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "row"
+ },
+ "similar": [
+  "wger-1186",
+  "wger-695",
+  "wger-394",
+  "wger-1120",
+  "wger-1119",
+  "wger-1726",
+  "wger-1725"
+ ],
+ "alternatives": [
+  "wger-475",
+  "wger-1732"
+ ],
+ "images": {
+  "width": 628,
+  "height": 496,
+  "thumb": "images/wger-1117/thumb.webp",
+  "card": "images/wger-1117/card.webp",
+  "start": "images/wger-1117/start.webp",
+  "end": "images/wger-1117/end.webp",
+  "between": [
+   "images/wger-1117/between-1.webp",
+   "images/wger-1117/between-2.webp",
+   "images/wger-1117/between-3.webp",
+   "images/wger-1117/between-4.webp",
+   "images/wger-1117/between-5.webp"
+  ],
+  "animation": "images/wger-1117/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1117",
+  "uuid": "0ecfec6f-5d0f-4e8a-8d37-f6203a8923b8",
+  "url": "https://wger.de/en/exercise/1117/view/",
+  "author": "Franpol (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1117/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

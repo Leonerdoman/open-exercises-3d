@@ -1,0 +1,290 @@
+{
+ "id": "everkinetic-909",
+ "name": {
+  "en": "Zecher Squats",
+  "es": "Sentadilla Zercher",
+  "fr": "Squat Zercher",
+  "de": "Zercher-Kniebeuge",
+  "it": "Zercher squat",
+  "pt": "Agachamento Zercher"
+ },
+ "steps": {
+  "en": [
+   "Rest the barbell in the crooks of your elbows, close to your body, and take it off the rack with your chest up.",
+   "Place your feet slightly wider than shoulder-width apart, with your knees and toes pointed slightly outward and your abs drawn in.",
+   "Descend slowly by bending your knees and hips as if sitting down, as far as you can control without letting your body shift toward your toes.",
+   "Pause at the bottom, then slowly return upright to the starting position."
+  ],
+  "es": [
+   "Apoya la barra en el pliegue de los codos, cerca del cuerpo, y sácala del soporte con el pecho alto.",
+   "Coloca los pies algo más separados que la anchura de los hombros, con las rodillas y las puntas de los pies ligeramente hacia fuera y el abdomen contraído.",
+   "Baja despacio flexionando rodillas y caderas como si te sentaras, hasta donde puedas controlar sin que el cuerpo se desplace hacia los dedos de los pies.",
+   "Haz una pausa abajo y vuelve despacio a la posición inicial erguida."
+  ],
+  "fr": [
+   "Pose la barre dans le creux des coudes, près du corps, et sors-la du support, la poitrine haute.",
+   "Place les pieds un peu plus écartés que la largeur des épaules, les genoux et les pointes de pieds légèrement vers l'extérieur et le ventre rentré.",
+   "Descends lentement en fléchissant les genoux et les hanches comme pour t'asseoir, aussi bas que tu peux en contrôle, sans que ton corps parte vers l'avant sur les orteils.",
+   "Marque une pause en bas, puis remonte lentement à la position de départ."
+  ],
+  "de": [
+   "Lege die Langhantel in die Ellenbeugen, nah am Körper, und hebe sie mit aufrechter Brust aus dem Ständer.",
+   "Stelle die Füße etwas weiter als schulterbreit, Knie und Zehen leicht nach außen gedreht, und ziehe den Bauch ein.",
+   "Gehe langsam nach unten, indem du Knie und Hüfte beugst, als würdest du dich hinsetzen, so tief du es kontrollieren kannst, ohne dass dein Körper in Richtung Zehen kippt.",
+   "Halte unten kurz inne und richte dich dann langsam wieder in die Ausgangsposition auf."
+  ],
+  "it": [
+   "Appoggia il bilanciere nell'incavo dei gomiti, vicino al corpo, e staccalo dal rack con il petto alto.",
+   "Metti i piedi leggermente più larghi delle spalle, con le ginocchia e le punte dei piedi leggermente verso l'esterno e l'addome in dentro.",
+   "Scendi lentamente flettendo ginocchia e anche come per sederti, fin dove riesci a controllare, senza che il corpo si sposti verso la punta dei piedi.",
+   "Fai una pausa in basso, poi risali lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Apoie a barra na dobra dos cotovelos, perto do corpo, e retire-a do suporte com o peito erguido.",
+   "Posicione os pés um pouco mais afastados que a largura dos ombros, com os joelhos e as pontas dos pés levemente voltados para fora e o abdômen contraído.",
+   "Desça devagar flexionando joelhos e quadris como se fosse sentar, até onde conseguir controlar, sem deixar o corpo ir para a frente sobre os dedos dos pés.",
+   "Faça uma pausa embaixo e volte devagar à posição inicial em pé."
+  ]
+ },
+ "description": {
+  "en": "This variation of squat is similar to a Front Squat, it works to build the upper muscles of the quadriceps (thighs). Lift a barbell off of a weight rack and place across your chest. Hold the barbell with your arms crossed. Place your feet slightly wider than shoulder width apart with your knees and toes pointed slightly outward. Drawing your abs in, descend slowly by bending at the knees and hips as if you are sitting down (squatting). Lower yourself as far as you can control without letting your body shift towards your toes (this will cause you to loose balance). Pause in the downward position and slowly return upright to the starting position. Note: Practice the squat without any weight to allow yourself to become comfortable with the movements."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "biceps",
+   "abs",
+   "calves",
+   "hamstrings",
+   "obliques"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.7,
+   "biceps": 0.4,
+   "abs": 0.3,
+   "calves": 0.3,
+   "hamstrings": 0.3,
+   "obliques": 0.3
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.7,
+   "rectus_femoris": 0.5,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "transversospinales": 0.4,
+   "adductor_longus": 0.3,
+   "biceps_femoris": 0.3,
+   "external_oblique": 0.3,
+   "glute_med": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "calves",
+    "glutes",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "zercher squat"
+ },
+ "similar": [
+  "everkinetic-903",
+  "everkinetic-898",
+  "everkinetic-897",
+  "everkinetic-884",
+  "everkinetic-879",
+  "everkinetic-900",
+  "everkinetic-908",
+  "everkinetic-890"
+ ],
+ "alternatives": [
+  "everkinetic-904",
+  "everkinetic-887",
+  "everkinetic-881",
+  "everkinetic-896",
+  "everkinetic-902",
+  "everkinetic-895"
+ ],
+ "images": {
+  "width": 596,
+  "height": 613,
+  "thumb": "images/everkinetic-909/thumb.webp",
+  "card": "images/everkinetic-909/card.webp",
+  "start": "images/everkinetic-909/start.webp",
+  "end": "images/everkinetic-909/end.webp",
+  "between": [
+   "images/everkinetic-909/between-1.webp",
+   "images/everkinetic-909/between-2.webp",
+   "images/everkinetic-909/between-3.webp",
+   "images/everkinetic-909/between-4.webp",
+   "images/everkinetic-909/between-5.webp"
+  ],
+  "animation": "images/everkinetic-909/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "909",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

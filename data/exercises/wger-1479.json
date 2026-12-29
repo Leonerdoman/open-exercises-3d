@@ -1,0 +1,322 @@
+{
+ "id": "wger-1479",
+ "name": {
+  "en": "Sit Up Elbow Thrust",
+  "es": "Abdominal con golpe de codo",
+  "fr": "Relevé de buste avec poussée du coude",
+  "de": "Sit-Ups (Ellenbogen zum Knie)",
+  "it": "Sit-up con spinta del gomito",
+  "pt": "Abdominal com giro de cotovelo"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back with your knees bent and your feet on the floor.",
+   "Sit up and drive your left elbow across your entire body toward the right.",
+   "Come back to the center, then lower yourself down.",
+   "Then repeat on the other side."
+  ],
+  "es": [
+   "Túmbate boca arriba con las rodillas flexionadas y los pies en el suelo.",
+   "Incorpórate y lleva el codo izquierdo a través de todo el cuerpo hacia la derecha.",
+   "Vuelve al centro y baja de nuevo al suelo.",
+   "Después repite del otro lado."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos, les genoux fléchis et les pieds au sol.",
+   "Redresse-toi en position assise et envoie le coude gauche en travers du corps vers la droite.",
+   "Reviens au centre, puis redescends.",
+   "Recommence ensuite de l'autre côté."
+  ],
+  "de": [
+   "Lege dich auf den Rücken, die Knie gebeugt und die Füße auf dem Boden.",
+   "Richte dich auf und führe den linken Ellbogen quer über den ganzen Körper nach rechts.",
+   "Komme zurück zur Mitte und lege dich dann wieder ab.",
+   "Wiederhole anschließend auf der anderen Seite."
+  ],
+  "it": [
+   "Sdraiati supino con le ginocchia flesse e i piedi a terra.",
+   "Mettiti seduto e porta il gomito sinistro attraverso tutto il corpo verso destra.",
+   "Torna al centro, poi abbassati di nuovo.",
+   "Poi ripeti dall'altro lato."
+  ],
+  "pt": [
+   "Deite-se de costas com os joelhos flexionados e os pés no chão.",
+   "Sente-se e leve o cotovelo esquerdo através de todo o corpo em direção ao lado direito.",
+   "Volte ao centro e depois desça de novo.",
+   "Depois repita do outro lado."
+  ]
+ },
+ "description": {
+  "en": "This\nis a top down rotation movement, and it’s a bit more\nexplosive, too.\nLying with knees bent and feet on the floor, sit up and then drive your left elbow across your entire body toward the right, then come back\nto center and then finally lower yourself down. Then hit the other side.",
+  "es": "Este\nes un movimiento de rotación de arriba hacia abajo, y es un poco más\nexplosivo también.\nTumbado con las rodillas flexionadas y los pies en el suelo, incorpórate y luego lleva el codo izquierdo cruzando todo el cuerpo hacia la\nderecha, después vuelve al\ncentro y finalmente baja. Luego haz el otro lado.",
+  "fr": "Il s'agit d'un mouvement de rotation de haut en bas, et il est aussi un peu plus explosif.\nAllongé, les genoux fléchis et les pieds au sol, relevez le buste puis projetez votre coude gauche en travers de tout le corps vers la droite, revenez ensuite au centre et enfin redescendez. Faites ensuite l'autre côté.",
+  "de": "Füße fixieren\nMuskulatur anspannen\nKein Schwung holen\nKontrollierte Bewegung\nLangsame Durchführung\nGleichmäßig atmen"
+ },
+ "notes": {
+  "en": [
+   "Make sure your belly button is pulled in toward the spine throughout the entire motion."
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 1,
+   "quads": 0.6
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "iliopsoas": 0.6,
+   "rectus_femoris": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "obliques",
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "twisting sit-up"
+ },
+ "similar": [
+  "wger-297",
+  "wger-235",
+  "wger-458",
+  "wger-580"
+ ],
+ "alternatives": [
+  "wger-1089",
+  "wger-978",
+  "wger-1193",
+  "wger-1188"
+ ],
+ "images": {
+  "width": 618,
+  "height": 448,
+  "thumb": "images/wger-1479/thumb.webp",
+  "card": "images/wger-1479/card.webp",
+  "start": "images/wger-1479/start.webp",
+  "end": "images/wger-1479/end.webp",
+  "steps": [
+   "images/wger-1479/step-1.webp"
+  ],
+  "animation": "images/wger-1479/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1479",
+  "uuid": "5af00591-2d77-4ea6-a347-825ad18beff1",
+  "url": "https://wger.de/en/exercise/1479/view/",
+  "author": "Moffi (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Moffi (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1479/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Moffi (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1479/view/"
+   }
+  }
+ }
+}

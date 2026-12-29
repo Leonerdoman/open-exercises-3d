@@ -1,0 +1,314 @@
+{
+ "id": "wger-1613",
+ "name": {
+  "en": "rubber band glute kickback",
+  "es": "Patada de glúteo con banda elástica",
+  "fr": "Kickback fessier à l'élastique",
+  "de": "Glute Kickback mit Widerstandsband",
+  "it": "Kickback per glutei con elastico",
+  "pt": "Coice de glúteo com faixa elástica"
+ },
+ "steps": {
+  "en": [
+   "Get on your hands and knees and secure a resistance band to the foot of the working leg.",
+   "Keep your core stable and your back flat.",
+   "Kick your heel back and up, squeezing your glute at the top of the movement.",
+   "Return slowly to the starting position, finish your reps, then switch legs."
+  ],
+  "es": [
+   "Ponte a cuatro apoyos y sujeta una banda de resistencia al pie de la pierna que trabaja.",
+   "Mantén el abdomen firme y la espalda plana.",
+   "Lanza el talón hacia atrás y arriba, apretando el glúteo en la parte alta del movimiento.",
+   "Vuelve despacio a la posición inicial, termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes et fixe une bande de résistance au pied de la jambe qui travaille.",
+   "Garde le tronc gainé et le dos plat.",
+   "Envoie le talon vers l'arrière et le haut, en contractant le fessier en haut du mouvement.",
+   "Reviens lentement à la position de départ, termine tes répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Gehe in den Vierfüßlerstand und befestige ein Widerstandsband am Fuß des Arbeitsbeins.",
+   "Halte die Körpermitte stabil und den Rücken flach.",
+   "Schlage die Ferse nach hinten und oben und spanne am höchsten Punkt der Bewegung das Gesäß an.",
+   "Kehre langsam in die Ausgangsposition zurück, beende deine Wiederholungen und wechsle dann das Bein."
+  ],
+  "it": [
+   "Mettiti a quattro zampe e fissa una banda elastica al piede della gamba che lavora.",
+   "Mantieni il core stabile e la schiena piatta.",
+   "Calcia il tallone indietro e in alto, contraendo il gluteo nella parte alta del movimento.",
+   "Torna lentamente alla posizione di partenza, completa le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Fique de quatro apoios e prenda uma faixa elástica ao pé da perna que trabalha.",
+   "Mantenha o abdômen estável e as costas planas.",
+   "Chute o calcanhar para trás e para cima, contraindo o glúteo na parte alta do movimento.",
+   "Volte devagar à posição inicial, termine as repetições e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "A rubber band glute kickback is an exercise performed on hands and knees, where you anchor a resistance band to your foot and kick your heel back and up, squeezing your glute at the top of the movement, while maintaining a stable core and flat back to target and strengthen the gluteal muscles.",
+  "es": "Una patada de glúteos con banda elástica es un ejercicio que se realiza a gatas. Se ancla una banda de resistencia a la parte posterior de la rodilla y se patea el talón hacia atrás y arriba, apretando el glúteo en la parte superior del movimiento, manteniendo el torso estable y la espalda recta para trabajar y fortalecer los músculos de los glúteos.",
+  "fr": "Le kickback fessier à l'élastique est un exercice réalisé à quatre pattes, où vous fixez une bande de résistance à votre pied et propulsez le talon vers l'arrière et le haut, en contractant le fessier en haut du mouvement, tout en gardant un tronc stable et le dos plat afin de cibler et de renforcer les muscles fessiers.",
+  "de": "Der Glute Kickback mit Widerstandsband ist eine Übung, die im Vierfüßlerstand ausgeführt wird. Dabei befestigst du ein Widerstandsband an deinem Fuß und drückst deine Ferse nach hinten und oben, wobei du am höchsten Punkt der Bewegung deine Gesäßmuskulatur anspannst. Gleichzeitig hältst du den Rumpf stabil und den Rücken gerade, um gezielt die Gesäßmuskulatur zu beanspruchen und zu stärken."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.6,
+   "adductors": 0.4,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "adductor_magnus": 0.4,
+   "glute_med": 0.4,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute kickback"
+ },
+ "similar": [
+  "wger-1748",
+  "wger-12"
+ ],
+ "alternatives": [
+  "wger-1131",
+  "wger-1859",
+  "wger-1641"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-1613/thumb.webp",
+  "card": "images/wger-1613/card.webp",
+  "start": "images/wger-1613/start.webp",
+  "end": "images/wger-1613/end.webp",
+  "between": [
+   "images/wger-1613/between-1.webp",
+   "images/wger-1613/between-2.webp",
+   "images/wger-1613/between-3.webp",
+   "images/wger-1613/between-4.webp",
+   "images/wger-1613/between-5.webp"
+  ],
+  "animation": "images/wger-1613/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1613",
+  "uuid": "4221c8af-b3ca-4a53-9176-bd66e46d10f2",
+  "url": "https://wger.de/en/exercise/1613/view/",
+  "author": "Tierrasverdes (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1613/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1613/view/"
+    }
+   }
+  }
+ }
+}

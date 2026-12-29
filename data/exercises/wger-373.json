@@ -1,0 +1,374 @@
+{
+ "id": "wger-373",
+ "name": {
+  "en": "Leg Presses (narrow)",
+  "es": "Prensa de piernas cerrada",
+  "fr": "Presse à cuisses (serrée)",
+  "de": "Beinpresse Eng",
+  "it": "Leg press stretta",
+  "pt": "Leg press com pés próximos"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back and head supported and your feet on the platform, together or hip-width.",
+   "Release the safety stops and lower the platform by bending your knees, without your lower back lifting.",
+   "Breathe out and push through the whole foot until your legs are almost straight.",
+   "Hold for a second at the top.",
+   "Breathe in and lower slowly, with your knees in line with your feet."
+  ],
+  "es": [
+   "Siéntate con la espalda y la cabeza apoyadas y los pies en la plataforma, juntos o a la anchura de las caderas.",
+   "Quita los seguros y baja la plataforma doblando las rodillas, sin que se despegue la zona lumbar.",
+   "Suelta el aire y empuja con toda la planta del pie hasta casi estirar las piernas.",
+   "Aguanta un segundo arriba.",
+   "Coge aire y baja despacio, con las rodillas en línea con los pies."
+  ],
+  "fr": [
+   "Assieds-toi le dos et la tête soutenus, les pieds sur la plateforme, joints ou à la largeur des hanches.",
+   "Déverrouille les butées de sécurité et descends la plateforme en fléchissant les genoux, sans que le bas du dos ne décolle.",
+   "Expire et pousse avec tout le pied jusqu'à ce que les jambes soient presque tendues.",
+   "Maintiens une seconde en haut.",
+   "Inspire et redescends lentement, les genoux dans l'axe des pieds."
+  ],
+  "de": [
+   "Setze dich mit gestütztem Rücken und Kopf, die Füße auf der Plattform, zusammen oder hüftbreit.",
+   "Löse die Sicherheitsanschläge und senke die Plattform durch Beugen der Knie ab, ohne dass sich der untere Rücken abhebt.",
+   "Atme aus und drücke mit dem ganzen Fuß, bis die Beine fast gestreckt sind.",
+   "Halte oben eine Sekunde lang.",
+   "Atme ein und senke langsam ab, die Knie in einer Linie mit den Füßen."
+  ],
+  "it": [
+   "Siediti con la schiena e la testa sostenute e i piedi sulla piattaforma, uniti o alla larghezza dei fianchi.",
+   "Sgancia i fermi di sicurezza e abbassa la piattaforma piegando le ginocchia, senza che la zona lombare si sollevi.",
+   "Espira e spingi con tutto il piede finché le gambe sono quasi tese.",
+   "Resta fermo per un secondo in alto.",
+   "Inspira e scendi lentamente, con le ginocchia in linea con i piedi."
+  ],
+  "pt": [
+   "Sente-se com as costas e a cabeça apoiadas e os pés na plataforma, juntos ou na largura do quadril.",
+   "Solte os batentes de segurança e baixe a plataforma dobrando os joelhos, sem que a lombar se descole.",
+   "Expire e empurre com o pé inteiro até as pernas ficarem quase estendidas.",
+   "Segure por um segundo no alto.",
+   "Inspire e desça devagar, com os joelhos alinhados com os pés."
+  ]
+ },
+ "description": {
+  "en": "The exercise is very similar to the wide leg press:\nSit on the machine and put your feet on the platform so far apart that you could just put another foot in between them. The feet are parallel and point up.\nLower the weight so much, that the knees form a right angle. Push immediately the platform up again, without any pause. When in the lower position, the knees point a bit outwards and the movement should be always fluid.",
+  "es": "El ejercicio es muy similar a la prensa de pierna ancha:\nSiéntese en la máquina y coloque los pies en la plataforma tan separados que podría poner otro pie entre ellos. Los pies son paralelos y apuntan hacia arriba.\nBaje tanto el peso, que las rodillas formen un ángulo recto. Vuelva a empujar inmediatamente la plataforma hacia arriba, sin ninguna pausa. Cuando está en la posición más baja, las rodillas apuntan un poco hacia afuera y el movimiento debe ser siempre fluido.",
+  "fr": "L'exercice est très similaire à la presse à cuisses large :\nAsseyez-vous sur la machine et placez vos pieds sur la plateforme suffisamment écartés pour pouvoir tout juste glisser un autre pied entre eux. Les pieds sont parallèles et pointent vers le haut.\nAbaissez le poids jusqu'à ce que les genoux forment un angle droit. Repoussez immédiatement la plateforme vers le haut, sans aucune pause. En position basse, les genoux pointent légèrement vers l'extérieur et le mouvement doit toujours rester fluide.",
+  "de": "In die Maschine setzten und die Füße auf die Auflage stellen. Dabei sollte etwa so viel Platz dazwischen bleiben, dass noch ein Fuß dazwischen Platz hätte. Die Füße sind wie beim normalen Bankdrücken etwas nach außen gedreht.\nDer Bewegungsablauf ist wie bei bei der breite Beinpresse: das Gewicht wird so weit abgesenkt, dass die Knie einen rechten Winkel machen. Ohne Pause wird dann das Gewicht nach oben gedrückt. Die Knie zeigen etwas nach außen und werden nie ganz ausgestreckt, die Bewegung bleibt immer flüssig, also weder oben noch unten irgendwelche Pausen einlegen!"
+ },
+ "notes": {
+  "en": [
+   "Fluid movements with no pauses at the top or the bottom"
+  ],
+  "de": [
+   "Flüssige Bewegung, keine Pausen machen"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el asiento para que las rodillas queden a unos 90 grados. Pon los pies en el centro de la plataforma, a la anchura de las caderas o algo menos.",
+   "feel": "Notarás el trabajo en el cuádriceps, en la parte delantera del muslo.",
+   "mistakes": [
+    "Bloquear las rodillas arriba",
+    "Levantar la cadera o la espalda del asiento",
+    "Dejar que las rodillas se vayan hacia dentro"
+   ],
+   "safety": "No bloquees las rodillas arriba y no bajes tanto que se despegue la zona lumbar."
+  },
+  "en": {
+   "setup": "Adjust the seat so your knees are at about 90 degrees. Put your feet in the middle of the platform, hip-width or slightly closer.",
+   "feel": "You should feel it in the quadriceps, the front of your thigh.",
+   "mistakes": [
+    "Locking the knees at the top",
+    "Lifting your hips or back off the seat",
+    "Letting the knees cave inward"
+   ],
+   "safety": "Do not lock your knees at the top and do not lower so far that your lower back lifts."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "hamstrings",
+   "calves"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.4,
+   "hamstrings": 0.3,
+   "calves": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "adductor_magnus": 0.4,
+   "rectus_femoris": 0.4,
+   "adductor_longus": 0.3,
+   "biceps_femoris": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "gastrocnemius": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_press",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "leg press"
+ },
+ "similar": [
+  "wger-374",
+  "wger-206"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 611,
+  "height": 566,
+  "thumb": "images/wger-373/thumb.webp",
+  "card": "images/wger-373/card.webp",
+  "start": "images/wger-373/start.webp",
+  "end": "images/wger-373/end.webp",
+  "between": [
+   "images/wger-373/between-1.webp",
+   "images/wger-373/between-2.webp",
+   "images/wger-373/between-3.webp",
+   "images/wger-373/between-4.webp",
+   "images/wger-373/between-5.webp"
+  ],
+  "animation": "images/wger-373/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "373",
+  "uuid": "5f0b757c-0d6a-430b-9d5e-3bfba202878e",
+  "url": "https://wger.de/en/exercise/373/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/373/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/373/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/373/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

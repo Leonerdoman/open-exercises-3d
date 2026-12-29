@@ -1,0 +1,333 @@
+{
+ "id": "everkinetic-895",
+ "name": {
+  "en": "Lying Squat",
+  "es": "Sentadilla tumbada",
+  "fr": "Squat allongé à la machine",
+  "de": "Liegende Kniebeuge an der Maschine",
+  "it": "Squat sdraiato alla macchina",
+  "pt": "Agachamento deitado"
+ },
+ "steps": {
+  "en": [
+   "Lie in the machine with your shoulders under the pads and feet shoulder-width apart.",
+   "Push with your feet to release the safety catches and draw your abs in.",
+   "Breathe in and lower the weight slowly to about 90 degrees at your knees, in line with your feet.",
+   "Breathe out and push until your legs are straight, without locking your knees or bouncing."
+  ],
+  "es": [
+   "Túmbate en la máquina con los hombros bajo las almohadillas y los pies a la anchura de los hombros.",
+   "Empuja con los pies para quitar los seguros y mete el abdomen.",
+   "Coge aire y baja el peso despacio hasta unos 90 grados en las rodillas, siguiendo la línea de los pies.",
+   "Suelta el aire y empuja hasta estirar las piernas, sin bloquear las rodillas ni rebotar."
+  ],
+  "fr": [
+   "Allonge-toi dans la machine, les épaules sous les coussins et les pieds écartés à la largeur des épaules.",
+   "Pousse avec les pieds pour libérer les sécurités et rentre le ventre.",
+   "Inspire et descends la charge lentement jusqu'à environ 90 degrés aux genoux, dans l'axe de tes pieds.",
+   "Expire et pousse jusqu'à ce que tes jambes soient tendues, sans verrouiller les genoux ni rebondir."
+  ],
+  "de": [
+   "Lege dich in die Maschine, die Schultern unter den Polstern und die Füße schulterbreit.",
+   "Drücke mit den Füßen, um die Sicherungen zu lösen, und ziehe den Bauch ein.",
+   "Atme ein und senke das Gewicht langsam bis etwa 90 Grad in den Knien ab, in einer Linie mit den Füßen.",
+   "Atme aus und drücke, bis deine Beine gestreckt sind, ohne die Knie durchzudrücken oder zu federn."
+  ],
+  "it": [
+   "Sdraiati nella macchina con le spalle sotto i cuscinetti e i piedi alla larghezza delle spalle.",
+   "Spingi con i piedi per sganciare i fermi di sicurezza e tira dentro l'addome.",
+   "Inspira e abbassa lentamente il peso fino a circa 90 gradi alle ginocchia, in linea con i piedi.",
+   "Espira e spingi finché le gambe sono tese, senza bloccare le ginocchia né rimbalzare."
+  ],
+  "pt": [
+   "Deite-se na máquina com os ombros sob as almofadas e os pés na largura dos ombros.",
+   "Empurre com os pés para soltar as travas de segurança e contraia o abdômen.",
+   "Inspire e abaixe o peso devagar até cerca de 90 graus de flexão do joelho, alinhado com os pés.",
+   "Expire e empurre até as pernas ficarem estendidas, sem travar os joelhos nem quicar."
+  ]
+ },
+ "description": {
+  "en": "Adjust the shoulder rack of the machine so that your feet comfortably reach the crosspiece with a slight bend in your knees. To begin, press your feet forward and release the safety locks. Slowly lower the weight towards your body, keeping your abs drawn in and your knees moving in the same direction as your feet to a 90 degree angle. Do not lock your knees or bounce the weight."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta las almohadillas de los hombros para que los pies lleguen cómodos a la plataforma, con las rodillas algo dobladas.",
+   "feel": "En los muslos (cuádriceps) y los glúteos.",
+   "mistakes": [
+    "Bloquear las rodillas arriba.",
+    "Rebotar abajo.",
+    "Meter las rodillas hacia dentro."
+   ],
+   "safety": "No bloquees las rodillas y usa los seguros al terminar."
+  },
+  "en": {
+   "setup": "Adjust the shoulder pads so your feet reach the platform comfortably with your knees slightly bent.",
+   "feel": "In your thighs (quads) and glutes.",
+   "mistakes": [
+    "Locking your knees at the top.",
+    "Bouncing at the bottom.",
+    "Letting your knees fall inwards."
+   ],
+   "safety": "Do not lock your knees and use the safety catches when you finish."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.4,
+   "calves": 0.2,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "rectus_femoris": 0.5,
+   "adductor_magnus": 0.4,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hack_squat",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hack squat"
+ },
+ "similar": [
+  "everkinetic-870",
+  "everkinetic-896",
+  "everkinetic-894",
+  "everkinetic-906",
+  "everkinetic-905",
+  "everkinetic-885",
+  "everkinetic-881",
+  "everkinetic-887"
+ ],
+ "alternatives": [
+  "everkinetic-902",
+  "everkinetic-889",
+  "everkinetic-908",
+  "everkinetic-890",
+  "everkinetic-883",
+  "everkinetic-888"
+ ],
+ "images": {
+  "width": 615,
+  "height": 410,
+  "thumb": "images/everkinetic-895/thumb.webp",
+  "card": "images/everkinetic-895/card.webp",
+  "start": "images/everkinetic-895/start.webp",
+  "end": "images/everkinetic-895/end.webp",
+  "between": [
+   "images/everkinetic-895/between-1.webp",
+   "images/everkinetic-895/between-2.webp",
+   "images/everkinetic-895/between-3.webp",
+   "images/everkinetic-895/between-4.webp",
+   "images/everkinetic-895/between-5.webp"
+  ],
+  "animation": "images/everkinetic-895/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "895",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

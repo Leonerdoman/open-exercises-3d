@@ -1,0 +1,451 @@
+{
+ "id": "wger-1801",
+ "name": {
+  "en": "Barbell Full Squat",
+  "es": "Sentadilla profunda con barra",
+  "fr": "Squat complet à la barre",
+  "de": "Tiefe Kniebeuge mit Langhantel",
+  "it": "Squat completo con bilanciere",
+  "pt": "Agachamento completo com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, toes slightly turned out.",
+   "Hold the barbell across your upper back, resting it on your traps or rear delts.",
+   "Engage your core and keep your chest up as you begin to lower your body down.",
+   "Bend at the knees and hips, pushing your hips back and down as if sitting into a chair.",
+   "Lower yourself until your thighs are parallel to the ground or slightly below.",
+   "Keep your knees in line with your toes and your weight in your heels.",
+   "Drive through your heels to stand back up, extending your hips and knees.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros, con los dedos de los pies ligeramente hacia afuera.",
+   "Sujeta la barra sobre la parte superior de la espalda, apoyándola en los trapecios o los deltoides posteriores.",
+   "Activa el core y mantén el pecho elevado mientras comienzas a bajar el cuerpo.",
+   "Flexiona las rodillas y las caderas, empujando las caderas hacia atrás y hacia abajo como si te sentaras en una silla.",
+   "Baja hasta que los muslos queden paralelos al suelo o un poco por debajo.",
+   "Mantén las rodillas alineadas con los dedos de los pies y el peso sobre los talones.",
+   "Empuja con los talones para volver a ponerte de pie, extendiendo las caderas y las rodillas.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules, les orteils légèrement tournés vers l'extérieur.",
+   "Tiens la barre en travers du haut de ton dos, en la faisant reposer sur tes trapèzes ou tes deltoïdes postérieurs.",
+   "Gaine ta sangle abdominale et garde ta poitrine relevée pendant que tu commences à abaisser ton corps.",
+   "Fléchis les genoux et les hanches en poussant tes hanches vers l'arrière et vers le bas comme si tu t'asseyais sur une chaise.",
+   "Descends jusqu'à ce que tes cuisses soient parallèles au sol ou légèrement en dessous.",
+   "Garde les genoux alignés avec les orteils et le poids dans les talons.",
+   "Pousse sur tes talons pour te relever, en étendant tes hanches et tes genoux.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Zehen zeigen leicht nach außen.",
+   "Lege die Langhantel auf den oberen Rücken, auf Trapezmuskel oder hintere Schultern.",
+   "Spanne den Rumpf an und halte die Brust oben, während du beginnst, dich abzusenken.",
+   "Beuge Knie und Hüfte und schiebe die Hüfte nach hinten und unten, als würdest du dich auf einen Stuhl setzen.",
+   "Gehe nach unten, bis die Oberschenkel parallel zum Boden oder etwas tiefer sind.",
+   "Halte die Knie in einer Linie mit den Zehen und dein Gewicht auf den Fersen.",
+   "Drücke dich über die Fersen wieder nach oben und strecke dabei Hüfte und Knie.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai con i piedi alla larghezza delle spalle, le dita leggermente rivolte verso l'esterno.",
+   "Tieni il bilanciere sulla parte superiore della schiena, appoggiandolo sulle trappole o sui deltoidi posteriori.",
+   "Coinvolgi il tuo core e mantieni il petto sollevato mentre inizi ad abbassare il corpo.",
+   "Piega le ginocchia e i fianchi, spingendo i fianchi indietro e in basso come se fossi seduto su una sedia.",
+   "Abbassati finché le cosce non sono parallele al suolo o leggermente più in basso.",
+   "Tieni le ginocchia in linea con le dita dei piedi e il peso sui talloni.",
+   "Spingi i talloni per rialzarti, estendendo i fianchi e le ginocchia.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e as pontas dos pés levemente para fora.",
+   "Apoie a barra na parte superior das costas, sobre os trapézios ou os deltoides posteriores.",
+   "Contraia o abdômen e mantenha o peito erguido enquanto começa a descer.",
+   "Dobre joelhos e quadris, levando o quadril para trás e para baixo, como se fosse sentar em uma cadeira.",
+   "Desça até as coxas ficarem paralelas ao chão ou um pouco abaixo.",
+   "Mantenha os joelhos alinhados com os dedos dos pés e o peso sobre os calcanhares.",
+   "Empurre pelos calcanhares para voltar a ficar em pé, estendendo quadris e joelhos.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े हो जाएं, पैर की उंगलियां थोड़ी बाहर निकली हुई हों।",
+   "बारबेल को अपनी ऊपरी पीठ पर पकड़ें, इसे अपने जाल या पीछे के डेल्टा पर टिकाएं।",
+   "जब आप अपने शरीर को नीचे करना शुरू करें तो अपने कोर को संलग्न करें और अपनी छाती को ऊपर रखें।",
+   "घुटनों और कूल्हों पर झुकें, अपने कूल्हों को पीछे और नीचे धकेलें जैसे कि कुर्सी पर बैठे हों।",
+   "अपने आप को तब तक नीचे रखें जब तक आपकी जांघें ज़मीन के समानांतर या थोड़ा नीचे न हो जाएं।",
+   "अपने घुटनों को अपने पंजों की सीध में रखें और अपना वजन अपनी एड़ियों पर रखें।",
+   "अपने कूल्हों और घुटनों को फैलाते हुए वापस खड़े होने के लिए अपनी एड़ी से ड्राइव करें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨넓이로 벌리고 발가락을 약간 바깥쪽으로 향하게 섭니다.",
+   "바벨을 상체 뒤쪽에 올려놓으면서 승모근이나 후삼각근에 걸쳐놓습니다.",
+   "복부에 힘을 주고 가슴을 펼친 상태를 유지하면서 몸을 내리기 시작합니다.",
+   "무릎과 허리를 구부려 의자에 앉는 것처럼 허리를 뒤로 내립니다.",
+   "넓적다리가 바닥과 평행하거나 약간 아래까지 내려갑니다.",
+   "무릎이 발가락과 일직선상에 있고 체중은 발 뒤꿈치에 있는지 확인합니다.",
+   "발 뒤꿈치로 힘을 주어 일어나면서 허리와 무릎을 펼칩니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań w rozkroku na szerokość barków, z lekko rozstawionymi na zewnątrz palcami stóp.",
+   "Trzymaj sztangę na górnej części pleców, opierając ją na mięśniach czworobocznych lub tylnych aktonach barków.",
+   "Napnij mięśnie tułowia i utrzymuj uniesioną klatkę piersiową, rozpoczynając opuszczanie ciała.",
+   "Ugnij kolana i biodra, cofając biodra w dół, jakbyś siadał na krześle.",
+   "Opuszczaj się, aż uda będą równoległe do podłoża lub nieco niżej.",
+   "Utrzymuj kolana w linii ze stopami, a ciężar ciała w piętach.",
+   "Wypchnij się przez pięty, wracając do pozycji stojącej, prostując biodra i kolana.",
+   "Powtórz odpowiednią liczbę razy."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, носки слегка развернуты наружу.",
+   "Держите штангу на верхней части спины, опираясь на трапеции или задние дельты.",
+   "Напрягите корпус и держите грудь поднятой, когда начинаете опускать тело вниз.",
+   "Согните колени и бедра, отводя бедра назад и вниз, как будто вы сидите на стуле.",
+   "Опускайтесь до тех пор, пока бедра не станут параллельны земле или немного ниже.",
+   "Держите колени на одной линии с пальцами ног, а вес тела перенесите на пятки.",
+   "Протолкните пятки, чтобы встать обратно, выпрямляя бедра и колени.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız omuz genişliğinde açık, ayak parmaklarınız hafifçe dışa dönük olacak şekilde ayakta durun.",
+   "Halterinizi sırtınızın üst kısmında tutun ve trapezlerinize veya arka deltalarınıza dayayın.",
+   "Vücudunuzu aşağı indirmeye başladığınızda merkez bölgenizi devreye sokun ve göğsünüzü yukarıda tutun.",
+   "Dizlerinizi ve kalçalarınızı bükün, sanki bir sandalyeye oturuyormuş gibi kalçalarınızı geriye ve aşağı doğru itin.",
+   "Uyluklarınız yere paralel veya biraz aşağıda oluncaya kadar kendinizi indirin.",
+   "Dizlerinizi ayak parmaklarınızla aynı hizada ve ağırlığınızı topuklarınızda tutun.",
+   "Kalçalarınızı ve dizlerinizi uzatarak ayağa kalkmak için topuklarınızı kullanın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "站立，双脚分开与肩同宽，脚趾稍微向外。",
+   "将杠铃放在上背部，将其放在斜方肌或三角肌后束上。",
+   "当你开始降低身体时，启动你的核心并保持胸部挺直。",
+   "弯曲膝盖和臀部，向后和向下推臀部，就像坐在椅子上一样。",
+   "放低身体，直到大腿与地面平行或稍低于地面。",
+   "保持膝盖与脚趾对齐，并将重量放在脚后跟上。",
+   "通过脚后跟站起来，伸展臀部和膝盖。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "The barbell full squat is a compound exercise that targets multiple muscle groups in the lower body, including the quadriceps, hamstrings, and glutes.\nProper form is crucial for maximizing results and preventing injuries during the barbell full squat. This includes maintaining a shoulder-width stance, creating whole body tension, controlling your descent, and maintaining proper depth and knee positioning.\nAssistance moves such as the front squat, goblet squat, split squat, and Bulgarian split squat can help improve your performance in the barbell full squat by targeting specific muscle groups and improving overall technique.\nTo achieve new personal records in your back squat, gradually increase weight over time, vary rep ranges and sets to stimulate muscle growth, and prioritize rest and recovery between training sessions.",
+  "es": "La sentadilla profunda con barra es un ejercicio compuesto que trabaja varios grupos musculares del tren inferior, incluyendo los cuádriceps, los isquiotibiales y los glúteos.\nUna técnica correcta es crucial para maximizar los resultados y prevenir lesiones durante la sentadilla profunda con barra. Esto incluye mantener una postura al ancho de los hombros, crear tensión en todo el cuerpo, controlar el descenso y mantener una profundidad adecuada y una buena posición de las rodillas.\nEjercicios de asistencia como la sentadilla frontal, la sentadilla goblet, la sentadilla dividida y la sentadilla búlgara pueden ayudar a mejorar tu rendimiento en la sentadilla profunda con barra al trabajar grupos musculares específicos y mejorar la técnica general.\nPara lograr nuevos récords personales en tu sentadilla trasera, aumenta el peso de forma gradual con el tiempo, varía los rangos de repeticiones y series para estimular el crecimiento muscular, y prioriza el descanso y la recuperación entre sesiones de entrenamiento.",
+  "fr": "Le squat complet à la barre est un exercice polyarticulaire qui sollicite plusieurs groupes musculaires du bas du corps, notamment les quadriceps, les ischio-jambiers et les fessiers.\nUne bonne technique est essentielle pour maximiser les résultats et prévenir les blessures pendant le squat complet à la barre. Cela inclut le maintien d'un écartement des pieds à la largeur des épaules, la création d'une tension dans tout le corps, le contrôle de la descente et le respect d'une profondeur et d'un placement des genoux corrects.\nDes exercices complémentaires comme le front squat, le goblet squat, le split squat et le split squat bulgare peuvent vous aider à améliorer vos performances au squat complet à la barre en ciblant des groupes musculaires spécifiques et en perfectionnant votre technique globale.\nPour atteindre de nouveaux records personnels au back squat, augmentez progressivement la charge au fil du temps, variez les plages de répétitions et les séries pour stimuler la croissance musculaire, et privilégiez le repos et la récupération entre les séances d'entraînement.",
+  "de": "Die tiefe Kniebeuge mit Langhantel ist eine Grundübung, die mehrere Muskelgruppen im Unterkörper anspricht, darunter die vordere Oberschenkelmuskulatur, die hintere Oberschenkelmuskulatur und die Gesäßmuskulatur.\nEine korrekte Ausführung ist entscheidend, um die Ergebnisse zu maximieren und Verletzungen während der tiefen Kniebeuge mit Langhantel zu vermeiden. Dazu gehören ein schulterbreiter Stand, eine Ganzkörperspannung, ein kontrolliertes Absenken sowie die richtige Tiefe und Knieposition.\nHilfsübungen wie die Frontkniebeuge, die Goblet-Kniebeuge, die Split-Kniebeuge und die bulgarische Split-Kniebeuge können deine Leistung in der tiefen Kniebeuge mit Langhantel verbessern, indem sie bestimmte Muskelgruppen ansprechen und die Gesamttechnik verbessern.\nUm neue persönliche Rekorde in der Kniebeuge zu erreichen, steigere das Gewicht nach und nach, variiere die Wiederholungs- und Satzbereiche, um das Muskelwachstum zu stimulieren, und priorisiere Ruhe und Erholung zwischen den Trainingseinheiten."
+ },
+ "notes": {
+  "en": [
+   "Start by positioning your feet shoulder-width apart, with toes slightly turned outwards."
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "calves",
+   "hamstrings",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.6,
+   "calves": 0.3,
+   "hamstrings": 0.3,
+   "abs": 0.2,
+   "obliques": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.6,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "adductor_longus": 0.3,
+   "biceps_femoris": 0.3,
+   "glute_med": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3,
+   "external_oblique": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "calves"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "squat"
+ },
+ "similar": [
+  "wger-1604",
+  "wger-630",
+  "wger-1593",
+  "wger-371"
+ ],
+ "alternatives": [
+  "wger-1940",
+  "wger-1612",
+  "wger-1706"
+ ],
+ "images": {
+  "width": 575,
+  "height": 613,
+  "thumb": "images/wger-1801/thumb.webp",
+  "card": "images/wger-1801/card.webp",
+  "start": "images/wger-1801/start.webp",
+  "end": "images/wger-1801/end.webp",
+  "between": [
+   "images/wger-1801/between-1.webp",
+   "images/wger-1801/between-2.webp",
+   "images/wger-1801/between-3.webp",
+   "images/wger-1801/between-4.webp",
+   "images/wger-1801/between-5.webp"
+  ],
+  "animation": "images/wger-1801/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1801",
+  "uuid": "5d0e0a8b-1940-4034-b4ae-b965859f1ff0",
+  "url": "https://wger.de/en/exercise/1801/view/",
+  "author": "fabrice (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "fabrice (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1801/view/"
+   }
+  }
+ }
+}

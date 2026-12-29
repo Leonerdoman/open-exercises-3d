@@ -1,0 +1,286 @@
+{
+ "id": "wger-1976",
+ "name": {
+  "en": "Band Terminal Knee extension",
+  "es": "Extensión terminal de rodilla con banda",
+  "fr": "Extension terminale du genou avec élastique",
+  "de": "Terminale Knieextension mit Band",
+  "it": "Estensione terminale del ginocchio con banda",
+  "pt": "Extensão terminal do joelho com faixa"
+ },
+ "steps": {
+  "en": [
+   "Loop a band around the back of one knee and anchor the other end to a stable surface in front of you.",
+   "Stand in a split stance with the banded knee bent and placed as the front leg.",
+   "Straighten the knee to pull against the band's resistance.",
+   "Maintain the contraction in your quadriceps for up to 5 seconds before releasing."
+  ],
+  "es": [
+   "Pasa una banda por detrás de una rodilla y ancla el otro extremo a una superficie estable frente a ti.",
+   "Colócate en postura de zancada con la rodilla de la banda flexionada y adelantada.",
+   "Estira la rodilla para tirar contra la resistencia de la banda.",
+   "Mantén la contracción de los cuádriceps hasta 5 segundos antes de soltar."
+  ],
+  "fr": [
+   "Passe un élastique derrière un genou et fixe l'autre extrémité à un support stable devant toi.",
+   "Place-toi en position de fente statique, le genou avec l'élastique fléchi et placé en avant.",
+   "Tends le genou pour tirer contre la résistance de l'élastique.",
+   "Maintiens la contraction des quadriceps jusqu'à 5 secondes avant de relâcher."
+  ],
+  "de": [
+   "Lege ein Band um die Rückseite eines Knies und befestige das andere Ende an einer stabilen Fläche vor dir.",
+   "Stelle dich im Schrittstand auf, das Bein mit dem Band ist gebeugt und steht vorn.",
+   "Strecke das Knie, um gegen den Widerstand des Bandes zu ziehen.",
+   "Halte die Anspannung im Quadrizeps bis zu 5 Sekunden, bevor du lockerlässt."
+  ],
+  "it": [
+   "Fai passare una banda dietro un ginocchio e fissa l'altra estremità a una superficie stabile davanti a te.",
+   "Mettiti in posizione a gambe divaricate, con il ginocchio con la banda piegato e posto davanti.",
+   "Distendi il ginocchio per tirare contro la resistenza della banda.",
+   "Mantieni la contrazione dei quadricipiti fino a 5 secondi prima di rilasciare."
+  ],
+  "pt": [
+   "Passe uma faixa por trás de um joelho e prenda a outra ponta em uma superfície estável à sua frente.",
+   "Fique em posição de afastamento, com o joelho da faixa dobrado e à frente.",
+   "Estenda o joelho para puxar contra a resistência da faixa.",
+   "Mantenha a contração do quadríceps por até 5 segundos antes de soltar."
+  ]
+ },
+ "description": {
+  "en": "This is an end range strengthening exercise for the knee extensors. Start by looping a band around the back of one knee and anchoring the other end to a stable surface in front of you. Stand in a split stance with the banded knee bent and placed as the front leg. Straighten the knee to pull against the bands resistance and maintain a contraction in your quadriceps for up to 5 seconds before releasing."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "groups": {
+   "quads": 1
+  },
+  "shares": {
+   "vastus_medialis": 1,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "rectus_femoris": 0.5
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "terminal knee extension"
+ },
+ "similar": [
+  "wger-369",
+  "wger-375",
+  "wger-320",
+  "wger-374",
+  "wger-373"
+ ],
+ "alternatives": [
+  "wger-1857",
+  "wger-203",
+  "wger-1858",
+  "wger-1830",
+  "wger-206",
+  "wger-43"
+ ],
+ "images": {
+  "width": 568,
+  "height": 612,
+  "thumb": "images/wger-1976/thumb.webp",
+  "card": "images/wger-1976/card.webp",
+  "start": "images/wger-1976/start.webp",
+  "end": "images/wger-1976/end.webp",
+  "between": [
+   "images/wger-1976/between-1.webp",
+   "images/wger-1976/between-2.webp",
+   "images/wger-1976/between-3.webp",
+   "images/wger-1976/between-4.webp",
+   "images/wger-1976/between-5.webp"
+  ],
+  "animation": "images/wger-1976/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1976",
+  "uuid": "3096b34e-1781-4f99-8187-d9acac8e712b",
+  "url": "https://wger.de/en/exercise/1976/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rehab Hero (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1976/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rehab Hero (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1976/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rehab Hero (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1976/view/"
+    }
+   }
+  }
+ }
+}

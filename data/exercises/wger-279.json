@@ -1,0 +1,204 @@
+{
+ "id": "wger-279",
+ "name": {
+  "en": "Hand Grip",
+  "es": "Fortalecedor de Agarre",
+  "fr": "Pince de préhension",
+  "de": "Handgreifer",
+  "it": "Stringipugno",
+  "pt": "Hand grip"
+ },
+ "steps": {
+  "en": [
+   "Hold a hand grip trainer in one hand.",
+   "Squeeze the handles together as far as you can to work your forearm muscles.",
+   "Release slowly and repeat, then switch hands."
+  ],
+  "es": [
+   "Sujeta un fortalecedor de agarre en una mano.",
+   "Aprieta las asas una contra otra todo lo que puedas para trabajar los músculos del antebrazo.",
+   "Suelta despacio y repite, luego cambia de mano."
+  ],
+  "fr": [
+   "Tiens une pince de préhension dans une main.",
+   "Serre les poignées l'une contre l'autre le plus possible pour travailler les muscles de l'avant-bras.",
+   "Relâche lentement et recommence, puis change de main."
+  ],
+  "de": [
+   "Halte einen Handgreifer in einer Hand.",
+   "Drücke die Griffe so weit wie möglich zusammen, um die Unterarmmuskeln zu trainieren.",
+   "Lass langsam wieder los und wiederhole, wechsle dann die Hand."
+  ],
+  "it": [
+   "Tieni uno stringipugno in una mano.",
+   "Stringi le impugnature l'una contro l'altra il più possibile per lavorare i muscoli dell'avambraccio.",
+   "Rilascia lentamente e ripeti, poi cambia mano."
+  ],
+  "pt": [
+   "Segure um hand grip em uma mão.",
+   "Aperte as empunhaduras uma contra a outra o máximo que puder para trabalhar os músculos do antebraço.",
+   "Solte devagar e repita, depois troque de mão."
+  ]
+ },
+ "description": {
+  "en": "chrome Hand Flex Grip to build up forearms muscles",
+  "es": "Esta herramienta, comúnmente llamada \"hand grip\", está diseñada para aislar y desarrollar la fuerza de agarre (crushing strength) y los músculos flexores del antebrazo.\nInstrucciones\nPosición: Sostén el \"hand grip\" firmemente en una mano.\nContracción: Aprieta con la máxima fuerza posible, intentando que los dos mangos se toquen. Concéntrate en la presión que ejercen tus dedos y la palma de tu mano.\nRegreso: Sostén la contracción por uno o dos segundos y luego abre la mano de forma lenta y controlada. Es crucial resistir la tensión del resorte en la fase de apertura para trabajar el músculo de forma completa."
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "forearms": 1
+  },
+  "shares": {
+   "finger_flexors": 1,
+   "hand": 0.8,
+   "wrist_flexors": 0.6,
+   "wrist_extensors": 0.4,
+   "brachioradialis": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "grip"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": null,
+ "origin": {
+  "source": "wger",
+  "id": "279",
+  "uuid": "4e238360-a4c1-4509-85c1-f96d01e69cf9",
+  "url": "https://wger.de/en/exercise/279/view/",
+  "author": "vince63 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "vince63 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/279/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "vince63 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/279/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "vince63 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/279/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "vince63 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/279/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

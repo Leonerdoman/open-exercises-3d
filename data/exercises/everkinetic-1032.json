@@ -1,0 +1,243 @@
+{
+ "id": "everkinetic-1032",
+ "name": {
+  "en": "Smith Machine Reverse Calf Raises",
+  "es": "Elevación inversa de gemelos en máquina Smith",
+  "fr": "Relevés de mollets inversés à la Smith machine",
+  "de": "Umgekehrtes Wadenheben an der Smith-Maschine",
+  "it": "Calf raise inverso alla Smith machine",
+  "pt": "Elevação de panturrilha inversa no Smith"
+ },
+ "steps": {
+  "en": [
+   "Place a low block or box under the bar of a Smith machine and stand on its edge, with your heels on the block and your toes hanging off, and the bar across your shoulders for support.",
+   "Keeping your legs straight, lift your toes up towards your shins as high as you can.",
+   "Lower your toes slowly and repeat."
+  ],
+  "es": [
+   "Coloca un bloque o cajón bajo la barra de la máquina Smith y colócate sobre su borde, con los talones sobre el bloque y los dedos colgando, y la barra apoyada en los hombros como apoyo.",
+   "Con las piernas estiradas, sube las puntas de los pies hacia las espinillas lo más alto que puedas.",
+   "Baja las puntas despacio y repite."
+  ],
+  "fr": [
+   "Place un bloc ou un box bas sous la barre de la Smith machine et tiens-toi sur son bord, les talons sur le bloc et les orteils dans le vide, la barre posée sur les épaules pour t'appuyer.",
+   "Les jambes tendues, relève la pointe des pieds vers les tibias aussi haut que possible.",
+   "Redescends lentement la pointe des pieds et recommence."
+  ],
+  "de": [
+   "Stelle einen niedrigen Block oder Kasten unter die Stange der Smith-Maschine und stelle dich auf dessen Kante, die Fersen stehen auf dem Block und die Zehen hängen über, die Stange liegt zur Stütze auf den Schultern.",
+   "Halte die Beine gestreckt und hebe die Zehenspitzen so hoch wie möglich Richtung Schienbeine.",
+   "Senke die Zehenspitzen langsam wieder ab und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Posiziona un blocco o un box basso sotto il bilanciere della Smith machine e salici sul bordo, con i talloni sul blocco e le dita dei piedi nel vuoto, con il bilanciere sulle spalle come sostegno.",
+   "Tenendo le gambe tese, solleva le punte dei piedi verso gli stinchi il più in alto possibile.",
+   "Riabbassa lentamente le punte dei piedi e ripeti."
+  ],
+  "pt": [
+   "Coloque um bloco ou caixote baixo sob a barra do Smith e fique em pé na sua borda, com os calcanhares sobre o bloco e os dedos dos pés para fora, com a barra sobre os ombros como apoio.",
+   "Mantendo as pernas esticadas, levante as pontas dos pés em direção às canelas o mais alto possível.",
+   "Abaixe as pontas dos pés devagar e repita."
+  ]
+ },
+ "description": {
+  "en": "Place a block or low box under the bar at a Smith Machine. Stand on the edge of the box with your toes hanging off. Place the bar across your shoulders and lean forward lifting your ankles off the box. Return to the starting position. Note: Use the bar for support as you perform this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "tibialis_anterior": 1,
+   "toe_extensors": 0.7,
+   "fibularis": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "smith_machine"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "tibialis raise"
+ },
+ "similar": [
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1024",
+  "everkinetic-1030",
+  "everkinetic-1028",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "everkinetic-1034",
+  "everkinetic-1027",
+  "everkinetic-1026",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1025"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-1032/thumb.webp",
+  "card": "images/everkinetic-1032/card.webp",
+  "start": "images/everkinetic-1032/start.webp",
+  "end": "images/everkinetic-1032/end.webp",
+  "between": [
+   "images/everkinetic-1032/between-1.webp",
+   "images/everkinetic-1032/between-2.webp",
+   "images/everkinetic-1032/between-3.webp",
+   "images/everkinetic-1032/between-4.webp",
+   "images/everkinetic-1032/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1032/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1032",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

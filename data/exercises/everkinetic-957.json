@@ -1,0 +1,291 @@
+{
+ "id": "everkinetic-957",
+ "name": {
+  "en": "Weighted Ball Side Bend",
+  "es": "Flexión lateral con peso en fitball",
+  "fr": "Flexion latérale avec poids sur swiss ball",
+  "de": "Seitliches Beugen mit Gewicht auf dem Gymnastikball",
+  "it": "Flessione laterale con peso sul fitball",
+  "pt": "Flexão lateral com peso na bola suíça"
+ },
+ "steps": {
+  "en": [
+   "Lie on one side with your waist and hip against a stability ball and your feet on the floor, or against a wall, for support.",
+   "Hold a weight against the side of your head with one hand and place your free hand across your chest to steady yourself.",
+   "Raise your torso up off the ball by flexing your waist.",
+   "Lower yourself back onto the ball with controlled movements."
+  ],
+  "es": [
+   "Túmbate de lado con la cintura y la cadera apoyadas en un fitball y los pies en el suelo, o contra una pared, para tener apoyo.",
+   "Sujeta un peso contra el lateral de la cabeza con una mano y cruza la mano libre sobre el pecho para estabilizarte.",
+   "Levanta el tronco de la pelota flexionando la cintura.",
+   "Vuelve a bajar sobre la pelota con movimientos controlados."
+  ],
+  "fr": [
+   "Allonge-toi sur le côté, la taille et la hanche contre un swiss ball et les pieds au sol, ou contre un mur, pour t'appuyer.",
+   "Tiens un poids contre le côté de la tête avec une main et pose la main libre en travers de la poitrine pour te stabiliser.",
+   "Soulève le buste du ballon en fléchissant la taille.",
+   "Redescends sur le ballon avec des mouvements contrôlés."
+  ],
+  "de": [
+   "Lege dich seitlich mit Taille und Hüfte gegen einen Gymnastikball, die Füße zur Stabilität auf dem Boden oder an einer Wand.",
+   "Halte mit einer Hand ein Gewicht an die Seite des Kopfes und lege die freie Hand quer über die Brust, um dich zu stabilisieren.",
+   "Hebe den Oberkörper vom Ball ab, indem du die Taille beugst.",
+   "Senke dich mit kontrollierten Bewegungen wieder auf den Ball ab."
+  ],
+  "it": [
+   "Sdraiati su un fianco con la vita e l'anca contro un fitball e i piedi a terra, o contro un muro, per avere appoggio.",
+   "Tieni un peso contro il lato della testa con una mano e metti la mano libera di traverso sul petto per stabilizzarti.",
+   "Solleva il busto dalla palla flettendo la vita.",
+   "Torna ad abbassarti sulla palla con movimenti controllati."
+  ],
+  "pt": [
+   "Deite-se de lado com a cintura e o quadril apoiados em uma bola suíça e os pés no chão, ou contra uma parede, para ter apoio.",
+   "Segure um peso junto ao lado da cabeça com uma mão e coloque a mão livre cruzada sobre o peito para se estabilizar.",
+   "Eleve o tronco da bola flexionando a cintura.",
+   "Volte a descer sobre a bola com movimentos controlados."
+  ]
+ },
+ "description": {
+  "en": "This exercise use a Stability Ball instead of a bench. The Stability Ball conforms better to your body and allows for correct anatomical range of movement. Lie one side of your torso, and with your waist and hip against a Stability Ball, position your feet on the floor (or against a wall) for support. With one hand, hold a weight against the side of your head. Place your free hand across your chest to steady yourself. Raise your torso up off the ball by flexing your waist. With controlled movements lower yourself back onto the ball."
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back",
+   "forearms",
+   "abs"
+  ],
+  "groups": {
+   "obliques": 1,
+   "lower_back": 0.8,
+   "forearms": 0.3,
+   "abs": 0.2
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "quadratus_lumborum": 0.8,
+   "erector_spinae": 0.4,
+   "finger_flexors": 0.3,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "plate",
+  "ball"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "side bend"
+ },
+ "similar": [
+  "wger-576"
+ ],
+ "alternatives": [
+  "wger-1650",
+  "wger-1648",
+  "wger-41",
+  "wger-1188"
+ ],
+ "images": {
+  "width": 498,
+  "height": 610,
+  "thumb": "images/everkinetic-957/thumb.webp",
+  "card": "images/everkinetic-957/card.webp",
+  "start": "images/everkinetic-957/start.webp",
+  "end": "images/everkinetic-957/end.webp",
+  "between": [
+   "images/everkinetic-957/between-1.webp",
+   "images/everkinetic-957/between-2.webp",
+   "images/everkinetic-957/between-3.webp",
+   "images/everkinetic-957/between-4.webp",
+   "images/everkinetic-957/between-5.webp"
+  ],
+  "animation": "images/everkinetic-957/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "957",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

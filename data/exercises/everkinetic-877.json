@@ -1,0 +1,313 @@
+{
+ "id": "everkinetic-877",
+ "name": {
+  "en": "Smith Machine Hack Squat",
+  "es": "Sentadilla hack en máquina Smith",
+  "fr": "Hack squat à la machine Smith",
+  "de": "Hackenschmidt-Kniebeuge an der Multipresse",
+  "it": "Hack squat al multipower",
+  "pt": "Agachamento hack no Smith"
+ },
+ "steps": {
+  "en": [
+   "Set the Smith machine bar low, just above your ankles, and stand with the bar just behind your legs, feet shoulder-width apart and toes pointing forward.",
+   "Reach down and grasp the bar from behind with an overhand grip.",
+   "Lift the bar by extending your hips and knees, taking care not to lock your knees.",
+   "Squat down until your thighs are parallel to the floor, keeping your knees moving in the same direction as your feet.",
+   "Slowly rise back up to the starting position."
+  ],
+  "es": [
+   "Coloca la barra de la máquina Smith baja, justo por encima de los tobillos, y ponte de pie con la barra justo detrás de las piernas, los pies a la anchura de los hombros y las puntas hacia delante.",
+   "Agáchate y agarra la barra por detrás con un agarre pronado.",
+   "Levanta la barra extendiendo caderas y rodillas, sin bloquear las rodillas.",
+   "Baja en sentadilla hasta que los muslos estén paralelos al suelo, con las rodillas en la misma dirección que los pies.",
+   "Sube despacio hasta la posición inicial."
+  ],
+  "fr": [
+   "Règle la barre de la machine Smith en position basse, juste au-dessus des chevilles, et tiens-toi debout avec la barre juste derrière les jambes, pieds écartés à la largeur des épaules et pointes vers l'avant.",
+   "Descends saisir la barre par l'arrière en prise pronation.",
+   "Soulève la barre en tendant les hanches et les genoux, sans verrouiller les genoux.",
+   "Descends en squat jusqu'à ce que tes cuisses soient parallèles au sol, en gardant les genoux dans la même direction que les pieds.",
+   "Remonte lentement à la position de départ."
+  ],
+  "de": [
+   "Stelle die Stange der Multipresse tief ein, knapp über den Knöcheln, und stelle dich so hin, dass die Stange direkt hinter deinen Beinen ist, die Füße schulterbreit und die Zehen nach vorn.",
+   "Greife nach unten und fasse die Stange von hinten im Obergriff.",
+   "Hebe die Stange, indem du Hüfte und Knie streckst, ohne die Knie durchzudrücken.",
+   "Gehe in die Kniebeuge, bis deine Oberschenkel parallel zum Boden sind, und halte die Knie in Richtung der Füße.",
+   "Richte dich langsam wieder in die Ausgangsposition auf."
+  ],
+  "it": [
+   "Imposta il bilanciere del multipower in basso, appena sopra le caviglie, e mettiti in piedi con il bilanciere subito dietro le gambe, i piedi alla larghezza delle spalle e le punte in avanti.",
+   "Scendi e afferra il bilanciere da dietro con presa prona.",
+   "Solleva il bilanciere estendendo anche e ginocchia, senza bloccare le ginocchia.",
+   "Scendi in squat finché le cosce sono parallele al suolo, con le ginocchia nella stessa direzione dei piedi.",
+   "Risali lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Posicione a barra do Smith baixa, logo acima dos tornozelos, e fique em pé com a barra logo atrás das pernas, os pés na largura dos ombros e as pontas para a frente.",
+   "Abaixe-se e segure a barra por trás com pegada pronada.",
+   "Levante a barra estendendo quadris e joelhos, sem travar os joelhos.",
+   "Agache até as coxas ficarem paralelas ao chão, com os joelhos na mesma direção dos pés.",
+   "Suba devagar até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "This is another variation of the basic Squat that focuses primarily on the quadriceps, or thigh muscles, while using the Smith Machine. Adjust the bar to a low setting just above your ankles. Stand with the bar on the floor just behind your legs, with your feet shoulder width apart and your toes pointing forward. With your feet firmly placed on the floor reach down and grasp the bar from behind, with an overhand grip. Lift the bar by extending your hips and knees, taking care not to lock your knees. Lower yourself (squat) down until your thighs are parallel to the floor. Slowly raise yourself up to starting position. Note: Your knees should be moving in the same direction as your feet."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.4,
+   "calves": 0.2,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "rectus_femoris": 0.5,
+   "adductor_magnus": 0.4,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "glutes",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "smith_machine"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hack squat"
+ },
+ "similar": [
+  "everkinetic-909",
+  "everkinetic-904",
+  "everkinetic-903",
+  "everkinetic-879",
+  "everkinetic-906",
+  "everkinetic-905",
+  "everkinetic-882",
+  "everkinetic-895"
+ ],
+ "alternatives": [
+  "everkinetic-870",
+  "everkinetic-887",
+  "everkinetic-884",
+  "everkinetic-898",
+  "everkinetic-897",
+  "everkinetic-485"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/everkinetic-877/thumb.webp",
+  "card": "images/everkinetic-877/card.webp",
+  "start": "images/everkinetic-877/start.webp",
+  "end": "images/everkinetic-877/end.webp",
+  "between": [
+   "images/everkinetic-877/between-1.webp",
+   "images/everkinetic-877/between-2.webp",
+   "images/everkinetic-877/between-3.webp",
+   "images/everkinetic-877/between-4.webp",
+   "images/everkinetic-877/between-5.webp"
+  ],
+  "animation": "images/everkinetic-877/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "877",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

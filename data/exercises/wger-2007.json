@@ -1,0 +1,331 @@
+{
+ "id": "wger-2007",
+ "name": {
+  "en": "Reverse V-Squat",
+  "es": "Sentadilla V invertida",
+  "fr": "V-squat inversé",
+  "de": "Reverse-V-Squat",
+  "it": "V-squat inverso",
+  "pt": "V-squat reverso"
+ },
+ "steps": {
+  "en": [
+   "Face the pad with your chest supported and your shoulders under the shoulder pads.",
+   "Place your feet on the platform shoulder-width apart and release the safety.",
+   "Tighten your abs. Breathe in and lower by bending your knees and sending your hips back, until your thighs are almost parallel to the platform.",
+   "Breathe out and push through your heels to rise.",
+   "Do not lock your knees at the top."
+  ],
+  "es": [
+   "Colócate de cara a la almohadilla, con el pecho apoyado y los hombros bajo las almohadillas.",
+   "Pon los pies en la plataforma a la anchura de los hombros y quita el seguro.",
+   "Aprieta el abdomen. Coge aire y baja doblando las rodillas y llevando las caderas atrás, hasta que los muslos queden casi paralelos a la plataforma.",
+   "Suelta el aire y empuja con los talones para subir.",
+   "No bloquees las rodillas arriba."
+  ],
+  "fr": [
+   "Place-toi face au coussin, la poitrine appuyée et les épaules sous les épaulières.",
+   "Pose les pieds sur la plateforme, écartés à la largeur des épaules, et libère la sécurité.",
+   "Gaine les abdominaux. Inspire et descends en fléchissant les genoux et en envoyant les hanches vers l'arrière, jusqu'à ce que tes cuisses soient presque parallèles à la plateforme.",
+   "Expire et pousse à travers les talons pour te relever.",
+   "Ne verrouille pas les genoux en haut."
+  ],
+  "de": [
+   "Stelle dich mit dem Gesicht zum Polster, die Brust abgestützt und die Schultern unter den Schulterpolstern.",
+   "Stelle die Füße schulterbreit auf die Plattform und löse die Sicherung.",
+   "Spanne den Bauch an. Atme ein und senke dich ab, indem du die Knie beugst und die Hüfte nach hinten schiebst, bis deine Oberschenkel fast parallel zur Plattform sind.",
+   "Atme aus und drücke dich über die Fersen nach oben.",
+   "Drücke die Knie oben nicht durch."
+  ],
+  "it": [
+   "Mettiti di fronte al cuscinetto, con il petto sostenuto e le spalle sotto gli spallacci.",
+   "Appoggia i piedi sulla pedana alla larghezza delle spalle e sgancia la sicurezza.",
+   "Contrai l'addome. Inspira e scendi flettendo le ginocchia e spingendo i fianchi indietro, finché le cosce sono quasi parallele alla pedana.",
+   "Espira e spingi attraverso i talloni per risalire.",
+   "Non bloccare le ginocchia in alto."
+  ],
+  "pt": [
+   "Fique de frente para o apoio, com o peito apoiado e os ombros sob as ombreiras.",
+   "Coloque os pés na plataforma na largura dos ombros e solte a trava de segurança.",
+   "Contraia o abdômen. Inspire e desça flexionando os joelhos e levando o quadril para trás, até as coxas ficarem quase paralelas à plataforma.",
+   "Expire e empurre pelos calcanhares para subir.",
+   "Não trave os joelhos no alto."
+  ]
+ },
+ "description": {
+  "en": "Step into the V-squat machine facing the pad, the opposite way from the regular V-squat, so that your chest rests against the pad and your shoulders sit under the shoulder pads. Place your feet on the platform about shoulder width apart and release the safety.\nBrace your core and lower yourself by bending your knees and pushing the hips back until your thighs are roughly parallel to the platform. Drive back up through the heels without locking out the knees.\nCompared to the regular V-squat, the reversed position shifts the emphasis towards the glutes and hamstrings."
+ },
+ "guide": {
+  "es": {
+   "setup": "Entra en la máquina de cara a la almohadilla, al revés que en la sentadilla V normal. El pecho queda apoyado y los hombros bajo las almohadillas.",
+   "feel": "Notarás el trabajo en los muslos y los glúteos.",
+   "mistakes": [
+    "Bajar tanto que se despegue la espalda o los pies",
+    "Bloquear las rodillas arriba",
+    "Poner las rodillas hacia dentro"
+   ],
+   "safety": "Recuerda quitar y volver a poner el seguro bien al empezar y al terminar."
+  },
+  "en": {
+   "setup": "Step into the machine facing the pad, the opposite way from the normal V-squat. Your chest rests on the pad and your shoulders sit under the shoulder pads.",
+   "feel": "You should feel it in your thighs and glutes.",
+   "mistakes": [
+    "Going so low that your back or feet lift",
+    "Locking the knees at the top",
+    "Letting the knees cave inward"
+   ],
+   "safety": "Remember to release the safety properly at the start and re-engage it at the end."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.4,
+   "calves": 0.2,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "rectus_femoris": 0.5,
+   "adductor_magnus": 0.4,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hack_squat",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hack squat"
+ },
+ "similar": [
+  "wger-999",
+  "wger-1706",
+  "wger-1653",
+  "wger-988",
+  "wger-984",
+  "wger-1747"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 520,
+  "height": 611,
+  "thumb": "images/wger-2007/thumb.webp",
+  "card": "images/wger-2007/card.webp",
+  "start": "images/wger-2007/start.webp",
+  "end": "images/wger-2007/end.webp",
+  "between": [
+   "images/wger-2007/between-1.webp",
+   "images/wger-2007/between-2.webp",
+   "images/wger-2007/between-3.webp",
+   "images/wger-2007/between-4.webp",
+   "images/wger-2007/between-5.webp"
+  ],
+  "animation": "images/wger-2007/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2007",
+  "uuid": "04063ba5-05d1-48b9-9571-eae2b8edab29",
+  "url": "https://wger.de/en/exercise/2007/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2007/view/"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2007/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2007/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2007/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "wger-2046",
+ "name": {
+  "en": "Alternating Dumbbell Curl",
+  "es": "Curl alterno con mancuernas",
+  "fr": "Curl alterné aux haltères",
+  "de": "Wechselseitiger Kurzhantel-Curl",
+  "it": "Curl alternato con manubri",
+  "pt": "Rosca alternada com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with a dumbbell in each hand, arms hanging at your sides and palms facing forward.",
+   "Keeping your upper arm still, curl one dumbbell up towards your shoulder.",
+   "Lower it slowly to the starting position, then curl the other arm.",
+   "Keep alternating arms without swinging your body."
+  ],
+  "es": [
+   "Colócate de pie, erguido, con una mancuerna en cada mano, los brazos colgando a los lados y las palmas hacia delante.",
+   "Manteniendo quieta la parte superior del brazo, sube una mancuerna hacia el hombro.",
+   "Bájala despacio hasta la posición inicial y sube la del otro brazo.",
+   "Sigue alternando los brazos sin balancear el cuerpo."
+  ],
+  "fr": [
+   "Tiens-toi bien debout avec un haltère dans chaque main, les bras le long du corps, paumes vers l'avant.",
+   "En gardant le haut du bras immobile, monte un haltère vers l'épaule.",
+   "Redescends-le lentement à la position de départ, puis monte l'autre.",
+   "Continue d'alterner les bras sans balancer le corps."
+  ],
+  "de": [
+   "Stell dich aufrecht hin, in jeder Hand eine Kurzhantel, die Arme hängen seitlich und die Handflächen zeigen nach vorn.",
+   "Halte den Oberarm still und curle eine Kurzhantel zur Schulter.",
+   "Senke sie langsam in die Ausgangsposition und curle dann den anderen Arm.",
+   "Wechsle weiter die Arme ab, ohne den Körper zu schwingen."
+  ],
+  "it": [
+   "Mettiti in piedi ben eretto con un manubrio per mano, le braccia lungo i fianchi e i palmi rivolti in avanti.",
+   "Tenendo fermo il braccio, solleva un manubrio verso la spalla.",
+   "Abbassalo lentamente fino alla posizione di partenza, poi solleva l'altro.",
+   "Continua ad alternare le braccia senza far oscillare il corpo."
+  ],
+  "pt": [
+   "Fique em pé, ereto, com um halter em cada mão, os braços ao lado do corpo e as palmas voltadas para a frente.",
+   "Mantendo a parte superior do braço parada, suba um halter em direção ao ombro.",
+   "Abaixe-o devagar até a posição inicial e depois suba o outro.",
+   "Continue alternando os braços sem balançar o corpo."
+  ]
+ },
+ "description": {
+  "en": "Custom description created by the Integrated Conditioning routine importer for wger."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-1567",
+  "wger-204",
+  "wger-202",
+  "wger-1226",
+  "wger-1192",
+  "wger-92",
+  "wger-1289",
+  "wger-1012"
+ ],
+ "alternatives": [
+  "wger-95",
+  "wger-1109",
+  "wger-975",
+  "wger-958",
+  "wger-94",
+  "wger-912"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-2046/thumb.webp",
+  "card": "images/wger-2046/card.webp",
+  "start": "images/wger-2046/start.webp",
+  "end": "images/wger-2046/end.webp",
+  "between": [
+   "images/wger-2046/between-1.webp",
+   "images/wger-2046/between-2.webp",
+   "images/wger-2046/between-3.webp",
+   "images/wger-2046/between-4.webp",
+   "images/wger-2046/between-5.webp"
+  ],
+  "animation": "images/wger-2046/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2046",
+  "uuid": "6e2cf9bb-838d-4ad3-bc1e-db152293d16e",
+  "url": "https://wger.de/en/exercise/2046/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2046/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2046/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

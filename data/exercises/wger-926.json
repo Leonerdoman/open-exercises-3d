@@ -1,0 +1,337 @@
+{
+ "id": "wger-926",
+ "name": {
+  "en": "Machine chest fly",
+  "es": "Aperturas en Máquina para Pecho",
+  "fr": "Écartés pectoraux à la machine",
+  "de": "Brustfliegende an der Maschine",
+  "it": "Pectoral Machine",
+  "pt": "Crucifixo na máquina"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back against the pad and your feet planted.",
+   "Hold the handles or rest your forearms on the pads, elbows at chest height.",
+   "Breathe out and bring your arms together in front of your chest.",
+   "Squeeze your chest for a second.",
+   "Breathe in and open your arms slowly, no further than the line of your chest."
+  ],
+  "es": [
+   "Siéntate con la espalda pegada al respaldo y los pies bien apoyados.",
+   "Agarra las asas o apoya los antebrazos en las almohadillas, con los codos a la altura del pecho.",
+   "Suelta el aire y junta los brazos delante del pecho.",
+   "Aprieta el pecho un segundo.",
+   "Coge aire y abre los brazos despacio, sin pasar de la línea del pecho."
+  ],
+  "fr": [
+   "Assieds-toi, le dos contre le dossier et les pieds bien ancrés au sol.",
+   "Tiens les poignées ou pose les avant-bras sur les coussins, les coudes à hauteur de poitrine.",
+   "Expire et rapproche les bras devant ta poitrine.",
+   "Contracte les pectoraux pendant une seconde.",
+   "Inspire et ouvre lentement les bras, sans dépasser la ligne de la poitrine."
+  ],
+  "de": [
+   "Setze dich mit dem Rücken an das Polster, die Füße stehen fest auf dem Boden.",
+   "Halte die Griffe oder lege die Unterarme auf die Polster, die Ellbogen auf Brusthöhe.",
+   "Atme aus und führe die Arme vor der Brust zusammen.",
+   "Spanne die Brust eine Sekunde lang an.",
+   "Atme ein und öffne die Arme langsam, nicht weiter als bis zur Brustlinie."
+  ],
+  "it": [
+   "Siediti con la schiena contro l'imbottitura e i piedi ben appoggiati.",
+   "Impugna le maniglie o appoggia gli avambracci sui cuscinetti, con i gomiti all'altezza del petto.",
+   "Espira e porta le braccia insieme davanti al petto.",
+   "Contrai il petto per un secondo.",
+   "Inspira e apri lentamente le braccia, non oltre la linea del petto."
+  ],
+  "pt": [
+   "Sente-se com as costas apoiadas no encosto e os pés firmes no chão.",
+   "Segure as pegadas ou apoie os antebraços nas almofadas, com os cotovelos na altura do peito.",
+   "Expire e junte os braços à frente do peito.",
+   "Contraia o peito por um segundo.",
+   "Inspire e abra os braços devagar, sem passar da linha do peito."
+  ]
+ },
+ "description": {
+  "en": "seated machine, straight back, slow exercise",
+  "es": "Este es un ejercicio de aislamiento excelente para enfocar el trabajo en la contracción de los músculos pectorales, especialmente en la parte interna del pecho.\nInstrucciones\nPosición: Siéntate en la máquina con la espalda firmemente apoyada en el respaldo. Ajusta la altura del asiento para que tus hombros, codos y manos queden al mismo nivel (los brazos paralelos al suelo).\nMovimiento: Con una ligera flexión constante en los codos, junta los agarres al frente en un movimiento de arco, como si dieras un gran abrazo.\nContracción: Aprieta con fuerza los músculos del pecho en el punto de máxima contracción. Regresa a la posición inicial de forma lenta y controlada, sin dejar que las placas de peso choquen.",
+  "it": "macchina seduta, schiena dritta, esercizio lento"
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el asiento para que las asas queden a la altura del pecho. Apoya la espalda en el respaldo y los antebrazos en las almohadillas.",
+   "feel": "Notarás el trabajo en el pecho, sobre todo en el centro.",
+   "mistakes": [
+    "Despegar la espalda del respaldo",
+    "Abrir tanto los brazos que duelan los hombros",
+    "Encoger los hombros"
+   ],
+   "safety": "No abras los brazos más allá de lo cómodo para los hombros."
+  },
+  "en": {
+   "setup": "Adjust the seat so the handles are at chest height. Rest your back on the pad and your forearms on the pads.",
+   "feel": "You should feel it in your chest, mostly the middle.",
+   "mistakes": [
+    "Lifting your back off the pad",
+    "Opening so far your shoulders hurt",
+    "Shrugging the shoulders"
+   ],
+   "safety": "Do not open your arms past what is comfortable for your shoulders."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "pec_deck",
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "wger-1922",
+  "wger-238",
+  "wger-237",
+  "wger-129",
+  "wger-308",
+  "wger-925",
+  "everkinetic-321"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-926/thumb.webp",
+  "card": "images/wger-926/card.webp",
+  "start": "images/wger-926/start.webp",
+  "end": "images/wger-926/end.webp",
+  "between": [
+   "images/wger-926/between-1.webp",
+   "images/wger-926/between-2.webp",
+   "images/wger-926/between-3.webp",
+   "images/wger-926/between-4.webp",
+   "images/wger-926/between-5.webp"
+  ],
+  "animation": "images/wger-926/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "926",
+  "uuid": "1e827ef8-0a01-4b26-9e26-eff9d200acca",
+  "url": "https://wger.de/en/exercise/926/view/",
+  "author": "novadani (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/926/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/926/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "novadani (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/926/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

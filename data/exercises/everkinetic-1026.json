@@ -1,0 +1,287 @@
+{
+ "id": "everkinetic-1026",
+ "name": {
+  "en": "Calf Raises with Band",
+  "es": "Elevación de talones con banda elástica",
+  "fr": "Extension mollets avec bande élastique",
+  "de": "Wadenheben mit Widerstandsband",
+  "it": "Calf raise con banda elastica",
+  "pt": "Elevação de panturrilha com faixa elástica"
+ },
+ "steps": {
+  "en": [
+   "Stand with your toes on an exercise band and raise the handles up to your shoulders.",
+   "Keeping your hands up by your shoulders, rise up onto your toes.",
+   "Pause for a moment at the top.",
+   "Lower your heels to the floor and repeat."
+  ],
+  "es": [
+   "Ponte de pie con la punta de los pies sobre una banda elástica y sube las asas hasta los hombros.",
+   "Con las manos junto a los hombros, elévate sobre las puntas de los pies.",
+   "Haz una pausa breve arriba.",
+   "Baja los talones al suelo y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout, l'avant des pieds sur une bande élastique, et monte les poignées jusqu'aux épaules.",
+   "Les mains près des épaules, monte sur la pointe des pieds.",
+   "Marque une brève pause en haut.",
+   "Redescends les talons au sol et recommence."
+  ],
+  "de": [
+   "Stelle dich mit den Zehen auf ein Widerstandsband und führe die Griffe bis zu den Schultern.",
+   "Halte die Hände an den Schultern und steige auf die Zehenspitzen.",
+   "Halte oben kurz inne.",
+   "Senke die Fersen zum Boden ab und wiederhole."
+  ],
+  "it": [
+   "Stai in piedi con le punte dei piedi su una banda elastica e porta le maniglie all'altezza delle spalle.",
+   "Tenendo le mani vicino alle spalle, sollevati sulle punte dei piedi.",
+   "Fai una breve pausa in alto.",
+   "Abbassa i talloni a terra e ripeti."
+  ],
+  "pt": [
+   "Fique em pé com a ponta dos pés sobre uma faixa elástica e leve as alças até a altura dos ombros.",
+   "Mantendo as mãos junto aos ombros, suba na ponta dos pés.",
+   "Faça uma breve pausa no alto.",
+   "Baixe os calcanhares até o chão e repita."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses a band to create resistance. Stand with your toes on an exercise band and raise the handles up to your shoulders. Raise up on your toes, keeping your hands up by your shoulders. Pause for a moment and then lower your heel to the floor. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1030",
+  "everkinetic-1028"
+ ],
+ "alternatives": [
+  "everkinetic-1027",
+  "everkinetic-1034",
+  "everkinetic-1032",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1024"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-1026/thumb.webp",
+  "card": "images/everkinetic-1026/card.webp",
+  "start": "images/everkinetic-1026/start.webp",
+  "end": "images/everkinetic-1026/end.webp",
+  "between": [
+   "images/everkinetic-1026/between-1.webp",
+   "images/everkinetic-1026/between-2.webp",
+   "images/everkinetic-1026/between-3.webp",
+   "images/everkinetic-1026/between-4.webp",
+   "images/everkinetic-1026/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1026/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1026",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "id": "everkinetic-1033",
+ "name": {
+  "en": "Standing Barbell Calf Raise",
+  "es": "Elevación de talones de pie con barra",
+  "fr": "Extension mollets debout à la barre",
+  "de": "Stehendes Wadenheben mit Langhantel",
+  "it": "Calf raise in piedi con bilanciere",
+  "pt": "Elevação de panturrilha em pé com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and place a barbell across your upper back.",
+   "Raise your heels off the ground as high as possible, using only your toes.",
+   "Pause for a moment at the top, then slowly lower your heels back down to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros y coloca una barra sobre la parte superior de la espalda.",
+   "Levanta los talones del suelo lo más alto posible, apoyándote solo en las puntas de los pies.",
+   "Haz una pausa breve en la parte alta y luego baja lentamente los talones de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules et place une barre en travers du haut de ton dos.",
+   "Lève tes talons du sol aussi haut que possible en utilisant uniquement la pointe des pieds.",
+   "Marque une pause en haut, puis abaisse lentement tes talons pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin und lege eine Langhantel auf den oberen Rücken.",
+   "Hebe die Fersen so hoch wie möglich vom Boden und nutze dabei nur die Zehen.",
+   "Halte oben kurz inne und senke die Fersen dann langsam zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai con i piedi a larghezza delle spalle e posiziona una barra sulla parte superiore della schiena.",
+   "Alza i talloni da terra il più in alto possibile, usando solo le dita dei piedi.",
+   "Fermati un attimo in cima, poi abbassa lentamente i talloni fino alla posizione di partenza.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e apoie uma barra na parte superior das costas.",
+   "Levante os calcanhares do chão o mais alto possível, usando apenas a ponta dos pés.",
+   "Faça uma pausa no alto e depois baixe os calcanhares devagar de volta à posição inicial.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े हो जाएं और अपनी पीठ के ऊपरी हिस्से पर एक बारबेल रखें।",
+   "केवल अपने पैर की उंगलियों का उपयोग करते हुए, अपनी एड़ियों को जमीन से जितना संभव हो उतना ऊपर उठाएं।",
+   "शीर्ष पर एक पल के लिए रुकें, फिर धीरे-धीरे अपनी एड़ियों को वापस प्रारंभिक स्थिति में ले आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨 너비로 벌리고 서서 바벨을 상체 위쪽에 올려 등 위에 올려놓습니다.",
+   "발꿈치를 지면에서 최대한 높이 들어올려 발가락으로만 지탱합니다.",
+   "가장 높은 지점에서 잠시 멈춘 후 천천히 발꿈치를 시작 위치로 내립니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań ze stopami na szerokość barków i umieść sztangę na górnej części pleców.",
+   "Unieś pięty nad podłogę jak najwyżej, opierając się tylko na palcach stóp.",
+   "Zatrzymaj się na chwilę w górnej pozycji, a następnie powoli opuść pięty z powrotem do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, положите штангу на верхнюю часть спины.",
+   "Поднимите пятки от земли как можно выше, используя только пальцы ног.",
+   "Задержитесь на мгновение в верхней точке, затем медленно опустите пятки обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınızı omuz genişliğinde açın ve halteri sırtınızın üst kısmına yerleştirin.",
+   "Sadece ayak parmaklarınızı kullanarak topuklarınızı yerden mümkün olduğunca yükseğe kaldırın.",
+   "Tepe noktasında bir an duraklayın, ardından topuklarınızı yavaşça başlangıç pozisyonuna indirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "双脚分开与肩同宽站立，将杠铃放在上背部。",
+   "仅用脚趾将脚后跟抬离地面，尽可能高。",
+   "在顶部停顿片刻，然后慢慢降低脚后跟回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Place a block or two free weight plates on the floor. Place a barbell across your back and step up so the balls of your feet are on the block. Slowly lift your heels up and then lower them back to the floor getting as much of a stretch as possible. Return to starting position."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1030",
+  "everkinetic-1024",
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1025",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1028",
+  "everkinetic-1027",
+  "everkinetic-1026",
+  "everkinetic-1032"
+ ],
+ "images": {
+  "width": 490,
+  "height": 612,
+  "thumb": "images/everkinetic-1033/thumb.webp",
+  "card": "images/everkinetic-1033/card.webp",
+  "start": "images/everkinetic-1033/start.webp",
+  "end": "images/everkinetic-1033/end.webp",
+  "between": [
+   "images/everkinetic-1033/between-1.webp",
+   "images/everkinetic-1033/between-2.webp",
+   "images/everkinetic-1033/between-3.webp",
+   "images/everkinetic-1033/between-4.webp",
+   "images/everkinetic-1033/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1033/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1033",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>open-exercises-3d: 522 exercises, one body, the muscles lit</title>
+<meta name="description" content="A free database of 522 gym exercises with 3D pictures, animations and instructions in six languages.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gallery.css">
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>open-exercises-3d</h1>
+  <p class="lede" data-t="lede">522 exercises. Tap one to see it move.</p>
+</header>
+<form class="tools" role="search">
+  <label class="find"><span data-t="search">Search</span><input id="q" type="search" autocomplete="off" enterkeyhint="search"></label>
+  <label><span data-t="muscle">Muscle</span><select id="m"></select></label>
+  <label><span data-t="equipment">Equipment</span><select id="e"></select></label>
+  <label><span data-t="language">Language</span><select id="l"></select></label>
+</form>
+<main>
+  <p id="count" role="status"></p>
+  <ul id="list"></ul>
+  <p id="none" hidden><span data-t="none">Nothing matches.</span> <button type="button" id="clear" data-t="clear">Clear the search</button></p>
+</main>
+<footer>
+  <p data-t="health">General information, not medical advice.</p>
+  <p><a href="https://github.com/yupipi93/open-exercises-3d" data-t="get">Get the data</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <span data-t="body">Body adapted from Z-Anatomy and BodyParts3D, © The Database Center for Life Science</span></p>
+</footer>
+<dialog id="sheet" aria-labelledby="name"><div class="pane">
+  <button type="button" id="close" data-l="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="stage"><img id="pic" alt=""><button type="button" id="play" hidden></button></div>
+  <div class="text"><h2 id="name"></h2><p id="facts"></p><ol id="steps"></ol><p id="made" class="small"></p>
+  <h3 data-t="muscles">Muscles</h3><ul id="bars"></ul>
+  <p id="credit" class="small"></p><p class="small"><a id="json" data-t="file">Data of this exercise</a></p></div>
+</div></dialog>
+</body>
+</html>

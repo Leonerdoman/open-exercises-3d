@@ -1,0 +1,287 @@
+{
+ "id": "wger-1452",
+ "name": {
+  "en": "Knee to Chest Stretch",
+  "es": "Estiramiento de rodilla al pecho",
+  "fr": "Étirement genou-poitrine",
+  "de": "Knie-zur-Brust-Dehnung",
+  "it": "Stretching ginocchio al petto",
+  "pt": "Alongamento joelho ao peito"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back with your legs extended.",
+   "Bring one knee towards your chest and wrap your hands around your shin or behind your thigh.",
+   "Gently pull the knee closer to your chest while keeping the other leg straight on the floor.",
+   "Hold the stretch for 15 to 30 seconds, then switch sides. For a deeper stretch, pull both knees towards your chest at the same time."
+  ],
+  "es": [
+   "Túmbate boca arriba con las piernas extendidas.",
+   "Lleva una rodilla hacia el pecho y rodea la espinilla o la parte trasera del muslo con las manos.",
+   "Tira suavemente de la rodilla hacia el pecho manteniendo la otra pierna estirada en el suelo.",
+   "Mantén el estiramiento de 15 a 30 segundos y cambia de lado. Para un estiramiento más profundo, lleva ambas rodillas al pecho a la vez."
+  ],
+  "fr": [
+   "Allonge-toi à plat dos, les jambes tendues.",
+   "Ramène un genou vers ta poitrine et entoure ton tibia ou l'arrière de ta cuisse avec les mains.",
+   "Tire doucement le genou plus près de ta poitrine en gardant l'autre jambe tendue au sol.",
+   "Maintiens l'étirement de 15 à 30 secondes, puis change de côté. Pour un étirement plus profond, ramène les deux genoux vers la poitrine en même temps."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken, die Beine sind ausgestreckt.",
+   "Ziehe ein Knie zur Brust und umfasse mit den Händen das Schienbein oder die Rückseite des Oberschenkels.",
+   "Ziehe das Knie sanft näher zur Brust und halte das andere Bein gestreckt auf dem Boden.",
+   "Halte die Dehnung 15 bis 30 Sekunden lang und wechsle dann die Seite. Für eine tiefere Dehnung kannst du beide Knie gleichzeitig zur Brust ziehen."
+  ],
+  "it": [
+   "Sdraiati sulla schiena con le gambe distese.",
+   "Porta un ginocchio verso il petto e avvolgi le mani attorno allo stinco o dietro la coscia.",
+   "Tira delicatamente il ginocchio più vicino al petto, mantenendo l'altra gamba tesa a terra.",
+   "Mantieni lo stiramento da 15 a 30 secondi, poi cambia lato. Per uno stiramento più profondo, porta entrambe le ginocchia al petto contemporaneamente."
+  ],
+  "pt": [
+   "Deite-se de costas com as pernas estendidas.",
+   "Leve um joelho em direção ao peito e envolva a canela ou a parte de trás da coxa com as mãos.",
+   "Puxe suavemente o joelho para mais perto do peito, mantendo a outra perna esticada no chão.",
+   "Mantenha o alongamento de 15 a 30 segundos e depois troque de lado. Para um alongamento mais profundo, leve os dois joelhos ao peito ao mesmo tempo."
+  ]
+ },
+ "description": {
+  "en": "The knee to chest stretch is a simple yet effective exercise for relieving lower back tension and improving hip mobility. To perform, lie flat on your back with your legs extended. Bring one knee toward your chest, wrapping your hands around your shin or behind your thigh. Gently pull the knee closer to your chest while keeping the other leg straight on the floor. Hold the stretch for 15–30 seconds, then switch sides. For a deeper stretch, both knees can be pulled toward the chest simultaneously.",
+  "es": "El estiramiento de rodilla al pecho es un ejercicio simple pero efectivo para aliviar la tensión en la zona lumbar y mejorar la movilidad de la cadera. Para realizarlo, acuéstate de espaldas con las piernas extendidas. Lleva una rodilla hacia el pecho y abraza la pierna con ambas manos, sujetando la espinilla o la parte posterior del muslo. Tira suavemente de la rodilla hacia el pecho mientras mantienes la otra pierna estirada en el suelo. Mantén el estiramiento durante 15–30 segundos y luego cambia de lado. Para un estiramiento más profundo, puedes llevar ambas rodillas al pecho al mismo tiempo.",
+  "fr": "L'étirement genou-poitrine est un exercice simple mais efficace pour soulager les tensions du bas du dos et améliorer la mobilité des hanches. Pour le réaliser, allongez-vous à plat sur le dos, jambes tendues. Ramenez un genou vers la poitrine en enroulant les mains autour du tibia ou derrière la cuisse. Tirez doucement le genou plus près de la poitrine tout en gardant l'autre jambe tendue au sol. Maintenez l'étirement pendant 15 à 30 secondes, puis changez de côté. Pour un étirement plus profond, vous pouvez ramener les deux genoux vers la poitrine en même temps.",
+  "de": "Die Knie-zur-Brust-Dehnung ist eine einfache, aber effektive Übung, um Verspannungen im unteren Rücken zu lösen und die Hüftbeweglichkeit zu verbessern. Lege dich dazu flach auf den Rücken mit gestreckten Beinen. Ziehe ein Knie zur Brust und umfasse mit den Händen das Schienbein oder die Rückseite des Oberschenkels. Ziehe das Knie sanft näher zur Brust, während du das andere Bein gestreckt auf dem Boden lässt. Halte die Dehnung 15–30 Sekunden und wechsle dann die Seite. Für eine intensivere Dehnung können beide Knie gleichzeitig zur Brust gezogen werden."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-990",
+  "wger-265",
+  "wger-1859",
+  "everkinetic-450"
+ ],
+ "alternatives": [
+  "wger-1641",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-1452/thumb.webp",
+  "card": "images/wger-1452/card.webp",
+  "still": "images/wger-1452/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1452",
+  "uuid": "492e90a5-1ecb-4a06-8e9d-26a00042560e",
+  "url": "https://wger.de/en/exercise/1452/view/",
+  "author": "hpmbala (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hpmbala (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1452/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "hpmbala (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1452/view/"
+    }
+   }
+  }
+ }
+}

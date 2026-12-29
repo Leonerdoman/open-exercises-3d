@@ -1,0 +1,258 @@
+{
+ "id": "wger-976",
+ "name": {
+  "en": "Medicine ball booklet crunch",
+  "es": "Abdominales en V con Balón Medicinal",
+  "fr": "Relevé en V avec medicine ball",
+  "de": "Booklet-Crunch mit Medizinball",
+  "it": "Crunch a libretto con palla medica",
+  "pt": "Abdominal canivete com bola medicinal"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back with your legs extended and hold a medicine ball with your arms stretched overhead. The ball makes the exercise heavier.",
+   "Raise your arms and legs together, lifting your upper body so your hands reach towards your feet in a V shape.",
+   "Lower back down with control."
+  ],
+  "es": [
+   "Túmbate boca arriba con las piernas extendidas y sujeta un balón medicinal con los brazos estirados sobre la cabeza. El balón hace el ejercicio más pesado.",
+   "Sube brazos y piernas a la vez, levantando el torso para que las manos lleguen hacia los pies formando una V.",
+   "Vuelve a bajar con control."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos, les jambes tendues, et tiens un medicine ball les bras tendus au-dessus de la tête. Le ballon alourdit l'exercice.",
+   "Monte les bras et les jambes ensemble en soulevant le haut du corps, pour que les mains rejoignent les pieds en forme de V.",
+   "Redescends avec contrôle."
+  ],
+  "de": [
+   "Lege dich auf den Rücken, die Beine sind gestreckt, und halte einen Medizinball mit über den Kopf gestreckten Armen. Der Ball macht die Übung schwerer.",
+   "Hebe Arme und Beine gleichzeitig und richte dabei den Oberkörper auf, sodass deine Hände in V-Form Richtung Füße reichen.",
+   "Senke dich kontrolliert wieder ab."
+  ],
+  "it": [
+   "Sdraiati sulla schiena con le gambe estese e tieni una palla medica con le braccia tese sopra la testa. La palla rende l'esercizio più pesante.",
+   "Solleva insieme braccia e gambe, sollevando il busto in modo che le mani raggiungano i piedi a forma di V.",
+   "Torna giù con controllo."
+  ],
+  "pt": [
+   "Deite-se de costas com as pernas estendidas e segure uma bola medicinal com os braços esticados acima da cabeça. A bola deixa o exercício mais pesado.",
+   "Levante braços e pernas ao mesmo tempo, elevando o tronco para que as mãos alcancem os pés em formato de V.",
+   "Volte a descer com controle."
+  ]
+ },
+ "description": {
+  "en": "Using a medicine ball as an overload will make the exercise heavier.",
+  "es": "Este es un ejercicio abdominal avanzado. Al usar un balón medicinal como sobrecarga, se aumenta significativamente la intensidad y la dificultad del movimiento en comparación con la versión sin peso.\nPara realizarlo, acuéstate boca arriba con las piernas rectas y los brazos extendidos por encima de tu cabeza, sosteniendo el balón con ambas manos. Contrayendo el abdomen, levanta simultáneamente las piernas y el torso del suelo, buscando tocar el balón con los pies en el punto más alto y formando una \"V\" con tu cuerpo. Baja de forma lenta y controlada a la posición inicial.",
+  "it": "L'uso di una palla medica come sovraccarico renderà l'esercizio più pesante."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "quads",
+   "obliques"
+  ],
+  "groups": {
+   "abs": 1,
+   "quads": 0.8,
+   "obliques": 0.7
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "iliopsoas": 0.8,
+   "external_oblique": 0.7,
+   "internal_oblique": 0.6,
+   "rectus_femoris": 0.5
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "V-up"
+ },
+ "similar": [
+  "wger-1377"
+ ],
+ "alternatives": [
+  "wger-978",
+  "everkinetic-1040",
+  "everkinetic-1042",
+  "wger-979"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-976/thumb.webp",
+  "card": "images/wger-976/card.webp",
+  "start": "images/wger-976/start.webp",
+  "end": "images/wger-976/end.webp",
+  "between": [
+   "images/wger-976/between-1.webp",
+   "images/wger-976/between-2.webp",
+   "images/wger-976/between-3.webp",
+   "images/wger-976/between-4.webp",
+   "images/wger-976/between-5.webp"
+  ],
+  "animation": "images/wger-976/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "976",
+  "uuid": "346634cf-3896-4c10-bd66-28fb69d02573",
+  "url": "https://wger.de/en/exercise/976/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/976/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

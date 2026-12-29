@@ -1,0 +1,298 @@
+{
+ "id": "wger-1105",
+ "name": {
+  "en": "Seated Knee Tuck",
+  "es": "Encogimiento de rodillas sentado",
+  "fr": "Rentrée de genoux assis",
+  "de": "Sitzendes Knieanziehen",
+  "it": "Raccolta delle ginocchia da seduto",
+  "pt": "Encolhimento de joelhos sentado"
+ },
+ "steps": {
+  "en": [
+   "Sit on the floor or a mat and place your hands slightly behind you.",
+   "Raise your legs off the floor.",
+   "Extend your legs, then pull them back in towards your chest.",
+   "Repeat in a controlled way."
+  ],
+  "es": [
+   "Siéntate en el suelo o en una colchoneta y apoya las manos ligeramente detrás de ti.",
+   "Levanta las piernas del suelo.",
+   "Extiende las piernas y luego tíralas de nuevo hacia el pecho.",
+   "Repite de forma controlada."
+  ],
+  "fr": [
+   "Assieds-toi au sol ou sur un tapis et place les mains légèrement derrière toi.",
+   "Décolle les jambes du sol.",
+   "Tends les jambes, puis ramène-les vers la poitrine.",
+   "Recommence de façon contrôlée."
+  ],
+  "de": [
+   "Setze dich auf den Boden oder eine Matte und stütze die Hände leicht hinter dir ab.",
+   "Hebe die Beine vom Boden ab.",
+   "Strecke die Beine und ziehe sie dann wieder Richtung Brust heran.",
+   "Wiederhole die Bewegung kontrolliert."
+  ],
+  "it": [
+   "Siediti sul pavimento o su un tappetino e appoggia le mani leggermente dietro di te.",
+   "Solleva le gambe da terra.",
+   "Estendi le gambe, poi riportale indietro verso il petto.",
+   "Ripeti in modo controllato."
+  ],
+  "pt": [
+   "Sente-se no chão ou em um tapete e apoie as mãos um pouco atrás de você.",
+   "Levante as pernas do chão.",
+   "Estenda as pernas e depois puxe-as de volta em direção ao peito.",
+   "Repita de forma controlada."
+  ]
+ },
+ "description": {
+  "en": "Sit on floor or mat. Place arms slightly behind you. Raise legs. Now extend your legs and pull them back."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "glutes",
+   "adductors"
+  ],
+  "groups": {
+   "quads": 1,
+   "abs": 0.8,
+   "obliques": 0.5,
+   "glutes": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "iliopsoas": 1,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "rectus_femoris": 0.6,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "sartorius": 0.3,
+   "tfl": 0.3,
+   "transversus_abdominis": 0.3,
+   "adductor_longus": 0.2,
+   "pectineus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg raise"
+ },
+ "similar": [
+  "wger-580",
+  "wger-1573",
+  "wger-976"
+ ],
+ "alternatives": [
+  "wger-978",
+  "wger-979"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-1105/thumb.webp",
+  "card": "images/wger-1105/card.webp",
+  "start": "images/wger-1105/start.webp",
+  "end": "images/wger-1105/end.webp",
+  "between": [
+   "images/wger-1105/between-1.webp",
+   "images/wger-1105/between-2.webp",
+   "images/wger-1105/between-3.webp",
+   "images/wger-1105/between-4.webp",
+   "images/wger-1105/between-5.webp"
+  ],
+  "animation": "images/wger-1105/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1105",
+  "uuid": "371cfda2-1de6-419a-b40c-fc98fd3f7e41",
+  "url": "https://wger.de/en/exercise/1105/view/",
+  "author": "utkb (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1105/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1105/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1105/view/"
+    }
+   }
+  }
+ }
+}

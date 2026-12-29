@@ -1,0 +1,227 @@
+{
+ "id": "wger-1333",
+ "name": {
+  "en": "Forearm Curls (underhand grip)",
+  "es": "Curl de antebrazo con agarre supino",
+  "fr": "Curl d'avant-bras en supination",
+  "de": "Unterarmcurls im Untergriff",
+  "it": "Curl per avambracci con presa supina",
+  "pt": "Rosca de antebraço com pegada supinada"
+ },
+ "steps": {
+  "en": [
+   "Sit on a bench with a dumbbell in one hand, palm facing up, and rest your forearm on your thigh with your wrist just past your knee.",
+   "Curl the dumbbell up by bending only your wrist, with a slow, controlled movement and no momentum.",
+   "Squeeze your forearm at the top, then lower the dumbbell slowly and repeat."
+  ],
+  "es": [
+   "Siéntate en un banco con una mancuerna en una mano, con la palma hacia arriba, y apoya el antebrazo en el muslo con la muñeca justo pasada la rodilla.",
+   "Sube la mancuerna flexionando solo la muñeca, con un movimiento lento y controlado y sin impulso.",
+   "Aprieta el antebrazo arriba, baja la mancuerna despacio y repite."
+  ],
+  "fr": [
+   "Assieds-toi sur un banc avec un haltère dans une main, paume vers le haut, et pose l'avant-bras sur la cuisse, le poignet juste au-delà du genou.",
+   "Monte l'haltère en fléchissant uniquement le poignet, d'un mouvement lent et contrôlé, sans élan.",
+   "Contracte l'avant-bras en haut, puis redescends l'haltère lentement et recommence."
+  ],
+  "de": [
+   "Setze dich auf eine Bank, eine Kurzhantel in einer Hand, die Handfläche zeigt nach oben, und lege den Unterarm auf den Oberschenkel, das Handgelenk knapp über das Knie hinaus.",
+   "Curle die Kurzhantel nach oben, indem du nur das Handgelenk beugst, in langsamer, kontrollierter Bewegung und ohne Schwung.",
+   "Spanne den Unterarm oben an, senke die Kurzhantel dann langsam ab und wiederhole."
+  ],
+  "it": [
+   "Siediti su una panca con un manubrio in una mano, con il palmo rivolto verso l'alto, e appoggia l'avambraccio sulla coscia con il polso appena oltre il ginocchio.",
+   "Solleva il manubrio piegando solo il polso, con un movimento lento e controllato e senza slancio.",
+   "Contrai l'avambraccio in alto, poi abbassa lentamente il manubrio e ripeti."
+  ],
+  "pt": [
+   "Sente-se em um banco com um halter em uma mão, com a palma para cima, e apoie o antebraço na coxa com o punho logo além do joelho.",
+   "Levante o halter dobrando apenas o punho, com um movimento lento e controlado e sem impulso.",
+   "Contraia o antebraço no alto, depois baixe o halter devagar e repita."
+  ]
+ },
+ "description": {
+  "en": "Engage the muscles\nDon't use momentum\nControlled movement\nSlow movement"
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "forearms": 1
+  },
+  "shares": {
+   "wrist_flexors": 1,
+   "finger_flexors": 0.8,
+   "hand": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "wrist curl"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 603,
+  "height": 553,
+  "thumb": "images/wger-1333/thumb.webp",
+  "card": "images/wger-1333/card.webp",
+  "start": "images/wger-1333/start.webp",
+  "end": "images/wger-1333/end.webp",
+  "between": [
+   "images/wger-1333/between-1.webp",
+   "images/wger-1333/between-2.webp",
+   "images/wger-1333/between-3.webp",
+   "images/wger-1333/between-4.webp",
+   "images/wger-1333/between-5.webp"
+  ],
+  "animation": "images/wger-1333/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1333",
+  "uuid": "17947bd2-db2d-4ba6-998c-1bbf31cf228a",
+  "url": "https://wger.de/en/exercise/1333/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1333/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1333/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

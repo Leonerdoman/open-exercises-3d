@@ -1,0 +1,317 @@
+{
+ "id": "everkinetic-966",
+ "name": {
+  "en": "Hammer Curls with Rope and Cable",
+  "es": "Curl martillo con cuerda",
+  "fr": "Curl marteau à la corde à la poulie",
+  "de": "Hammercurls mit Seil am Kabelzug",
+  "it": "Curl a martello con corda ai cavi",
+  "pt": "Rosca martelo com corda na polia"
+ },
+ "steps": {
+  "en": [
+   "Stand with feet shoulder-width apart, knees slightly bent and abs drawn in.",
+   "Grip the rope with palms facing each other, thumbs up, arms straight beside your thighs.",
+   "Breathe out and curl the rope up by bending only your elbows, to your upper chest.",
+   "Pause for 1 second and lower slowly while breathing in. Keep your elbows against your body."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, las rodillas algo flexionadas y el abdomen metido.",
+   "Agarra la cuerda con las palmas mirándose, los pulgares hacia arriba, y los brazos estirados junto a los muslos.",
+   "Suelta el aire y sube la cuerda doblando solo los codos, hasta la parte alta del pecho.",
+   "Pausa 1 segundo y baja despacio mientras coges aire. Mantén los codos pegados al cuerpo."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à la largeur des épaules, les genoux légèrement fléchis et les abdominaux rentrés.",
+   "Saisis la corde paumes face à face, pouces vers le haut, les bras tendus le long des cuisses.",
+   "Expire et monte la corde en fléchissant uniquement les coudes, jusqu'en haut de la poitrine.",
+   "Marque une pause de 1 seconde et redescends lentement en inspirant. Garde les coudes contre ton corps."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Knie leicht gebeugt und den Bauch angespannt.",
+   "Greife das Seil mit zueinander zeigenden Handflächen, die Daumen oben, die Arme hängen gestreckt neben den Oberschenkeln.",
+   "Atme aus und curle das Seil nur durch Beugen der Ellbogen bis zur oberen Brust.",
+   "Halte 1 Sekunde inne und senke langsam ab, während du einatmest. Halte die Ellbogen am Körper."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente piegate e gli addominali in dentro.",
+   "Impugna la corda con i palmi uno di fronte all'altro, i pollici in alto e le braccia tese accanto alle cosce.",
+   "Espira e solleva la corda piegando solo i gomiti, fino alla parte alta del petto.",
+   "Fai una pausa di 1 secondo e scendi lentamente inspirando. Tieni i gomiti contro il corpo."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, os joelhos levemente dobrados e o abdômen contraído.",
+   "Segure a corda com as palmas voltadas uma para a outra, os polegares para cima e os braços estendidos ao lado das coxas.",
+   "Expire e levante a corda dobrando apenas os cotovelos, até a parte superior do peito.",
+   "Faça uma pausa de 1 segundo e desça devagar enquanto inspira. Mantenha os cotovelos junto ao corpo."
+  ]
+ },
+ "description": {
+  "en": "Using the rope with the cable machine allows you isolate the biceps with this version of the Hammer Curl. This is a good exercise for beginners. Attach a rope to a cable pulley to the bottom of the weight stack. Stand with your feet shoulder width apart, your knees slightly bent and your abs drawn in. Grasp the rope with a close underhand grip (palms facing up). Lower your arms fully to above your thighs and bending only your elbows, raise the rope to your upper chest. Pause for a moment and then return to the starting position. Note: Keep your elbows at your side throughout this exercise. Do not swing your hips or back during this exercise."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la cuerda en la polea baja. Colócate frente a la máquina, a un paso de ella, con poco peso.",
+   "feel": "En la parte delantera del brazo (bíceps) y en los antebrazos.",
+   "mistakes": [
+    "Balancear el cuerpo para subir.",
+    "Mover los codos hacia delante.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén los codos pegados y evita tirones con la espalda."
+  },
+  "en": {
+   "setup": "Attach the rope to the low pulley. Stand facing the machine a step back with a light weight.",
+   "feel": "In the front of your arms (biceps) and your forearms.",
+   "mistakes": [
+    "Swinging your body to lift.",
+    "Letting your elbows drift forward.",
+    "Using too much weight."
+   ],
+   "safety": "Keep your elbows tucked in and avoid jerking with your back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "biceps": 1,
+   "forearms": 1
+  },
+  "shares": {
+   "brachialis": 1,
+   "brachioradialis": 1,
+   "biceps_brachii": 0.6,
+   "finger_flexors": 0.3,
+   "wrist_extensors": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hammer curl"
+ },
+ "similar": [
+  "everkinetic-983",
+  "everkinetic-988",
+  "everkinetic-979",
+  "everkinetic-967",
+  "everkinetic-982",
+  "everkinetic-997",
+  "wger-912",
+  "everkinetic-981"
+ ],
+ "alternatives": [
+  "everkinetic-990",
+  "everkinetic-977",
+  "everkinetic-992",
+  "everkinetic-995",
+  "everkinetic-985",
+  "everkinetic-984"
+ ],
+ "images": {
+  "width": 487,
+  "height": 609,
+  "thumb": "images/everkinetic-966/thumb.webp",
+  "card": "images/everkinetic-966/card.webp",
+  "start": "images/everkinetic-966/start.webp",
+  "end": "images/everkinetic-966/end.webp",
+  "between": [
+   "images/everkinetic-966/between-1.webp",
+   "images/everkinetic-966/between-2.webp",
+   "images/everkinetic-966/between-3.webp",
+   "images/everkinetic-966/between-4.webp",
+   "images/everkinetic-966/between-5.webp"
+  ],
+  "animation": "images/everkinetic-966/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "966",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

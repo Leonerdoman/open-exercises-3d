@@ -1,0 +1,385 @@
+{
+ "id": "everkinetic-908",
+ "name": {
+  "en": "Wide Stance Squat with Barbell",
+  "es": "Sentadilla con piernas abiertas con barra",
+  "fr": "Squat jambes écartées à la barre",
+  "de": "Kniebeuge mit breitem Stand und Langhantel",
+  "it": "Squat a gambe larghe con bilanciere",
+  "pt": "Agachamento com base larga e barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet wider than shoulder-width apart, toes pointing slightly outward.",
+   "Hold the barbell across your upper back, resting it on your traps or rear delts.",
+   "Engage your core and keep your chest up as you lower your body down into a squat, pushing your hips back and bending your knees.",
+   "Lower until your thighs are parallel to the ground, or as low as you can comfortably go.",
+   "Pause for a moment at the bottom, then push through your heels to return to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies más separados que el ancho de los hombros, con las puntas de los pies ligeramente hacia afuera.",
+   "Sujeta la barra sobre la parte superior de la espalda, apoyándola en los trapecios o los deltoides posteriores.",
+   "Activa el core y mantén el pecho elevado mientras bajas el cuerpo hacia una sentadilla, empujando las caderas hacia atrás y flexionando las rodillas.",
+   "Baja hasta que los muslos queden paralelos al suelo, o tan abajo como puedas hacerlo cómodamente.",
+   "Haz una pausa por un momento en la parte inferior, luego empuja con los talones para regresar a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds plus écartés que la largeur des épaules, les orteils légèrement tournés vers l'extérieur.",
+   "Tiens la barre en travers du haut de ton dos, en la faisant reposer sur tes trapèzes ou tes deltoïdes postérieurs.",
+   "Gaine ta sangle abdominale et garde ta poitrine relevée pendant que tu abaisses ton corps en squat, en poussant tes hanches vers l'arrière et en pliant tes genoux.",
+   "Descends jusqu'à ce que tes cuisses soient parallèles au sol, ou aussi bas que tu peux confortablement aller.",
+   "Marque une pause en bas, puis pousse sur tes talons pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stell dich mit mehr als schulterbreit auseinanderstehenden Füßen hin, die Zehenspitzen zeigen leicht nach außen.",
+   "Halte die Langhantel quer auf dem oberen Rücken, auf dem Trapezmuskel oder den hinteren Schultern.",
+   "Spanne die Körpermitte an und halte die Brust oben, während du dich in die Kniebeuge senkst, indem du die Hüfte nach hinten schiebst und die Knie beugst.",
+   "Gehe so tief, bis die Oberschenkel parallel zum Boden sind, oder so tief, wie es angenehm möglich ist.",
+   "Halte unten kurz inne und drücke dich dann über die Fersen zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai in piedi con i piedi più larghi delle spalle, le dita leggermente rivolte verso l'esterno.",
+   "Tieni la barra sopra la parte superiore della schiena, appoggiandola sui trapezi o sui deltoidi posteriori.",
+   "Attiva il core e tieni il petto sollevato mentre abbassi il corpo in uno squat, spingendo indietro i fianchi e piegando le ginocchia.",
+   "Abbassa finché le cosce non sono parallele al suolo, o il più in basso che puoi andare comodamente.",
+   "Fermati un attimo in fondo, poi spingi attraverso i talloni per tornare alla posizione di partenza.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Fique em pé com os pés mais afastados do que a largura dos ombros e as pontas dos pés levemente voltadas para fora.",
+   "Apoie a barra na parte superior das costas, sobre o trapézio ou os deltoides posteriores.",
+   "Contraia o abdômen e mantenha o peito erguido enquanto desce em um agachamento, levando o quadril para trás e flexionando os joelhos.",
+   "Desça até as coxas ficarem paralelas ao chão ou até onde conseguir com conforto.",
+   "Faça uma breve pausa embaixo e depois empurre pelos calcanhares para voltar à posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई से अधिक चौड़ा करके खड़े रहें, पैर की उंगलियां थोड़ी बाहर की ओर हों।",
+   "बारबेल को अपनी ऊपरी पीठ पर पकड़ें, इसे अपने जाल या पीछे के डेल्टा पर टिकाएं।",
+   "अपने कोर को संलग्न करें और अपनी छाती को ऊपर रखें क्योंकि आप अपने शरीर को स्क्वाट में नीचे लाते हैं, अपने कूल्हों को पीछे धकेलते हैं और अपने घुटनों को मोड़ते हैं।",
+   "तब तक नीचे जाएँ जब तक आपकी जाँघें ज़मीन के समानांतर न हो जाएँ, या जितना नीचे आप आराम से जा सकें।",
+   "नीचे एक पल के लिए रुकें, फिर प्रारंभिक स्थिति में लौटने के लिए अपनी एड़ियों से धक्का दें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "어깨 너비보다 넓게 발을 벌리고 발가락을 약간 바깥쪽으로 향하게 합니다.",
+   "바벨을 상체 위쪽에 걸쳐 승모근이나 후면 삼각근에 얹습니다.",
+   "코어에 힘을 주고 가슴을 들어올린 상태로 유지하면서 엉덩이를 뒤로 밀고 무릎을 구부려 스쿼트 자세로 내려갑니다.",
+   "허벅지가 땅과 평행하거나 편한 범위 내에서 최대한 내려갑니다.",
+   "맨 아래에서 잠깐 멈춘 후, 발꿈치로 밀어 시작 위치로 돌아옵니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań ze stopami rozstawionymi szerzej niż barki, ze stopami skierowanymi lekko na zewnątrz.",
+   "Trzymaj sztangę na górnej części pleców, opierając ją na mięśniach czworobocznych lub tylnych aktonach barków.",
+   "Napnij mięśnie brzucha i trzymaj klatkę piersiową uniesioną, opuszczając ciało w przysiad, cofając biodra i uginając kolana.",
+   "Zejdź, aż uda będą równoległe do podłoża, lub tak nisko, jak pozwala ci na to komfort.",
+   "Zatrzymaj się na chwilę w dolnej pozycji, a następnie wypchnij się przez pięty, wracając do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте, поставив ноги шире плеч, носки слегка направлены наружу.",
+   "Держите штангу на верхней части спины, опираясь на трапеции или задние дельты.",
+   "Напрягите корпус и держите грудь поднятой, опуская тело в присед, отводя бедра назад и сгибая колени.",
+   "Опускайтесь до тех пор, пока бедра не станут параллельны земле или настолько низко, насколько вам будет удобно.",
+   "Задержитесь на мгновение внизу, затем оттолкнитесь пятками, чтобы вернуться в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız omuz genişliğinden daha geniş, ayak parmaklarınız hafifçe dışarı bakacak şekilde ayakta durun.",
+   "Halterinizi sırtınızın üst kısmında tutun ve trapezlerinize veya arka deltalarınıza dayayın.",
+   "Vücudunuzu çömelme pozisyonuna indirirken, kalçalarınızı geriye doğru itip dizlerinizi bükerken, merkez bölgenizi devreye sokun ve göğsünüzü yukarıda tutun.",
+   "Uyluklarınız yere paralel veya rahatça gidebildiğiniz kadar alçaltın.",
+   "Altta bir an duraklayın, ardından başlangıç pozisyonuna dönmek için topuklarınızı itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "站立，双脚分开比肩宽，脚趾稍微向外。",
+   "将杠铃放在上背部，将其放在斜方肌或三角肌后束上。",
+   "当你下蹲时，收紧你的核心并保持胸部挺直，将臀部向后推并弯曲膝盖。",
+   "降低直到大腿与地面平行，或者尽可能降低到您能舒服的高度。",
+   "在底部停顿片刻，然后推动脚后跟回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Lifting a barbell off of a weight rack, position it on your shoulders. Stand with your feet wider than shoulder width apart (about 30 inches apart) with your toes pointing out. Drawing your abs in descend slowly by bending at the knees and hips as if you are sitting down (squatting). Lower yourself as far as you can control without letting your body shift towards your toes (this will cause you to loose balance). Pause in the downward position and slowly return upright to the starting position. Note: A pad on the bar or towel on your shoulders can help improve your grip and reduce the discomfort of the bar against your back. Practice the squat without any weight to allow yourself to become comfortable with the movements."
+ },
+ "muscles": {
+  "primary": [
+   "adductors",
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "lower_back",
+   "hamstrings"
+  ],
+  "groups": {
+   "adductors": 1,
+   "quads": 1,
+   "glutes": 0.9,
+   "lower_back": 0.5,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "adductor_magnus": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "adductor_longus": 0.7,
+   "adductor_brevis": 0.5,
+   "erector_spinae": 0.5,
+   "gracilis": 0.5,
+   "rectus_femoris": 0.4,
+   "biceps_femoris": 0.3,
+   "glute_med": 0.3,
+   "pectineus": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "wide squat"
+ },
+ "similar": [
+  "everkinetic-889",
+  "everkinetic-883",
+  "everkinetic-897",
+  "everkinetic-885",
+  "everkinetic-890",
+  "everkinetic-884",
+  "everkinetic-485",
+  "everkinetic-898"
+ ],
+ "alternatives": [
+  "everkinetic-895",
+  "everkinetic-902",
+  "everkinetic-870",
+  "everkinetic-896",
+  "everkinetic-894",
+  "everkinetic-888"
+ ],
+ "images": {
+  "width": 616,
+  "height": 540,
+  "thumb": "images/everkinetic-908/thumb.webp",
+  "card": "images/everkinetic-908/card.webp",
+  "start": "images/everkinetic-908/start.webp",
+  "end": "images/everkinetic-908/end.webp",
+  "between": [
+   "images/everkinetic-908/between-1.webp",
+   "images/everkinetic-908/between-2.webp",
+   "images/everkinetic-908/between-3.webp",
+   "images/everkinetic-908/between-4.webp",
+   "images/everkinetic-908/between-5.webp"
+  ],
+  "animation": "images/everkinetic-908/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "908",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

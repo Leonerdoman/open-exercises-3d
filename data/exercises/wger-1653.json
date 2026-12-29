@@ -1,0 +1,323 @@
+{
+ "id": "wger-1653",
+ "name": {
+  "en": "Dumbbell Side Squat",
+  "es": "Sentadilla lateral con mancuerna",
+  "fr": "Squat latéral avec haltère",
+  "de": "Seitliche Kniebeuge mit Kurzhantel",
+  "it": "Squat laterale con manubrio",
+  "pt": "Agachamento lateral com halter"
+ },
+ "steps": {
+  "en": [
+   "Stand tall holding a dumbbell in one hand.",
+   "Step out to the side and lower into a squat, keeping your chest up and your knee in line with your toes.",
+   "Push through your foot to return to the starting position.",
+   "Repeat, stepping to the other side."
+  ],
+  "es": [
+   "Ponte de pie y recto sujetando una mancuerna con una mano.",
+   "Da un paso hacia el lado y baja en sentadilla, con el pecho alto y la rodilla alineada con los dedos de los pies.",
+   "Empuja con el pie para volver a la posición inicial.",
+   "Repite, dando el paso hacia el otro lado."
+  ],
+  "fr": [
+   "Tiens-toi debout, bien grand, un haltère dans une main.",
+   "Fais un pas sur le côté et descends en squat, la poitrine haute et le genou dans l'alignement des orteils.",
+   "Pousse à travers le pied pour revenir à la position de départ.",
+   "Recommence en faisant le pas de l'autre côté."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin und halte eine Kurzhantel in einer Hand.",
+   "Mache einen Schritt zur Seite und gehe in die Kniebeuge, die Brust oben und das Knie in einer Linie mit den Zehen.",
+   "Drücke dich über den Fuß zurück in die Ausgangsposition.",
+   "Wiederhole und mache den Schritt zur anderen Seite."
+  ],
+  "it": [
+   "Stai in piedi ben eretto con un manubrio in una mano.",
+   "Fai un passo di lato e scendi in squat, con il petto alto e il ginocchio in linea con le punte dei piedi.",
+   "Spingi attraverso il piede per tornare alla posizione di partenza.",
+   "Ripeti, facendo il passo dall'altro lato."
+  ],
+  "pt": [
+   "Fique em pé e ereto, segurando um halter em uma mão.",
+   "Dê um passo para o lado e desça em um agachamento, com o peito erguido e o joelho alinhado com os dedos dos pés.",
+   "Empurre pelo pé para voltar à posição inicial.",
+   "Repita, dando o passo para o outro lado."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves holding a dumbbell in one hand and performing a squat while stepping to the side. It targets the legs, glutes, and core muscles.",
+  "es": "En este ejercicio sostienes una mancuerna en una mano y realizas una sentadilla mientras das un paso hacia un lado. Trabaja las piernas, los glúteos y la musculatura del core.",
+  "fr": "Cet exercice consiste à tenir un haltère dans une main et à effectuer un squat tout en faisant un pas latéral (step to the side). Il cible les jambes, les fessiers et les muscles du tronc (core muscles).",
+  "de": "Bei dieser Übung hältst du eine Kurzhantel in einer Hand und führst eine Kniebeuge aus, während du zur Seite trittst. Sie trainiert die Beine, die Gesäßmuskulatur und die Rumpfmuskulatur."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "glutes",
+   "hamstrings",
+   "calves"
+  ],
+  "groups": {
+   "quads": 1,
+   "adductors": 0.9,
+   "glutes": 0.9,
+   "hamstrings": 0.3,
+   "calves": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.9,
+   "glute_max": 0.9,
+   "adductor_longus": 0.8,
+   "adductor_brevis": 0.6,
+   "gracilis": 0.6,
+   "glute_med": 0.5,
+   "pectineus": 0.4,
+   "rectus_femoris": 0.4,
+   "biceps_femoris": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lateral lunge"
+ },
+ "similar": [
+  "wger-2007",
+  "wger-1706",
+  "wger-999",
+  "wger-988",
+  "wger-984"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1653/thumb.webp",
+  "card": "images/wger-1653/card.webp",
+  "start": "images/wger-1653/start.webp",
+  "end": "images/wger-1653/end.webp",
+  "between": [
+   "images/wger-1653/between-1.webp",
+   "images/wger-1653/between-2.webp",
+   "images/wger-1653/between-3.webp",
+   "images/wger-1653/between-4.webp",
+   "images/wger-1653/between-5.webp"
+  ],
+  "animation": "images/wger-1653/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1653",
+  "uuid": "412ba9ab-ae29-4411-9bbc-74af1263494c",
+  "url": "https://wger.de/en/exercise/1653/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1653/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1653/view/"
+    }
+   }
+  }
+ }
+}

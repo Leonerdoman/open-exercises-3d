@@ -1,0 +1,322 @@
+{
+ "id": "wger-1639",
+ "name": {
+  "en": "Dumbbell Bent Over Face Pull",
+  "es": "Face pull inclinado con mancuernas",
+  "fr": "Tirage facial avec haltères buste penché",
+  "de": "Face Pull mit Kurzhanteln in vorgebeugter Haltung",
+  "it": "Face pull con manubri da posizione china",
+  "pt": "Face pull inclinado com halteres"
+ },
+ "steps": {
+  "en": [
+   "Hold a dumbbell in each hand and bend forward from the hips, keeping your back straight.",
+   "Pull the weights towards your face, keeping your elbows high.",
+   "Squeeze your shoulder blades together at the end of the movement.",
+   "Lower the weights back to the starting position with control."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano e inclínate hacia delante desde las caderas, con la espalda recta.",
+   "Tira de los pesos hacia la cara, manteniendo los codos altos.",
+   "Junta los omóplatos al final del movimiento.",
+   "Baja los pesos a la posición inicial con control."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main et penche-toi en avant à partir des hanches, le dos plat.",
+   "Tire les charges vers ton visage en gardant les coudes hauts.",
+   "Rapproche les omoplates à la fin du mouvement.",
+   "Redescends les charges à la position de départ avec contrôle."
+  ],
+  "de": [
+   "Halte in jeder Hand eine Kurzhantel und beuge dich aus der Hüfte nach vorn, der Rücken bleibt gerade.",
+   "Ziehe die Gewichte Richtung Gesicht und halte die Ellbogen hoch.",
+   "Ziehe am Ende der Bewegung die Schulterblätter zusammen.",
+   "Senke die Gewichte kontrolliert zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Tieni un manubrio per mano e piegati in avanti dai fianchi, con la schiena dritta.",
+   "Tira i pesi verso il viso, tenendo i gomiti alti.",
+   "Avvicina le scapole alla fine del movimento.",
+   "Riporta i pesi alla posizione di partenza con controllo."
+  ],
+  "pt": [
+   "Segure um halter em cada mão e incline o tronco para a frente a partir do quadril, com as costas retas.",
+   "Puxe os pesos em direção ao rosto, mantendo os cotovelos altos.",
+   "Junte as escápulas no final do movimento.",
+   "Baixe os pesos de volta à posição inicial com controle."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves using dumbbells to perform a bent over face pull, which targets the upper back and shoulders. The movement involves pulling the weights towards the face while keeping the elbows high and squeezing the shoulder blades together.",
+  "es": "Este ejercicio consiste en usar mancuernas para realizar un face pull inclinado, que trabaja la parte alta de la espalda y los hombros. El movimiento consiste en tirar de los pesos hacia la cara manteniendo los codos altos y juntando las escápulas.",
+  "fr": "Cet exercice consiste à utiliser des haltères pour effectuer un \"face pull penché en avant\" (bent over face pull), qui cible le haut du dos et les épaules. Le mouvement implique de tirer les poids vers le visage tout en gardant les coudes hauts et en serrant les omoplates l'une contre l'autre.",
+  "de": "Bei dieser Übung verwendest du Kurzhanteln, um einen Face Pull in vorgebeugter Haltung auszuführen, der den oberen Rücken und die Schultern beansprucht. Die Bewegung besteht darin, die Gewichte in Richtung des Gesichts zu ziehen, während du die Ellbogen hoch hältst und die Schulterblätter zusammenziehst."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.8,
+   "biceps": 0.3
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.8,
+   "traps_middle": 0.8,
+   "teres_minor": 0.7,
+   "rhomboids": 0.6,
+   "traps_lower": 0.5,
+   "traps_upper": 0.4,
+   "biceps_brachii": 0.3,
+   "brachialis": 0.3,
+   "delt_side": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "upper_back"
+   ],
+   "secondary": [
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "face pull"
+ },
+ "similar": [
+  "wger-1725",
+  "wger-81",
+  "wger-1098",
+  "wger-84",
+  "wger-1186",
+  "wger-828"
+ ],
+ "alternatives": [
+  "wger-475",
+  "wger-959",
+  "wger-83",
+  "wger-1732",
+  "everkinetic-383"
+ ],
+ "images": {
+  "width": 562,
+  "height": 628,
+  "thumb": "images/wger-1639/thumb.webp",
+  "card": "images/wger-1639/card.webp",
+  "start": "images/wger-1639/start.webp",
+  "end": "images/wger-1639/end.webp",
+  "between": [
+   "images/wger-1639/between-1.webp",
+   "images/wger-1639/between-2.webp",
+   "images/wger-1639/between-3.webp",
+   "images/wger-1639/between-4.webp",
+   "images/wger-1639/between-5.webp"
+  ],
+  "animation": "images/wger-1639/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1639",
+  "uuid": "51ab6376-eb3e-42dc-ad48-46166c94adac",
+  "url": "https://wger.de/en/exercise/1639/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1639/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1639/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "id": "everkinetic-340",
+ "name": {
+  "en": "Push Ups",
+  "es": "Flexiones",
+  "fr": "Pompes",
+  "de": "Liegestütze",
+  "it": "Flessioni",
+  "pt": "Flexões de braço"
+ },
+ "steps": {
+  "en": [
+   "Lie face down on the floor or a mat, feet together and curled so you rest on the balls of your feet, hands shoulder-width apart on either side of your chest.",
+   "Draw your abs in. Inhale as you push your body up until your arms are straight.",
+   "Keep your head and neck level with your body, without looking up or down, and do not let your back rise or fall.",
+   "Exhale as you lower your body back towards the ground, then repeat."
+  ],
+  "es": [
+   "Túmbate boca abajo en el suelo o en una esterilla, con los pies juntos y apoyados en las puntas, y las manos a la anchura de los hombros a cada lado del pecho.",
+   "Mete el abdomen. Inspira mientras empujas el cuerpo hacia arriba hasta estirar los brazos.",
+   "Mantén la cabeza y el cuello alineados con el cuerpo, sin mirar hacia arriba ni hacia abajo, y no dejes que la espalda suba ni baje.",
+   "Espira mientras bajas el cuerpo de nuevo hacia el suelo y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre au sol ou sur un tapis, les pieds joints en appui sur la pointe, les mains à la largeur des épaules de chaque côté de la poitrine.",
+   "Rentre les abdominaux. Inspire en poussant le corps vers le haut jusqu'à tendre les bras.",
+   "Garde la tête et la nuque dans le prolongement du corps, sans regarder vers le haut ni vers le bas, et ne laisse pas le dos monter ou descendre.",
+   "Expire en redescendant le corps vers le sol, puis recommence."
+  ],
+  "de": [
+   "Lege dich bäuchlings auf den Boden oder eine Matte, die Füße zusammen und aufgestellt, sodass du auf den Fußballen ruhst, die Hände schulterbreit zu beiden Seiten der Brust.",
+   "Ziehe den Bauch ein. Atme ein und drücke den Körper nach oben, bis die Arme gestreckt sind.",
+   "Halte Kopf und Nacken in Verlängerung des Körpers, schau weder nach oben noch nach unten, und lass den Rücken weder hoch- noch durchhängen.",
+   "Atme aus und senke den Körper zurück Richtung Boden, dann wiederhole die Bewegung."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù sul pavimento o su un tappetino, con i piedi uniti e appoggiati sulle punte, e le mani alla larghezza delle spalle ai lati del petto.",
+   "Contrai l'addome. Inspira mentre spingi il corpo verso l'alto fino a distendere le braccia.",
+   "Mantieni testa e collo in linea con il corpo, senza guardare né in alto né in basso, e non lasciare che la schiena si alzi o si abbassi.",
+   "Espira mentre abbassi il corpo di nuovo verso il pavimento, poi ripeti."
+  ],
+  "pt": [
+   "Deite-se de bruços no chão ou em um tapete, com os pés juntos apoiados nas pontas e as mãos na largura dos ombros, uma de cada lado do peito.",
+   "Contraia o abdômen. Inspire enquanto empurra o corpo para cima até esticar os braços.",
+   "Mantenha a cabeça e o pescoço alinhados com o corpo, sem olhar para cima nem para baixo, e não deixe as costas subirem nem descerem.",
+   "Expire enquanto abaixa o corpo de volta em direção ao chão e repita."
+  ]
+ },
+ "description": {
+  "en": "Start with a basic push up, lay face down on the floor, or a mat; with your feet together curled slightly so you rise onto the ball of your feet. Place you hands shoulder width apart on the either side of your chest. Draw your abs in. Inhale as you raise your body up till your arms are straight. Keep your head and neck level with your body (don’t look up or down) and don’t allow your back to rise or fall. Exhale out as you lower your body back to the ground. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs",
+   "biceps",
+   "obliques",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push-up"
+ },
+ "similar": [
+  "wger-1982",
+  "wger-1983",
+  "wger-1902",
+  "wger-1551",
+  "everkinetic-337",
+  "wger-1554",
+  "wger-1112"
+ ],
+ "alternatives": [
+  "wger-75",
+  "wger-73",
+  "wger-538",
+  "wger-537",
+  "everkinetic-362",
+  "everkinetic-358"
+ ],
+ "images": {
+  "width": 634,
+  "height": 423,
+  "thumb": "images/everkinetic-340/thumb.webp",
+  "card": "images/everkinetic-340/card.webp",
+  "start": "images/everkinetic-340/start.webp",
+  "end": "images/everkinetic-340/end.webp",
+  "between": [
+   "images/everkinetic-340/between-1.webp",
+   "images/everkinetic-340/between-2.webp",
+   "images/everkinetic-340/between-3.webp",
+   "images/everkinetic-340/between-4.webp",
+   "images/everkinetic-340/between-5.webp"
+  ],
+  "animation": "images/everkinetic-340/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "340",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

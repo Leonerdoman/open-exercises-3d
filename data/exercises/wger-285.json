@@ -1,0 +1,318 @@
+{
+ "id": "wger-285",
+ "name": {
+  "en": "High Knee Jumps",
+  "es": "Saltos al Pecho",
+  "fr": "Sauts genoux hauts",
+  "de": "Hohe Knie-Sprünge",
+  "it": "Salti con ginocchia al petto",
+  "pt": "Saltos com joelhos ao peito"
+ },
+ "steps": {
+  "en": [
+   "Start with your legs slightly wider than shoulder-width apart.",
+   "Drop into a bodyweight squat.",
+   "As you reach the bottom of the squat, explode upwards into a jump and tuck your knees into your chest in mid-air, staying tucked until the top of the jump.",
+   "Land on both feet with your knees not locked, to avoid excess strain on your joints, and move into the next repetition as quickly as you can while staying in control."
+  ],
+  "es": [
+   "Empieza con las piernas algo más separadas que la anchura de los hombros.",
+   "Baja a una sentadilla con el peso del cuerpo.",
+   "Al llegar al fondo de la sentadilla, salta con fuerza hacia arriba y lleva las rodillas al pecho en el aire, manteniéndolas recogidas hasta el punto más alto del salto.",
+   "Aterriza sobre ambos pies con las rodillas sin bloquear, para evitar una carga excesiva en las articulaciones, y pasa a la siguiente repetición lo más rápido posible sin perder el control."
+  ],
+  "fr": [
+   "Commence les jambes un peu plus écartées que la largeur des épaules.",
+   "Descends en squat au poids du corps.",
+   "Une fois en bas du squat, explose vers le haut en sautant et ramène les genoux contre la poitrine en l'air, en restant groupé jusqu'au sommet du saut.",
+   "Réceptionne-toi sur les deux pieds, genoux non verrouillés, pour éviter de trop solliciter les articulations, et enchaîne la répétition suivante le plus vite possible tout en gardant le contrôle."
+  ],
+  "de": [
+   "Beginne mit etwas mehr als schulterbreit auseinanderstehenden Beinen.",
+   "Gehe in eine Kniebeuge mit dem eigenen Körpergewicht.",
+   "Springe am tiefsten Punkt der Kniebeuge explosiv nach oben und ziehe in der Luft die Knie zur Brust, bis zum höchsten Punkt des Sprungs bleibst du gehockt.",
+   "Lande auf beiden Füßen mit nicht durchgedrückten Knien, um die Gelenke nicht zu stark zu belasten, und gehe so schnell wie möglich, aber kontrolliert, in die nächste Wiederholung."
+  ],
+  "it": [
+   "Parti con le gambe un po' più larghe delle spalle.",
+   "Scendi in uno squat a corpo libero.",
+   "Quando arrivi in fondo allo squat, esplodi verso l'alto in un salto e porta le ginocchia al petto a mezz'aria, restando raccolto fino al punto più alto del salto.",
+   "Atterra su entrambi i piedi con le ginocchia non bloccate, per evitare eccessivo stress alle articolazioni, e passa alla ripetizione successiva il più rapidamente possibile ma con controllo."
+  ],
+  "pt": [
+   "Comece com as pernas um pouco mais afastadas do que a largura dos ombros.",
+   "Desça em um agachamento com o peso do corpo.",
+   "Ao chegar ao fundo do agachamento, salte com força para cima e leve os joelhos ao peito no ar, mantendo-os recolhidos até o ponto mais alto do salto.",
+   "Aterrisse sobre os dois pés com os joelhos sem travar, para evitar sobrecarga nas articulações, e passe para a próxima repetição o mais rápido possível, mantendo o controle."
+  ]
+ },
+ "description": {
+  "en": "Start with legs slightly wider than shoulder width\nDrop into a bodyweight squat\nAs you hit the bottom of the squat, explode upwards into a jump while simultaneously tucking your knees into your chest midflight. Remain tucked until the apex of your jump.\nLand on both feet, making sure your knees are not locked so as to avoid excessive strain upon your joints. Collect yourself into the next rep as quickly but under control as possible.",
+  "es": "Este es un ejercicio pliométrico de alta intensidad diseñado para desarrollar la máxima potencia y explosividad en el tren inferior.\nInstrucciones\nCarga: De pie, con los pies al ancho de los hombros, baja rápidamente a una media sentadilla para tomar impulso.\nExplosión: Desde el fondo de la sentadilla, salta verticalmente con la mayor fuerza posible. En el punto más alto del salto, lleva las rodillas hacia el pecho (en una posición agrupada o \"tuck\").\nAterrizaje: Aterriza de forma suave sobre la parte delantera de los pies, flexionando inmediatamente las rodillas y la cadera para absorber el impacto. Desde ahí, puedes encadenar la siguiente repetición.",
+  "fr": "Commencez avec les jambes légèrement plus écartées que la largeur des épaules\nDescendez en squat au poids du corps\nArrivé au point bas du squat, propulsez-vous explosivement vers le haut en sautant tout en ramenant simultanément les genoux vers la poitrine en plein vol. Gardez les genoux ramenés jusqu'au sommet de votre saut.\nRéceptionnez-vous sur les deux pieds, en veillant à ne pas verrouiller les genoux afin d'éviter une tension excessive sur vos articulations. Enchaînez sur la répétition suivante aussi rapidement que possible, mais toujours avec contrôle.",
+  "de": "Beginne mit den Beinen etwas weiter als schulterbreit\nSenke dich in eine Kniebeuge mit dem eigenen Körpergewicht ab\nWenn du den tiefsten Punkt der Kniebeuge erreichst, explodiere nach oben in einen Sprung und ziehe gleichzeitig die Knie in der Luft zur Brust. Bleib in dieser angehockten Position bis zum höchsten Punkt deines Sprungs.\nLande auf beiden Füßen und achte darauf, dass deine Knie nicht durchgedrückt sind, um eine übermäßige Belastung deiner Gelenke zu vermeiden. Sammle dich so schnell wie möglich, aber kontrolliert, für die nächste Wiederholung."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "calves",
+   "abs",
+   "adductors",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "calves": 0.8,
+   "abs": 0.4,
+   "adductors": 0.4,
+   "hamstrings": 0.4
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "gastrocnemius": 0.8,
+   "soleus": 0.7,
+   "iliopsoas": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_magnus": 0.4,
+   "biceps_femoris": 0.4,
+   "rectus_lower": 0.4,
+   "rectus_upper": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "calves",
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "obliques",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "tuck jump"
+ },
+ "similar": [
+  "wger-371",
+  "wger-1950",
+  "wger-1285"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-285/thumb.webp",
+  "card": "images/wger-285/card.webp",
+  "start": "images/wger-285/start.webp",
+  "end": "images/wger-285/end.webp",
+  "animation": "images/wger-285/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "285",
+  "uuid": "3edbb63e-f326-4bd0-8af3-2d5deabb864f",
+  "url": "https://wger.de/en/exercise/285/view/",
+  "author": "nate303303 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nate303303 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/285/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nate303303 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/285/view/"
+    }
+   }
+  }
+ }
+}

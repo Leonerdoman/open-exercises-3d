@@ -1,0 +1,264 @@
+{
+ "id": "wger-1223",
+ "name": {
+  "en": "Claps over the head",
+  "es": "Palmadas sobre la cabeza",
+  "fr": "Claquements de mains au-dessus de la tête",
+  "de": "Klatschen über dem Kopf",
+  "it": "Battito di mani sopra la testa",
+  "pt": "Palmas acima da cabeça"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart.",
+   "Raise your arms and clap your hands together over your head.",
+   "Lower your arms and repeat."
+  ],
+  "es": [
+   "Colócate de pie con los pies a la anchura de los hombros.",
+   "Levanta los brazos y junta las palmas en un aplauso sobre la cabeza.",
+   "Baja los brazos y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à la largeur des épaules.",
+   "Lève les bras et frappe des mains au-dessus de la tête.",
+   "Redescends les bras et recommence."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin.",
+   "Hebe die Arme und klatsche über dem Kopf in die Hände.",
+   "Senke die Arme und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza delle spalle.",
+   "Solleva le braccia e batti le mani sopra la testa.",
+   "Abbassa le braccia e ripeti."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros.",
+   "Levante os braços e bata palmas acima da cabeça.",
+   "Abaixe os braços e repita."
+  ]
+ },
+ "description": {
+  "en": "Stand with your feet shoulder width apart. Raise your arms and clap over your head"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [
+  "wger-916",
+  "wger-915",
+  "wger-348",
+  "wger-256",
+  "wger-1893"
+ ],
+ "alternatives": [
+  "everkinetic-143",
+  "wger-572",
+  "wger-571",
+  "wger-567",
+  "wger-566",
+  "wger-349"
+ ],
+ "images": {
+  "width": 502,
+  "height": 615,
+  "thumb": "images/wger-1223/thumb.webp",
+  "card": "images/wger-1223/card.webp",
+  "start": "images/wger-1223/start.webp",
+  "end": "images/wger-1223/end.webp",
+  "animation": "images/wger-1223/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1223",
+  "uuid": "ecf9c0e2-a1d0-4e6e-90e9-5c029e98f2c9",
+  "url": "https://wger.de/en/exercise/1223/view/",
+  "author": "Lynn_McIntyre (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1223/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Lynn_McIntyre (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1223/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Lynn_McIntyre (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1223/view/"
+    }
+   }
+  }
+ }
+}

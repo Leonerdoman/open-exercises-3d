@@ -1,0 +1,289 @@
+{
+ "id": "everkinetic-906",
+ "name": {
+  "en": "Thigh Adductor",
+  "es": "Máquina de aductores",
+  "fr": "Machine à adducteurs",
+  "de": "Adduktorenmaschine",
+  "it": "Macchina per adduttori",
+  "pt": "Cadeira adutora"
+ },
+ "steps": {
+  "en": [
+   "Sit on the machine with your knees against the pads.",
+   "Draw your abs in and bring your thighs together.",
+   "Slowly return to the starting position and repeat."
+  ],
+  "es": [
+   "Siéntate en la máquina con las rodillas contra los apoyos.",
+   "Mete el abdomen y junta los muslos.",
+   "Vuelve despacio a la posición inicial y repite."
+  ],
+  "fr": [
+   "Assieds-toi sur la machine, les genoux contre les coussinets.",
+   "Rentre les abdominaux et rapproche les cuisses l'une de l'autre.",
+   "Reviens lentement à la position de départ et recommence."
+  ],
+  "de": [
+   "Setz dich an die Maschine, die Knie liegen an den Polstern.",
+   "Ziehe den Bauch ein und führe die Oberschenkel zusammen.",
+   "Kehre langsam in die Ausgangsposition zurück und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Siediti sulla macchina con le ginocchia contro i cuscinetti.",
+   "Contrai l'addome e porta le cosce una verso l'altra.",
+   "Torna lentamente alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Sente-se na máquina com os joelhos contra as almofadas.",
+   "Contraia o abdômen e junte as coxas.",
+   "Volte devagar à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Sit on the machine and place your knees against the pads. Draw your abs in and “adduct” or move your thighs together. Slowly return to the starting position and repeat. Note: Maintain the same level of resistance throughout this exercise for best results."
+ },
+ "muscles": {
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "groups": {
+   "adductors": 1,
+   "glutes": 0.2
+  },
+  "shares": {
+   "adductor_longus": 1,
+   "adductor_magnus": 1,
+   "adductor_brevis": 0.9,
+   "gracilis": 0.8,
+   "pectineus": 0.7,
+   "glute_max": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hip_adductor",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip adduction"
+ },
+ "similar": [
+  "everkinetic-905",
+  "everkinetic-896",
+  "everkinetic-895",
+  "everkinetic-894",
+  "everkinetic-870",
+  "everkinetic-888",
+  "everkinetic-885",
+  "everkinetic-883"
+ ],
+ "alternatives": [
+  "everkinetic-882",
+  "everkinetic-485",
+  "everkinetic-908",
+  "everkinetic-902",
+  "everkinetic-890",
+  "everkinetic-889"
+ ],
+ "images": {
+  "width": 484,
+  "height": 606,
+  "thumb": "images/everkinetic-906/thumb.webp",
+  "card": "images/everkinetic-906/card.webp",
+  "start": "images/everkinetic-906/start.webp",
+  "end": "images/everkinetic-906/end.webp",
+  "between": [
+   "images/everkinetic-906/between-1.webp",
+   "images/everkinetic-906/between-2.webp",
+   "images/everkinetic-906/between-3.webp",
+   "images/everkinetic-906/between-4.webp",
+   "images/everkinetic-906/between-5.webp"
+  ],
+  "animation": "images/everkinetic-906/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "906",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

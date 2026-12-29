@@ -1,0 +1,378 @@
+{
+ "id": "wger-1089",
+ "name": {
+  "en": "Medicine ball twist",
+  "es": "Abdominales rusas",
+  "fr": "Rotation avec ballon médicinal",
+  "de": "Medizinball-Drehung",
+  "it": "Russian twist con palla medica",
+  "pt": "Rotação com bola medicinal"
+ },
+ "steps": {
+  "en": [
+   "Sit with your knees bent and lean your torso back, keeping your back straight.",
+   "Lift your feet off the floor if you can, or keep them down if it is hard.",
+   "Breathe out and rotate your torso to one side, taking your hands or the ball to your side.",
+   "Breathe in, come back to the centre and rotate to the other side. Turn the torso, not just the arms."
+  ],
+  "es": [
+   "Siéntate con las rodillas dobladas y inclina el tronco hacia atrás, con la espalda recta.",
+   "Levanta los pies del suelo si puedes, o déjalos apoyados si te cuesta.",
+   "Suelta el aire y gira el tronco hacia un lado, llevando las manos o el balón al costado.",
+   "Coge aire, vuelve al centro y gira hacia el otro lado. Mueve el tronco, no solo los brazos."
+  ],
+  "fr": [
+   "Assieds-toi, les genoux fléchis, et penche le buste en arrière en gardant le dos plat.",
+   "Décolle les pieds du sol si tu peux, ou garde-les au sol si c'est difficile.",
+   "Expire et tourne le buste d'un côté, en amenant les mains ou le ballon sur ton côté.",
+   "Inspire, reviens au centre et tourne de l'autre côté. Tourne le buste, pas seulement les bras."
+  ],
+  "de": [
+   "Setze dich mit gebeugten Knien hin und lehne den Oberkörper zurück, den Rücken dabei gerade.",
+   "Hebe die Füße vom Boden ab, wenn du kannst, oder lass sie unten, wenn es zu schwer ist.",
+   "Atme aus und drehe den Oberkörper zu einer Seite, dabei führst du Hände oder Ball an deine Seite.",
+   "Atme ein, komme zurück zur Mitte und drehe dich zur anderen Seite. Drehe den Oberkörper, nicht nur die Arme."
+  ],
+  "it": [
+   "Siediti con le ginocchia flesse e inclina il busto all'indietro, mantenendo la schiena dritta.",
+   "Solleva i piedi da terra se riesci, oppure tienili appoggiati se è difficile.",
+   "Espira e ruota il busto da un lato, portando le mani o la palla al fianco.",
+   "Inspira, torna al centro e ruota dall'altro lato. Ruota il busto, non solo le braccia."
+  ],
+  "pt": [
+   "Sente-se com os joelhos flexionados e incline o tronco para trás, mantendo as costas retas.",
+   "Tire os pés do chão se conseguir, ou mantenha-os no chão se for difícil.",
+   "Expire e gire o tronco para um lado, levando as mãos ou a bola para o seu lado.",
+   "Inspire, volte ao centro e gire para o outro lado. Gire o tronco, não apenas os braços."
+  ]
+ },
+ "description": {
+  "en": "In a seated position, the torso is rotated from side to side without forcing, approaching the knees and making the ball touch the ground from time to time",
+  "es": "sentado en el suelo agarramos la pesa rusa, flexionamos las piernas y las separamos del suelo. Ahora llevaremos a un lado y otro la pesa",
+  "fr": "En position assise, le buste pivote d'un côté à l'autre sans forcer, en s'approchant des genoux et en faisant toucher le sol au ballon de temps en temps.",
+  "de": "In sitzender Position wird der Oberkörper ohne Zwang von einer Seite zur anderen gedreht, du näherst dich dabei den Knien und lässt den Ball von Zeit zu Zeit den Boden berühren.",
+  "it": "a sit-up completo, si ruota il busto da un lato all'altro senza forzare, avvicinandosi alle ginocchia e facendo toccare la palla a terra di volta in volta."
+ },
+ "aliases": {
+  "es": [
+   "Abdominales sovieticas"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Exercise can also be performed without a medicine ball"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Siéntate en una esterilla. Si usas un balón o disco, cógelo con las dos manos pegado al pecho.",
+   "feel": "En los laterales del abdomen.",
+   "mistakes": [
+    "Girar solo los brazos sin mover el tronco.",
+    "Redondear la espalda.",
+    "Ir muy rápido y con tirones."
+   ],
+   "safety": "Mantén la espalda recta; si notas la zona lumbar, apoya los pies en el suelo."
+  },
+  "en": {
+   "setup": "Sit on a mat. If you use a ball or a plate, hold it with both hands close to your chest.",
+   "feel": "In the sides of your abdomen.",
+   "mistakes": [
+    "Moving only the arms without turning the torso.",
+    "Rounding your back.",
+    "Going too fast with jerks."
+   ],
+   "safety": "Keep your back straight; if your lower back complains, keep your feet on the floor."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "quads",
+   "lower_back"
+  ],
+  "groups": {
+   "obliques": 1,
+   "abs": 0.6,
+   "quads": 0.3,
+   "lower_back": 0.2
+  },
+  "shares": {
+   "external_oblique": 1,
+   "internal_oblique": 1,
+   "rectus_lower": 0.6,
+   "rectus_upper": 0.6,
+   "transversus_abdominis": 0.5,
+   "iliopsoas": 0.3,
+   "erector_spinae": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques",
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "ball"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rotation"
+ },
+ "similar": [
+  "wger-297",
+  "wger-235",
+  "wger-1193",
+  "wger-978",
+  "wger-580"
+ ],
+ "alternatives": [
+  "wger-1479",
+  "wger-458"
+ ],
+ "images": {
+  "width": 611,
+  "height": 475,
+  "thumb": "images/wger-1089/thumb.webp",
+  "card": "images/wger-1089/card.webp",
+  "start": "images/wger-1089/start.webp",
+  "end": "images/wger-1089/end.webp",
+  "between": [
+   "images/wger-1089/between-1.webp",
+   "images/wger-1089/between-2.webp",
+   "images/wger-1089/between-3.webp",
+   "images/wger-1089/between-4.webp",
+   "images/wger-1089/between-5.webp"
+  ],
+  "animation": "images/wger-1089/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1089",
+  "uuid": "66c7eb38-77b5-4d2f-810f-cddd8d97d5a3",
+  "url": "https://wger.de/en/exercise/1089/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1089/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1089/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "aliases": {
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1089/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

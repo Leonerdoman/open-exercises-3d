@@ -1,0 +1,382 @@
+{
+ "id": "wger-1621",
+ "name": {
+  "en": "Unilateral Cable row",
+  "es": "Remo unilateral en polea",
+  "fr": "Rowing unilatéral à la poulie",
+  "de": "Einarmiges Rudern am Kabelzug",
+  "it": "Rematore unilaterale ai cavi",
+  "pt": "Remada unilateral na polia"
+ },
+ "steps": {
+  "en": [
+   "Sit on the bench with your feet firm and your torso leaning forward.",
+   "Hold the handle with one hand, arm straight.",
+   "Breathe out and pull your elbow back, close to your side.",
+   "Squeeze your back for a second.",
+   "Breathe in and straighten the arm slowly to feel the lat stretch."
+  ],
+  "es": [
+   "Siéntate en el banco con los pies firmes y el tronco inclinado hacia delante.",
+   "Agarra el asa con una mano y el brazo estirado.",
+   "Suelta el aire y tira del codo hacia atrás, pegado al costado.",
+   "Aprieta la espalda un segundo.",
+   "Coge aire y estira el brazo despacio para notar el estiramiento del dorsal."
+  ],
+  "fr": [
+   "Assieds-toi sur le banc, les pieds bien stables et le buste penché vers l'avant.",
+   "Tiens la poignée d'une main, le bras tendu.",
+   "Expire et tire le coude vers l'arrière, près de ton flanc.",
+   "Contracte le dos pendant une seconde.",
+   "Inspire et tends lentement le bras pour sentir l'étirement du grand dorsal."
+  ],
+  "de": [
+   "Setze dich auf die Bank, die Füße stehen fest und der Oberkörper ist nach vorn geneigt.",
+   "Halte den Griff mit einer Hand, der Arm ist gestreckt.",
+   "Atme aus und ziehe den Ellbogen nach hinten, nah an die Körperseite.",
+   "Spanne den Rücken eine Sekunde lang an.",
+   "Atme ein und strecke den Arm langsam, um die Dehnung im Latissimus zu spüren."
+  ],
+  "it": [
+   "Siediti sulla panca con i piedi saldi e il busto inclinato in avanti.",
+   "Tieni la maniglia con una mano, con il braccio teso.",
+   "Espira e tira indietro il gomito, vicino al fianco.",
+   "Contrai la schiena per un secondo.",
+   "Inspira e distendi lentamente il braccio per sentire lo stiramento del gran dorsale."
+  ],
+  "pt": [
+   "Sente-se no banco com os pés firmes e o tronco inclinado para a frente.",
+   "Segure o puxador com uma mão, com o braço estendido.",
+   "Expire e puxe o cotovelo para trás, junto à lateral do corpo.",
+   "Contraia as costas por um segundo.",
+   "Inspire e estenda o braço devagar para sentir o alongamento do grande dorsal."
+  ]
+ },
+ "description": {
+  "en": "Put a vertical seated bench in front of the cable row machine.position it so that you can focus on one side, and then do slow pulls focusing on the lateral muscles and ensuring tention in those muscles when in a stretched position.",
+  "es": "Coloca un banco vertical frente a la máquina de remo en polea. Posiciónalo de manera que puedas concentrarte en un solo lado y luego realiza tracciones lentas, enfocándote en los músculos laterales y asegurando la tensión en esos músculos cuando estés en posición estirada.",
+  "fr": "Placez un banc à dossier vertical devant la machine de rowing à la poulie. Positionnez-le de manière à pouvoir vous concentrer sur un seul côté, puis effectuez des tirages lents en vous concentrant sur les muscles latéraux et en veillant à maintenir la tension dans ces muscles en position étirée.",
+  "de": "Stelle eine senkrechte Sitzbank vor die Kabelzug-Rudermaschine. Positioniere sie so, dass du dich auf eine Seite konzentrieren kannst, und führe dann langsame Züge aus, wobei du dich auf die seitliche Muskulatur konzentrierst und in der gedehnten Position für Spannung in diesen Muskeln sorgst."
+ },
+ "aliases": {
+  "en": [
+   "Single-arm cable row"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un banco frente a la polea baja y siéntate en él mirando a la polea, con un asa individual. Elige la altura para que el brazo quede estirado al frente.",
+   "feel": "Notarás el trabajo en la espalda del lado que tira, sobre todo el dorsal.",
+   "mistakes": [
+    "Girar el tronco al tirar",
+    "Tirar solo con el brazo",
+    "Redondear la espalda"
+   ],
+   "safety": "Mantén la espalda larga y recta; apoya la otra mano si hace falta."
+  },
+  "en": {
+   "setup": "Place a bench facing the low pulley and sit on it facing the pulley, with a single handle. Choose a height so your arm is stretched out in front of you.",
+   "feel": "You should feel it in the back on the pulling side, mostly the lat.",
+   "mistakes": [
+    "Twisting the torso while pulling",
+    "Pulling with the arm only",
+    "Rounding the back"
+   ],
+   "safety": "Keep your back long and straight; rest the other hand if you need to."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms",
+   "obliques"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5,
+   "obliques": 0.3
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "external_oblique": 0.3,
+   "finger_flexors": 0.3,
+   "internal_oblique": 0.3,
+   "traps_upper": 0.3,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back",
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "one-arm cable row"
+ },
+ "similar": [
+  "wger-1137",
+  "wger-1143",
+  "wger-1136",
+  "wger-1637",
+  "wger-1634",
+  "wger-1635",
+  "wger-1726",
+  "wger-1117"
+ ],
+ "alternatives": [
+  "wger-81",
+  "wger-1695",
+  "wger-1098",
+  "wger-184"
+ ],
+ "images": {
+  "width": 617,
+  "height": 429,
+  "thumb": "images/wger-1621/thumb.webp",
+  "card": "images/wger-1621/card.webp",
+  "start": "images/wger-1621/start.webp",
+  "end": "images/wger-1621/end.webp",
+  "between": [
+   "images/wger-1621/between-1.webp",
+   "images/wger-1621/between-2.webp",
+   "images/wger-1621/between-3.webp",
+   "images/wger-1621/between-4.webp",
+   "images/wger-1621/between-5.webp"
+  ],
+  "animation": "images/wger-1621/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1621",
+  "uuid": "c1a9297d-6786-45dc-9047-5539fb61db9c",
+  "url": "https://wger.de/en/exercise/1621/view/",
+  "author": "Rottekongen (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rottekongen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1621/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Rottekongen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1621/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Rottekongen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1621/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "id": "wger-1377",
+ "name": {
+  "en": "Torso Twist",
+  "es": "Giro de torso",
+  "fr": "Rotation du torse",
+  "de": "Rumpfdrehung",
+  "it": "Torsione del busto",
+  "pt": "Torção de tronco"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with your feet and hips stable.",
+   "Twist your torso to one side.",
+   "Return to the center and twist to the other side.",
+   "Continue alternating sides."
+  ],
+  "es": [
+   "Ponte de pie y erguido, con los pies y las caderas estables.",
+   "Gira el torso hacia un lado.",
+   "Vuelve al centro y gira hacia el otro lado.",
+   "Sigue alternando los lados."
+  ],
+  "fr": [
+   "Tiens-toi debout, bien grand, les pieds et les hanches stables.",
+   "Tourne le buste d'un côté.",
+   "Reviens au centre et tourne de l'autre côté.",
+   "Continue en alternant les côtés."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, Füße und Hüfte bleiben stabil.",
+   "Drehe den Oberkörper zu einer Seite.",
+   "Komme zurück zur Mitte und drehe dich zur anderen Seite.",
+   "Wechsle weiter die Seiten ab."
+  ],
+  "it": [
+   "Stai in piedi, ben eretto, con i piedi e le anche stabili.",
+   "Ruota il busto da un lato.",
+   "Torna al centro e ruota dall'altro lato.",
+   "Continua alternando i lati."
+  ],
+  "pt": [
+   "Fique em pé e ereto, com os pés e o quadril estáveis.",
+   "Gire o tronco para um lado.",
+   "Volte ao centro e gire para o outro lado.",
+   "Continue alternando os lados."
+  ]
+ },
+ "description": {
+  "en": "Standing Torso Twist WorkoutTarget your core and improve flexibility with this dynamic standing exercise! The Standing Torso Twist Workout involves twisting your torso while keeping your feet and hips stable, engaging your obliques, and stretching your entire upper body. This movement helps to:Strengthen core musclesIncrease flexibility in the spine and torsoImprove posture and balanceEnhance overall athletic performancePerform 3 sets of 10-15 reps, twisting to each side, to feel the benefits of this effective and efficient workout!",
+  "es": "Giro de torso de pie: ¡Trabaja tu core y mejora tu flexibilidad con este ejercicio dinámico de pie! El giro de torso de pie consiste en girar el torso mientras mantienes los pies y las caderas estables, activando los oblicuos y estirando toda la parte superior del cuerpo. Este movimiento ayuda a: fortalecer los músculos del core, aumentar la flexibilidad de la columna y el torso, mejorar la postura y el equilibrio, y potenciar el rendimiento atlético general. ¡Realiza 3 series de 10-15 repeticiones, girando hacia cada lado, para sentir los beneficios de este ejercicio eficaz y eficiente!",
+  "fr": "Exercice de rotation du torse debout. Ciblez vos abdominaux et améliorez votre souplesse avec cet exercice dynamique debout ! L'exercice de rotation du torse debout consiste à faire pivoter votre torse tout en gardant les pieds et les hanches stables, en sollicitant vos obliques et en étirant l'ensemble du haut de votre corps. Ce mouvement permet de : renforcer la sangle abdominale ; augmenter la souplesse de la colonne vertébrale et du torse ; améliorer la posture et l'équilibre ; améliorer les performances athlétiques globales. Réalisez 3 séries de 10 à 15 répétitions, en pivotant de chaque côté, pour ressentir les bienfaits de cet exercice efficace et complet !",
+  "de": "Rumpfdrehung im Stehen: Beanspruche deinen Rumpf und verbessere deine Beweglichkeit mit dieser dynamischen Übung im Stehen! Bei der Rumpfdrehung im Stehen drehst du deinen Oberkörper, während du Füße und Hüfte stabil hältst, deine schrägen Bauchmuskeln anspannst und deinen gesamten Oberkörper dehnst. Diese Bewegung hilft dabei: die Rumpfmuskulatur zu kräftigen, die Beweglichkeit von Wirbelsäule und Oberkörper zu erhöhen, die Haltung und das Gleichgewicht zu verbessern und die allgemeine sportliche Leistung zu steigern. Führe 3 Sätze mit je 10-15 Wiederholungen aus, indem du dich zu jeder Seite drehst, um die Vorteile dieser wirksamen und effizienten Übung zu spüren!"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-976"
+ ],
+ "alternatives": [
+  "wger-978",
+  "wger-979",
+  "everkinetic-1042",
+  "everkinetic-1040"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1377/thumb.webp",
+  "card": "images/wger-1377/card.webp",
+  "start": "images/wger-1377/start.webp",
+  "end": "images/wger-1377/end.webp",
+  "between": [
+   "images/wger-1377/between-1.webp",
+   "images/wger-1377/between-2.webp",
+   "images/wger-1377/between-3.webp",
+   "images/wger-1377/between-4.webp",
+   "images/wger-1377/between-5.webp"
+  ],
+  "animation": "images/wger-1377/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1377",
+  "uuid": "56a03260-2901-4b28-bd41-a030185f985a",
+  "url": "https://wger.de/en/exercise/1377/view/",
+  "author": "brucem (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "brucem (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1377/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "brucem (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1377/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "id": "wger-979",
+ "name": {
+  "en": "Leg raises pull up bar",
+  "es": "Elevaciones de Piernas en Barra",
+  "fr": "Relevés de jambes à la barre",
+  "de": "Beinheben an der Klimmzugstange",
+  "it": "Addominali alla sbarra a gambe distese",
+  "pt": "Elevação de pernas na barra"
+ },
+ "steps": {
+  "en": [
+   "Hang from the bar with your arms straight and your body still.",
+   "Tighten your abs and do not swing.",
+   "Breathe out and raise your straight legs until they make 90 degrees with your torso.",
+   "Hold for a second at the top.",
+   "Breathe in and lower your legs slowly, without swinging."
+  ],
+  "es": [
+   "Cuélgate de la barra con los brazos estirados y el cuerpo quieto.",
+   "Aprieta el abdomen y no te balancees.",
+   "Suelta el aire y sube las piernas estiradas hasta formar 90 grados con el tronco.",
+   "Aguanta un segundo arriba.",
+   "Coge aire y baja las piernas despacio, sin balancear."
+  ],
+  "fr": [
+   "Suspends-toi à la barre, les bras tendus et le corps immobile.",
+   "Contracte les abdominaux et ne te balance pas.",
+   "Expire et monte les jambes tendues jusqu'à former 90 degrés avec le buste.",
+   "Maintiens la position une seconde en haut.",
+   "Inspire et redescends lentement les jambes, sans te balancer."
+  ],
+  "de": [
+   "Hänge dich mit gestreckten Armen an die Stange und halte den Körper ruhig.",
+   "Spanne den Bauch an und schwinge nicht.",
+   "Atme aus und hebe die gestreckten Beine, bis sie einen Winkel von 90 Grad zum Oberkörper bilden.",
+   "Halte oben eine Sekunde lang.",
+   "Atme ein und senke die Beine langsam ab, ohne zu schwingen."
+  ],
+  "it": [
+   "Appenditi alla barra con le braccia distese e il corpo fermo.",
+   "Contrai l'addome e non oscillare.",
+   "Espira e solleva le gambe tese finché formano 90 gradi con il busto.",
+   "Mantieni la posizione per un secondo in alto.",
+   "Inspira e abbassa lentamente le gambe, senza oscillare."
+  ],
+  "pt": [
+   "Pendure-se na barra com os braços estendidos e o corpo parado.",
+   "Contraia o abdômen e não balance.",
+   "Expire e levante as pernas esticadas até formarem 90 graus com o tronco.",
+   "Segure por um segundo no alto.",
+   "Inspire e abaixe as pernas devagar, sem balançar."
+  ]
+ },
+ "description": {
+  "en": "with a firm grip with both hands on the bar, raise your outstretched legs, until you reach a 90° angle with your torso.",
+  "es": "Colgado de una barra y manteniendo el cuerpo estable (sin balanceo), eleva las piernas completamente rectas hasta que formen un ángulo de 90° con tu torso. Sostén la contracción un instante y luego baja de forma lenta y controlada para maximizar el trabajo en el abdomen.",
+  "it": "Con presa salda a due mani alla sbarra, alza le gambe distese, fino a raggiungere un angolo di 90° con il busto"
+ },
+ "guide": {
+  "es": {
+   "setup": "Cuélgate de la barra con las manos algo más anchas que los hombros y los brazos estirados. Mantén el cuerpo quieto.",
+   "feel": "Notarás el trabajo en el abdomen y en la parte delantera de la cadera.",
+   "mistakes": [
+    "Balancearte para subir",
+    "Doblar las rodillas",
+    "Bajar las piernas de golpe"
+   ],
+   "safety": "Si te cuesta, empieza con elevaciones de rodillas y no arquees la zona lumbar."
+  },
+  "en": {
+   "setup": "Hang from the bar with hands slightly wider than shoulders and your arms straight. Keep your body still.",
+   "feel": "You should feel it in your abs and the front of your hips.",
+   "mistakes": [
+    "Swinging to get up",
+    "Bending the knees",
+    "Dropping the legs fast"
+   ],
+   "safety": "If it is hard, start with knee raises and do not arch your lower back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "quads"
+  ],
+  "secondary": [
+   "obliques",
+   "forearms",
+   "glutes",
+   "lats",
+   "adductors"
+  ],
+  "groups": {
+   "abs": 1,
+   "quads": 1,
+   "obliques": 0.7,
+   "forearms": 0.5,
+   "glutes": 0.3,
+   "lats": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "iliopsoas": 1,
+   "rectus_lower": 1,
+   "rectus_upper": 0.9,
+   "external_oblique": 0.7,
+   "internal_oblique": 0.6,
+   "rectus_femoris": 0.6,
+   "finger_flexors": 0.5,
+   "hand": 0.3,
+   "latissimus": 0.3,
+   "sartorius": 0.3,
+   "tfl": 0.3,
+   "transversus_abdominis": 0.3,
+   "wrist_flexors": 0.3,
+   "adductor_longus": 0.2,
+   "pectineus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques",
+    "quads"
+   ]
+  }
+ },
+ "equipment": [
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hanging leg raise"
+ },
+ "similar": [
+  "wger-978",
+  "wger-377",
+  "wger-167",
+  "wger-1889"
+ ],
+ "alternatives": [
+  "wger-1307",
+  "wger-580",
+  "wger-1573",
+  "wger-1105"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-979/thumb.webp",
+  "card": "images/wger-979/card.webp",
+  "start": "images/wger-979/start.webp",
+  "end": "images/wger-979/end.webp",
+  "between": [
+   "images/wger-979/between-1.webp",
+   "images/wger-979/between-2.webp",
+   "images/wger-979/between-3.webp",
+   "images/wger-979/between-4.webp",
+   "images/wger-979/between-5.webp"
+  ],
+  "animation": "images/wger-979/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "979",
+  "uuid": "b2025776-2397-4de7-a49e-296321169481",
+  "url": "https://wger.de/en/exercise/979/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/979/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/979/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/979/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "id": "wger-1378",
+ "name": {
+  "en": "Cable Lateral Raises (Single Arm)",
+  "es": "Elevaciones laterales en polea (a un brazo)",
+  "fr": "Élévations latérales à la poulie (un bras)",
+  "de": "Seitheben am Kabelzug (einarmig)",
+  "it": "Alzate laterali al cavo (un braccio)",
+  "pt": "Elevações laterais na polia (um braço)"
+ },
+ "steps": {
+  "en": [
+   "Hold the handle with your arm crossed in front of your body and a slightly bent elbow.",
+   "Keep your chest up and your feet firm.",
+   "Breathe out and raise your arm out to the side to shoulder height.",
+   "Hold for a second at the top.",
+   "Breathe in and lower slowly, without resting the weight."
+  ],
+  "es": [
+   "Agarra el asa con el brazo cruzado delante del cuerpo y el codo ligeramente flexionado.",
+   "Mantén el pecho alto y los pies firmes.",
+   "Suelta el aire y sube el brazo hacia el lado hasta la altura del hombro.",
+   "Aguanta un segundo arriba.",
+   "Coge aire y baja despacio, sin dejar el peso apoyado."
+  ],
+  "fr": [
+   "Tiens la poignée avec le bras croisé devant le corps et le coude légèrement fléchi.",
+   "Garde la poitrine haute et les pieds stables.",
+   "Expire et monte le bras sur le côté jusqu'à hauteur d'épaule.",
+   "Maintiens une seconde en haut.",
+   "Inspire et redescends lentement, sans poser la charge."
+  ],
+  "de": [
+   "Halte den Griff mit dem Arm quer vor dem Körper und leicht gebeugtem Ellbogen.",
+   "Halte die Brust oben und die Füße fest.",
+   "Atme aus und hebe den Arm seitlich bis auf Schulterhöhe.",
+   "Halte oben eine Sekunde lang.",
+   "Atme ein und senke langsam ab, ohne das Gewicht abzulegen."
+  ],
+  "it": [
+   "Tieni la maniglia con il braccio incrociato davanti al corpo e il gomito leggermente piegato.",
+   "Tieni il petto alto e i piedi saldi.",
+   "Espira e solleva il braccio di lato fino all'altezza della spalla.",
+   "Resta fermo per un secondo in alto.",
+   "Inspira e scendi lentamente, senza appoggiare il peso."
+  ],
+  "pt": [
+   "Segure o puxador com o braço cruzado à frente do corpo e o cotovelo levemente dobrado.",
+   "Mantenha o peito erguido e os pés firmes.",
+   "Expire e levante o braço para o lado até a altura do ombro.",
+   "Segure por um segundo no alto.",
+   "Inspire e desça devagar, sem apoiar o peso."
+  ]
+ },
+ "description": {
+  "en": "The single arm cable lateral raise is a variation of the lateral raise and an exercise used to build the muscles of the shoulders.\nPosition a cable at the lowest position possible and attach a single handle.\nReach across your body and grab the handle with a neutral grip.\nKeep the elbow slightly bent and pull the handle across your body and raise laterally.\nSlowly lower the handle back to the starting position under control.",
+  "es": "La elevación lateral en polea a un brazo es una variante de la elevación lateral y un ejercicio que se utiliza para desarrollar los músculos de los hombros.\nColoca una polea en la posición más baja posible y engancha un agarre individual.\nCruza el brazo por delante del cuerpo y sujeta el agarre con un agarre neutro.\nMantén el codo ligeramente flexionado y tira del agarre cruzando el cuerpo mientras elevas lateralmente.\nBaja el agarre lentamente y de forma controlada hasta la posición inicial.",
+  "fr": "L'élévation latérale à la poulie à un bras est une variante de l'élévation latérale et un exercice utilisé pour développer les muscles des épaules.\nRéglez une poulie à la position la plus basse possible et fixez-y une poignée.\nPassez le bras devant votre corps et saisissez la poignée en prise neutre.\nGardez le coude légèrement fléchi, tirez la poignée à travers votre corps et soulevez latéralement.\nAbaissez lentement la poignée pour revenir à la position de départ, de façon contrôlée.",
+  "de": "Das einarmige Seitheben am Kabelzug ist eine Variation des Seithebens und eine Übung, mit der die Schultermuskulatur aufgebaut wird.\nPositioniere ein Kabel in der niedrigstmöglichen Position und befestige einen einzelnen Griff.\nGreife mit der gegenüberliegenden Hand über deinen Körper hinweg den Griff mit neutralem Griff.\nHalte den Ellbogen leicht gebeugt und ziehe den Griff über deinen Körper, während du seitlich anhebst.\nSenke den Griff langsam und kontrolliert zurück in die Startposition."
+ },
+ "notes": {
+  "en": [
+   "Keep the abs braced and don’t arch the back at the top of the movement",
+   "Focus during the movement and don’t rely on momentum",
+   "Allow the arms to move freely but don’t lock out the elbows.",
+   "Tilt your pinkies slightly higher than your thumbs. Imagine you’re pouring out a cup of water."
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea abajo con un asa. Colócate de lado a la máquina y agarra el asa con la mano más lejana, cruzando el cuerpo.",
+   "feel": "Notarás el trabajo en el lateral del hombro.",
+   "mistakes": [
+    "Subir el brazo por encima del hombro",
+    "Balancear el cuerpo",
+    "Subir el hombro hacia la oreja"
+   ],
+   "safety": "Usa poco peso y sube solo hasta la altura del hombro."
+  },
+  "en": {
+   "setup": "Set the pulley low with a handle. Stand side-on to the machine and hold the handle with the far hand, across your body.",
+   "feel": "You should feel it in the side of your shoulder.",
+   "mistakes": [
+    "Raising the arm above shoulder height",
+    "Swinging the body",
+    "Shrugging up toward the ear"
+   ],
+   "safety": "Use light weight and raise only to shoulder height."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "chest"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.5,
+   "chest": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "supraspinatus": 0.6,
+   "traps_upper": 0.5,
+   "delt_front": 0.4,
+   "delt_rear": 0.3,
+   "serratus_anterior": 0.3,
+   "traps_middle": 0.3,
+   "levator_scapulae": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lateral raise"
+ },
+ "similar": [
+  "wger-349",
+  "everkinetic-152",
+  "wger-1745"
+ ],
+ "alternatives": [
+  "wger-348",
+  "everkinetic-164",
+  "wger-256",
+  "everkinetic-109",
+  "wger-572",
+  "wger-571"
+ ],
+ "images": {
+  "width": 612,
+  "height": 610,
+  "thumb": "images/wger-1378/thumb.webp",
+  "card": "images/wger-1378/card.webp",
+  "start": "images/wger-1378/start.webp",
+  "end": "images/wger-1378/end.webp",
+  "between": [
+   "images/wger-1378/between-1.webp",
+   "images/wger-1378/between-2.webp",
+   "images/wger-1378/between-3.webp",
+   "images/wger-1378/between-4.webp",
+   "images/wger-1378/between-5.webp"
+  ],
+  "animation": "images/wger-1378/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1378",
+  "uuid": "81942f3d-d92c-431c-b9d0-0da12918d1e4",
+  "url": "https://wger.de/en/exercise/1378/view/",
+  "author": "carlos3c (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1378/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "carlos3c (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1378/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "carlos3c (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1378/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

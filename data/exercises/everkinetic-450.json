@@ -1,0 +1,298 @@
+{
+ "id": "everkinetic-450",
+ "name": {
+  "en": "Body Leg Lifts",
+  "es": "Elevación de pierna hacia atrás de pie",
+  "fr": "Élévations de jambe vers l'arrière debout",
+  "de": "Beinheben nach hinten im Stand",
+  "it": "Sollevamenti della gamba indietro in piedi",
+  "pt": "Elevação de perna para trás em pé"
+ },
+ "steps": {
+  "en": [
+   "Stand straight next to a post or tall bench and hold it for balance, with your abs drawn in.",
+   "Raise one leg off the ground and behind you while standing on the other leg.",
+   "Slowly lower the leg and raise it again, flexing your glutes.",
+   "Finish your reps, then repeat with your other leg."
+  ],
+  "es": [
+   "Ponte de pie y recto junto a un poste o un banco alto y agárrate para mantener el equilibrio, con el abdomen contraído.",
+   "Levanta una pierna del suelo hacia atrás mientras te apoyas en la otra.",
+   "Baja la pierna despacio y vuelve a subirla, contrayendo los glúteos.",
+   "Termina las repeticiones y repite con la otra pierna."
+  ],
+  "fr": [
+   "Tiens-toi debout, le corps aligné, à côté d'un poteau ou d'un banc haut auquel tu t'agrippes pour l'équilibre, le ventre rentré.",
+   "Lève une jambe du sol vers l'arrière en restant en appui sur l'autre jambe.",
+   "Redescends lentement la jambe et relève-la, en contractant les fessiers.",
+   "Termine tes répétitions, puis recommence avec l'autre jambe."
+  ],
+  "de": [
+   "Stelle dich aufrecht neben einen Pfosten oder eine hohe Bank und halte dich zum Gleichgewicht fest, der Bauch ist angespannt.",
+   "Hebe ein Bein vom Boden nach hinten an, während du auf dem anderen Bein stehst.",
+   "Senke das Bein langsam ab und hebe es wieder an, dabei spannst du das Gesäß an.",
+   "Beende deine Wiederholungen und wiederhole dann mit dem anderen Bein."
+  ],
+  "it": [
+   "Stai in piedi, dritto, accanto a un palo o a una panca alta a cui tenerti per l'equilibrio, con l'addome in dentro.",
+   "Solleva una gamba da terra all'indietro mentre ti reggi sull'altra.",
+   "Abbassa lentamente la gamba e risollevala, contraendo i glutei.",
+   "Completa le ripetizioni, poi ripeti con l'altra gamba."
+  ],
+  "pt": [
+   "Fique em pé, com o corpo reto, ao lado de um poste ou banco alto para se apoiar e manter o equilíbrio, com o abdômen contraído.",
+   "Eleve uma perna do chão para trás enquanto se apoia na outra.",
+   "Abaixe a perna devagar e eleve-a de novo, contraindo os glúteos.",
+   "Termine as repetições e repita com a outra perna."
+  ]
+ },
+ "description": {
+  "en": "Using a post or tall weight bench for balance stand straight with your abs drawn in. Raise one off the ground and behind you while standing on the other leg. Slowly lower the leg and raise it again while flexing the gluts. Repeat with your other leg."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.6,
+   "adductors": 0.4,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.5,
+   "semitendinosus": 0.5,
+   "adductor_magnus": 0.4,
+   "glute_med": 0.4,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute kickback"
+ },
+ "similar": [
+  "everkinetic-447",
+  "wger-990",
+  "wger-1452",
+  "wger-265",
+  "wger-1859"
+ ],
+ "alternatives": [
+  "everkinetic-453",
+  "wger-1641",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "images": {
+  "width": 490,
+  "height": 612,
+  "thumb": "images/everkinetic-450/thumb.webp",
+  "card": "images/everkinetic-450/card.webp",
+  "start": "images/everkinetic-450/start.webp",
+  "end": "images/everkinetic-450/end.webp",
+  "between": [
+   "images/everkinetic-450/between-1.webp",
+   "images/everkinetic-450/between-2.webp",
+   "images/everkinetic-450/between-3.webp",
+   "images/everkinetic-450/between-4.webp",
+   "images/everkinetic-450/between-5.webp"
+  ],
+  "animation": "images/everkinetic-450/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "450",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

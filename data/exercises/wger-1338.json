@@ -1,0 +1,274 @@
+{
+ "id": "wger-1338",
+ "name": {
+  "en": "Shoulder Raise (Dumbbell)",
+  "es": "Elevación de hombros (mancuerna)",
+  "fr": "Élévation des épaules (haltère)",
+  "de": "Schulterheben (Kurzhantel)",
+  "it": "Elevazione delle spalle (manubrio)",
+  "pt": "Elevação de ombros (halter)"
+ },
+ "steps": {
+  "en": [
+   "Stand with a dumbbell in each hand at your sides and your knees slightly bent.",
+   "Keeping your arms slightly bent, raise the dumbbells out to the sides up to shoulder height, without using momentum.",
+   "Pause briefly at the top, then lower slowly in a controlled way, without overextending."
+  ],
+  "es": [
+   "De pie, con una mancuerna en cada mano a los lados y las rodillas ligeramente flexionadas.",
+   "Con los brazos ligeramente flexionados, sube las mancuernas hacia los lados hasta la altura de los hombros, sin usar impulso.",
+   "Haz una pausa breve arriba y baja despacio de forma controlada, sin hiperextender."
+  ],
+  "fr": [
+   "Tiens-toi debout, un haltère dans chaque main le long du corps, les genoux légèrement fléchis.",
+   "Les bras légèrement fléchis, monte les haltères sur les côtés jusqu'à hauteur d'épaule, sans utiliser d'élan.",
+   "Marque une brève pause en haut, puis redescends lentement de façon contrôlée, sans hyperextension."
+  ],
+  "de": [
+   "Stelle dich hin, in jeder Hand eine Kurzhantel seitlich am Körper, die Knie leicht gebeugt.",
+   "Halte die Arme leicht gebeugt und hebe die Kurzhanteln seitlich bis auf Schulterhöhe, ohne Schwung zu holen.",
+   "Halte oben kurz inne und senke dich dann langsam und kontrolliert ab, ohne zu überstrecken."
+  ],
+  "it": [
+   "Stai in piedi con un manubrio per mano ai lati e le ginocchia leggermente piegate.",
+   "Tenendo le braccia leggermente piegate, solleva i manubri di lato fino all'altezza delle spalle, senza usare lo slancio.",
+   "Fai una breve pausa in alto, poi scendi lentamente in modo controllato, senza iperestendere."
+  ],
+  "pt": [
+   "Fique em pé com um halter em cada mão ao lado do corpo e os joelhos levemente dobrados.",
+   "Mantendo os braços levemente dobrados, levante os halteres para os lados até a altura dos ombros, sem usar impulso.",
+   "Faça uma breve pausa no alto e desça devagar de forma controlada, sem hiperestender."
+  ]
+ },
+ "description": {
+  "en": "Engage the muscles\nDon't use momentum\nControlled movement\nSlow movement\nAlways keep the arms bent\nDon't overextend",
+  "es": "Activa la musculatura\nNo uses impulso\nMovimiento controlado\nMovimiento lento\nMantén siempre el brazo flexionado\nNo sobreextiendas",
+  "fr": "Engagez les muscles\nN'utilisez pas d'élan\nMouvement contrôlé\nMouvement lent\nGardez toujours les bras fléchis\nNe tendez pas à l'excès",
+  "de": "Muskulatur anspannen\nKein Schwung holen\nKontrollierte Bewegung\nLangsame Bewegung\nImmer angewinkelt lassen\nNicht überdehnen"
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "chest"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.5,
+   "chest": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "supraspinatus": 0.6,
+   "traps_upper": 0.5,
+   "delt_front": 0.4,
+   "delt_rear": 0.3,
+   "serratus_anterior": 0.3,
+   "traps_middle": 0.3,
+   "levator_scapulae": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lateral raise"
+ },
+ "similar": [
+  "everkinetic-146",
+  "everkinetic-137",
+  "wger-567",
+  "everkinetic-143",
+  "wger-572",
+  "wger-348"
+ ],
+ "alternatives": [
+  "wger-566",
+  "everkinetic-215",
+  "wger-1745",
+  "everkinetic-152",
+  "wger-571",
+  "wger-349"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1338/thumb.webp",
+  "card": "images/wger-1338/card.webp",
+  "start": "images/wger-1338/start.webp",
+  "end": "images/wger-1338/end.webp",
+  "between": [
+   "images/wger-1338/between-1.webp",
+   "images/wger-1338/between-2.webp",
+   "images/wger-1338/between-3.webp",
+   "images/wger-1338/between-4.webp",
+   "images/wger-1338/between-5.webp"
+  ],
+  "animation": "images/wger-1338/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1338",
+  "uuid": "9a644b0e-8691-4216-b2cc-f058f58ec96d",
+  "url": "https://wger.de/en/exercise/1338/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1338/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

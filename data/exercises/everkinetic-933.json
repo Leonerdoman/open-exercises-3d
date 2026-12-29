@@ -1,0 +1,286 @@
+{
+ "id": "everkinetic-933",
+ "name": {
+  "en": "Old School Reverse Extensions",
+  "es": "Extensiones inversas clásicas",
+  "fr": "Extensions inversées old school",
+  "de": "Reverse-Extensions im Old-School-Stil",
+  "it": "Estensioni inverse old school",
+  "pt": "Extensões inversas à moda antiga"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back on a bench with your head at one end and grasp a barbell with an underhand grip.",
+   "Move your arms back beyond your head, keeping them in a straight line.",
+   "Bending only your elbows, slowly lower the barbell and raise it again."
+  ],
+  "es": [
+   "Túmbate boca arriba en un banco con la cabeza en un extremo y agarra una barra con agarre supino.",
+   "Lleva los brazos hacia atrás, más allá de la cabeza, manteniéndolos en línea recta.",
+   "Flexionando solo los codos, baja la barra despacio y vuelve a subirla."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos sur un banc, la tête à une extrémité, et saisis une barre en supination.",
+   "Amène les bras en arrière au-delà de la tête, en les gardant alignés.",
+   "En ne fléchissant que les coudes, descends lentement la barre puis remonte-la."
+  ],
+  "de": [
+   "Lege dich rücklings auf eine Bank, der Kopf liegt an einem Ende, und greife eine Langhantel im Untergriff.",
+   "Führe die Arme nach hinten über den Kopf hinaus und halte sie dabei in einer geraden Linie.",
+   "Beuge nur die Ellbogen, senke die Langhantel langsam ab und hebe sie wieder an."
+  ],
+  "it": [
+   "Sdraiati supino su una panca con la testa a un'estremità e impugna un bilanciere in presa supina.",
+   "Porta le braccia indietro oltre la testa, mantenendole in linea retta.",
+   "Piegando solo i gomiti, abbassa lentamente il bilanciere e poi risollevalo."
+  ],
+  "pt": [
+   "Deite-se de costas em um banco com a cabeça em uma das extremidades e segure uma barra com pegada supinada.",
+   "Leve os braços para trás, além da cabeça, mantendo-os em linha reta.",
+   "Flexionando apenas os cotovelos, abaixe a barra devagar e depois levante-a novamente."
+  ]
+ },
+ "description": {
+  "en": "Lie down on a bench, on your back, with your head at one end. Grasp a barbell with an underhand grip. Move your arms beyond your head, keeping them in a straight line. Bending only your elbows, slowly lower and raise the barbell."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "lats"
+  ],
+  "groups": {
+   "triceps": 1,
+   "lats": 0.2
+  },
+  "shares": {
+   "triceps_long": 1,
+   "triceps_lateral": 0.9,
+   "triceps_medial": 0.9,
+   "anconeus": 0.4,
+   "latissimus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "triceps behind the head"
+ },
+ "similar": [
+  "everkinetic-950",
+  "everkinetic-942",
+  "everkinetic-928",
+  "everkinetic-927",
+  "everkinetic-922",
+  "everkinetic-918",
+  "everkinetic-939",
+  "everkinetic-948"
+ ],
+ "alternatives": [
+  "everkinetic-960",
+  "everkinetic-938",
+  "everkinetic-956",
+  "everkinetic-955",
+  "everkinetic-952",
+  "everkinetic-951"
+ ],
+ "images": {
+  "width": 608,
+  "height": 406,
+  "thumb": "images/everkinetic-933/thumb.webp",
+  "card": "images/everkinetic-933/card.webp",
+  "start": "images/everkinetic-933/start.webp",
+  "end": "images/everkinetic-933/end.webp",
+  "between": [
+   "images/everkinetic-933/between-1.webp",
+   "images/everkinetic-933/between-2.webp",
+   "images/everkinetic-933/between-3.webp",
+   "images/everkinetic-933/between-4.webp",
+   "images/everkinetic-933/between-5.webp"
+  ],
+  "animation": "images/everkinetic-933/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "933",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

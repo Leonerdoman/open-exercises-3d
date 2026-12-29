@@ -1,0 +1,354 @@
+{
+ "id": "wger-1696",
+ "name": {
+  "en": "Pull-Ups (Neutral Grip)",
+  "es": "Dominadas (agarre neutro)",
+  "fr": "Tractions (prise neutre)",
+  "de": "Klimmzüge (neutraler Griff)",
+  "it": "Trazioni con presa neutra",
+  "pt": "Barra fixa com pegada neutra"
+ },
+ "steps": {
+  "en": [
+   "Hold the bar shoulder-width with palms facing each other.",
+   "Hang with your arms straight and your abs tight.",
+   "Breathe out and pull your elbows down until your chin is above your hands.",
+   "Hold for 1 second.",
+   "Breathe in and lower slowly until your arms are straight."
+  ],
+  "es": [
+   "Agarra la barra con las manos a la anchura de los hombros y las palmas enfrentadas.",
+   "Cuélgate con los brazos estirados y el abdomen firme.",
+   "Suelta el aire y tira de los codos hacia abajo hasta subir la barbilla por encima de las manos.",
+   "Aguanta 1 segundo.",
+   "Coge aire y baja despacio hasta estirar los brazos."
+  ],
+  "fr": [
+   "Saisis la barre à la largeur des épaules, paumes face à face.",
+   "Suspends-toi, les bras tendus et les abdominaux serrés.",
+   "Expire et tire les coudes vers le bas jusqu'à ce que ton menton soit au-dessus de tes mains.",
+   "Maintiens 1 seconde.",
+   "Inspire et redescends lentement jusqu'à ce que tes bras soient tendus."
+  ],
+  "de": [
+   "Greife die Stange schulterbreit, die Handflächen zeigen zueinander.",
+   "Hänge mit gestreckten Armen und angespanntem Bauch.",
+   "Atme aus und ziehe die Ellbogen nach unten, bis dein Kinn über den Händen ist.",
+   "Halte 1 Sekunde lang.",
+   "Atme ein und senke dich langsam ab, bis deine Arme gestreckt sind."
+  ],
+  "it": [
+   "Impugna la sbarra alla larghezza delle spalle con i palmi rivolti l'uno verso l'altro.",
+   "Resta appeso con le braccia tese e l'addome contratto.",
+   "Espira e porta i gomiti verso il basso finché il mento è sopra le mani.",
+   "Mantieni per 1 secondo.",
+   "Inspira e abbassati lentamente finché le braccia sono tese."
+  ],
+  "pt": [
+   "Segure a barra na largura dos ombros, com as palmas voltadas uma para a outra.",
+   "Fique pendurado com os braços estendidos e o abdômen contraído.",
+   "Expire e puxe os cotovelos para baixo até o queixo ficar acima das mãos.",
+   "Mantenha por 1 segundo.",
+   "Inspire e desça devagar até os braços ficarem estendidos."
+  ]
+ },
+ "description": {
+  "en": "Execution\nPulling phase (concentric):\nDrive your elbows down and back, pulling your chest toward your hands.\nKeep your shoulders depressed and retracted (avoid shrugging).\nFocus on squeezing your lats and upper back at the top.\nTop position:\nChin should clear or reach the level of your hands.\nPause briefly and contract your lats hard.",
+  "es": "Ejecución\nFase de tracción (concéntrica):\nLleva los codos hacia abajo y atrás, tirando del pecho hacia las manos.\nMantén los hombros deprimidos y retraídos (evita encogerlos).\nConcéntrate en apretar los dorsales y la parte alta de la espalda en la posición superior.\nPosición superior:\nLa barbilla debe superar o alcanzar la altura de las manos.\nHaz una breve pausa y contrae los dorsales con fuerza.",
+  "fr": "Exécution\nPhase de traction (concentrique) :\nTirez vos coudes vers le bas et l'arrière, en amenant votre poitrine vers vos mains.\nGardez les épaules basses et rétractées (évitez de hausser les épaules).\nConcentrez-vous sur la contraction du grand dorsal et du haut du dos en position haute.\nPosition haute :\nLe menton doit dépasser ou atteindre le niveau de vos mains.\nMarquez une courte pause et contractez fortement le grand dorsal.",
+  "de": "Ausführung\nZugphase (konzentrisch):\nZiehe deine Ellbogen nach unten und hinten und deine Brust in Richtung der Hände.\nHalte deine Schultern tief und zurückgezogen (vermeide ein Hochziehen).\nKonzentriere dich darauf, am oberen Punkt deinen Latissimus und oberen Rücken zusammenzudrücken.\nObere Position:\nDein Kinn sollte die Höhe deiner Hände erreichen oder darüber hinausgehen.\nHalte kurz inne und spanne deinen Latissimus kräftig an."
+ },
+ "guide": {
+  "es": {
+   "setup": "Usa unas asas paralelas o barras con agarre neutro. Si no puedes aún, usa la máquina de dominadas asistidas.",
+   "feel": "Notarás el trabajo en la espalda, a los lados, y un poco en los bíceps.",
+   "mistakes": [
+    "Balancear las piernas",
+    "Bajar solo la mitad",
+    "Encoger los hombros"
+   ],
+   "safety": "No te sueltes de golpe: baja siempre con control."
+  },
+  "en": {
+   "setup": "Use parallel handles or neutral-grip bars. If you cannot yet, use the assisted pull-up machine.",
+   "feel": "You should feel it in your back, at the sides, and a little in your biceps.",
+   "mistakes": [
+    "Swinging the legs",
+    "Only lowering halfway",
+    "Shrugging the shoulders"
+   ],
+   "safety": "Never drop; always lower with control."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "traps",
+   "forearms",
+   "shoulders"
+  ],
+  "groups": {
+   "lats": 1,
+   "biceps": 0.5,
+   "traps": 0.4,
+   "forearms": 0.3,
+   "shoulders": 0.2
+  },
+  "shares": {
+   "latissimus": 1,
+   "teres_major": 0.8,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "rhomboids": 0.4,
+   "traps_lower": 0.4,
+   "brachioradialis": 0.3,
+   "traps_middle": 0.24,
+   "delt_rear": 0.2,
+   "finger_flexors": 0.2,
+   "hand": 0.1,
+   "wrist_flexors": 0.1
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "neutral-grip pull-up"
+ },
+ "similar": [
+  "wger-1695",
+  "wger-158",
+  "wger-512",
+  "wger-1127",
+  "wger-81",
+  "wger-1726",
+  "wger-1637",
+  "wger-1635"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1696/thumb.webp",
+  "card": "images/wger-1696/card.webp",
+  "start": "images/wger-1696/start.webp",
+  "end": "images/wger-1696/end.webp",
+  "between": [
+   "images/wger-1696/between-1.webp",
+   "images/wger-1696/between-2.webp",
+   "images/wger-1696/between-3.webp",
+   "images/wger-1696/between-4.webp",
+   "images/wger-1696/between-5.webp"
+  ],
+  "animation": "images/wger-1696/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1696",
+  "uuid": "1f490456-b426-4b89-b70c-e155c3571422",
+  "url": "https://wger.de/en/exercise/1696/view/",
+  "author": "daiben (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "daiben (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1696/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "daiben (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1696/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "daiben (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1696/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

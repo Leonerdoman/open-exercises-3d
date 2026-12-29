@@ -1,0 +1,315 @@
+{
+ "id": "wger-1448",
+ "name": {
+  "en": "Seated W Curl",
+  "es": "Curl inclinado con mancuernas",
+  "fr": "Curl incliné avec haltères",
+  "de": "Sitzender W-Curl",
+  "it": "Curl a W da seduto",
+  "pt": "Rosca W sentado"
+ },
+ "steps": {
+  "en": [
+   "Set a bench to a 60 degree incline and sit on it, holding a dumbbell in each hand beside your body, near the floor.",
+   "Extend your arms fully with your palms facing outwards.",
+   "Curl the dumbbells up using only your biceps, without momentum.",
+   "Lower the dumbbells slowly back to the starting position."
+  ],
+  "es": [
+   "Ajusta un banco a una inclinación de 60 grados y siéntate en él, con una mancuerna en cada mano junto al cuerpo, cerca del suelo.",
+   "Estira los brazos del todo con las palmas hacia fuera.",
+   "Sube las mancuernas usando solo los bíceps, sin impulso.",
+   "Baja las mancuernas despacio hasta la posición inicial."
+  ],
+  "fr": [
+   "Règle un banc à une inclinaison de 60 degrés et assieds-toi dessus, un haltère dans chaque main le long du corps, près du sol.",
+   "Tends complètement les bras, paumes tournées vers l'extérieur.",
+   "Monte les haltères en utilisant uniquement les biceps, sans élan.",
+   "Redescends lentement les haltères à la position de départ."
+  ],
+  "de": [
+   "Stelle eine Bank auf eine Neigung von 60 Grad und setz dich darauf, in jeder Hand eine Kurzhantel neben dem Körper nahe am Boden.",
+   "Strecke die Arme ganz aus, die Handflächen zeigen nach außen.",
+   "Curle die Kurzhanteln nur mit dem Bizeps nach oben, ohne Schwung.",
+   "Senke die Kurzhanteln langsam zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Regola una panca a un'inclinazione di 60 gradi e siediti, con un manubrio per mano accanto al corpo, vicino al pavimento.",
+   "Distendi completamente le braccia con i palmi rivolti verso l'esterno.",
+   "Solleva i manubri usando solo i bicipiti, senza slancio.",
+   "Abbassa lentamente i manubri fino alla posizione di partenza."
+  ],
+  "pt": [
+   "Ajuste um banco com inclinação de 60 graus e sente-se nele, com um halter em cada mão ao lado do corpo, perto do chão.",
+   "Estenda totalmente os braços, com as palmas voltadas para fora.",
+   "Suba os halteres usando apenas o bíceps, sem impulso.",
+   "Abaixe os halteres devagar até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Sit on bench with 60° incline\nHold dumbbells beside body near the ground, palms facing outwards, arms fully extended\nMove dumbbells up using only biceps and without momentum",
+  "es": "Sentado en un banco con el respaldo inclinado en un ángulo de 40 a 60 grados. Deja que tus brazos cuelguen hacia el suelo. Sujeta una mancuerna en cada mano en supinación.",
+  "fr": "Asseyez-vous sur un banc incliné à 60∘.\nTenez les haltères le long du corps près du sol, paumes vers l'extérieur, bras complètement étendus.\nSoulevez les haltères en utilisant uniquement les biceps et sans élan (sans donner d'à-coups).",
+  "de": "Setze dich auf eine Bank mit 60° Neigung\nHalte die Kurzhanteln seitlich am Körper nahe am Boden, Handflächen nach außen, Arme vollständig gestreckt\nBewege die Kurzhanteln nur mit dem Bizeps und ohne Schwung nach oben"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-2046",
+  "wger-204",
+  "wger-202",
+  "wger-1289",
+  "wger-1567",
+  "wger-1226",
+  "wger-92",
+  "wger-272"
+ ],
+ "alternatives": [
+  "wger-95",
+  "wger-1109",
+  "wger-975",
+  "wger-958",
+  "wger-94",
+  "wger-912"
+ ],
+ "images": {
+  "width": 480,
+  "height": 600,
+  "thumb": "images/wger-1448/thumb.webp",
+  "card": "images/wger-1448/card.webp",
+  "start": "images/wger-1448/start.webp",
+  "end": "images/wger-1448/end.webp",
+  "between": [
+   "images/wger-1448/between-1.webp",
+   "images/wger-1448/between-2.webp",
+   "images/wger-1448/between-3.webp",
+   "images/wger-1448/between-4.webp",
+   "images/wger-1448/between-5.webp"
+  ],
+  "animation": "images/wger-1448/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1448",
+  "uuid": "ecc46519-94b8-4ecc-b5b8-973e753e98a6",
+  "url": "https://wger.de/en/exercise/1448/view/",
+  "author": "M9 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "M9 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1448/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "M9 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1448/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "id": "wger-1950",
+ "name": {
+  "en": "Step Jack",
+  "es": "Step Jack",
+  "fr": "Step Jack",
+  "de": "Step Jack",
+  "it": "Step jack",
+  "pt": "Step jack"
+ },
+ "steps": {
+  "en": [
+   "Stand upright with your feet together and your arms at your sides.",
+   "Step your right foot out to the side while swinging both arms up above your head.",
+   "Bring your right foot back to the centre and lower your arms.",
+   "Immediately repeat, stepping out with your left foot, and keep alternating sides at a steady, rhythmic pace."
+  ],
+  "es": [
+   "De pie, erguido, con los pies juntos y los brazos a los lados.",
+   "Da un paso lateral con el pie derecho mientras subes ambos brazos por encima de la cabeza.",
+   "Vuelve el pie derecho al centro y baja los brazos.",
+   "Repite de inmediato dando el paso con el pie izquierdo y sigue alternando los lados a un ritmo constante."
+  ],
+  "fr": [
+   "Tiens-toi bien debout, les pieds joints et les bras le long du corps.",
+   "Fais un pas sur le côté avec le pied droit en levant les deux bras au-dessus de la tête.",
+   "Ramène le pied droit au centre et baisse les bras.",
+   "Recommence aussitôt en faisant le pas avec le pied gauche, et continue d'alterner les côtés à un rythme régulier."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, die Füße zusammen und die Arme seitlich am Körper.",
+   "Tritt mit dem rechten Fuß zur Seite und schwinge gleichzeitig beide Arme über den Kopf.",
+   "Führe den rechten Fuß zurück zur Mitte und senke die Arme.",
+   "Wiederhole sofort mit dem linken Fuß und wechsle die Seiten weiter in gleichmäßigem, rhythmischem Tempo."
+  ],
+  "it": [
+   "Stai in piedi, eretto, con i piedi uniti e le braccia lungo i fianchi.",
+   "Fai un passo laterale con il piede destro, portando contemporaneamente entrambe le braccia sopra la testa.",
+   "Riporta il piede destro al centro e abbassa le braccia.",
+   "Ripeti subito facendo il passo con il piede sinistro e continua ad alternare i lati a un ritmo costante."
+  ],
+  "pt": [
+   "Fique em pé, ereto, com os pés juntos e os braços ao lado do corpo.",
+   "Dê um passo para o lado com o pé direito enquanto leva os dois braços acima da cabeça.",
+   "Traga o pé direito de volta ao centro e baixe os braços.",
+   "Repita imediatamente dando o passo com o pé esquerdo e continue alternando os lados em um ritmo constante e ritmado."
+  ]
+ },
+ "description": {
+  "en": "The Step Jack is a low-impact plyometric-style move that provides cardiovascular benefits without the joint stress of jumping. It works the entire body, specifically targeting the legs, core, and shoulders. This move is ideal for beginners, individuals with joint sensitivities, or as a dynamic warm-up to gradually elevate the heart rate.\nNotes (Instructions):\nStand upright with your feet together and arms at your sides.\nStep your right foot out to the side while simultaneously swinging both arms up above your head.\nBring your right foot back to the center and lower your arms.\nImmediately repeat the movement, stepping out with your left foot.\nContinue alternating sides at a steady, rhythmic pace.",
+  "es": "El Step Jack es un movimiento de bajo impacto al estilo pliométrico que ofrece beneficios cardiovasculares sin el estrés articular del salto. Trabaja todo el cuerpo y se centra especialmente en las piernas, el core y los hombros. Este movimiento es ideal para principiantes, para personas con articulaciones sensibles o como calentamiento dinámico para elevar la frecuencia cardíaca de forma gradual.\nNotas (Instrucciones):\nPonte de pie erguido con los pies juntos y los brazos a los lados.\nDa un paso hacia el lado con el pie derecho mientras subes ambos brazos por encima de la cabeza al mismo tiempo.\nLleva el pie derecho de vuelta al centro y baja los brazos.\nRepite el movimiento de inmediato, dando un paso hacia el lado con el pie izquierdo.\nContinúa alternando los lados a un ritmo constante y rítmico.",
+  "fr": "Le Step Jack est un mouvement pliométrique à faible impact qui apporte des bénéfices cardiovasculaires sans le stress articulaire des sauts. Il sollicite l'ensemble du corps, en ciblant plus particulièrement les jambes, la sangle abdominale et les épaules. Ce mouvement est idéal pour les débutants, les personnes ayant des sensibilités articulaires, ou comme échauffement dynamique pour élever progressivement la fréquence cardiaque.\nNotes (Instructions) :\nTenez-vous droit, les pieds joints et les bras le long du corps.\nFaites un pas sur le côté avec le pied droit tout en balançant simultanément les deux bras au-dessus de la tête.\nRamenez le pied droit au centre et abaissez les bras.\nRépétez immédiatement le mouvement en faisant un pas sur le côté avec le pied gauche.\nContinuez en alternant les côtés à un rythme régulier et soutenu.",
+  "de": "Der Step Jack ist eine gelenkschonende Übung im Stil der Plyometrie, die den Kreislauf in Schwung bringt, ohne die Gelenke wie beim Springen zu belasten. Sie beansprucht den ganzen Körper und zielt besonders auf Beine, Rumpf und Schultern ab. Diese Übung ist ideal für Anfänger, für Menschen mit empfindlichen Gelenken oder als dynamisches Aufwärmen, um die Herzfrequenz allmählich zu steigern.\nHinweise (Anleitung):\nStehe aufrecht, die Füße zusammen und die Arme seitlich am Körper.\nSetze deinen rechten Fuß zur Seite, während du gleichzeitig beide Arme über den Kopf schwingst.\nFühre deinen rechten Fuß zurück zur Mitte und senke die Arme.\nWiederhole die Bewegung sofort, indem du mit dem linken Fuß zur Seite ausschreitest.\nWechsle weiter die Seiten in einem gleichmäßigen, rhythmischen Tempo."
+ },
+ "aliases": {
+  "en": [
+   "Side Step Jack",
+   "Low Impact Jumping Jack"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders",
+    "glutes",
+    "obliques"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1953",
+  "wger-1951",
+  "wger-1858",
+  "wger-1857",
+  "wger-909"
+ ],
+ "alternatives": [
+  "everkinetic-900",
+  "wger-206",
+  "everkinetic-901",
+  "everkinetic-891",
+  "wger-1830",
+  "wger-43"
+ ],
+ "images": {
+  "width": 514,
+  "height": 615,
+  "thumb": "images/wger-1950/thumb.webp",
+  "card": "images/wger-1950/card.webp",
+  "start": "images/wger-1950/start.webp",
+  "end": "images/wger-1950/end.webp",
+  "between": [
+   "images/wger-1950/between-1.webp",
+   "images/wger-1950/between-2.webp",
+   "images/wger-1950/between-3.webp",
+   "images/wger-1950/between-4.webp",
+   "images/wger-1950/between-5.webp"
+  ],
+  "animation": "images/wger-1950/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1950",
+  "uuid": "2f10d91f-6c12-471b-bb9e-80840a56ce01",
+  "url": "https://wger.de/en/exercise/1950/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1950/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1950/view/"
+   }
+  }
+ }
+}

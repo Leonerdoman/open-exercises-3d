@@ -1,0 +1,313 @@
+{
+ "id": "wger-1835",
+ "name": {
+  "en": "External Rotation Stretch",
+  "es": "Estiramiento con rotación externa",
+  "fr": "Étirement en rotation externe",
+  "de": "Dehnung mit Außenrotation",
+  "it": "Stretching per la rotazione esterna",
+  "pt": "Alongamento de rotação externa"
+ },
+ "steps": {
+  "en": [
+   "Sit with the soles of your feet pressed against each other and one knee raised all the way out to the side of your body.",
+   "Place your elbow on your raised knee, bent at 90 degrees, with your hand pointing forward and holding a weight.",
+   "Keep your shoulder down and back, and raise your hand until your forearm is vertical, as if you were about to wave at someone like a robot.",
+   "Lower your hand to the original position and repeat."
+  ],
+  "es": [
+   "Siéntate con las plantas de los pies juntas y una rodilla levantada hacia el lado del cuerpo.",
+   "Apoya el codo en la rodilla elevada, flexionado a 90 grados, con la mano apuntando hacia delante y sujetando un peso.",
+   "Mantén el hombro bajo y hacia atrás y sube la mano hasta que el antebrazo quede vertical, como si fueras a saludar a alguien como un robot.",
+   "Baja la mano a la posición original y repite."
+  ],
+  "fr": [
+   "Assieds-toi, les plantes des pieds l'une contre l'autre et un genou relevé jusqu'à l'extérieur du corps.",
+   "Pose le coude sur le genou relevé, fléchi à 90 degrés, la main pointée vers l'avant en tenant un poids.",
+   "Garde l'épaule basse et en arrière et lève la main jusqu'à ce que l'avant-bras soit vertical, comme si tu allais saluer quelqu'un à la façon d'un robot.",
+   "Redescends la main à la position d'origine et recommence."
+  ],
+  "de": [
+   "Setze dich mit aneinandergedrückten Fußsohlen hin und ein Knie ganz zur Seite deines Körpers angehoben.",
+   "Lege den Ellbogen auf das angehobene Knie, im 90-Grad-Winkel gebeugt, die Hand zeigt nach vorn und hält ein Gewicht.",
+   "Halte die Schulter unten und hinten und hebe die Hand, bis der Unterarm senkrecht ist, als würdest du wie ein Roboter jemandem zuwinken.",
+   "Senke die Hand in die Ausgangsposition ab und wiederhole."
+  ],
+  "it": [
+   "Siediti con le piante dei piedi premute l'una contro l'altra e un ginocchio sollevato fino al lato del corpo.",
+   "Appoggia il gomito sul ginocchio sollevato, flesso a 90 gradi, con la mano rivolta in avanti e un peso in mano.",
+   "Tieni la spalla bassa e indietro e solleva la mano finché l'avambraccio è verticale, come se stessi per salutare qualcuno come un robot.",
+   "Abbassa la mano alla posizione originale e ripeti."
+  ],
+  "pt": [
+   "Sente-se com as solas dos pés pressionadas uma contra a outra e um joelho levantado para o lado do corpo.",
+   "Apoie o cotovelo no joelho levantado, flexionado a 90 graus, com a mão apontando para a frente e segurando um peso.",
+   "Mantenha o ombro para baixo e para trás e eleve a mão até o antebraço ficar vertical, como se fosse acenar para alguém como um robô.",
+   "Abaixe a mão até a posição original e repita."
+  ]
+ },
+ "description": {
+  "en": "Sit with your feet pressed against each other, and one knee raised all the way out to the side of your body.\nPlace your elbow on your raised knee, bend it at 90 degrees, and point your hand directly forward, holding your barbell/dumbbell.\nKeep your shoulder depressed and retracted, raise your hand until your forearm is vertical, as if you were about to wave at someone like a robot.\nLower your hand to the original position and repeat.",
+  "es": "Siéntate con las plantas de los pies juntas y una rodilla elevada completamente hacia el lado del cuerpo.\nApoya el codo sobre la rodilla elevada, flexiónalo a 90 grados y apunta la mano directamente hacia adelante, sujetando tu barra o mancuerna.\nMantén el hombro descendido y retraído, y eleva la mano hasta que el antebrazo quede vertical, como si fueras a saludar a alguien como un robot.\nBaja la mano a la posición inicial y repite.",
+  "fr": "Asseyez-vous avec les pieds pressés l'un contre l'autre et un genou relevé complètement sur le côté du corps.\nPlacez votre coude sur le genou relevé, pliez-le à 90 degrés et pointez la main droit devant vous, en tenant votre barre ou votre haltère.\nGardez l'épaule abaissée et rétractée, puis levez la main jusqu'à ce que l'avant-bras soit vertical, comme si vous alliez saluer quelqu'un à la manière d'un robot.\nAbaissez la main jusqu'à la position initiale et répétez.",
+  "de": "Setze dich mit aneinandergedrückten Fußsohlen hin und hebe ein Knie ganz zur Seite deines Körpers an.\nLege deinen Ellenbogen auf dein angehobenes Knie, beuge ihn im 90-Grad-Winkel und richte deine Hand direkt nach vorne, während du deine Langhantel/Kurzhantel hältst.\nHalte deine Schulter abgesenkt und zurückgezogen und hebe deine Hand an, bis dein Unterarm senkrecht steht, als würdest du jemandem wie ein Roboter zuwinken.\nSenke deine Hand in die Ausgangsposition zurück und wiederhole die Bewegung."
+ },
+ "notes": {
+  "en": [
+   "Shoulders Depressed and Retracted.",
+   "If you can’t feel it, don’t up the weight because it must be ‘too easy’."
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-691",
+  "wger-828",
+  "wger-571",
+  "wger-566",
+  "wger-1893",
+  "wger-1227"
+ ],
+ "alternatives": [
+  "wger-822",
+  "wger-694",
+  "wger-693"
+ ],
+ "images": {
+  "width": 613,
+  "height": 575,
+  "thumb": "images/wger-1835/thumb.webp",
+  "card": "images/wger-1835/card.webp",
+  "start": "images/wger-1835/start.webp",
+  "end": "images/wger-1835/end.webp",
+  "between": [
+   "images/wger-1835/between-1.webp",
+   "images/wger-1835/between-2.webp",
+   "images/wger-1835/between-3.webp",
+   "images/wger-1835/between-4.webp",
+   "images/wger-1835/between-5.webp"
+  ],
+  "animation": "images/wger-1835/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1835",
+  "uuid": "a4413bcc-dcd1-4332-a09a-fee94a265e22",
+  "url": "https://wger.de/en/exercise/1835/view/",
+  "author": "Croak6728 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Croak6728 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1835/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Croak6728 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1835/view/"
+   }
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "id": "wger-1953",
+ "name": {
+  "en": "Marching High Knees",
+  "es": "Marcha con rodillas altas",
+  "fr": "Montées de genoux sur place",
+  "de": "Knieheben im Stand",
+  "it": "Marcia con ginocchia alte",
+  "pt": "Marcha com joelhos altos"
+ },
+ "steps": {
+  "en": [
+   "Stand tall and lift one knee towards your chest as high as is comfortable.",
+   "Swing the opposite arm forward as you lift your knee, as in a walking motion.",
+   "Keep your abs engaged to stay upright.",
+   "Move with control, alternating legs rhythmically."
+  ],
+  "es": [
+   "Colócate erguido y sube una rodilla hacia el pecho todo lo alto que te resulte cómodo.",
+   "Balancea el brazo contrario hacia delante al subir la rodilla, como al caminar.",
+   "Mantén el abdomen activado para mantenerte erguido.",
+   "Muévete con control, alternando las piernas de forma rítmica."
+  ],
+  "fr": [
+   "Tiens-toi bien debout et monte un genou vers la poitrine aussi haut que c'est confortable.",
+   "Balance le bras opposé vers l'avant en montant le genou, comme pour la marche.",
+   "Garde les abdominaux engagés pour rester dressé.",
+   "Bouge avec contrôle, en alternant les jambes de façon rythmée."
+  ],
+  "de": [
+   "Stell dich aufrecht hin und ziehe ein Knie so hoch zur Brust, wie es angenehm ist.",
+   "Schwinge den gegenüberliegenden Arm nach vorn, während du das Knie hebst, wie beim Gehen.",
+   "Halte die Bauchmuskeln angespannt, um aufrecht zu bleiben.",
+   "Bewege dich kontrolliert und wechsle rhythmisch die Beine."
+  ],
+  "it": [
+   "Mettiti in piedi in posizione eretta e solleva un ginocchio verso il petto il più in alto possibile, restando comodo.",
+   "Fai oscillare in avanti il braccio opposto mentre sollevi il ginocchio, come nel cammino.",
+   "Mantieni l'addome contratto per restare eretto.",
+   "Muoviti con controllo, alternando le gambe in modo ritmico."
+  ],
+  "pt": [
+   "Fique em pé, ereto, e levante um joelho em direção ao peito o mais alto que for confortável.",
+   "Balance o braço oposto para a frente ao levantar o joelho, como ao caminhar.",
+   "Mantenha o abdômen contraído para ficar ereto.",
+   "Mova-se com controle, alternando as pernas de forma rítmica."
+  ]
+ },
+ "description": {
+  "en": "A low-impact cardio and mobility exercise that strengthens the hip flexors and improves balance.\nMovement: Stand tall and lift one knee toward your chest as high as comfortable.\nArms: Swing the opposite arm forward as you lift your knee, similar to a walking motion.\nCore: Keep your abs engaged to maintain an upright posture.\nPace: Perform the movement with control, alternating legs rhythmically.",
+  "es": "Un ejercicio de cardio y movilidad de bajo impacto que fortalece los flexores de la cadera y mejora el equilibrio.\nMovimiento: Ponte de pie erguido y eleva una rodilla hacia el pecho tan alto como te resulte cómodo.\nBrazos: Lleva el brazo contrario hacia delante mientras subes la rodilla, como al caminar.\nCore: Mantén los abdominales activados para conservar una postura erguida.\nRitmo: Realiza el movimiento con control, alternando las piernas de forma rítmica.",
+  "fr": "Un exercice de cardio et de mobilité à faible impact qui renforce les fléchisseurs de la hanche et améliore l'équilibre.\nMouvement : Tenez-vous bien droit et levez un genou vers la poitrine, aussi haut que possible et confortablement.\nBras : Balancez le bras opposé vers l'avant à mesure que vous levez le genou, comme lors de la marche.\nGainage : Gardez les abdominaux engagés pour maintenir une posture droite.\nRythme : Effectuez le mouvement avec contrôle, en alternant les jambes de façon rythmée.",
+  "de": "Eine gelenkschonende Cardio- und Mobilitätsübung, die die Hüftbeuger stärkt und das Gleichgewicht verbessert.\nBewegung: Stehe aufrecht und hebe ein Knie so weit wie angenehm zur Brust.\nArme: Schwinge den gegenüberliegenden Arm nach vorne, während du das Knie hebst, ähnlich wie beim Gehen.\nRumpf: Halte deine Bauchmuskulatur angespannt, um eine aufrechte Haltung zu bewahren.\nTempo: Führe die Bewegung kontrolliert aus und wechsle die Beine rhythmisch ab."
+ },
+ "aliases": {
+  "en": [
+   "High Knee March",
+   "​Standing Knee Drives"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "calves",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1951",
+  "wger-909",
+  "wger-1858",
+  "wger-1857"
+ ],
+ "alternatives": [
+  "wger-206",
+  "wger-43",
+  "wger-203",
+  "wger-1976",
+  "wger-1830"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-1953/thumb.webp",
+  "card": "images/wger-1953/card.webp",
+  "start": "images/wger-1953/start.webp",
+  "end": "images/wger-1953/end.webp",
+  "between": [
+   "images/wger-1953/between-1.webp",
+   "images/wger-1953/between-2.webp",
+   "images/wger-1953/between-3.webp",
+   "images/wger-1953/between-4.webp",
+   "images/wger-1953/between-5.webp"
+  ],
+  "animation": "images/wger-1953/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1953",
+  "uuid": "fad49a13-b2a0-4b1f-b262-29b32248257d",
+  "url": "https://wger.de/en/exercise/1953/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1953/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1953/view/"
+   }
+  }
+ }
+}

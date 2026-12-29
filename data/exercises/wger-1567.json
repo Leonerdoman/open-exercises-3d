@@ -1,0 +1,276 @@
+{
+ "id": "wger-1567",
+ "name": {
+  "en": "Alternating dumbbell hammer curl",
+  "es": "Curl alterno de martillo con mancuernas",
+  "fr": "Curl marteau alterné avec haltères",
+  "de": "Hammercurl mit Kurzhanteln, abwechselnd",
+  "it": "Curl a martello alternato con manubri",
+  "pt": "Rosca martelo alternada com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand with your knees slightly bent and your back straight, a dumbbell in each hand at your sides, palms facing your body.",
+   "Curl one dumbbell up towards your shoulder, keeping your palm facing in and your elbow at your side.",
+   "Lower it slowly under control.",
+   "Repeat with the other arm, alternating arms."
+  ],
+  "es": [
+   "De pie, con las rodillas ligeramente flexionadas y la espalda recta, una mancuerna en cada mano a los lados y las palmas hacia el cuerpo.",
+   "Sube una mancuerna hacia el hombro haciendo el curl, con la palma hacia dentro y el codo pegado al costado.",
+   "Bájala despacio y con control.",
+   "Repite con el otro brazo, alternando los brazos."
+  ],
+  "fr": [
+   "Tiens-toi debout, les genoux légèrement fléchis et le dos plat, un haltère dans chaque main le long du corps, paumes vers le corps.",
+   "Monte un haltère vers l'épaule en gardant la paume vers l'intérieur et le coude contre le flanc.",
+   "Redescends-le lentement et avec contrôle.",
+   "Recommence avec l'autre bras, en alternant les bras."
+  ],
+  "de": [
+   "Stelle dich mit leicht gebeugten Knien und geradem Rücken hin, in jeder Hand eine Kurzhantel seitlich am Körper, die Handflächen zeigen zum Körper.",
+   "Curle eine Kurzhantel Richtung Schulter, die Handfläche zeigt weiter nach innen und der Ellbogen bleibt seitlich am Körper.",
+   "Senke sie langsam und kontrolliert ab.",
+   "Wiederhole mit dem anderen Arm und wechsle die Arme ab."
+  ],
+  "it": [
+   "Stai in piedi con le ginocchia leggermente piegate e la schiena dritta, un manubrio per mano ai lati, con i palmi verso il corpo.",
+   "Solleva un manubrio verso la spalla, tenendo il palmo rivolto verso l'interno e il gomito contro il fianco.",
+   "Abbassalo lentamente e con controllo.",
+   "Ripeti con l'altro braccio, alternando le braccia."
+  ],
+  "pt": [
+   "Fique em pé com os joelhos levemente dobrados e as costas retas, um halter em cada mão ao lado do corpo, com as palmas voltadas para o corpo.",
+   "Levante um halter em direção ao ombro, mantendo a palma voltada para dentro e o cotovelo junto ao corpo.",
+   "Baixe-o devagar e com controle.",
+   "Repita com o outro braço, alternando os braços."
+  ]
+ },
+ "description": {
+  "en": "Stand with your knees slightly bent and your back straight. Hold a dumbbell in each hand, using a neutral grip at your sides.",
+  "es": "De pie, con las rodillas ligeramente dobladas y la espalda recta. Sujeta una mancuerna en cada mano, en un agarre neutral a lo largo del cuerpo.",
+  "fr": "Tenez-vous debout, les genoux légèrement fléchis et le dos droit. Tenez un haltère dans chaque main, en prise neutre, les bras le long du corps.",
+  "de": "Stehen Sie mit leicht gebeugten Knien und geradem Rücken. Halten Sie in jeder Hand eine Hantel und verwenden Sie einen neutralen Griff an Ihren Seiten."
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "forearms"
+  ],
+  "secondary": [],
+  "groups": {
+   "biceps": 1,
+   "forearms": 1
+  },
+  "shares": {
+   "brachialis": 1,
+   "brachioradialis": 1,
+   "biceps_brachii": 0.6,
+   "finger_flexors": 0.3,
+   "wrist_extensors": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hammer curl"
+ },
+ "similar": [
+  "wger-2046",
+  "wger-204",
+  "wger-202",
+  "wger-1226",
+  "wger-1192",
+  "wger-272",
+  "wger-92",
+  "wger-1289"
+ ],
+ "alternatives": [
+  "wger-95",
+  "wger-1109",
+  "wger-975",
+  "wger-958",
+  "wger-94",
+  "wger-912"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/wger-1567/thumb.webp",
+  "card": "images/wger-1567/card.webp",
+  "start": "images/wger-1567/start.webp",
+  "end": "images/wger-1567/end.webp",
+  "between": [
+   "images/wger-1567/between-1.webp",
+   "images/wger-1567/between-2.webp",
+   "images/wger-1567/between-3.webp",
+   "images/wger-1567/between-4.webp",
+   "images/wger-1567/between-5.webp"
+  ],
+  "animation": "images/wger-1567/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1567",
+  "uuid": "eb9476ac-2c00-4f49-a40f-f81682161a75",
+  "url": "https://wger.de/en/exercise/1567/view/",
+  "author": "Mariano_O (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Mariano_O (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1567/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

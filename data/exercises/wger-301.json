@@ -1,0 +1,432 @@
+{
+ "id": "wger-301",
+ "name": {
+  "en": "Hyperextensions",
+  "es": "Extensiones lumbares a 45°",
+  "fr": "Extensions lombaires (hyperextensions)",
+  "de": "Hyperextensions",
+  "it": "Iperestensioni",
+  "pt": "Hiperextensão",
+  "ru": "Гиперэкстензия"
+ },
+ "steps": {
+  "en": [
+   "Adjust the hyperextension bench so that your upper thighs are resting on the pad and your feet are secured.",
+   "Cross your arms over your chest or place your hands behind your head.",
+   "Lower your upper body towards the ground while keeping your back straight.",
+   "Pause for a moment at the bottom, then raise your upper body back up until it is in line with your legs.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ajusta el banco de hiperextensiones para que la parte superior de los muslos quede apoyada en la almohadilla y los pies queden asegurados.",
+   "Cruza los brazos sobre el pecho o coloca las manos detrás de la cabeza.",
+   "Baja la parte superior del cuerpo hacia el suelo manteniendo la espalda recta.",
+   "Haz una pausa breve en la parte baja, luego eleva la parte superior del cuerpo hasta que quede alineada con las piernas.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Règle le banc à lombaires de sorte que le haut de tes cuisses repose sur le coussin et que tes pieds soient bien fixés.",
+   "Croise tes bras sur ta poitrine ou place tes mains derrière ta tête.",
+   "Abaisse le haut de ton corps vers le sol tout en gardant le dos droit.",
+   "Marque une pause en bas, puis relève le haut de ton corps jusqu'à ce qu'il soit aligné avec tes jambes.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle die Hyperextension-Bank so ein, dass deine Oberschenkel auf dem Polster liegen und deine Füße fixiert sind.",
+   "Verschränke die Arme vor der Brust oder lege die Hände hinter den Kopf.",
+   "Senke den Oberkörper Richtung Boden und halte dabei den Rücken gerade.",
+   "Halte unten kurz inne und hebe den Oberkörper dann wieder an, bis er in einer Linie mit den Beinen ist.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Regola la panca per iperestensione in modo che la parte superiore delle cosce poggi sul cuscinetto e i piedi siano fissati.",
+   "Incrocia le braccia sul petto o metti le mani dietro la testa.",
+   "Abbassa la parte superiore del corpo verso terra mantenendo la schiena dritta.",
+   "Fermati per un momento in basso, quindi solleva la parte superiore del corpo fino a quando non è in linea con le gambe.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Ajuste o banco de hiperextensão para que a parte superior das coxas fique apoiada no estofado e os pés estejam presos.",
+   "Cruze os braços sobre o peito ou coloque as mãos atrás da cabeça.",
+   "Abaixe o tronco em direção ao chão mantendo as costas retas.",
+   "Faça uma breve pausa embaixo e depois levante o tronco até ficar alinhado com as pernas.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "हाइपरएक्स्टेंशन बेंच को समायोजित करें ताकि आपकी ऊपरी जांघें पैड पर टिकी रहें और आपके पैर सुरक्षित रहें।",
+   "अपनी बाहों को अपनी छाती के ऊपर से पार करें या अपने हाथों को अपने सिर के पीछे रखें।",
+   "अपनी पीठ को सीधा रखते हुए अपने ऊपरी शरीर को ज़मीन की ओर नीचे करें।",
+   "नीचे एक पल के लिए रुकें, फिर अपने ऊपरी शरीर को वापस ऊपर उठाएं जब तक कि यह आपके पैरों के अनुरूप न हो जाए।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "하이퍼익스텐션 벤치를 조정하여 허벅지 위쪽이 패드에 걸쳐지고 발이 고정되도록 합니다.",
+   "양팔을 가슴에 교차시키거나 손을 머리 뒤에 둡니다.",
+   "등을 곧게 유지하면서 상체를 천천히 지면 방향으로 내립니다.",
+   "아래에서 잠시 멈춘 후 상체를 들어 올려 다리와 일직선이 되도록 합니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Dostosuj ławkę do hiperekstensji tak, aby górna część ud opierała się na podpórce, a stopy były zabezpieczone.",
+   "Skrzyżuj ramiona na klatce piersiowej lub umieść dłonie za głową.",
+   "Opuść górną część ciała w stronę podłogi, utrzymując proste plecy.",
+   "Zatrzymaj się na chwilę na dole, a następnie unieś górną część ciała z powrotem, aż znajdzie się w linii z nogami.",
+   "Powtórz zalecaną liczbę razy."
+  ],
+  "ru": [
+   "Отрегулируйте скамью для гиперэкстензии так, чтобы верхняя часть бедер опиралась на подушку, а ступни были зафиксированы.",
+   "Скрестите руки на груди или заведите руки за голову.",
+   "Опустите верхнюю часть тела к земле, сохраняя спину прямой.",
+   "Задержитесь на мгновение в нижней точке, затем снова поднимите верхнюю часть тела вверх, пока она не окажется на одной линии с ногами.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Hiperekstansiyon tezgahını, üst uyluklarınız yastığa dayanacak ve ayaklarınız sabitlenecek şekilde ayarlayın.",
+   "Kollarınızı göğsünüzün üzerinden geçirin veya ellerinizi başınızın arkasına koyun.",
+   "Sırtınızı düz tutarak üst vücudunuzu yere doğru indirin.",
+   "Altta bir an duraklayın, ardından üst vücudunuzu bacaklarınızla aynı hizaya gelene kadar yukarı kaldırın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "调整过度伸展凳，使大腿上部放在垫子上并且双脚固定。",
+   "双臂交叉放在胸前或将双手放在脑后。",
+   "将上半身压向地面，同时保持背部挺直。",
+   "在底部停顿片刻，然后抬起上半身，直到与双腿成一直线。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Lie on the hyperextension pillow with your navel at the front edge, allowing your upper body to hang freely. Tighten all your back muscles and raise your torso until you're horizontal, but no higher. Lower yourself slowly, maintaining a steady flow of muscles.",
+  "es": "Túmbate sobre el cojín de hiperextensiones con el ombligo en el borde delantero, dejando que la parte superior del cuerpo cuelgue libremente. Tensa todos los músculos de la espalda y eleva el torso hasta quedar en horizontal, pero no más alto. Desciende lentamente, manteniendo un flujo constante de los músculos.",
+  "fr": "Allongez-vous sur le coussin du banc à lombaires, le nombril au niveau du bord avant, en laissant le haut du corps pendre librement. Contractez tous les muscles de votre dos et relevez le buste jusqu'à l'horizontale, mais pas plus haut. Redescendez lentement, en maintenant une contraction musculaire régulière et continue.",
+  "de": "Lege dich auf das Polster so, dass der Bauchnabel kurz vor der Vorderkante liegt, der Oberkörper hängt frei nach unten. Spanne die gesamte Rückenmuskulatur an, und bringe den Oberkörper nach oben bis er waagerecht ist (nicht höher). Gehe nun langsam wieder nach unten (Muskelanspannung nicht vergessen).",
+  "it": "Le iperestensioni lombari, note anche come estensioni del dorso o crunch inversi, sono esercizi che mirano ai muscoli della parte bassa della schiena, in particolare l'erettore spinale. Ecco come eseguire correttamente le iperestensioni lombari:\nSdraiati a pancia in giù su una panca per iperestensioni o su una palla da ginnastica, posizionando i fianchi sul bordo e fissando le caviglie sotto i supporti per i piedi o facendole tenere da un partner.\nMetti le mani dietro la testa, incrociando le braccia sui polsi o appoggiandole sul petto.\nContrai i muscoli addominali tirando il tuo ombelico verso la colonna vertebrale.\nSolleva lentamente la parte superiore del corpo dalla panca o dalla palla, concentrandoti sull'uso dei muscoli della parte bassa della schiena per iniziare il movimento. Mantieni il collo in posizione neutra.\nContinua a sollevarti finché il tuo corpo forma una linea retta dalla testa ai talloni.\nBrevemente fai una pausa nella posizione più alta del movimento, quindi abbassa lentamente la parte superiore del corpo fino alla posizione di partenza, mantenendo il controllo durante tutto il movimento.\nRipeti per il numero desiderato di ripetizioni, di solito da 8 a 12",
+  "ru": "Гиперэкстензия – это упражнение, преимущественно на разгибание в поясничной области. Начните с того, что лягте на живот на специальный тренажёр, закрепив ноги в замках у его основания. Ваши бёдра должны лежать на подушечке, а тело свисать вниз. Руки можно положить на грудь или за голову. Разгибайте тело вверх, поднимая верхнюю часть тела до тех пор, пока оно не будет в одной линии с бедрами. Затем медленно вернитесь в исходное положение. Главное – делать движение аккуратно, избегая резких движений и перегибов в пояснице."
+ },
+ "aliases": {
+  "fr": [
+   "Extension lombaire"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Make a 1-2 sec. pause at the top"
+  ],
+  "de": [
+   "Oben 1-2 Sekunden halten"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "adductors"
+  ],
+  "groups": {
+   "lower_back": 1,
+   "glutes": 0.7,
+   "hamstrings": 0.6,
+   "adductors": 0.4
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "transversospinales": 0.8,
+   "glute_max": 0.7,
+   "biceps_femoris": 0.6,
+   "semimembranosus": 0.6,
+   "semitendinosus": 0.6,
+   "adductor_magnus": 0.4,
+   "quadratus_lumborum": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "back extension"
+ },
+ "similar": [
+  "wger-79",
+  "wger-570",
+  "wger-1582"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 620,
+  "height": 600,
+  "thumb": "images/wger-301/thumb.webp",
+  "card": "images/wger-301/card.webp",
+  "start": "images/wger-301/start.webp",
+  "end": "images/wger-301/end.webp",
+  "between": [
+   "images/wger-301/between-1.webp",
+   "images/wger-301/between-2.webp",
+   "images/wger-301/between-3.webp",
+   "images/wger-301/between-4.webp",
+   "images/wger-301/between-5.webp"
+  ],
+  "animation": "images/wger-301/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "301",
+  "uuid": "37f6bd56-815a-4975-99af-05e749fae4b2",
+  "url": "https://wger.de/en/exercise/301/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/301/view/"
+   }
+  }
+ }
+}

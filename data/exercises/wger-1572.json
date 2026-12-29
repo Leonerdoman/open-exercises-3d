@@ -1,0 +1,336 @@
+{
+ "id": "wger-1572",
+ "name": {
+  "en": "Bird Dog",
+  "es": "Bird Dog",
+  "fr": "Bird Dog",
+  "de": "Bird Dog",
+  "it": "Bird dog",
+  "pt": "Bird dog"
+ },
+ "steps": {
+  "en": [
+   "Begin on all fours with your hands under your shoulders and your knees under your hips, keeping your spine neutral.",
+   "Extend your right arm forward and your left leg backward at the same time, keeping your hips square.",
+   "Pause briefly at full extension, engaging your core and glutes.",
+   "Return to the starting position and repeat on the opposite side."
+  ],
+  "es": [
+   "Empieza a cuatro apoyos con las manos bajo los hombros y las rodillas bajo las caderas, con la columna neutra.",
+   "Extiende el brazo derecho hacia delante y la pierna izquierda hacia atrás a la vez, manteniendo las caderas niveladas.",
+   "Haz una breve pausa en la extensión completa, activando el abdomen y los glúteos.",
+   "Vuelve a la posición inicial y repite del lado contrario."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes, les mains sous les épaules et les genoux sous les hanches, la colonne neutre.",
+   "Tends le bras droit vers l'avant et la jambe gauche vers l'arrière en même temps, en gardant les hanches à plat.",
+   "Marque une courte pause en extension complète en contractant le tronc et les fessiers.",
+   "Reviens à la position de départ et recommence de l'autre côté."
+  ],
+  "de": [
+   "Beginne im Vierfüßlerstand, die Hände unter den Schultern und die Knie unter den Hüften, die Wirbelsäule neutral.",
+   "Strecke den rechten Arm nach vorn und das linke Bein nach hinten, gleichzeitig, und halte die Hüften gerade.",
+   "Halte in der vollen Streckung kurz inne und spanne dabei Körpermitte und Gesäß an.",
+   "Kehre in die Ausgangsposition zurück und wiederhole auf der anderen Seite."
+  ],
+  "it": [
+   "Parti a quattro zampe con le mani sotto le spalle e le ginocchia sotto le anche, con la colonna neutra.",
+   "Estendi il braccio destro in avanti e la gamba sinistra all'indietro contemporaneamente, mantenendo i fianchi allineati.",
+   "Fai una breve pausa alla massima estensione, attivando core e glutei.",
+   "Torna alla posizione di partenza e ripeti dall'altro lato."
+  ],
+  "pt": [
+   "Comece de quatro apoios, com as mãos sob os ombros e os joelhos sob o quadril, mantendo a coluna neutra.",
+   "Estenda o braço direito para a frente e a perna esquerda para trás ao mesmo tempo, mantendo o quadril nivelado.",
+   "Faça uma pausa breve na extensão completa, ativando o abdômen e os glúteos.",
+   "Volte à posição inicial e repita do lado oposto."
+  ]
+ },
+ "description": {
+  "en": "The Bird Dog is a core stability exercise that enhances balance, coordination, and spinal alignment. It’s a low-impact movement ideal for strengthening the posterior chain and improving overall functional control.\nBegin on all fours with hands under shoulders and knees under hips, keeping your spine neutral.\nExtend your right arm forward and left leg backward simultaneously, keeping hips square.\nPause briefly at full extension while engaging your core and glutes.\nReturn to the starting position and repeat on the opposite side",
+  "es": "El Bird Dog es un ejercicio de estabilidad del core que mejora el equilibrio, la coordinación y la alineación de la columna. Es un movimiento de bajo impacto, ideal para fortalecer la cadena posterior y mejorar el control funcional general.\nColócate a cuatro patas con las manos bajo los hombros y las rodillas bajo las caderas, manteniendo la columna neutra.\nExtiende el brazo derecho hacia delante y la pierna izquierda hacia atrás a la vez, manteniendo las caderas niveladas.\nHaz una breve pausa en la extensión completa mientras activas el core y los glúteos.\nVuelve a la posición inicial y repite por el lado contrario",
+  "fr": "Le Bird Dog est un exercice de stabilité du tronc qui améliore l'équilibre, la coordination et l'alignement de la colonne vertébrale. C'est un mouvement à faible impact, idéal pour renforcer la chaîne postérieure et améliorer le contrôle fonctionnel global.\nCommencez à quatre pattes, les mains sous les épaules et les genoux sous les hanches, en gardant la colonne en position neutre.\nTendez simultanément le bras droit vers l'avant et la jambe gauche vers l'arrière, en gardant les hanches bien parallèles.\nMarquez une courte pause en pleine extension tout en engageant les abdominaux et les fessiers.\nRevenez à la position de départ et répétez du côté opposé",
+  "de": "Der Bird Dog ist eine Übung für die Rumpfstabilität, die Gleichgewicht, Koordination und die Ausrichtung der Wirbelsäule verbessert. Es ist eine gelenkschonende Bewegung, die sich ideal zum Stärken der hinteren Muskelkette und zur Verbesserung der allgemeinen funktionellen Kontrolle eignet.\nBeginne im Vierfüßlerstand mit den Händen unter den Schultern und den Knien unter den Hüften und halte deine Wirbelsäule neutral.\nStrecke gleichzeitig deinen rechten Arm nach vorn und dein linkes Bein nach hinten und halte die Hüften gerade.\nHalte bei voller Streckung kurz inne, während du Rumpf und Gesäßmuskulatur anspannst.\nKehre in die Ausgangsposition zurück und wiederhole die Bewegung auf der anderen Seite"
+ },
+ "aliases": {
+  "de": [
+   "Vierfüßlerstand diagonal"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "lower_back"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "shoulders",
+   "traps",
+   "hamstrings"
+  ],
+  "groups": {
+   "glutes": 1,
+   "lower_back": 1,
+   "abs": 0.5,
+   "obliques": 0.5,
+   "shoulders": 0.5,
+   "traps": 0.4,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "glute_max": 1,
+   "transversospinales": 0.8,
+   "delt_front": 0.5,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "transversus_abdominis": 0.5,
+   "glute_med": 0.4,
+   "traps_lower": 0.4,
+   "biceps_femoris": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "shoulders",
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "bird dog"
+ },
+ "similar": [
+  "wger-976",
+  "wger-1377",
+  "wger-580",
+  "wger-1573",
+  "wger-1105"
+ ],
+ "alternatives": [
+  "wger-978",
+  "wger-979"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-1572/thumb.webp",
+  "card": "images/wger-1572/card.webp",
+  "start": "images/wger-1572/start.webp",
+  "end": "images/wger-1572/end.webp",
+  "animation": "images/wger-1572/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1572",
+  "uuid": "6349365e-e901-4280-a1b7-65734986f47d",
+  "url": "https://wger.de/en/exercise/1572/view/",
+  "author": "Settebello (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Settebello (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1572/view/"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Settebello (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1572/view/"
+   }
+  }
+ }
+}

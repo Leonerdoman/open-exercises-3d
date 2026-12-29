@@ -1,0 +1,364 @@
+{
+ "id": "wger-1136",
+ "name": {
+  "en": "Neutral-grip chest pulldown",
+  "es": "Jalón al pecho con agarre neutro",
+  "fr": "Tirage poitrine en prise neutre",
+  "de": "Latzug zur Brust mit neutralem Griff",
+  "it": "Lat machine presa neutra al petto",
+  "pt": "Puxada frontal com pegada neutra"
+ },
+ "steps": {
+  "en": [
+   "Sit down, lock your thighs under the pad and hold the handle with palms facing each other.",
+   "Lean back slightly and lift your chest.",
+   "Breathe out and pull the handle to your upper chest, with your elbows down.",
+   "Squeeze your back for a second.",
+   "Breathe in and let the handle rise slowly until your arms are straight."
+  ],
+  "es": [
+   "Siéntate, fija los muslos bajo el rodillo y agarra el asa con las palmas enfrentadas.",
+   "Inclínate un poco hacia atrás y saca el pecho.",
+   "Suelta el aire y tira del asa hacia la parte alta del pecho, con los codos hacia abajo.",
+   "Aprieta la espalda un segundo.",
+   "Coge aire y sube el asa despacio hasta estirar los brazos."
+  ],
+  "fr": [
+   "Assieds-toi, cale les cuisses sous le coussin et tiens la poignée paumes face à face.",
+   "Penche-toi légèrement en arrière et sors la poitrine.",
+   "Expire et tire la poignée vers le haut de la poitrine, les coudes vers le bas.",
+   "Contracte le dos pendant une seconde.",
+   "Inspire et laisse la poignée remonter lentement jusqu'à ce que tes bras soient tendus."
+  ],
+  "de": [
+   "Setze dich, klemme die Oberschenkel unter das Polster und halte den Griff mit zueinander zeigenden Handflächen.",
+   "Lehne dich leicht zurück und hebe die Brust.",
+   "Atme aus und ziehe den Griff zur oberen Brust, die Ellbogen zeigen nach unten.",
+   "Spanne den Rücken eine Sekunde lang an.",
+   "Atme ein und lasse den Griff langsam nach oben kommen, bis die Arme gestreckt sind."
+  ],
+  "it": [
+   "Siediti, blocca le cosce sotto il cuscino e impugna la maniglia con i palmi uno di fronte all'altro.",
+   "Inclinati leggermente indietro e solleva il petto.",
+   "Espira e tira la maniglia verso la parte alta del petto, con i gomiti in basso.",
+   "Contrai la schiena per un secondo.",
+   "Inspira e lascia risalire lentamente la maniglia finché le braccia sono tese."
+  ],
+  "pt": [
+   "Sente-se, trave as coxas sob o apoio e segure o puxador com as palmas voltadas uma para a outra.",
+   "Incline-se levemente para trás e eleve o peito.",
+   "Expire e puxe o puxador até a parte superior do peito, com os cotovelos para baixo.",
+   "Contraia as costas por um segundo.",
+   "Inspire e deixe o puxador subir devagar até os braços ficarem estendidos."
+  ]
+ },
+ "description": {
+  "en": "The lat pulldown is an important exercise for strengthening the back and improving posture, which can contribute to a healthier life. To perform this exercise correctly and avoid injury, it is important to follow a few key steps:\nPosition yourself in front of the cable machine with your knees slightly bent and your feet on the floor.\nGrip the cable handle with your palms facing each other and your hands shoulder-width apart.\nPull the handle down until it touches or comes close to your chest, holding the position for one or two seconds.\nSlowly raise the handle back to the starting position, making sure to keep your arms and hands straight and your back straight throughout the movement.",
+  "es": "El jalón al pecho es un ejercicio importante para fortalecer la espalda y mejorar la postura, lo que puede contribuir a una vida más saludable. Para realizar este ejercicio correctamente y evitar lesiones, es importante seguir algunos pasos clave:\nColócate frente a la máquina de poleas con las rodillas ligeramente dobladas y los pies en el suelo.\nAgarra el mango de la polea con las palmas enfrentadas y las manos separadas a la anchura de los hombros.\nTira hacia abajo del mango hasta que toque o se acerque al pecho, manteniendo la posición durante uno o dos segundos.\nVuelve a subir el mango lentamente a la posición inicial, asegurándote de mantener los brazos y las manos rectos y la espalda recta durante todo el movimiento.",
+  "fr": "Le tirage vertical est un exercice important pour renforcer le dos et améliorer la posture, ce qui peut contribuer à une vie plus saine. Pour réaliser correctement cet exercice et éviter les blessures, il est important de suivre quelques étapes clés :\nPlacez-vous devant la machine à poulie, les genoux légèrement fléchis et les pieds au sol.\nSaisissez la poignée du câble, paumes se faisant face et mains écartées à la largeur des épaules.\nTirez la poignée vers le bas jusqu'à ce qu'elle touche votre poitrine ou s'en approche, en maintenant la position pendant une ou deux secondes.\nRemontez lentement la poignée jusqu'à la position de départ, en veillant à garder vos bras et vos mains droits et votre dos droit pendant tout le mouvement.",
+  "de": "Der Latzug zur Brust ist eine wichtige Übung, um den Rücken zu kräftigen und die Haltung zu verbessern, was zu einem gesünderen Leben beitragen kann. Um diese Übung korrekt auszuführen und Verletzungen zu vermeiden, ist es wichtig, einige zentrale Schritte zu befolgen:\nStelle dich vor die Kabelzugmaschine, die Knie leicht gebeugt und die Füße auf dem Boden.\nGreife den Griff des Kabelzugs mit den Handflächen zueinander und den Händen schulterbreit auseinander.\nZiehe den Griff nach unten, bis er die Brust berührt oder sich ihr nähert, und halte die Position ein bis zwei Sekunden.\nFühre den Griff langsam wieder in die Ausgangsposition nach oben und achte darauf, Arme und Hände gerade und den Rücken während der gesamten Bewegung gerade zu halten."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon el agarre neutro (asa en V o triángulo) en la polea alta. Ajusta el rodillo para fijar los muslos.",
+   "feel": "Notarás el trabajo en los dorsales y un poco en los bíceps.",
+   "mistakes": [
+    "Echarte demasiado atrás y tirar con el cuerpo",
+    "Encoger los hombros",
+    "Dejar subir el peso de golpe"
+   ],
+   "safety": "No uses tanto peso que tengas que balancearte."
+  },
+  "en": {
+   "setup": "Attach the neutral handle (V-bar or triangle) to the high pulley. Set the pad to lock your thighs.",
+   "feel": "You should feel it in your lats and a little in your biceps.",
+   "mistakes": [
+    "Leaning too far back and pulling with the body",
+    "Shrugging the shoulders",
+    "Letting the weight shoot up"
+   ],
+   "safety": "Do not use so much weight that you have to swing."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "traps",
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "lats": 1,
+   "biceps": 0.6,
+   "forearms": 0.6,
+   "traps": 0.5,
+   "chest": 0.3,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "latissimus": 1,
+   "teres_major": 0.8,
+   "biceps_brachii": 0.6,
+   "brachialis": 0.6,
+   "brachioradialis": 0.6,
+   "rhomboids": 0.5,
+   "traps_lower": 0.5,
+   "finger_flexors": 0.4,
+   "delt_rear": 0.3,
+   "pec_abdominal": 0.3,
+   "pec_lower": 0.3,
+   "traps_middle": 0.3,
+   "hand": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps",
+    "upper_back",
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": "lat_pulldown",
+ "region": [
+  "arms",
+  "back",
+  "core"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "neutral-grip pull"
+ },
+ "similar": [
+  "wger-1137",
+  "wger-1621",
+  "wger-1143",
+  "wger-394",
+  "wger-695"
+ ],
+ "alternatives": [
+  "wger-152",
+  "wger-1022",
+  "wger-1283",
+  "wger-959"
+ ],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-1136/thumb.webp",
+  "card": "images/wger-1136/card.webp",
+  "start": "images/wger-1136/start.webp",
+  "end": "images/wger-1136/end.webp",
+  "between": [
+   "images/wger-1136/between-1.webp",
+   "images/wger-1136/between-2.webp",
+   "images/wger-1136/between-3.webp",
+   "images/wger-1136/between-4.webp",
+   "images/wger-1136/between-5.webp"
+  ],
+  "animation": "images/wger-1136/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1136",
+  "uuid": "eaa7927e-6ea0-4fd5-bbcd-525fe90a184b",
+  "url": "https://wger.de/en/exercise/1136/view/",
+  "author": "Franpol (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Franpol (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1136/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Franpol (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1136/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Franpol (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1136/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "wger-1864",
+ "name": {
+  "en": "Ankle Roll",
+  "es": "Círculos de tobillo",
+  "fr": "Rotations de cheville",
+  "de": "Knöchelkreisen",
+  "it": "Rotazioni della caviglia",
+  "pt": "Rotação de tornozelo"
+ },
+ "steps": {
+  "en": [
+   "Sit or stand tall and lift one foot slightly off the floor.",
+   "Rotate your ankle in slow, controlled circles.",
+   "Reverse the direction, then switch feet."
+  ],
+  "es": [
+   "Siéntate o ponte de pie con la espalda erguida y levanta un pie ligeramente del suelo.",
+   "Gira el tobillo en círculos lentos y controlados.",
+   "Invierte el sentido y luego cambia de pie."
+  ],
+  "fr": [
+   "Assieds-toi ou tiens-toi bien vertical et lève légèrement un pied du sol.",
+   "Fais tourner ta cheville en cercles lents et contrôlés.",
+   "Inverse le sens, puis change de pied."
+  ],
+  "de": [
+   "Setze oder stelle dich aufrecht hin und hebe einen Fuß leicht vom Boden ab.",
+   "Kreise den Knöchel in langsamen, kontrollierten Kreisen.",
+   "Kehre die Richtung um und wechsle dann den Fuß."
+  ],
+  "it": [
+   "Siediti o stai in piedi con il busto eretto e solleva leggermente un piede da terra.",
+   "Ruota la caviglia in cerchi lenti e controllati.",
+   "Inverti il senso, poi cambia piede."
+  ],
+  "pt": [
+   "Sente-se ou fique em pé, ereto, e levante um pé levemente do chão.",
+   "Gire o tornozelo em círculos lentos e controlados.",
+   "Inverta o sentido e depois troque de pé."
+  ]
+ },
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 470,
+  "thumb": "images/wger-1864/thumb.webp",
+  "card": "images/wger-1864/card.webp",
+  "start": "images/wger-1864/start.webp",
+  "end": "images/wger-1864/end.webp",
+  "between": [
+   "images/wger-1864/between-1.webp",
+   "images/wger-1864/between-2.webp",
+   "images/wger-1864/between-3.webp",
+   "images/wger-1864/between-4.webp",
+   "images/wger-1864/between-5.webp"
+  ],
+  "animation": "images/wger-1864/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1864",
+  "uuid": "979e3433-4db8-4f37-a5e0-f43c86756690",
+  "url": "https://wger.de/en/exercise/1864/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1864/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1864/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

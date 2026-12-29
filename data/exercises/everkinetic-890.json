@@ -1,0 +1,322 @@
+{
+ "id": "everkinetic-890",
+ "name": {
+  "en": "Front Squat to Bench with Barbells",
+  "es": "Sentadilla frontal al banco con barra",
+  "fr": "Squat avant au banc avec barre",
+  "de": "Frontkniebeuge zur Bank mit Langhantel",
+  "it": "Front squat alla panca con bilanciere",
+  "pt": "Agachamento frontal ao banco com barra"
+ },
+ "steps": {
+  "en": [
+   "Place a bench behind you and set the barbell across your upper chest, resting on your front deltoids and held securely with your arms crossed.",
+   "Stand with your toes pointing slightly outward, your head and back straight and your abs drawn in.",
+   "Slowly squat down until your upper thighs are parallel to the floor, using the bench behind you as a guide for depth.",
+   "Do not sit on the bench. Slowly return to the starting position."
+  ],
+  "es": [
+   "Coloca un banco detrás de ti y apoya la barra sobre la parte alta del pecho, sobre los deltoides delanteros, sujetándola bien con los brazos cruzados.",
+   "Ponte de pie con las puntas de los pies ligeramente hacia fuera, la cabeza y la espalda rectas y el abdomen contraído.",
+   "Baja despacio en sentadilla hasta que los muslos queden paralelos al suelo, usando el banco detrás de ti como guía de profundidad.",
+   "No te sientes en el banco. Vuelve despacio a la posición inicial."
+  ],
+  "fr": [
+   "Place un banc derrière toi et pose la barre sur le haut de la poitrine, sur les deltoïdes antérieurs, en la tenant fermement les bras croisés.",
+   "Tiens-toi debout, les pointes de pieds légèrement vers l'extérieur, la tête et le dos alignés et le ventre rentré.",
+   "Descends lentement en squat jusqu'à ce que les cuisses soient parallèles au sol, en utilisant le banc derrière toi comme repère de profondeur.",
+   "Ne t'assieds pas sur le banc. Remonte lentement à la position de départ."
+  ],
+  "de": [
+   "Stelle eine Bank hinter dich und lege die Langhantel auf die obere Brust, auf die vorderen Schultern, und halte sie mit gekreuzten Armen sicher fest.",
+   "Stehe mit leicht nach außen gedrehten Zehen, geradem Kopf und Rücken und angespanntem Bauch.",
+   "Gehe langsam in die Kniebeuge, bis die Oberschenkel parallel zum Boden sind, und nutze die Bank hinter dir als Tiefenmarke.",
+   "Setze dich nicht auf die Bank. Richte dich langsam wieder in die Ausgangsposition auf."
+  ],
+  "it": [
+   "Metti una panca dietro di te e appoggia il bilanciere sulla parte alta del petto, sui deltoidi anteriori, tenendolo saldo con le braccia incrociate.",
+   "Stai in piedi con le punte dei piedi leggermente verso l'esterno, la testa e la schiena dritte e l'addome in dentro.",
+   "Scendi lentamente in squat finché le cosce sono parallele al pavimento, usando la panca dietro di te come riferimento di profondità.",
+   "Non sederti sulla panca. Torna lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Coloque um banco atrás de você e apoie a barra na parte superior do peito, sobre os deltoides anteriores, segurando-a firme com os braços cruzados.",
+   "Fique em pé com a ponta dos pés levemente voltada para fora, a cabeça e as costas retas e o abdômen contraído.",
+   "Agache devagar até as coxas ficarem paralelas ao chão, usando o banco atrás de você como guia de profundidade.",
+   "Não se sente no banco. Volte devagar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "The Front Squat works the same muscles as the rear squat without placing the weight of the bar on your shoulders. This exercise can be a good substitute for people with back and neck injuries. By using a bench you remind yourself how far to squat down Steps Place a bench behind you. Place the barbell on your upper chest, resting it across your front deltoids and holding it with your arms crossed securely. Keep your head and back straight, abs drawn in and your toes pointing slightly outward. Slowly “squat” down so your upper thighs are parallel to the floor. Slowly return to the starting position. Note: Practice the squat without any weight to allow yourself to become comfortable with the movements. Do not sit on the bench during the exercise."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "abs",
+   "calves",
+   "obliques",
+   "traps",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.6,
+   "lower_back": 0.5,
+   "abs": 0.3,
+   "calves": 0.3,
+   "obliques": 0.3,
+   "traps": 0.3,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "adductor_magnus": 0.6,
+   "erector_spinae": 0.5,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "soleus": 0.3,
+   "traps_upper": 0.3,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "front squat"
+ },
+ "similar": [
+  "everkinetic-889",
+  "everkinetic-908",
+  "everkinetic-883",
+  "everkinetic-884",
+  "everkinetic-885",
+  "everkinetic-898",
+  "everkinetic-897",
+  "everkinetic-485"
+ ],
+ "alternatives": [
+  "everkinetic-895",
+  "everkinetic-902",
+  "everkinetic-870",
+  "everkinetic-887",
+  "everkinetic-896",
+  "everkinetic-894"
+ ],
+ "images": {
+  "width": 544,
+  "height": 613,
+  "thumb": "images/everkinetic-890/thumb.webp",
+  "card": "images/everkinetic-890/card.webp",
+  "start": "images/everkinetic-890/start.webp",
+  "end": "images/everkinetic-890/end.webp",
+  "between": [
+   "images/everkinetic-890/between-1.webp",
+   "images/everkinetic-890/between-2.webp",
+   "images/everkinetic-890/between-3.webp",
+   "images/everkinetic-890/between-4.webp",
+   "images/everkinetic-890/between-5.webp"
+  ],
+  "animation": "images/everkinetic-890/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "890",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "id": "wger-75",
+ "name": {
+  "en": "Benchpress Dumbbells",
+  "es": "Press de banca con mancuernas",
+  "fr": "Développé couché avec haltères",
+  "de": "Bankdrücken KH",
+  "it": "Panca Piana con Manubri",
+  "pt": "Supino com halteres"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on a bench with your feet flat on the ground and your back pressed against the bench.",
+   "Hold a dumbbell in each hand, with your palms facing forward and your arms extended above your chest.",
+   "Lower the dumbbells slowly to the sides of your chest, keeping your elbows at a 90-degree angle.",
+   "Pause for a moment, then push the dumbbells back up to the starting position, fully extending your arms.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate sobre un banco con los pies apoyados en el suelo y la espalda presionada contra el banco.",
+   "Sujeta una mancuerna en cada mano, con las palmas hacia adelante y los brazos extendidos por encima del pecho.",
+   "Baja lentamente las mancuernas hacia los lados del pecho, manteniendo los codos en un ángulo de 90 grados.",
+   "Haz una pausa breve, luego empuja las mancuernas de vuelta hacia arriba hasta la posición inicial, extendiendo completamente los brazos.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi à plat sur un banc, les pieds à plat au sol et le dos plaqué contre le banc.",
+   "Tiens un haltère dans chaque main, les paumes tournées vers l'avant et les bras étendus au-dessus de ta poitrine.",
+   "Abaisse lentement les haltères sur les côtés de ta poitrine, en gardant tes coudes à un angle de 90 degrés.",
+   "Marque une pause, puis repousse les haltères vers le haut jusqu'à la position de départ, en tendant complètement tes bras.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich flach auf eine Bank, die Füße stehen fest auf dem Boden und dein Rücken liegt an der Bank an.",
+   "Halte in jeder Hand eine Kurzhantel, die Handflächen zeigen nach vorn und die Arme sind über der Brust gestreckt.",
+   "Senke die Kurzhanteln langsam zu den Seiten deiner Brust ab, die Ellbogen bilden dabei einen Winkel von 90 Grad.",
+   "Halte kurz inne und drücke die Kurzhanteln dann zurück in die Ausgangsposition, bis die Arme vollständig gestreckt sind.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Sdraiati disteso su una panca con i piedi piatti a terra e la schiena premuta contro la panca.",
+   "Tieni un manubrio in ogni mano, con i palmi rivolti in avanti e le braccia estese sopra il petto.",
+   "Abbassa lentamente i manubri ai lati del petto, mantenendo i gomiti a 90 gradi.",
+   "Fermati un attimo, poi spingi i manubri di nuovo alla posizione iniziale, estendendo completamente le braccia.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Deite-se em um banco plano, com os pés firmes no chão e as costas apoiadas no banco.",
+   "Segure um halter em cada mão, com as palmas voltadas para a frente e os braços estendidos acima do peito.",
+   "Abaixe os halteres devagar até as laterais do peito, com os cotovelos formando um ângulo de 90 graus.",
+   "Faça uma pausa breve e depois empurre os halteres de volta à posição inicial, estendendo os braços por completo.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "एक बेंच पर सीधे लेट जाएं और आपके पैर जमीन पर सपाट हों और आपकी पीठ बेंच से सटी हुई हो।",
+   "प्रत्येक हाथ में एक डम्बल पकड़ें, आपकी हथेलियाँ आगे की ओर हों और आपकी भुजाएँ आपकी छाती के ऊपर फैली हुई हों।",
+   "अपनी कोहनियों को 90 डिग्री के कोण पर रखते हुए, डम्बल को धीरे-धीरे अपनी छाती के किनारों तक नीचे लाएँ।",
+   "एक पल के लिए रुकें, फिर अपनी बाहों को पूरी तरह फैलाते हुए डम्बल को वापस प्रारंभिक स्थिति में धकेलें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "벤치에 누워 발을 바닥에 붙이고 등을 벤치에 기대십시오.",
+   "양손에 덤벨을 들고 손바닥이 앞을 향하며 팔이 가슴 위로 펼쳐진 상태입니다.",
+   "덤벨을 천천히 가슴 옆으로 내리고 팔꿈치를 90도로 유지합니다.",
+   "잠시 멈춘 후 덤벨을 처음 위치로 밀어 올리며 팔을 완전히 펼칩니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Połóż się płasko na ławce, stopy płasko na podłodze, plecy dociśnięte do ławki.",
+   "Trzymaj hantlę w każdej dłoni, dłonie skierowane do przodu, ramiona wyprostowane nad klatką piersiową.",
+   "Powoli opuść hantle po bokach klatki piersiowej, trzymając łokcie pod kątem 90 stopni.",
+   "Zatrzymaj się na chwilę, a następnie wypchnij hantle z powrotem do pozycji wyjściowej, w pełni prostując ramiona.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Лягте на скамью, поставьте ступни на землю и прижмите спину к скамье.",
+   "Возьмите по гантели в каждую руку ладонями вперед и руками, вытянутыми над грудью.",
+   "Медленно опустите гантели по бокам груди, держа локти под углом 90 градусов.",
+   "Сделайте паузу на мгновение, затем верните гантели в исходное положение, полностью выпрямляя руки.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınız yere düz basacak ve sırtınız banka yaslanacak şekilde bir bankın üzerine düz bir şekilde uzanın.",
+   "Avuç içleriniz öne bakacak ve kollarınız göğsünüzün üzerine uzatılacak şekilde her iki elinize de birer dambıl tutun.",
+   "Dirseklerinizi 90 derecelik bir açıda tutarak dambılları yavaşça göğsünüzün yanlarına doğru indirin.",
+   "Bir an duraklayın, ardından kollarınızı tamamen uzatarak dambılları başlangıç pozisyonuna doğru itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "平躺在长凳上，双脚平放在地上，背部紧贴长凳。",
+   "双手各握一个哑铃，手掌朝前，双臂伸至胸部上方。",
+   "慢慢地将哑铃降低到胸部两侧，保持肘部呈 90 度角。",
+   "暂停片刻，然后将哑铃推回起始位置，完全伸展双臂。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Setup and Starting Position: Sit at the end of a flat bench with a dumbbell resting vertically against each thigh. Carefully lean back while driving the dumbbells toward your chest with your knees.\nThe “Leg Drive” and Posture: Plant your feet firmly on the floor. Retract your shoulder blades (press them together against the bench) and maintain a slight natural lumbar curve.\nStarting Position: Push the dumbbells toward the ceiling. Your wrists should be aligned with your elbows. Rotate the dumbbells slightly inward (about 45 degrees) so that your elbows do not splay out too far to the sides, thereby protecting your shoulders.\nEccentric Phase (Lowering): Lower the dumbbells in a controlled manner toward the sides of your chest. Your elbows should lower at an angle of about 45–60 degrees relative to your body. Feel the stretch in the lower part of your chest.\nConcentric Phase (Lift): Push the weight upward in a slight arc (toward the center), without letting the dumbbells collide at the top or fully locking out your elbows to maintain muscle tension. Exhale as you lift.\nTranslated with DeepL.com (free version)",
+  "es": "Es un ejercicio multiarticular de fuerza y de hipertrofia destinado al desarrollo del tren superior, específicamente el pecho. Al usar mancuernas en lugar de barra, se corrige el desequilibrio de fuerza entre ambos lados del cuerpo y se permite un movimiento más natural y amigable para las articulaciones del hombro.\nPreparación y Posición Inicial: Siéntate en el extremo de un banco plano con una mancuerna apoyada verticalmente en cada muslo. Túmbate hacia atrás con cuidado mientras impulsas las mancuernas con las rodillas hacia tu pecho.\nEl \"Leg Drive\" y Postura: Apoya los pies firmemente en el suelo. Retrae las escápulas (junta los omóplatos contra el banco) y mantén un ligero arco lumbar natural.\nPosición de Salida: Empuja las mancuernas hacia el techo. Tus muñecas deben estar alineadas con los codos. Gira ligeramente las mancuernas hacia adentro (unos 45 grados) para que los codos no se abran en exceso hacia los lados, protegiendo así tus hombros.\nFase Excéntrica (Bajada): Baja las mancuernas de forma controlada hacia los lados de tu pecho. Los codos deben bajar formando un ángulo de unos 45-60 grados respecto a tu cuerpo. Siente el estiramiento en el pectoral en la parte baja.\nFase Concéntrica (Subida): Empuja el peso hacia arriba siguiendo una ligera trayectoria en arco (hacia el centro), sin llegar a chocar las mancuernas arriba ni bloquear los codos por completo para mantener la tensión muscular. Expulsa el aire al subir.",
+  "fr": "Le mouvement est très similaire au développé couché avec une barre, mais le poids est ramené plus bas sur la poitrine.\nTenez deux haltères et allongez-vous sur un banc. Tenez les haltères près de la poitrine et poussez-les vers le haut jusqu'à ce que les bras soient tendus. Laissez retomber les haltères lentement et de manière contrôlée.",
+  "de": "Der Bewegungsablauf ist ähnlich zur Übung mit einer Langhantel.\nNehme die Gewichte in die Hände und lege dich auf die Bank. Halte die Hanteln neben der Brust auf Brustwarzenhöhe und drücke sie nun nach oben, bis die Arme ausgestreckt sind. Lasse die Gewichte nun langsam und kontrolliert runter.",
+  "it": "Il movimento è molto simile a quello della panca con bilanciere, ma il peso viene portato al petto in un punto più basso.\nImpugnate due manubri e sdraiatevi su una panca. Tenete i pesi vicino al petto, all'altezza dei capezzoli, e spingeteli verso l'alto fino a tendere le braccia. Lasciare scendere il peso lentamente e in modo controllato.",
+  "pt": "O movimento é muito semelhante ao supino com barra; no entanto, o peso é abaixado até o peito em um ponto mais baixo.\nSegure dois halteres e deite-se em um banco. Mantenha os pesos próximos ao peito, na altura dos mamilos, e empurre-os para cima até que os braços fiquem estendidos. Abaixe o peso de forma lenta e controlada."
+ },
+ "notes": {
+  "de": [
+   "Explosive Bewegung nach oben",
+   "Der Körper bildet mit Arme und Schultern kein \"T\""
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bench press"
+ },
+ "similar": [
+  "wger-537",
+  "everkinetic-350",
+  "everkinetic-312",
+  "everkinetic-282",
+  "wger-1112",
+  "everkinetic-346",
+  "everkinetic-228"
+ ],
+ "alternatives": [
+  "wger-73",
+  "wger-538",
+  "everkinetic-362",
+  "everkinetic-358",
+  "everkinetic-355",
+  "everkinetic-343"
+ ],
+ "images": {
+  "width": 548,
+  "height": 599,
+  "thumb": "images/wger-75/thumb.webp",
+  "card": "images/wger-75/card.webp",
+  "start": "images/wger-75/start.webp",
+  "end": "images/wger-75/end.webp",
+  "between": [
+   "images/wger-75/between-1.webp",
+   "images/wger-75/between-2.webp",
+   "images/wger-75/between-3.webp",
+   "images/wger-75/between-4.webp",
+   "images/wger-75/between-5.webp"
+  ],
+  "animation": "images/wger-75/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "75",
+  "uuid": "28321cf3-70e6-48a4-ade1-d11382180cb3",
+  "url": "https://wger.de/en/exercise/75/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/75/view/"
+   }
+  }
+ }
+}

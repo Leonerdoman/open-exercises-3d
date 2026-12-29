@@ -1,0 +1,321 @@
+{
+ "id": "everkinetic-1025",
+ "name": {
+  "en": "Calves Press on Leg Machine",
+  "es": "Gemelos máq. piernas",
+  "fr": "Mollets à la presse (machine)",
+  "de": "Wadenpresse an der Beinpressmaschine",
+  "it": "Calf press alla macchina leg press",
+  "pt": "Panturrilha na máquina de leg press"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back against the pad, push the platform and release the safety catches.",
+   "Slide your feet down so only the balls are on the platform and your heels hang free. Legs almost straight.",
+   "Breathe in and let the platform stretch your ankles towards you, slowly.",
+   "Breathe out and push with the balls of your feet, stretching your ankles as far as you can.",
+   "Pause for 1 second at the top and repeat with a slow movement."
+  ],
+  "es": [
+   "Siéntate con la espalda pegada, empuja la plataforma y quita los seguros.",
+   "Baja los pies hasta que solo la punta esté en la plataforma y los talones queden al aire. Piernas casi estiradas.",
+   "Coge aire y deja que la plataforma te estire los tobillos hacia ti, despacio.",
+   "Suelta el aire y empuja con la punta de los pies, estirando los tobillos al máximo.",
+   "Pausa de 1 segundo arriba y repite con movimiento lento."
+  ],
+  "fr": [
+   "Assieds-toi le dos contre le dossier, pousse la plateforme et déverrouille les sécurités.",
+   "Fais glisser les pieds vers le bas pour que seules les pointes soient sur la plateforme, talons dans le vide. Jambes presque tendues.",
+   "Inspire et laisse la plateforme étirer lentement tes chevilles vers toi.",
+   "Expire et pousse avec l'avant des pieds, en étirant les chevilles aussi loin que possible.",
+   "Marque une pause de 1 seconde en haut et recommence lentement."
+  ],
+  "de": [
+   "Setze dich mit dem Rücken gegen das Polster, drücke die Plattform weg und löse die Sicherungen.",
+   "Rutsche mit den Füßen nach unten, sodass nur die Fußballen auf der Plattform stehen und die Fersen frei hängen. Die Beine sind fast gestreckt.",
+   "Atme ein und lasse dir die Plattform langsam die Knöchel zu dir hin dehnen.",
+   "Atme aus und drücke mit den Fußballen, dabei streckst du die Knöchel so weit wie möglich.",
+   "Halte oben 1 Sekunde lang und wiederhole die Bewegung langsam."
+  ],
+  "it": [
+   "Siediti con la schiena contro l'imbottitura, spingi la piattaforma e sgancia i fermi di sicurezza.",
+   "Fai scivolare i piedi verso il basso in modo che solo l'avampiede sia sulla piattaforma e i talloni restino liberi. Gambe quasi tese.",
+   "Inspira e lascia che la piattaforma stiri lentamente le caviglie verso di te.",
+   "Espira e spingi con l'avampiede, estendendo le caviglie il più possibile.",
+   "Fai una pausa di 1 secondo in alto e ripeti con un movimento lento."
+  ],
+  "pt": [
+   "Sente-se com as costas contra o encosto, empurre a plataforma e solte as travas de segurança.",
+   "Deslize os pés para baixo para que só a parte da frente fique na plataforma e os calcanhares fiquem soltos. Pernas quase estendidas.",
+   "Inspire e deixe a plataforma alongar lentamente seus tornozelos na sua direção.",
+   "Expire e empurre com a parte da frente dos pés, estendendo os tornozelos o máximo que puder.",
+   "Faça uma pausa de 1 segundo no alto e repita com movimento lento."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses a Leg Press Machine to work your calves. You can perform this exercise along with Leg Presses. Sit down on a Leg Press Machine and press the plate up as if you were performing a leg press. Slide your feet down so that the balls of your feet are pressing against the rack (with your heels hanging free). Keeping the handles locked, press up and flex your toes and then slowly bring your toes back towards your body. Perform theses movements slowly for maximum benefit. Note: Use a lighter weight on this exercise than you are able to lift with a leg press until you are familiar with the movements."
+ },
+ "guide": {
+  "es": {
+   "setup": "Siéntate en la prensa y sube la plataforma como en una prensa normal. Baja los pies hasta que solo la punta quede en el borde de la plataforma.",
+   "feel": "En las pantorrillas.",
+   "mistakes": [
+    "Doblar las rodillas para empujar.",
+    "Usar mucho peso y rebotar.",
+    "Hacer recorridos cortos."
+   ],
+   "safety": "Empieza con menos peso que en la prensa normal y no bloquees las rodillas."
+  },
+  "en": {
+   "setup": "Sit on the leg press and push the platform up as in a normal press. Slide your feet down so only the balls of your feet are on the platform.",
+   "feel": "In your calves.",
+   "mistakes": [
+    "Bending your knees to push.",
+    "Using too much weight and bouncing.",
+    "Doing short reps."
+   ],
+   "safety": "Start lighter than on a normal leg press and do not lock your knees."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_press",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1034",
+  "wger-146",
+  "wger-2015",
+  "wger-622",
+  "everkinetic-1026",
+  "everkinetic-1024",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "everkinetic-1032",
+  "everkinetic-1028",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1030",
+  "everkinetic-1027"
+ ],
+ "images": {
+  "width": 619,
+  "height": 492,
+  "thumb": "images/everkinetic-1025/thumb.webp",
+  "card": "images/everkinetic-1025/card.webp",
+  "start": "images/everkinetic-1025/start.webp",
+  "end": "images/everkinetic-1025/end.webp",
+  "between": [
+   "images/everkinetic-1025/between-1.webp",
+   "images/everkinetic-1025/between-2.webp",
+   "images/everkinetic-1025/between-3.webp",
+   "images/everkinetic-1025/between-4.webp",
+   "images/everkinetic-1025/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1025/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1025",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

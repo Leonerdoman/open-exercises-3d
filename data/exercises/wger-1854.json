@@ -1,0 +1,284 @@
+{
+ "id": "wger-1854",
+ "name": {
+  "en": "Calves foam roller",
+  "es": "Foam Roller Gemelos",
+  "fr": "Rouleau de massage mollets",
+  "de": "Faszienrolle Waden",
+  "it": "Foam roller per polpacci",
+  "pt": "Rolo de espuma para panturrilhas"
+ },
+ "steps": {
+  "en": [
+   "Sit on the floor with the foam roller under your calves and your hands behind you for support.",
+   "Lift your hips off the floor.",
+   "Move your calves slowly over the foam roller, from just above the ankles to just below the knees.",
+   "If you find a tender spot, pause on it for a moment and breathe."
+  ],
+  "es": [
+   "Siéntate en el suelo con el rodillo de espuma bajo las pantorrillas y las manos detrás de ti para apoyarte.",
+   "Despega las caderas del suelo.",
+   "Mueve las pantorrillas despacio sobre el rodillo, desde justo encima de los tobillos hasta justo debajo de las rodillas.",
+   "Si encuentras un punto sensible, detente un momento sobre él y respira."
+  ],
+  "fr": [
+   "Assieds-toi au sol, le rouleau sous les mollets et les mains derrière toi pour t'appuyer.",
+   "Décolle les hanches du sol.",
+   "Déplace lentement les mollets sur le rouleau, de juste au-dessus des chevilles à juste sous les genoux.",
+   "Si tu trouves un point sensible, marque une pause dessus et respire."
+  ],
+  "de": [
+   "Setze dich auf den Boden, die Faszienrolle unter den Waden und die Hände zur Stütze hinter dir.",
+   "Hebe die Hüfte vom Boden ab.",
+   "Bewege die Waden langsam über die Rolle, von knapp über den Knöcheln bis knapp unter die Knie.",
+   "Wenn du eine empfindliche Stelle findest, bleibe kurz darauf und atme."
+  ],
+  "it": [
+   "Siediti a terra con il foam roller sotto i polpacci e le mani dietro di te per sostenerti.",
+   "Solleva i fianchi da terra.",
+   "Muovi lentamente i polpacci sul foam roller, da appena sopra le caviglie ad appena sotto le ginocchia.",
+   "Se trovi un punto dolente, fermati un momento e respira."
+  ],
+  "pt": [
+   "Sente-se no chão com o rolo de espuma sob as panturrilhas e as mãos atrás de você para se apoiar.",
+   "Tire o quadril do chão.",
+   "Mova as panturrilhas devagar sobre o rolo, de logo acima dos tornozelos até logo abaixo dos joelhos.",
+   "Se encontrar um ponto sensível, pare um momento sobre ele e respire."
+  ]
+ },
+ "description": {
+  "en": "Move your calves slowly over the foam roller",
+  "es": "Mueve sobre el foam roller tus gemelos lentamente"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1804",
+  "wger-1274",
+  "wger-1243",
+  "wger-1239",
+  "wger-1325",
+  "everkinetic-1027",
+  "everkinetic-1022"
+ ],
+ "alternatives": [
+  "everkinetic-1025",
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-1854/thumb.webp",
+  "card": "images/wger-1854/card.webp",
+  "start": "images/wger-1854/start.webp",
+  "end": "images/wger-1854/end.webp",
+  "between": [
+   "images/wger-1854/between-1.webp",
+   "images/wger-1854/between-2.webp",
+   "images/wger-1854/between-3.webp",
+   "images/wger-1854/between-4.webp",
+   "images/wger-1854/between-5.webp"
+  ],
+  "animation": "images/wger-1854/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1854",
+  "uuid": "05b36227-a331-45b8-b1d5-5c7293c2df17",
+  "url": "https://wger.de/en/exercise/1854/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1854/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1854/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1854/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1854/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1854/view/"
+    }
+   }
+  }
+ }
+}

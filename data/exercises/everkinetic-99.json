@@ -1,0 +1,302 @@
+{
+ "id": "everkinetic-99",
+ "name": {
+  "en": "Flat Bench Leg Raises",
+  "es": "Elevación de piernas en banco plano",
+  "fr": "Relevé de jambes sur banc plat",
+  "de": "Beinheben auf der flachen Bank",
+  "it": "Sollevamento gambe su panca piana",
+  "pt": "Elevação de pernas no banco reto"
+ },
+ "steps": {
+  "en": [
+   "Lie on a flat bench with your hands under your hips to support your back, and your legs hanging free of the bench from below the knees.",
+   "With your feet together and your toes flexed upwards, raise your straight legs a little off the bench so they do not touch it. This is your starting position.",
+   "Keep your legs straight with a slight bend in the knees and raise them to just before 90 degrees with your hips.",
+   "Pause at the top, then lower your legs slowly and under control to the starting position."
+  ],
+  "es": [
+   "Túmbate en un banco plano con las manos bajo las caderas para apoyar la espalda y las piernas sin apoyo en el banco desde debajo de las rodillas.",
+   "Con los pies juntos y los dedos flexionados hacia arriba, levanta las piernas estiradas un poco del banco para que no lo toquen. Esta es la posición inicial.",
+   "Mantén las piernas estiradas con una ligera flexión de rodillas y súbelas hasta justo antes de 90 grados con las caderas.",
+   "Haz una pausa arriba y baja las piernas despacio y con control a la posición inicial."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc plat, les mains sous les hanches pour soutenir le dos, les jambes dans le vide à partir du dessous des genoux.",
+   "Les pieds joints et les orteils tirés vers le haut, lève tes jambes tendues un peu au-dessus du banc pour qu'elles ne le touchent pas. C'est la position de départ.",
+   "Garde les jambes tendues avec une légère flexion des genoux et monte-les jusqu'à juste avant 90 degrés par rapport aux hanches.",
+   "Marque une pause en haut, puis redescends les jambes lentement et avec contrôle à la position de départ."
+  ],
+  "de": [
+   "Lege dich auf eine flache Bank, die Hände unter der Hüfte zur Stützung des Rückens, die Beine ab den Knien frei über der Bank.",
+   "Halte die Füße zusammen und die Zehen nach oben gezogen und hebe die gestreckten Beine ein Stück von der Bank ab, sodass sie sie nicht berühren. Das ist die Ausgangsposition.",
+   "Halte die Beine gestreckt mit leicht gebeugten Knien und hebe sie bis kurz vor 90 Grad zur Hüfte.",
+   "Halte oben kurz inne und senke die Beine langsam und kontrolliert zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Sdraiati su una panca piana con le mani sotto i fianchi per sostenere la schiena e le gambe senza appoggio dalla zona sotto le ginocchia.",
+   "Con i piedi uniti e le dita flesse verso l'alto, solleva le gambe tese di poco dalla panca in modo che non la tocchino. Questa è la posizione di partenza.",
+   "Tieni le gambe tese con una leggera flessione delle ginocchia e sollevale fino a poco prima di 90 gradi rispetto ai fianchi.",
+   "Fai una pausa in alto, poi abbassa le gambe lentamente e con controllo alla posizione di partenza."
+  ],
+  "pt": [
+   "Deite-se em um banco reto com as mãos sob o quadril para apoiar as costas e as pernas sem apoio no banco a partir de abaixo dos joelhos.",
+   "Com os pés juntos e os dedos flexionados para cima, levante as pernas estendidas um pouco do banco, sem tocá-lo. Esta é a posição inicial.",
+   "Mantenha as pernas estendidas com uma leve flexão dos joelhos e levante-as até um pouco antes de 90 graus em relação ao quadril.",
+   "Faça uma pausa no alto e baixe as pernas devagar e com controle até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Lie on a flat bench with your hands under your hips supporting your back. Your legs should be unsupported by the bench from below your knees. With your feet together and your toes flexed upwards, raise your straight legs up a few cm off the bench; both of your legs should have no contact with the bench. This is your starting position. Keep your legs straight with a slight bend in the knees and raise your legs to just before 90 degrees with your hips. Pause at the top and lower your legs in slow controlled manner back to the starting position. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "glutes",
+   "adductors"
+  ],
+  "groups": {
+   "quads": 1,
+   "abs": 0.8,
+   "obliques": 0.5,
+   "glutes": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "iliopsoas": 1,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "rectus_femoris": 0.6,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "sartorius": 0.3,
+   "tfl": 0.3,
+   "transversus_abdominis": 0.3,
+   "adductor_longus": 0.2,
+   "pectineus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg raise"
+ },
+ "similar": [
+  "wger-976",
+  "wger-1377",
+  "everkinetic-122",
+  "everkinetic-1048",
+  "everkinetic-1047",
+  "everkinetic-1045",
+  "everkinetic-1044",
+  "everkinetic-1041"
+ ],
+ "alternatives": [
+  "everkinetic-1042",
+  "everkinetic-1040",
+  "wger-978",
+  "wger-979"
+ ],
+ "images": {
+  "width": 620,
+  "height": 550,
+  "thumb": "images/everkinetic-99/thumb.webp",
+  "card": "images/everkinetic-99/card.webp",
+  "start": "images/everkinetic-99/start.webp",
+  "end": "images/everkinetic-99/end.webp",
+  "between": [
+   "images/everkinetic-99/between-1.webp",
+   "images/everkinetic-99/between-2.webp",
+   "images/everkinetic-99/between-3.webp",
+   "images/everkinetic-99/between-4.webp",
+   "images/everkinetic-99/between-5.webp"
+  ],
+  "animation": "images/everkinetic-99/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "99",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

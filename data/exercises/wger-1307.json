@@ -1,0 +1,287 @@
+{
+ "id": "wger-1307",
+ "name": {
+  "en": "Front Plank",
+  "es": "Plancha frontal",
+  "fr": "Planche frontale",
+  "de": "Unterarmstütz (Plank)",
+  "it": "Plank frontale",
+  "pt": "Prancha frontal"
+ },
+ "steps": {
+  "en": [
+   "Get into a plank position, supporting your weight on your forearms and toes, with your elbows directly below your shoulders.",
+   "Tighten your abs and keep your body in a straight line from head to heels.",
+   "Hold the position while breathing steadily."
+  ],
+  "es": [
+   "Colócate en posición de plancha, apoyando el peso en los antebrazos y las puntas de los pies, con los codos justo debajo de los hombros.",
+   "Aprieta el abdomen y mantén el cuerpo en línea recta de la cabeza a los talones.",
+   "Mantén la posición respirando con normalidad."
+  ],
+  "fr": [
+   "Mets-toi en position de planche, le poids du corps sur les avant-bras et la pointe des pieds, les coudes juste sous les épaules.",
+   "Contracte les abdominaux et garde le corps aligné de la tête aux talons.",
+   "Tiens la position en respirant régulièrement."
+  ],
+  "de": [
+   "Gehe in die Plank-Position und stütze dich auf Unterarme und Zehenspitzen, die Ellbogen sind direkt unter den Schultern.",
+   "Spanne den Bauch an und halte den Körper vom Kopf bis zu den Fersen in einer geraden Linie.",
+   "Halte die Position und atme dabei gleichmäßig."
+  ],
+  "it": [
+   "Mettiti in posizione di plank, sostenendo il peso sugli avambracci e sulle punte dei piedi, con i gomiti proprio sotto le spalle.",
+   "Contrai l'addome e mantieni il corpo in linea retta dalla testa ai talloni.",
+   "Mantieni la posizione respirando con regolarità."
+  ],
+  "pt": [
+   "Assuma a posição de prancha, apoiando o peso sobre os antebraços e as pontas dos pés, com os cotovelos logo abaixo dos ombros.",
+   "Contraia o abdômen e mantenha o corpo em linha reta da cabeça aos calcanhares.",
+   "Mantenha a posição respirando de forma constante."
+  ]
+ },
+ "description": {
+  "en": "The plank is a bodyweight exercise. As a multi-functional movement, the plank not only targets your abdominal muscles but also the spine and hip. Plank strengthens and tightens your entire body, improves your posture and balance, reduces body fat, and can help boost your metabolism.\nExercises such as the “plank pose” help strengthen the stamina of stabilizing abdominal muscles. It can also help relieve back pain associated with a weakening of the function of the stabilizing muscles of the body.\nPlanks are a versatile exercise that targets many of the most important muscle groups in the body, so they can be applied by anyone to improve endurance and overall body strength.",
+  "es": "La plancha es un ejercicio con el peso corporal. Como movimiento multifuncional, la plancha no solo trabaja tus abdominales, sino también la columna y la cadera. La plancha fortalece y tonifica todo tu cuerpo, mejora tu postura y tu equilibrio, reduce la grasa corporal y puede ayudar a acelerar tu metabolismo.\nEjercicios como la «posición de plancha» ayudan a fortalecer la resistencia de los músculos abdominales estabilizadores. También puede ayudar a aliviar el dolor de espalda asociado a un debilitamiento de la función de los músculos estabilizadores del cuerpo.\nLas planchas son un ejercicio versátil que trabaja muchos de los grupos musculares más importantes del cuerpo, por lo que cualquier persona puede aplicarlas para mejorar la resistencia y la fuerza corporal general.",
+  "fr": "La planche est un exercice au poids du corps. Mouvement polyvalent, la planche ne cible pas seulement vos abdominaux, mais aussi la colonne vertébrale et les hanches. La planche renforce et raffermit l'ensemble de votre corps, améliore votre posture et votre équilibre, réduit la masse grasse et peut contribuer à stimuler votre métabolisme.\nDes exercices comme la « position de la planche » aident à renforcer l'endurance des muscles abdominaux stabilisateurs. Elle peut également aider à soulager les douleurs dorsales liées à un affaiblissement de la fonction des muscles stabilisateurs du corps.\nLa planche est un exercice polyvalent qui sollicite un grand nombre des principaux groupes musculaires du corps, si bien que tout le monde peut l'utiliser pour améliorer son endurance et sa force générale.",
+  "de": "Der Plank ist eine Körpergewichtsübung. Als multifunktionale Bewegung beansprucht der Plank nicht nur deine Bauchmuskulatur, sondern auch die Wirbelsäule und die Hüfte. Der Plank kräftigt und strafft deinen gesamten Körper, verbessert deine Haltung und dein Gleichgewicht, reduziert Körperfett und kann dabei helfen, deinen Stoffwechsel anzukurbeln.\nÜbungen wie die „Plank-Position“ helfen, die Ausdauer der stabilisierenden Bauchmuskulatur zu stärken. Sie können außerdem dabei helfen, Rückenschmerzen zu lindern, die mit einer geschwächten Funktion der stabilisierenden Muskeln des Körpers zusammenhängen.\nPlanks sind eine vielseitige Übung, die viele der wichtigsten Muskelgruppen des Körpers beansprucht, sodass sie von jedem genutzt werden können, um die Ausdauer und die gesamte Körperkraft zu verbessern."
+ },
+ "aliases": {
+  "fr": [
+   "Gainage"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "chest",
+   "shoulders",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.9,
+   "chest": 0.4,
+   "shoulders": 0.4,
+   "glutes": 0.3,
+   "quads": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.9,
+   "transversus_abdominis": 0.8,
+   "internal_oblique": 0.7,
+   "delt_front": 0.4,
+   "serratus_anterior": 0.4,
+   "glute_max": 0.3,
+   "rectus_femoris": 0.3,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "chest",
+    "obliques",
+    "quads",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "plank"
+ },
+ "similar": [
+  "wger-580",
+  "wger-1573",
+  "wger-1105",
+  "wger-976"
+ ],
+ "alternatives": [
+  "wger-979",
+  "wger-978"
+ ],
+ "images": {
+  "width": 617,
+  "height": 412,
+  "thumb": "images/wger-1307/thumb.webp",
+  "card": "images/wger-1307/card.webp",
+  "still": "images/wger-1307/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1307",
+  "uuid": "dd9dcfd2-879f-422a-ad06-d2c187c58d1f",
+  "url": "https://wger.de/en/exercise/1307/view/",
+  "author": "hektkaso (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "aliases": {
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "hektkaso (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1307/view/"
+   }
+  }
+ }
+}

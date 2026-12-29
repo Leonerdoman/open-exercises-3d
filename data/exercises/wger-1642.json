@@ -1,0 +1,321 @@
+{
+ "id": "wger-1642",
+ "name": {
+  "en": "Dumbbell Hip Thrust",
+  "es": "Empuje de cadera con mancuerna",
+  "fr": "Hip Thrust avec haltère",
+  "de": "Hip Thrust mit Kurzhantel",
+  "it": "Hip thrust con manubrio",
+  "pt": "Hip thrust com halter"
+ },
+ "steps": {
+  "en": [
+   "Sit on the ground, lie back with your knees bent and your feet flat on the floor, and rest a dumbbell on your hips.",
+   "Thrust your hips upward while squeezing your glutes.",
+   "Lower your hips back down with control and repeat."
+  ],
+  "es": [
+   "Siéntate en el suelo, túmbate hacia atrás con las rodillas flexionadas y los pies apoyados, y coloca una mancuerna sobre las caderas.",
+   "Empuja las caderas hacia arriba apretando los glúteos.",
+   "Baja las caderas con control y repite."
+  ],
+  "fr": [
+   "Assieds-toi au sol, allonge-toi en arrière, les genoux fléchis et les pieds à plat, et pose un haltère sur les hanches.",
+   "Pousse les hanches vers le haut en contractant les fessiers.",
+   "Redescends les hanches de façon contrôlée et recommence."
+  ],
+  "de": [
+   "Setze dich auf den Boden, lehne dich zurück, die Knie gebeugt und die Füße flach auf dem Boden, und lege eine Kurzhantel auf die Hüften.",
+   "Drücke die Hüfte nach oben und spanne dabei das Gesäß an.",
+   "Senke die Hüfte kontrolliert wieder ab und wiederhole."
+  ],
+  "it": [
+   "Siediti a terra, sdraiati all'indietro con le ginocchia flesse e i piedi appoggiati, e metti un manubrio sui fianchi.",
+   "Spingi i fianchi verso l'alto contraendo i glutei.",
+   "Riabbassa i fianchi con controllo e ripeti."
+  ],
+  "pt": [
+   "Sente-se no chão, deite-se para trás com os joelhos flexionados e os pés apoiados no chão, e coloque um halter sobre o quadril.",
+   "Empurre o quadril para cima contraindo os glúteos.",
+   "Abaixe o quadril com controle e repita."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves sitting on the ground with a dumbbell resting on the hips, then thrusting the hips upward while squeezing the glutes. It is a great exercise for strengthening the glutes and improving hip mobility.",
+  "es": "En este ejercicio te sientas en el suelo con una mancuerna apoyada sobre las caderas y luego empujas las caderas hacia arriba mientras contraes los glúteos. Es un ejercicio excelente para fortalecer los glúteos y mejorar la movilidad de la cadera.",
+  "fr": "Cet exercice consiste à s'asseoir sur le sol avec un haltère posé sur les hanches, puis à pousser les hanches vers le haut tout en contractant les fessiers. C'est un excellent exercice pour renforcer les fessiers et améliorer la mobilité des hanches.",
+  "de": "Bei dieser Übung sitzt du auf dem Boden, eine Kurzhantel ruht auf deiner Hüfte, und du drückst die Hüfte nach oben, während du die Gesäßmuskulatur anspannst. Es ist eine hervorragende Übung, um die Gesäßmuskulatur zu kräftigen und die Hüftbeweglichkeit zu verbessern."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "abs"
+  ],
+  "groups": {
+   "glutes": 1,
+   "adductors": 0.5,
+   "hamstrings": 0.5,
+   "lower_back": 0.4,
+   "quads": 0.4,
+   "abs": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "adductor_magnus": 0.5,
+   "biceps_femoris": 0.5,
+   "glute_med": 0.5,
+   "erector_spinae": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "vastus_intermedius": 0.4,
+   "vastus_lateralis": 0.4,
+   "vastus_medialis": 0.4,
+   "glute_min": 0.3,
+   "transversospinales": 0.3,
+   "rectus_femoris": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hip thrust"
+ },
+ "similar": [
+  "wger-1651",
+  "wger-1706",
+  "wger-1640",
+  "wger-1747",
+  "wger-1653"
+ ],
+ "alternatives": [
+  "wger-1733",
+  "wger-999",
+  "wger-988"
+ ],
+ "images": {
+  "width": 617,
+  "height": 411,
+  "thumb": "images/wger-1642/thumb.webp",
+  "card": "images/wger-1642/card.webp",
+  "start": "images/wger-1642/start.webp",
+  "end": "images/wger-1642/end.webp",
+  "between": [
+   "images/wger-1642/between-1.webp",
+   "images/wger-1642/between-2.webp",
+   "images/wger-1642/between-3.webp",
+   "images/wger-1642/between-4.webp",
+   "images/wger-1642/between-5.webp"
+  ],
+  "animation": "images/wger-1642/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1642",
+  "uuid": "af77220c-098c-47c2-9f8c-92a651998903",
+  "url": "https://wger.de/en/exercise/1642/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1642/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1642/view/"
+    }
+   }
+  }
+ }
+}

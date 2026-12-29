@@ -1,0 +1,367 @@
+{
+ "id": "wger-1648",
+ "name": {
+  "en": "Weighted Crunch",
+  "es": "Crunch con peso",
+  "fr": "Crunch lesté",
+  "de": "Crunch mit Zusatzgewicht",
+  "it": "Crunch con peso",
+  "pt": "Abdominal com peso"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back with your knees bent and feet flat on the ground.",
+   "Hold a weight plate or dumbbell on your chest.",
+   "Engage your abs and lift your upper body off the ground, curling forward until your shoulder blades are off the ground.",
+   "Pause for a moment at the top, then slowly lower your upper body back down to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate sobre tu espalda con las rodillas flexionadas y los pies apoyados en el suelo.",
+   "Sostén un disco de peso o una mancuerna sobre el pecho.",
+   "Activa el abdomen y levanta la parte superior del cuerpo del suelo, curvándote hacia adelante hasta que los omóplatos se separen del suelo.",
+   "Haz una pausa por un momento en la parte superior, luego baja lentamente la parte superior del cuerpo de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos, les genoux fléchis et les pieds à plat au sol.",
+   "Tiens un disque de poids ou un haltère sur ta poitrine.",
+   "Gaine tes abdominaux et lève ton haut du corps du sol, en t'enroulant vers l'avant jusqu'à ce que tes omoplates décollent du sol.",
+   "Marque une pause en haut, puis abaisse lentement le haut de ton corps pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken, die Knie gebeugt und die Füße flach auf dem Boden.",
+   "Halte eine Hantelscheibe oder Kurzhantel auf der Brust.",
+   "Spanne die Bauchmuskeln an und hebe den Oberkörper vom Boden ab, indem du dich nach vorn einrollst, bis die Schulterblätter vom Boden abgehoben sind.",
+   "Halte oben kurz inne und senke den Oberkörper dann langsam wieder in die Ausgangsposition ab.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Sdraiati sulla schiena con le ginocchia piegate e i piedi appoggiati a terra.",
+   "Tieni un peso o un manubrio sul petto.",
+   "Contrai gli addominali e solleva la parte superiore del corpo da terra, piegandoti in avanti finché le scapole non sono sollevate da terra.",
+   "Fermati per un momento in alto, quindi abbassa lentamente la parte superiore del corpo fino alla posizione di partenza.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Deite-se de costas, com os joelhos flexionados e os pés apoiados no chão.",
+   "Segure uma anilha ou um halter sobre o peito.",
+   "Contraia o abdômen e eleve o tronco do chão, curvando-se para a frente até as escápulas saírem do chão.",
+   "Faça uma pausa breve no alto e depois abaixe devagar o tronco de volta à posição inicial.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "अपने घुटनों को मोड़कर और पैरों को ज़मीन पर सपाट रखते हुए अपनी पीठ के बल लेट जाएँ।",
+   "अपनी छाती पर वेट प्लेट या डम्बल पकड़ें।",
+   "अपने पेट को संलग्न करें और अपने ऊपरी शरीर को जमीन से ऊपर उठाएं, आगे की ओर झुकें जब तक कि आपके कंधे के ब्लेड जमीन से ऊपर न आ जाएं।",
+   "शीर्ष पर एक पल के लिए रुकें, फिर धीरे-धीरे अपने ऊपरी शरीर को वापस प्रारंभिक स्थिति में ले आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "등을 바닥에 대고 누워 무릎을 구부리고 발을 바닥에 붙입니다.",
+   "가슴 위에 무게판이나 덤벨을 들고 있습니다.",
+   "복근에 힘을 주고 상체를 들어올려 어깨 뼈가 지면에서 떨어질 때까지 앞으로 구부립니다.",
+   "위쪽에서 잠시 멈춘 후 천천히 상체를 처음 위치로 내려갑니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Połóż się płasko na plecach z ugiętymi kolanami i stopami płasko na podłodze.",
+   "Trzymaj talerz obciążeniowy lub hantlę na klatce piersiowej.",
+   "Napnij mięśnie brzucha i unieś górną część ciała nad podłogę, zwijając się do przodu, aż łopatki oderwą się od podłogi.",
+   "Zatrzymaj się na chwilę na górze, a następnie powoli opuść górną część ciała z powrotem do pozycji wyjściowej.",
+   "Powtórz zgodnie z żądaną liczbą powtórzeń."
+  ],
+  "ru": [
+   "Лягте на спину, согните колени и поставьте ступни на землю.",
+   "Держите блин или гантель на груди.",
+   "Напрягите пресс и поднимите верхнюю часть тела от земли, наклоняясь вперед, пока лопатки не оторвутся от земли.",
+   "Задержитесь на мгновение в верхней точке, затем медленно опустите верхнюю часть тела обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Dizleriniz bükülü ve ayaklarınız yere düz basacak şekilde sırt üstü yatın.",
+   "Göğsünüzün üzerinde bir ağırlık plakası veya dambıl tutun.",
+   "Karın kaslarınızı devreye sokun ve üst vücudunuzu yerden kaldırın, kürek kemikleriniz yerden kalkana kadar öne doğru kıvrılın.",
+   "Tepe noktasında bir an duraklayın, ardından üst vücudunuzu yavaşça başlangıç pozisyonuna indirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "平躺，膝盖弯曲，双脚平放在地上。",
+   "将杠铃片或哑铃放在胸前。",
+   "收紧腹肌，将上半身抬离地面，向前卷曲，直到肩胛骨离开地面。",
+   "在顶部停顿片刻，然后慢慢将上半身放回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "The Weighted Crunch is a variation of the classic crunch exercise that involves adding resistance (a weight) to increase the intensity of the abdominal work.\nLay down\n(Optional) Bend your knees to add difficulty\n(Optional) Bend your knees and let your feet rest on a bench or a box or something (90 degree angle on knees)\nLift your head and torso while bending your back forward (if you don't it's a sit-up and also involves some back muscles). The higher you go, the more you should feel your abs contracting.\nGo back to starting position an repeat",
+  "es": "El crunch con peso es una variante del crunch clásico que consiste en añadir resistencia (un peso) para aumentar la intensidad del trabajo abdominal.\nTúmbate\n(Opcional) Flexiona las rodillas para añadir dificultad\n(Opcional) Flexiona las rodillas y apoya los pies sobre un banco, una caja o algo similar (ángulo de 90 grados en las rodillas)\nEleva la cabeza y el torso mientras curvas la espalda hacia delante (si no lo haces es un sit-up e implica también algunos músculos de la espalda). Cuanto más alto subas, más deberías sentir la contracción de los abdominales.\nVuelve a la posición inicial y repite",
+  "fr": "Le Crunch lesté cible principalement les grands droits de l'abdomen (les fameuses \"tablettes de chocolat\").",
+  "de": "Der Crunch mit Zusatzgewicht ist eine Variante des klassischen Crunch, bei der ein Widerstand (ein Gewicht) hinzugefügt wird, um die Intensität der Bauchmuskelarbeit zu erhöhen.\nLege dich hin\n(Optional) Beuge die Knie, um die Übung zu erschweren\n(Optional) Beuge die Knie und lege deine Füße auf einer Bank, einer Box oder etwas Ähnlichem ab (90-Grad-Winkel in den Knien)\nHebe Kopf und Oberkörper an, während du den Rücken nach vorne rundest (tust du das nicht, ist es ein Sit-up und beansprucht auch einige Rückenmuskeln). Je höher du kommst, desto stärker solltest du das Anspannen deiner Bauchmuskulatur spüren.\nKehre in die Ausgangsposition zurück und wiederhole"
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.6
+  },
+  "shares": {
+   "rectus_upper": 1,
+   "rectus_lower": 0.9,
+   "internal_oblique": 0.6,
+   "external_oblique": 0.4,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "crunch"
+ },
+ "similar": [
+  "wger-1650",
+  "wger-1188",
+  "wger-576"
+ ],
+ "alternatives": [
+  "wger-41",
+  "everkinetic-957"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/wger-1648/thumb.webp",
+  "card": "images/wger-1648/card.webp",
+  "start": "images/wger-1648/start.webp",
+  "end": "images/wger-1648/end.webp",
+  "between": [
+   "images/wger-1648/between-1.webp",
+   "images/wger-1648/between-2.webp",
+   "images/wger-1648/between-3.webp",
+   "images/wger-1648/between-4.webp",
+   "images/wger-1648/between-5.webp"
+  ],
+  "animation": "images/wger-1648/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1648",
+  "uuid": "8d333b94-148c-48f8-9154-8b13279500d1",
+  "url": "https://wger.de/en/exercise/1648/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1648/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

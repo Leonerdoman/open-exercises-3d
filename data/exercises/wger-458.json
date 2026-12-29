@@ -1,0 +1,491 @@
+{
+ "id": "wger-458",
+ "name": {
+  "en": "Plank",
+  "es": "Plancha de antebrazo",
+  "fr": "Planche pour les avant-bras",
+  "de": "Plank",
+  "it": "Plank",
+  "pt": "Prancha horizontal",
+  "ar": "لوح الساعد",
+  "cs": "Prkno na předloktí",
+  "el": "Σανίδα πήχη",
+  "he": "פלאנק",
+  "hr": "Izdržaj na podlakticama",
+  "id": "Papan lengan bawah",
+  "nl": "Onderarmplanken",
+  "ru": "Планка",
+  "tr": "Ön kol plank hareketi",
+  "zh": "平板支撑"
+ },
+ "steps": {
+  "en": [
+   "Get into position on the floor, supporting your weight on your forearms and toes, with your arms bent and directly below your shoulders.",
+   "Keep your body straight at all times and hold this position for as long as you can.",
+   "To make it harder, raise one arm or one leg while holding the plank."
+  ],
+  "es": [
+   "Colócate en el suelo apoyando el peso en los antebrazos y las puntas de los pies, con los brazos flexionados justo debajo de los hombros.",
+   "Mantén el cuerpo recto en todo momento y sostén la posición el mayor tiempo posible.",
+   "Para hacerlo más difícil, levanta un brazo o una pierna mientras mantienes la plancha."
+  ],
+  "fr": [
+   "Mets-toi au sol en prenant appui sur les avant-bras et la pointe des pieds, les bras fléchis juste sous les épaules.",
+   "Garde le corps aligné en permanence et tiens la position aussi longtemps que possible.",
+   "Pour augmenter la difficulté, lève un bras ou une jambe pendant que tu tiens la planche."
+  ],
+  "de": [
+   "Gehe auf dem Boden in Position und stütze dich auf Unterarme und Zehenspitzen, die Arme sind gebeugt und direkt unter den Schultern.",
+   "Halte den Körper die ganze Zeit gerade und halte die Position so lange wie möglich.",
+   "Um es schwerer zu machen, hebe einen Arm oder ein Bein an, während du die Plank hältst."
+  ],
+  "it": [
+   "Mettiti a terra appoggiando il peso sugli avambracci e sulle punte dei piedi, con le braccia piegate e proprio sotto le spalle.",
+   "Mantieni il corpo in linea in ogni momento e tieni la posizione il più a lungo possibile.",
+   "Per rendere l'esercizio più difficile, solleva un braccio o una gamba mentre mantieni il plank."
+  ],
+  "pt": [
+   "Posicione-se no chão apoiando o peso sobre os antebraços e as pontas dos pés, com os braços flexionados logo abaixo dos ombros.",
+   "Mantenha o corpo reto o tempo todo e sustente a posição pelo maior tempo possível.",
+   "Para dificultar, levante um braço ou uma perna enquanto mantém a prancha."
+  ]
+ },
+ "description": {
+  "en": "Get into a position on the floor supporting your weight on your forearms and toes. Arms are bent and directly below the shoulder.\nKeep your body straight at all times and hold this position as long as possible. To increase difficulty an arm or leg can be raised while performing this exercise.",
+  "es": "Posición de salida:\nEmpiece a cuatro patas.Los brazos deben estar doblados en ángulo recto, con los hombros justo sobre los codos.La espalda debe estar recta, todo el cuerpo en línea recta.\nPasos:\nMantenga esta posición.",
+  "fr": "Position de départ :\nCommencez à quatre pattes.Les bras doivent être pliés à angle droit, les épaules au-dessus des coudes.Le dos doit être droit, le corps entier en ligne droite.\nÉtapes :\nMaintenez cette position.",
+  "de": "Mit dem Bauch auf den Boden legen und den Körper mit Unterarmen und Zehen abstützen. Beine, Rücken und Kopf sollten eine gerade Linie bilden.",
+  "it": "Mettiti in posizione sul pavimento sostenendo il tuo peso sugli avambracci e sulle dita dei piedi. Le braccia sono piegate e direttamente sotto la spalla.\nTieni il corpo sempre dritto e mantieni questa posizione il più a lungo possibile. Per aumentare la difficoltà, è possibile sollevare un braccio o una gamba durante l'esecuzione di questo esercizio.",
+  "pt": "Posição inicial:\nInicie na posição de quatro.Os braços devem dobrar-se em um ângulo reto, com os ombro alinhados aos cotovelos.As costas devem estar direitas, com todo o corpo em linha reta.\nPassos:\nMantenha essa posição.",
+  "ar": "وضع البداية:\nابدأ بيديك وساقيك على الارض.يجب ثني الذراعين بزاوية قائمة مع وضع الكتفين فوق المرفقين.يجب أن يكون الظهر مستقيمًا والجسم كله في خط مستقيم.\nخطوات:\nالثبوت على هذا الوضع.",
+  "cs": "Výchozí pozice:\nZačněte na všech čtyřech.Paže by měly být pokrčené v pravém úhlu, ramena přímo nad lokty.Záda by měla být rovná, celé tělo v přímce.\nKroky:\nVydržte v této poloze.",
+  "el": "Θέση εκκίνησης:\nΞεκινήστε στα τέσσερα.Οι βραχίονες πρέπει να λυγίζουν σε ορθή γωνία, με τους ώμους ακριβώς πάνω από τους αγκώνες.Η πλάτη πρέπει να είναι ίσια, όλο το σώμα σε ευθεία γραμμή.\nΒήματα:\nΚρατήστε αυτή τη θέση.",
+  "id": "Posisi awal:\nMulai dengan posisi merangkak.Lengan harus ditekuk pada sisi kanan, dengan bahu tepat di atas siku.Punggung harus lurus, seluruh tubuh dalam garis lurus.\nLangkah:\nTahan posisi ini.",
+  "nl": "Startpositie:\nGa op z'n hondjes zitten.Buig je armen en zet je schouders gelijk met je ellebogen.Je rug en de rest van je lichaam moeten gestrekt zijn.\nStappen:\nHoud deze positie vast.",
+  "tr": "Başlangıç durumu:\nDört ayak üzerinde başlayın.Kollar, omuzlar dirseklerin tam üzerinde olacak şekilde dik açıyla bükülmelidir.Sırt düz olmalı, tüm vücut düz bir çizgide olmalıdır.\nAdımlar:\nBu durumda kalın.",
+  "zh": "起始姿势：\n四肢着地。手臂弯曲成直角，肩部应该正好在肘部上方。背部挺直，整个身体在一条直线上。\n步骤：\n保持该姿势。"
+ },
+ "aliases": {
+  "de": [
+   "Unterarmstütze"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Keep your body straight at all times"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "chest",
+   "shoulders",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.9,
+   "chest": 0.4,
+   "shoulders": 0.4,
+   "glutes": 0.3,
+   "quads": 0.3
+  },
+  "shares": {
+   "rectus_lower": 1,
+   "rectus_upper": 1,
+   "external_oblique": 0.9,
+   "transversus_abdominis": 0.8,
+   "internal_oblique": 0.7,
+   "delt_front": 0.4,
+   "serratus_anterior": 0.4,
+   "glute_max": 0.3,
+   "rectus_femoris": 0.3,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "obliques",
+    "abs"
+   ],
+   "secondary": [
+    "biceps",
+    "quads",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "plank"
+ },
+ "similar": [
+  "wger-1479",
+  "wger-297",
+  "wger-235",
+  "wger-1307"
+ ],
+ "alternatives": [
+  "wger-1089",
+  "wger-1193",
+  "wger-979",
+  "wger-978",
+  "wger-1188"
+ ],
+ "images": {
+  "width": 617,
+  "height": 412,
+  "thumb": "images/wger-458/thumb.webp",
+  "card": "images/wger-458/card.webp",
+  "still": "images/wger-458/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "458",
+  "uuid": "c9e57bbe-e839-44c6-861d-1c8dd2845e36",
+  "url": "https://wger.de/en/exercise/458/view/",
+  "author": "YYCfit / BFad07 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "YYCfit / BFad07 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/458/view/"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "YYCfit / BFad07 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/458/view/"
+   }
+  }
+ }
+}

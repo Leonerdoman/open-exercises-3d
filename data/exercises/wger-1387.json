@@ -1,0 +1,313 @@
+{
+ "id": "wger-1387",
+ "name": {
+  "en": "Hamstring Kicks",
+  "es": "Patadas de isquiotibiales",
+  "fr": "Battements de jambe tendue",
+  "de": "Hamstring-Kicks",
+  "it": "Calci per i femorali",
+  "pt": "Chutes de posteriores de coxa"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet hip-width apart and extend one arm in front of you.",
+   "Swing one leg up in front of you and back down, keeping it as straight as possible with your toes pointing up.",
+   "Repeat with the other leg."
+  ],
+  "es": [
+   "De pie, con los pies a la anchura de las caderas, extiende un brazo frente a ti.",
+   "Balancea una pierna hacia delante y arriba y de nuevo hacia abajo, manteniéndola lo más estirada posible y con las puntas de los pies hacia arriba.",
+   "Repite con la otra pierna."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à la largeur des hanches, et tends un bras devant toi.",
+   "Balance une jambe vers l'avant et le haut puis redescends-la, en la gardant aussi tendue que possible, les orteils vers le haut.",
+   "Recommence avec l'autre jambe."
+  ],
+  "de": [
+   "Stelle dich hüftbreit hin und strecke einen Arm vor dir aus.",
+   "Schwinge ein Bein vor dir nach oben und wieder nach unten, halte es dabei so gestreckt wie möglich, die Zehen zeigen nach oben.",
+   "Wiederhole mit dem anderen Bein."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza dei fianchi ed estendi un braccio davanti a te.",
+   "Fai oscillare una gamba in avanti e verso l'alto e poi di nuovo giù, tenendola il più tesa possibile e con le punte dei piedi rivolte verso l'alto.",
+   "Ripeti con l'altra gamba."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura do quadril e estenda um braço à sua frente.",
+   "Balance uma perna para a frente e para cima e depois para baixo, mantendo-a o mais reta possível, com as pontas dos pés voltadas para cima.",
+   "Repita com a outra perna."
+  ]
+ },
+ "description": {
+  "en": "Stand with your feet hip-width apart and extend one arm in front of you. Swing that leg up in front of you and back down while keeping your leg as straight as possible and your toes pointed up.Repeat with the other leg.",
+  "es": "Ponte de pie con los pies separados al ancho de las caderas y extiende un brazo frente a ti. Eleva esa pierna hacia adelante y bájala de nuevo manteniéndola lo más recta posible y con los dedos del pie apuntando hacia arriba. Repite con la otra pierna.",
+  "fr": "Tenez-vous debout, les pieds écartés de la largeur des hanches, et tendez un bras devant vous. Balancez cette jambe vers le haut devant vous puis ramenez-la vers le bas en la gardant aussi tendue que possible et les orteils pointés vers le haut. Répétez avec l'autre jambe.",
+  "de": "Stehen Sie mit hüftbreit geöffneten Füßen. Schwingen Sie ein Bein vor und zurück, wobei Sie es so gerade wie möglich halten und die Zehen nach oben zeigen. Wiederholen Sie dies mit dem anderen Bein."
+ },
+ "notes": {
+  "en": [
+   "Keep your upper body upright and stable",
+   "Focus on controlling the movement"
+  ],
+  "de": [
+   "Halten Sie Ihren Oberkörper stabil und benutzen Sie bei Bedarf Ihre Arme zur Balance"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [
+  "wger-1392"
+ ],
+ "alternatives": [
+  "wger-1736",
+  "wger-1652",
+  "wger-1616",
+  "everkinetic-892"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1387/thumb.webp",
+  "card": "images/wger-1387/card.webp",
+  "start": "images/wger-1387/start.webp",
+  "end": "images/wger-1387/end.webp",
+  "between": [
+   "images/wger-1387/between-1.webp",
+   "images/wger-1387/between-2.webp",
+   "images/wger-1387/between-3.webp",
+   "images/wger-1387/between-4.webp",
+   "images/wger-1387/between-5.webp"
+  ],
+  "animation": "images/wger-1387/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1387",
+  "uuid": "66aef559-02e8-4f35-91f6-600f103e9cbf",
+  "url": "https://wger.de/en/exercise/1387/view/",
+  "author": "captive0592 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1387/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1387/view/"
+   }
+  }
+ }
+}

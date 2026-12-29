@@ -1,0 +1,265 @@
+{
+ "id": "wger-915",
+ "name": {
+  "en": "Bus Drivers",
+  "es": "Volante",
+  "fr": "Chauffeur de bus",
+  "de": "Busfahrer",
+  "it": "Autista di autobus",
+  "pt": "Motorista de ônibus"
+ },
+ "steps": {
+  "en": [
+   "Sit tall holding a weight plate in both hands like a steering wheel, raised slightly below eye level.",
+   "Keep your arms extended and your shoulders relaxed.",
+   "Turn the plate to the left, then to the right, as if steering a bus.",
+   "Return to the center and repeat with control."
+  ],
+  "es": [
+   "Siéntate erguido sujetando un disco con las dos manos como si fuera un volante, ligeramente por debajo de la altura de los ojos.",
+   "Mantén los brazos extendidos y los hombros relajados.",
+   "Gira el disco hacia la izquierda y luego hacia la derecha, como si condujeras un autobús.",
+   "Vuelve al centro y repite con control."
+  ],
+  "fr": [
+   "Assieds-toi bien grand en tenant un disque à deux mains comme un volant, légèrement sous la hauteur des yeux.",
+   "Garde les bras tendus et les épaules relâchées.",
+   "Tourne le disque vers la gauche, puis vers la droite, comme pour conduire un bus.",
+   "Reviens au centre et recommence de façon contrôlée."
+  ],
+  "de": [
+   "Setze dich aufrecht hin und halte eine Hantelscheibe wie ein Lenkrad mit beiden Händen, knapp unterhalb der Augenhöhe.",
+   "Halte die Arme gestreckt und die Schultern entspannt.",
+   "Drehe die Scheibe nach links und dann nach rechts, als würdest du einen Bus lenken.",
+   "Kehre zur Mitte zurück und wiederhole kontrolliert."
+  ],
+  "it": [
+   "Siediti ben eretto tenendo un disco con entrambe le mani come un volante, leggermente sotto l'altezza degli occhi.",
+   "Tieni le braccia tese e le spalle rilassate.",
+   "Ruota il disco verso sinistra, poi verso destra, come se guidassi un autobus.",
+   "Torna al centro e ripeti con controllo."
+  ],
+  "pt": [
+   "Sente-se com o tronco ereto segurando uma anilha com as duas mãos como um volante, um pouco abaixo da altura dos olhos.",
+   "Mantenha os braços estendidos e os ombros relaxados.",
+   "Gire a anilha para a esquerda e depois para a direita, como se estivesse dirigindo um ônibus.",
+   "Volte ao centro e repita com controle."
+  ]
+ },
+ "description": {
+  "en": "Sitting with a Weight Plate, used as wheel, in both hands; raised slightly below eye level",
+  "es": "Este ejercicio, que simula el movimiento de girar el volante de un autobús, es excelente para trabajar la resistencia y la fuerza de rotación del core, además de los deltoides.\nInstrucciones\nPosición: Siéntate en el suelo o en un banco, manteniendo la espalda recta y el abdomen contraído. Sostén un disco (placa) con ambas manos frente a ti, a la altura del pecho o los hombros, como si fuera un volante.\nMovimiento: Gira el disco de un lado a otro de forma controlada, rotando desde el torso. Imagina que estás conduciendo un autobús y girando el volante en curvas pronunciadas.\nControl: El movimiento debe originarse en tu core, no solo en tus brazos. Mantén los brazos relativamente extendidos durante todo el ejercicio.\n(Para mayor dificultad, realízalo sentado en el suelo con los pies elevados)."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "traps",
+   "forearms"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "chest": 0.5,
+   "traps": 0.4,
+   "forearms": 0.3
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.5,
+   "pec_upper": 0.5,
+   "serratus_anterior": 0.4,
+   "traps_upper": 0.4,
+   "brachioradialis": 0.3,
+   "infraspinatus": 0.3,
+   "subscapularis": 0.3,
+   "supinator": 0.3,
+   "wrist_flexors": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "plate"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "bus drivers"
+ },
+ "similar": [
+  "wger-916",
+  "wger-572",
+  "wger-571",
+  "wger-567",
+  "wger-566",
+  "wger-349",
+  "wger-348",
+  "wger-256"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 486,
+  "height": 608,
+  "thumb": "images/wger-915/thumb.webp",
+  "card": "images/wger-915/card.webp",
+  "start": "images/wger-915/start.webp",
+  "end": "images/wger-915/end.webp",
+  "between": [
+   "images/wger-915/between-1.webp",
+   "images/wger-915/between-2.webp",
+   "images/wger-915/between-3.webp",
+   "images/wger-915/between-4.webp",
+   "images/wger-915/between-5.webp"
+  ],
+  "animation": "images/wger-915/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "915",
+  "uuid": "3d85bdce-e1a9-48a2-b14d-8032820ebf25",
+  "url": "https://wger.de/en/exercise/915/view/",
+  "author": "novadani (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/915/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/915/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/915/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/915/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

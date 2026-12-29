@@ -1,0 +1,340 @@
+{
+ "id": "wger-1087",
+ "name": {
+  "en": "Dumbbell Hang Power Cleans",
+  "es": "Cargada de potencia desde colgado con mancuernas",
+  "fr": "Épaulés-jetés en puissance avec haltères depuis la suspension",
+  "de": "Hang Power Cleans mit Kurzhanteln",
+  "it": "Hang power clean con manubri",
+  "pt": "Hang power clean com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand tall holding the dumbbells at your sides.",
+   "Hinge at the hips to lower the dumbbells to your knees.",
+   "Stand back up with a slight jump, using the momentum to pull the dumbbells up onto your shoulders.",
+   "Stand up straight, then lower the dumbbells under control to your sides and repeat. Keep the movement fast and explosive."
+  ],
+  "es": [
+   "De pie, erguido, con las mancuernas a los lados del cuerpo.",
+   "Flexiona las caderas para bajar las mancuernas hasta las rodillas.",
+   "Vuelve a ponerte de pie con un ligero salto, usando el impulso para subir las mancuernas hasta los hombros.",
+   "Ponte erguido, baja las mancuernas con control a los lados y repite. Mantén el movimiento rápido y explosivo."
+  ],
+  "fr": [
+   "Tiens-toi bien debout avec les haltères le long du corps.",
+   "Penche-toi à partir des hanches pour descendre les haltères jusqu'aux genoux.",
+   "Redresse-toi avec un léger saut, en utilisant l'élan pour amener les haltères sur les épaules.",
+   "Tiens-toi bien vertical, puis redescends les haltères avec contrôle le long du corps et recommence. Garde un mouvement rapide et explosif."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, die Kurzhanteln hängen seitlich am Körper.",
+   "Beuge dich in der Hüfte, um die Kurzhanteln bis zu den Knien abzusenken.",
+   "Richte dich mit einem leichten Sprung wieder auf und nutze den Schwung, um die Kurzhanteln auf die Schultern zu ziehen.",
+   "Stehe aufrecht, senke die Kurzhanteln dann kontrolliert zurück an die Seiten und wiederhole. Halte die Bewegung schnell und explosiv."
+  ],
+  "it": [
+   "Stai in piedi, eretto, con i manubri ai lati del corpo.",
+   "Piegati dai fianchi per abbassare i manubri fino alle ginocchia.",
+   "Rialzati con un leggero salto, usando lo slancio per portare i manubri sulle spalle.",
+   "Stai in posizione eretta, poi abbassa i manubri con controllo ai lati e ripeti. Mantieni il movimento veloce ed esplosivo."
+  ],
+  "pt": [
+   "Fique em pé, ereto, com os halteres ao lado do corpo.",
+   "Incline o tronco a partir do quadril para baixar os halteres até os joelhos.",
+   "Volte a ficar em pé com um leve salto, usando o impulso para levar os halteres até os ombros.",
+   "Fique ereto, depois baixe os halteres com controle para os lados e repita. Mantenha o movimento rápido e explosivo."
+  ]
+ },
+ "description": {
+  "en": "On your feet, stand tall with your dumbbells, holding them at your sides. Hinge at the hips to lower them to your knees (picture 1). Stand back up with a slight jump, using the momentum to pull the dumbbells up on to your shoulders (picture 2). Stand up straight, then lower under control to your sides and repeat. Keep this fast and explosive; if your heart rate doesn’t hit the roof, you’re doing them wrong.",
+  "es": "De pie, ponte erguido con tus mancuernas, sujetándolas a los costados. Flexiónate por las caderas para bajarlas hasta las rodillas (imagen 1). Vuelve a incorporarte con un ligero salto, usando el impulso para tirar de las mancuernas hasta los hombros (imagen 2). Ponte recto y luego bájalas de forma controlada hasta los costados y repite. Mantén esto rápido y explosivo; si tu ritmo cardíaco no se dispara, las estás haciendo mal.",
+  "fr": "Debout, tenez-vous bien droit avec vos haltères, en les maintenant le long du corps. Effectuez une charnière au niveau des hanches pour les abaisser jusqu'aux genoux (image 1). Redressez-vous avec un léger saut, en utilisant l'élan pour tirer les haltères jusqu'à vos épaules (image 2). Tenez-vous bien droit, puis redescendez les haltères le long du corps de façon contrôlée et répétez. Gardez le mouvement rapide et explosif ; si votre fréquence cardiaque ne grimpe pas en flèche, c'est que vous les exécutez mal.",
+  "de": "Stehe aufrecht auf deinen Füßen mit deinen Kurzhanteln und halte sie an den Seiten. Beuge dich in der Hüfte, um sie bis zu den Knien abzusenken (Bild 1). Richte dich mit einem leichten Sprung wieder auf und nutze den Schwung, um die Kurzhanteln auf deine Schultern zu ziehen (Bild 2). Stelle dich gerade hin, senke sie dann kontrolliert wieder an die Seiten und wiederhole. Halte dies schnell und explosiv; wenn dein Puls nicht in die Höhe schießt, machst du sie falsch."
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "calves",
+   "adductors",
+   "forearms",
+   "lats",
+   "shoulders",
+   "biceps"
+  ],
+  "groups": {
+   "glutes": 1,
+   "traps": 1,
+   "hamstrings": 0.8,
+   "lower_back": 0.8,
+   "quads": 0.8,
+   "calves": 0.6,
+   "adductors": 0.5,
+   "forearms": 0.5,
+   "lats": 0.4,
+   "shoulders": 0.4,
+   "biceps": 0.3
+  },
+  "shares": {
+   "glute_max": 1,
+   "traps_upper": 1,
+   "biceps_femoris": 0.8,
+   "erector_spinae": 0.8,
+   "semimembranosus": 0.8,
+   "semitendinosus": 0.8,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "gastrocnemius": 0.6,
+   "adductor_magnus": 0.5,
+   "finger_flexors": 0.5,
+   "soleus": 0.5,
+   "traps_middle": 0.5,
+   "delt_front": 0.4,
+   "delt_side": 0.4,
+   "latissimus": 0.4,
+   "transversospinales": 0.4,
+   "biceps_brachii": 0.3,
+   "brachioradialis": 0.3,
+   "rhomboids": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "calves",
+    "quads",
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "clean"
+ },
+ "similar": [
+  "wger-1088",
+  "wger-1652",
+  "wger-1616",
+  "wger-1736",
+  "wger-1940"
+ ],
+ "alternatives": [
+  "wger-1003",
+  "wger-507",
+  "wger-1141"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1087/thumb.webp",
+  "card": "images/wger-1087/card.webp",
+  "start": "images/wger-1087/start.webp",
+  "end": "images/wger-1087/end.webp",
+  "animation": "images/wger-1087/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1087",
+  "uuid": "f0f53b8e-0136-4195-baf3-781903651359",
+  "url": "https://wger.de/en/exercise/1087/view/",
+  "author": "philip (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1087/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1087/view/"
+    }
+   }
+  }
+ }
+}

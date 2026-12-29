@@ -1,0 +1,380 @@
+{
+ "id": "wger-1007",
+ "name": {
+  "en": "Head turns",
+  "es": "Rotación de Cabeza",
+  "fr": "Tour de tête",
+  "de": "Kopf drehen",
+  "it": "La testa gira",
+  "pt": "Virar a cabeça",
+  "ar": "تدوير الرأس",
+  "el": "Στροφές κεφαλής",
+  "he": "סיבוב הראש",
+  "id": "Putar kepala",
+  "nl": "Hoofd draaiingen",
+  "ru": "Повороты головы",
+  "zh": "转头"
+ },
+ "steps": {
+  "en": [
+   "Sit or stand up straight with your shoulders dropped.",
+   "Turn your head to one side as far as you can. When you reach the end of the movement, hold for 5 seconds.",
+   "Return to the center position and repeat on the other side."
+  ],
+  "es": [
+   "Siéntate o ponte de pie con la espalda recta y los hombros relajados hacia abajo.",
+   "Gira la cabeza hacia un lado todo lo que puedas. Cuando llegues al límite del movimiento, mantén 5 segundos.",
+   "Vuelve a la posición central y repite hacia el otro lado."
+  ],
+  "fr": [
+   "Assieds-toi ou tiens-toi debout, le dos plat et les épaules baissées.",
+   "Tourne la tête d'un côté aussi loin que possible. Quand tu atteins la fin du mouvement, maintiens 5 secondes.",
+   "Reviens au centre et recommence de l'autre côté."
+  ],
+  "de": [
+   "Setz oder stell dich aufrecht hin, die Schultern sind gesenkt.",
+   "Drehe den Kopf so weit wie möglich zur Seite. Wenn du das Ende der Bewegung erreichst, halte 5 Sekunden lang.",
+   "Kehre zur Mitte zurück und wiederhole die Bewegung zur anderen Seite."
+  ],
+  "it": [
+   "Siediti o stai in piedi con la schiena dritta e le spalle abbassate.",
+   "Ruota la testa da un lato il più possibile. Quando raggiungi il limite del movimento, mantieni per 5 secondi.",
+   "Torna al centro e ripeti dall'altro lato."
+  ],
+  "pt": [
+   "Sente-se ou fique em pé com as costas retas e os ombros abaixados.",
+   "Vire a cabeça para um lado o mais longe que conseguir. Quando chegar ao limite do movimento, segure por 5 segundos.",
+   "Volte ao centro e repita para o outro lado."
+  ]
+ },
+ "description": {
+  "en": "Starting position:\nSit or stand with your back straight and shoulders down.\nSteps:\nSit or stand up straight, shoulders dropped.\nTurn your head to the side as far as possible. Stop when you hit a barrier and hold for 5 seconds.\nReturn to center position and repeat, changing sides.",
+  "es": "Este ejercicio mejora la movilidad y ayuda a aliviar la rigidez del cuello.\nInstrucciones:\nSentado o de pie, con la espalda recta y los hombros relajados, gira lentamente tu cabeza hacia un lado como si intentaras mirar sobre tu hombro.\nAvanza solo hasta sentir un estiramiento suave, sin forzar el movimiento. Sostén esa posición por 5 segundos, regresa al centro con control y repite hacia el otro lado.",
+  "fr": "Position de départ :\nAsseyez-vous ou tenez-vous debout, le dos droit et les épaules basses.\nÉtapes :\nAsseyez-vous ou tenez-vous debout, le dos droit. Épaules baissées.\nTournez la tête vers la gauche aussi loin que possible. Arrêtez-vous lorsque vous rencontrez un obstacle et maintenez cette position pendant 5 secondes.\nRevenez à la position centrale.\nRépétez en changeant de côté.",
+  "de": "Ausgangsposition:\nSitzen oder stehen Sie mit geradem Rücken und Schultern nach unten.\nSchritte:\nSetzen oder stellen Sie sich gerade hin, die Schultern sind gesenkt.\nDrehen Sie Ihren Kopf so weit wie möglich zur Seite. Halten Sie an, wenn Sie auf ein Hindernis stoßen, und bleiben Sie 5 Sekunden lang stehen.\nKehren Sie in die Mittelposition zurück und wiederholen Sie den Vorgang, wobei Sie die Seite wechseln.",
+  "it": "Posizione di partenza:\nSeduti o in piedi con la schiena dritta e le spalle abbassate.\nPassi:\nSedersi o stare in piedi con la schiena dritta e le spalle abbassate.\nGira la testa di lato il più possibile. Fermati quando colpisci una barriera e tieni premuto per 5 secondi.\nRitorna in posizione centrale e ripeti, cambiando lato.",
+  "pt": "Posição inicial:\nSente-se ou fique em pé com as costas retas e com os ombros para baixo.\nPassos:\nSente-se ou levante-se ereto, ombros caídos.\nVire a cabeça para o lado o máximo possível. Pare quando você atingir um limite e segure por 5 segundos.\nRetorne à posição central e repita, mudando de lado.",
+  "ar": "وضع البداية:\nاجلس أو قف وظهرك مستقيماً وكتفيك إلى أسفل.\nخطوات:\nاجلس أو قف بشكل مستقيم ، مع انخفاض الكتفين.\nأدر رأسك إلى الجانب إلى أقصى حد ممكن. توقف عندما تصطدم بحاجز وتثبت.\nعد إلى المركز وكرر الأمر مع تغيير الجوانب.",
+  "el": "Θέση εκκίνησης:\nΚαθίστε ή σταθείτε με την πλάτη ίσια και τους ώμους κάτω.\nΒήματα:\nΚαθίστε ή σταθείτε όρθιοι, με τους ώμους πεσμένους.\nΓυρίστε το κεφάλι σας στο πλάι όσο το δυνατόν περισσότερο. Σταματήστε όταν φτάσετε σε σημείο αντίστασης και κρατήστε το για 5 δευτερόλεπτα.\nΕπιστρέψτε στην κεντρική θέση και επαναλάβετε, αλλάζοντας πλευρές.",
+  "id": "Posisi awal:\nDuduk atau berdiri dengan punggung lurus dan bahu ke bawah.\nLangkah:\nDuduk atau berdiri tegak, bahu turun.\nPutar kepala Anda ke samping sejauh mungkin. Berhenti ketika Anda menekan penghalang dan tahan selama 5 detik.\nKembali ke posisi tengah dan ulangi, ganti sisi.",
+  "nl": "Beginpositie:\nZit of sta met je rug recht en schouders naar beneden.\nStappen:\nZit of sta rechtop, schouders omlaag.\nDraai uw hoofd zo ver mogelijk opzij. Stop wanneer je een barrière raakt en houd 5 seconden vast.\nKeer terug naar de middenpositie en herhaal, waarbij u van kant wisselt.",
+  "zh": "起始姿势：坐位或站位，背部挺直，肩部向下。\n步骤：\n坐直（站直），放松肩部。\n尽可能地把头转向一侧，在您感到阻碍时停下来，保持5秒钟。\n回到中间位置，换边，重复。"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1007/thumb.webp",
+  "card": "images/wger-1007/card.webp",
+  "start": "images/wger-1007/start.webp",
+  "end": "images/wger-1007/end.webp",
+  "animation": "images/wger-1007/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1007",
+  "uuid": "336e224a-a7a1-4808-9871-1ad8cfc3fee7",
+  "url": "https://wger.de/en/exercise/1007/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1007/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1007/view/"
+    }
+   }
+  }
+ }
+}

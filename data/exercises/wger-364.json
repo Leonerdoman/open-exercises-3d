@@ -1,0 +1,335 @@
+{
+ "id": "wger-364",
+ "name": {
+  "en": "Leg Curl",
+  "es": "Curl femoral",
+  "fr": "Leg curl",
+  "de": "Beinbeuger",
+  "it": "Leg curl",
+  "pt": "Flexão de pernas na máquina"
+ },
+ "steps": {
+  "en": [
+   "Lie face down on the machine with your heels under the roller and hold the grips.",
+   "Keep your hips pressed to the bench and your legs straight without locking your knees.",
+   "Breathe out and bend your knees, bringing your heels towards your glutes.",
+   "Pause briefly at the top and lower slowly while you breathe in."
+  ],
+  "es": [
+   "Túmbate boca abajo en la máquina con los talones bajo el rodillo y agarra las asas.",
+   "Mantén las caderas pegadas al banco y las piernas estiradas sin bloquear las rodillas.",
+   "Suelta el aire y dobla las rodillas llevando los talones hacia los glúteos.",
+   "Haz una pausa breve arriba y baja despacio mientras coges aire."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre sur la machine, les talons sous le rouleau, et tiens les poignées.",
+   "Garde les hanches plaquées contre le banc et les jambes tendues sans verrouiller les genoux.",
+   "Expire et fléchis les genoux en amenant les talons vers les fessiers.",
+   "Marque une brève pause en haut et redescends lentement en inspirant."
+  ],
+  "de": [
+   "Lege dich auf der Maschine auf den Bauch, die Fersen unter der Rolle, und halte die Griffe.",
+   "Halte die Hüfte auf die Bank gepresst und die Beine gestreckt, ohne die Knie durchzudrücken.",
+   "Atme aus und beuge die Knie, dabei führst du die Fersen Richtung Gesäß.",
+   "Halte oben kurz inne und senke langsam ab, während du einatmest."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù sulla macchina con i talloni sotto il rullo e impugna le maniglie.",
+   "Tieni i fianchi premuti sulla panca e le gambe tese senza bloccare le ginocchia.",
+   "Espira e piega le ginocchia, portando i talloni verso i glutei.",
+   "Fai una breve pausa in alto e scendi lentamente inspirando."
+  ],
+  "pt": [
+   "Deite-se de bruços na máquina com os calcanhares sob o rolo e segure as empunhaduras.",
+   "Mantenha o quadril pressionado contra o banco e as pernas estendidas, sem travar os joelhos.",
+   "Expire e dobre os joelhos, levando os calcanhares em direção aos glúteos.",
+   "Faça uma breve pausa no alto e desça devagar enquanto inspira."
+  ]
+ },
+ "description": {
+  "en": "The leg curl, also known as the hamstring curl, is an isolation exercise that targets the hamstring muscles. The exercise involves flexing the lower leg against resistance towards the buttocks. Other exercises that can be used to strengthen the hamstrings are the glute-ham raise and the deadlift.",
+  "es": "El curl de piernas, también conocido como curl de isquiotibiales, es un ejercicio de aislamiento que se enfoca en los músculos isquiotibiales. El ejercicio consiste en flexionar la parte inferior de la pierna contra la resistencia hacia las nalgas. Otros ejercicios que se pueden utilizar para fortalecer los isquiotibiales son las elevaciones de glúteos y isquiotibiales y el peso muerto.",
+  "fr": "Le leg curl, également appelé curl des ischio-jambiers, est un exercice d'isolation qui cible les ischio-jambiers. L'exercice consiste à fléchir la partie basse de la jambe contre une résistance, en direction des fessiers. D'autres exercices peuvent être utilisés pour renforcer les ischio-jambiers, comme le glute-ham raise et le soulevé de terre.",
+  "de": "Der Beinbeuger, auch als Hamstring-Curl bekannt, ist eine Isolationsübung, die auf die hintere Oberschenkelmuskulatur abzielt. Bei der Übung wird der Unterschenkel gegen Widerstand in Richtung Gesäß gebeugt. Weitere Übungen, mit denen sich die hintere Oberschenkelmuskulatur stärken lässt, sind das Glute-Ham-Raise und das Kreuzheben."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el rodillo para que quede justo encima de los talones. Las rodillas deben quedar al borde del banco.",
+   "feel": "En la parte de atrás del muslo (isquios).",
+   "mistakes": [
+    "Levantar las caderas del banco.",
+    "Usar demasiado peso y dar tirones.",
+    "Dejar caer el peso al bajar."
+   ],
+   "safety": "Baja siempre con control y no estires las rodillas de golpe."
+  },
+  "en": {
+   "setup": "Set the roller just above your heels. Your knees should be at the edge of the bench.",
+   "feel": "In the back of your thighs (hamstrings).",
+   "mistakes": [
+    "Lifting your hips off the bench.",
+    "Using too much weight and jerking.",
+    "Dropping the weight on the way down."
+   ],
+   "safety": "Always lower with control and do not snap your knees straight."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "calves": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "gastrocnemius": 0.3,
+   "popliteus": 0.18,
+   "plantaris": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_curl",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg curl"
+ },
+ "similar": [
+  "wger-1736",
+  "wger-1652",
+  "wger-1616",
+  "wger-1141",
+  "wger-507",
+  "wger-456"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 440,
+  "thumb": "images/wger-364/thumb.webp",
+  "card": "images/wger-364/card.webp",
+  "start": "images/wger-364/start.webp",
+  "end": "images/wger-364/end.webp",
+  "between": [
+   "images/wger-364/between-1.webp",
+   "images/wger-364/between-2.webp",
+   "images/wger-364/between-3.webp",
+   "images/wger-364/between-4.webp",
+   "images/wger-364/between-5.webp"
+  ],
+  "animation": "images/wger-364/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "364",
+  "uuid": "48836f44-efcd-4471-a456-5f024936025a",
+  "url": "https://wger.de/en/exercise/364/view/",
+  "author": "BFad07 (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/364/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/364/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/364/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

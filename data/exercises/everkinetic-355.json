@@ -1,0 +1,305 @@
+{
+ "id": "everkinetic-355",
+ "name": {
+  "en": "Smith Machine Incline Bench Press",
+  "es": "Press inclinado en máquina Smith",
+  "fr": "Développé incliné à la Smith machine",
+  "de": "Schrägbankdrücken an der Smith-Maschine",
+  "it": "Panca inclinata alla Smith machine",
+  "pt": "Supino inclinado no Smith"
+ },
+ "steps": {
+  "en": [
+   "Place an incline bench at 45 degrees in the middle of the Smith machine, aligned so the bar is across the upper part of your chest.",
+   "Grasp the bar with a shoulder-width grip and unlock it.",
+   "Slowly lower the weight to your chest without bouncing the bar on it.",
+   "With slow, controlled movements, raise the bar back to the starting position."
+  ],
+  "es": [
+   "Coloca un banco inclinado a 45 grados en el centro de la máquina Smith, alineado para que la barra quede sobre la parte alta del pecho.",
+   "Agarra la barra con las manos a la anchura de los hombros y desbloquéala.",
+   "Baja el peso despacio hasta el pecho, sin rebotar la barra sobre él.",
+   "Con movimientos lentos y controlados, sube la barra de nuevo a la posición inicial."
+  ],
+  "fr": [
+   "Place un banc incliné à 45 degrés au centre de la Smith machine, aligné de façon que la barre passe au-dessus du haut de ta poitrine.",
+   "Saisis la barre avec une prise à la largeur des épaules et déverrouille-la.",
+   "Descends lentement la charge jusqu'à la poitrine, sans faire rebondir la barre dessus.",
+   "Avec des mouvements lents et contrôlés, remonte la barre à la position de départ."
+  ],
+  "de": [
+   "Stelle eine auf 45 Grad eingestellte Schrägbank mittig in die Smith-Maschine und richte sie so aus, dass die Stange über dem oberen Teil deiner Brust liegt.",
+   "Greife die Stange schulterbreit und entriegele sie.",
+   "Senke das Gewicht langsam zur Brust ab, ohne die Stange darauf abprallen zu lassen.",
+   "Drücke die Stange mit langsamen, kontrollierten Bewegungen zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Posiziona una panca inclinata a 45 gradi al centro della Smith machine, allineata in modo che il bilanciere passi sopra la parte alta del petto.",
+   "Impugna il bilanciere con una presa alla larghezza delle spalle e sbloccalo.",
+   "Abbassa lentamente il peso fino al petto, senza far rimbalzare il bilanciere.",
+   "Con movimenti lenti e controllati, riporta il bilanciere alla posizione di partenza."
+  ],
+  "pt": [
+   "Posicione um banco inclinado em 45 graus no centro do Smith, alinhado de modo que a barra fique sobre a parte superior do peito.",
+   "Segure a barra com pegada na largura dos ombros e destrave-a.",
+   "Abaixe o peso devagar até o peito, sem quicar a barra nele.",
+   "Com movimentos lentos e controlados, suba a barra de volta à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Place an incline bench at a 45 degree angle in the middle of the Smith Machine. Align the bench so the bar is across the upper portion of your chest. Grasp the bar with a shoulder width grip. Unlock the bar and slowly lower the weight to your chest, do not bounce the bar on your chest. With slow controlled movements, raise the bar back to the starting position."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.8,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_upper": 1,
+   "delt_front": 0.8,
+   "pec_lower": 0.7,
+   "pec_abdominal": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "smith_machine",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "incline press"
+ },
+ "similar": [
+  "everkinetic-343",
+  "wger-539",
+  "everkinetic-358",
+  "everkinetic-312",
+  "wger-1773",
+  "everkinetic-362",
+  "wger-1112",
+  "everkinetic-238"
+ ],
+ "alternatives": [
+  "wger-538",
+  "wger-537",
+  "everkinetic-282",
+  "wger-73",
+  "everkinetic-305",
+  "everkinetic-350"
+ ],
+ "images": {
+  "width": 492,
+  "height": 616,
+  "thumb": "images/everkinetic-355/thumb.webp",
+  "card": "images/everkinetic-355/card.webp",
+  "start": "images/everkinetic-355/start.webp",
+  "end": "images/everkinetic-355/end.webp",
+  "between": [
+   "images/everkinetic-355/between-1.webp",
+   "images/everkinetic-355/between-2.webp",
+   "images/everkinetic-355/between-3.webp",
+   "images/everkinetic-355/between-4.webp",
+   "images/everkinetic-355/between-5.webp"
+  ],
+  "animation": "images/everkinetic-355/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "355",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

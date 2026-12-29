@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this database, please cite it as below.
+title: "open-exercises-3d: a multilingual exercise database with 3D pictures and animations"
+type: dataset
+authors:
+  - alias: yupipi93
+    name: yupipi93
+version: 1.0.0
+date-released: 2026-12-29
+license: CC-BY-SA-4.0
+repository-code: https://github.com/yupipi93/open-exercises-3d
+keywords: [exercise, fitness, gym, dataset, multilingual, anatomy, animation]

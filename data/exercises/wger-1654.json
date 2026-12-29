@@ -1,0 +1,283 @@
+{
+ "id": "wger-1654",
+ "name": {
+  "en": "Machine Lateral Raise",
+  "es": "Elevación lateral en máquina",
+  "fr": "Élévation latérale à la machine",
+  "de": "Seitheben an der Maschine",
+  "it": "Alzata laterale alla macchina",
+  "pt": "Elevação lateral na mãquina"
+ },
+ "steps": {
+  "en": [
+   "Adjust the seat so your shoulders line up with the machine's pivot point, and grip the handles or pads with your elbows slightly bent.",
+   "Keep your shoulders down, away from your ears.",
+   "Breathe out and lift your arms out to the sides until your upper arms are parallel to the floor, without shrugging.",
+   "Breathe in and lower the weight slowly with control."
+  ],
+  "es": [
+   "Ajusta el asiento para que los hombros queden alineados con el eje de la máquina y agarra las asas o los cojines con los codos ligeramente flexionados.",
+   "Mantén los hombros bajos, lejos de las orejas.",
+   "Espira y sube los brazos hacia los lados hasta que la parte alta de los brazos quede paralela al suelo, sin encoger los hombros.",
+   "Inspira y baja el peso despacio y con control."
+  ],
+  "fr": [
+   "Règle le siège pour que tes épaules soient alignées avec l'axe de la machine, et saisis les poignées ou les coussins, coudes légèrement fléchis.",
+   "Garde les épaules basses, loin des oreilles.",
+   "Expire et monte les bras sur les côtés jusqu'à ce que le haut des bras soit parallèle au sol, sans hausser les épaules.",
+   "Inspire et redescends la charge lentement et avec contrôle."
+  ],
+  "de": [
+   "Stelle den Sitz so ein, dass deine Schultern auf Höhe der Drehachse der Maschine liegen, und greife Griffe oder Polster mit leicht gebeugten Ellbogen.",
+   "Halte die Schultern unten, weg von den Ohren.",
+   "Atme aus und hebe die Arme seitlich, bis die Oberarme parallel zum Boden sind, ohne die Schultern hochzuziehen.",
+   "Atme ein und senke das Gewicht langsam und kontrolliert ab."
+  ],
+  "it": [
+   "Regola il sedile in modo che le spalle siano allineate al fulcro della macchina e impugna le maniglie o i cuscinetti con i gomiti leggermente piegati.",
+   "Tieni le spalle basse, lontane dalle orecchie.",
+   "Espira e solleva le braccia di lato finché la parte alta delle braccia è parallela al pavimento, senza alzare le spalle.",
+   "Inspira e abbassa il peso lentamente e con controllo."
+  ],
+  "pt": [
+   "Ajuste o assento para que os ombros fiquem alinhados com o eixo da máquina e segure as manoplas ou as almofadas com os cotovelos levemente dobrados.",
+   "Mantenha os ombros baixos, longe das orelhas.",
+   "Expire e levante os braços para os lados até a parte superior dos braços ficar paralela ao chão, sem encolher os ombros.",
+   "Inspire e baixe o peso devagar e com controle."
+  ]
+ },
+ "description": {
+  "en": "The machine lateral raise is an isolation exercise that targets the medial (side) deltoid muscle to build wider, more defined shoulders. The machine's fixed path of motion provides greater stability than dumbbells, making it ideal for beginners or those who want to focus solely on muscle activation.",
+  "es": "La elevación lateral en máquina es un ejercicio de aislamiento que trabaja la parte media (lateral) del deltoides para conseguir unos hombros más anchos y definidos. La trayectoria fija de la máquina aporta mayor estabilidad que las mancuernas, lo que la hace ideal para principiantes o para quienes quieren centrarse únicamente en la activación muscular.",
+  "fr": "L'élévation latérale à la machine est un exercice d'isolation qui cible le faisceau moyen (latéral) du deltoïde afin de développer des épaules plus larges et plus dessinées. La trajectoire fixe de la machine offre une plus grande stabilité que les haltères, ce qui la rend idéale pour les débutants ou pour ceux qui souhaitent se concentrer uniquement sur l'activation musculaire.",
+  "de": "Das Seitheben an der Maschine ist eine Isolationsübung, die den mittleren (seitlichen) Anteil des Deltamuskels trainiert, um breitere und definiertere Schultern aufzubauen. Die feste Bewegungsbahn der Maschine bietet mehr Stabilität als Kurzhanteln und macht sie ideal für Einsteiger oder alle, die sich ganz auf die Muskelaktivierung konzentrieren möchten.",
+  "pt": "A elevação lateral na máquina é um exercício isolado que trabalha o músculo deltoide medial (lateral) para construir ombros mais largos e definidos. O caminho de movimento fixo da máquina proporciona maior estabilidade do que com halteres, tornando-a ideal para iniciantes ou para aqueles que desejam se concentrar apenas na ativação muscular."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "chest"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.5,
+   "chest": 0.3
+  },
+  "shares": {
+   "delt_side": 1,
+   "supraspinatus": 0.6,
+   "traps_upper": 0.5,
+   "delt_front": 0.4,
+   "delt_rear": 0.3,
+   "serratus_anterior": 0.3,
+   "traps_middle": 0.3,
+   "levator_scapulae": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine",
+  "mat"
+ ],
+ "machine": "lateral_raise",
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lateral raise"
+ },
+ "similar": [
+  "wger-1744",
+  "everkinetic-109",
+  "everkinetic-152",
+  "everkinetic-164",
+  "wger-348",
+  "wger-1338",
+  "everkinetic-146",
+  "everkinetic-215"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 487,
+  "height": 608,
+  "thumb": "images/wger-1654/thumb.webp",
+  "card": "images/wger-1654/card.webp",
+  "start": "images/wger-1654/start.webp",
+  "end": "images/wger-1654/end.webp",
+  "between": [
+   "images/wger-1654/between-1.webp",
+   "images/wger-1654/between-2.webp",
+   "images/wger-1654/between-3.webp",
+   "images/wger-1654/between-4.webp",
+   "images/wger-1654/between-5.webp"
+  ],
+  "animation": "images/wger-1654/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1654",
+  "uuid": "3d2adf99-8fe9-45cb-b669-c5b18242e282",
+  "url": "https://wger.de/en/exercise/1654/view/",
+  "author": "roneydya (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "roneydya (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1654/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

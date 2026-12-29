@@ -1,0 +1,272 @@
+{
+ "id": "everkinetic-222",
+ "name": {
+  "en": "Incline Bench Press with Bands",
+  "es": "Press inclinado con bandas",
+  "fr": "Développé incliné aux élastiques",
+  "de": "Schrägbankdrücken mit Bändern",
+  "it": "Panca inclinata con elastici",
+  "pt": "Supino inclinado com elásticos"
+ },
+ "steps": {
+  "en": [
+   "Secure the band under the leg of an incline bench, near your head.",
+   "Lie back on the bench with your feet flat on the floor to keep your movements stable.",
+   "Hold one end of the band in each hand, starting with your hands at chest level.",
+   "Press upwards until your arms are fully extended.",
+   "Return to the starting position with a slow, controlled motion."
+  ],
+  "es": [
+   "Fija la banda bajo la pata de un banco inclinado, cerca de tu cabeza.",
+   "Túmbate en el banco con los pies apoyados en el suelo para mantener estables los movimientos.",
+   "Agarra un extremo de la banda con cada mano, empezando con las manos a la altura del pecho.",
+   "Empuja hacia arriba hasta extender del todo los brazos.",
+   "Vuelve a la posición inicial con un movimiento lento y controlado."
+  ],
+  "fr": [
+   "Fixe l'élastique sous le pied d'un banc incliné, près de ta tête.",
+   "Allonge-toi sur le banc, les pieds à plat au sol pour stabiliser tes mouvements.",
+   "Tiens une extrémité de l'élastique dans chaque main, les mains à hauteur de poitrine au départ.",
+   "Pousse vers le haut jusqu'à tendre complètement les bras.",
+   "Reviens à la position de départ d'un mouvement lent et contrôlé."
+  ],
+  "de": [
+   "Befestige das Band unter dem Bein einer Schrägbank, nahe deinem Kopf.",
+   "Lege dich auf die Bank, die Füße stehen flach auf dem Boden, damit deine Bewegungen stabil bleiben.",
+   "Halte je ein Ende des Bandes in jeder Hand, die Hände starten auf Brusthöhe.",
+   "Drücke nach oben, bis die Arme ganz gestreckt sind.",
+   "Kehre mit einer langsamen, kontrollierten Bewegung in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Fissa l'elastico sotto la gamba di una panca inclinata, vicino alla testa.",
+   "Sdraiati sulla panca con i piedi ben appoggiati a terra per mantenere stabili i movimenti.",
+   "Tieni un'estremità dell'elastico in ciascuna mano, partendo con le mani all'altezza del petto.",
+   "Spingi verso l'alto finché le braccia sono completamente distese.",
+   "Torna alla posizione di partenza con un movimento lento e controllato."
+  ],
+  "pt": [
+   "Prenda o elástico sob a perna de um banco inclinado, perto da cabeça.",
+   "Deite-se no banco com os pés apoiados no chão para manter os movimentos estáveis.",
+   "Segure uma ponta do elástico em cada mão, começando com as mãos na altura do peito.",
+   "Empurre para cima até estender totalmente os braços.",
+   "Volte à posição inicial com um movimento lento e controlado."
+  ]
+ },
+ "description": {
+  "en": "Securely fasten the band under the leg of a flat bench, near your head. Lie flat on the bench with your feet flat on the floor in order to stabilise your movements. Grasp one end of the band in each hand and starting with your hands at chest level. Press upwards so your arms are fully extended. With a slow controlled motion return to starting position."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.8,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_upper": 1,
+   "delt_front": 0.8,
+   "pec_lower": 0.7,
+   "pec_abdominal": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "biceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bench",
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "incline press"
+ },
+ "similar": [
+  "everkinetic-249",
+  "wger-539",
+  "wger-308",
+  "everkinetic-355",
+  "everkinetic-287",
+  "everkinetic-282",
+  "everkinetic-321"
+ ],
+ "alternatives": [
+  "everkinetic-309",
+  "wger-186",
+  "wger-185",
+  "wger-538",
+  "wger-537",
+  "wger-73"
+ ],
+ "images": {
+  "width": 487,
+  "height": 608,
+  "thumb": "images/everkinetic-222/thumb.webp",
+  "card": "images/everkinetic-222/card.webp",
+  "start": "images/everkinetic-222/start.webp",
+  "end": "images/everkinetic-222/end.webp",
+  "between": [
+   "images/everkinetic-222/between-1.webp",
+   "images/everkinetic-222/between-2.webp",
+   "images/everkinetic-222/between-3.webp",
+   "images/everkinetic-222/between-4.webp",
+   "images/everkinetic-222/between-5.webp"
+  ],
+  "animation": "images/everkinetic-222/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "222",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

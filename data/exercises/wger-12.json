@@ -1,0 +1,367 @@
+{
+ "id": "wger-12",
+ "name": {
+  "en": "Seated Hip Adduction",
+  "es": "Aducción de Cadera en Máquina",
+  "fr": "Adduction de hanche assise",
+  "de": "Adduktoren-Maschine",
+  "it": "Adduzione dell'anca da seduto",
+  "pt": "Adução de quadril sentado"
+ },
+ "steps": {
+  "en": [
+   "Adjust the seat height and position yourself on the machine with your back against the backrest.",
+   "Place your feet on the footrests and grasp the handles for stability.",
+   "Engage your adductor muscles and slowly bring your legs together, squeezing your inner thighs.",
+   "Pause for a moment at the peak contraction, then slowly return to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ajusta la altura del asiento y colócate en la máquina con la espalda apoyada en el respaldo.",
+   "Coloca los pies sobre los apoyapiés y agarra las asas para mayor estabilidad.",
+   "Activa los aductores y junta lentamente las piernas, apretando la parte interna de los muslos.",
+   "Haz una pausa breve en el punto máximo de contracción, luego vuelve lentamente a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Règle la hauteur du siège et installe-toi sur la machine, le dos contre le dossier.",
+   "Place tes pieds sur les repose-pieds et saisis les poignées pour la stabilité.",
+   "Sollicite tes muscles adducteurs et rapproche lentement tes jambes, en contractant l'intérieur de tes cuisses.",
+   "Marque une pause au sommet de la contraction, puis reviens lentement à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle die Sitzhöhe ein und setz dich so an die Maschine, dass dein Rücken an der Lehne anliegt.",
+   "Stelle die Füße auf die Fußstützen und greife zur Stabilität die Griffe.",
+   "Spanne die Adduktoren an und führe die Beine langsam zusammen, dabei drückst du die Oberschenkelinnenseiten zusammen.",
+   "Halte am Punkt der stärksten Anspannung kurz inne und kehre dann langsam in die Ausgangsposition zurück.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Regolare l'altezza del sedile e posizionarsi sulla macchina con la schiena appoggiata allo schienale.",
+   "Posiziona i piedi sui poggiapiedi e afferra le maniglie per stabilità.",
+   "Coinvolgi i muscoli adduttori e unisci lentamente le gambe, stringendo l'interno delle cosce.",
+   "Fai una pausa per un momento al picco della contrazione, quindi ritorna lentamente alla posizione di partenza.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Ajuste a altura do assento e posicione-se na máquina com as costas apoiadas no encosto.",
+   "Coloque os pés sobre os apoios e segure as alças para ter estabilidade.",
+   "Contraia os adutores e junte as pernas devagar, apertando a parte interna das coxas.",
+   "Faça uma breve pausa no pico da contração e depois volte devagar à posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "सीट की ऊंचाई को समायोजित करें और अपनी पीठ को बैकरेस्ट के सामने रखते हुए खुद को मशीन पर रखें।",
+   "स्थिरता के लिए अपने पैरों को फुटरेस्ट पर रखें और हैंडल को पकड़ें।",
+   "अपनी योजक मांसपेशियों को संलग्न करें और धीरे-धीरे अपने पैरों को एक साथ लाएं, अपनी आंतरिक जांघों को निचोड़ें।",
+   "संकुचन के चरम पर एक पल के लिए रुकें, फिर धीरे-धीरे प्रारंभिक स्थिति में लौट आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "시트 높이를 조절하고 머신에 앉아 등을 등받이에 붙입니다.",
+   "발을 풋레스트에 놓고 손잡이를 잡아 안정성을 유지합니다.",
+   "내전근에 힘을 주고 천천히 다리를 모아 안쪽 허벅지를 조입니다.",
+   "최대 수축에서 잠시 멈춘 후 천천히 시작 위치로 돌아옵니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Wyreguluj wysokość siedziska i ustaw się na maszynie, opierając plecy o oparcie.",
+   "Umieść stopy na podpórkach i chwyć uchwyty dla stabilizacji.",
+   "Napnij mięśnie przywodziciele i powoli złącz nogi, ściskając wewnętrzną część ud.",
+   "Zatrzymaj się na chwilę w punkcie maksymalnego skurczu, a następnie powoli wróć do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Отрегулируйте высоту сиденья и расположитесь на машине спиной к спинке сиденья.",
+   "Поставьте ноги на подножки и возьмитесь за ручки для устойчивости.",
+   "Напрягите приводящие мышцы и медленно сведите ноги вместе, сжимая внутреннюю поверхность бедер.",
+   "Сделайте паузу на мгновение в момент максимального сокращения, затем медленно вернитесь в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Koltuk yüksekliğini ayarlayın ve sırtınızı koltuk arkalığına yaslayacak şekilde kendinizi makinenin üzerine konumlandırın.",
+   "Ayaklarınızı ayaklıkların üzerine yerleştirin ve dengeyi sağlamak için tutma yerlerini kavrayın.",
+   "Addüktör kaslarınızı devreye sokun ve bacaklarınızı yavaşça bir araya getirerek uyluklarınızın iç kısımlarını sıkın.",
+   "Kasılmanın en üst noktasında bir an duraklayın, ardından yavaşça başlangıç pozisyonuna dönün.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "调整座椅高度并将自己放在机器上，背部靠在靠背上。",
+   "将脚放在脚踏板上并抓住手柄以保持稳定。",
+   "收紧内收肌，慢慢将双腿并拢，挤压大腿内侧。",
+   "在收缩高峰时暂停片刻，然后慢慢回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Starting Position: Sit on the machine with your knees inward and against the pads. Pull the pin to release the pads. Grab the handles on the sides.b",
+  "es": "Este es un ejercicio de aislamiento que se realiza en una máquina específica para fortalecer los músculos aductores, es decir, la musculatura de la parte interna de los muslos. Ayuda a mejorar la estabilidad de la cadera y a equilibrar la fuerza de las piernas.\nCómo realizarlo:\nPreparación: Siéntate en la máquina con la espalda y la cadera completamente apoyadas en el respaldo. Coloca la parte interna de tus muslos o rodillas contra las almohadillas acolchadas. Ajusta la palanca de la máquina para establecer un rango de movimiento inicial que te resulte cómodo pero que genere un ligero estiramiento.\nEjecución: Usando la fuerza de la parte interna de tus muslos, junta las piernas de manera lenta y controlada. Haz una breve pausa en el punto de máxima contracción (cuando las almohadillas casi se tocan), apretando fuertemente los aductores.\nRegreso: Vuelve a la posición inicial de forma igualmente controlada, resistiendo el peso a medida que tus piernas se separan. Evita que las placas de peso choquen bruscamente.",
+  "fr": "Position de départ : asseyez-vous sur la machine, les genoux vers l'intérieur et contre les coussinets. Tirez la goupille pour libérer les coussinets. Saisissez les poignées sur les côtés.",
+  "de": "in eine aufrechte Position setzen, bei der die Beine hüftbreit geöffnet sind\nden Rücken, die Knie und die Oberschenkelaußenseite an die jeweiligen Polster pressen\nmit den Händen an den Griffen festhalten\ndie Oberschenkel bis zum Anschlagpunkt der Hebelarme auseinander drücken\ndanach die Beine wieder zusammen führen\ndas Gesäß nicht vom Sitz abheben\nbeim Auseinanderdrücken der Hebelarme aus- und beim Zusammenführen einatmen"
+ },
+ "muscles": {
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "groups": {
+   "adductors": 1,
+   "glutes": 0.2
+  },
+  "shares": {
+   "adductor_longus": 1,
+   "adductor_magnus": 1,
+   "adductor_brevis": 0.9,
+   "gracilis": 0.8,
+   "pectineus": 0.7,
+   "glute_max": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hip_adductor",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hip adduction"
+ },
+ "similar": [
+  "wger-1748",
+  "wger-1859",
+  "wger-1641",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 484,
+  "height": 606,
+  "thumb": "images/wger-12/thumb.webp",
+  "card": "images/wger-12/card.webp",
+  "start": "images/wger-12/start.webp",
+  "end": "images/wger-12/end.webp",
+  "between": [
+   "images/wger-12/between-1.webp",
+   "images/wger-12/between-2.webp",
+   "images/wger-12/between-3.webp",
+   "images/wger-12/between-4.webp",
+   "images/wger-12/between-5.webp"
+  ],
+  "animation": "images/wger-12/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "12",
+  "uuid": "53906cd1-61f1-4d56-ac60-e4fcc5824861",
+  "url": "https://wger.de/en/exercise/12/view/",
+  "author": "flori (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "flori (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/12/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

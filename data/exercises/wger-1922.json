@@ -1,0 +1,348 @@
+{
+ "id": "wger-1922",
+ "name": {
+  "en": "Seated Cable chest fly",
+  "es": "Aperturas de pecho en polea sentado",
+  "fr": "Écarté à la poulie assis (pectoraux)",
+  "de": "Butterfly am Kabelzug",
+  "it": "Croci ai cavi da seduto",
+  "pt": "Crucifixo na polia sentado"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back against the pad and hold the handles with palms facing each other.",
+   "Open your arms to the sides, elbows slightly bent.",
+   "Breathe out and bring your hands together in front of your chest, squeezing your chest.",
+   "Hold for a second.",
+   "Breathe in and open your arms slowly, controlling the weight."
+  ],
+  "es": [
+   "Siéntate con la espalda apoyada en el respaldo y agarra las asas con las palmas enfrentadas.",
+   "Abre los brazos a los lados, con los codos algo flexionados.",
+   "Suelta el aire y junta las manos delante del pecho, apretando el pecho.",
+   "Aguanta un segundo.",
+   "Coge aire y abre los brazos despacio, controlando el peso."
+  ],
+  "fr": [
+   "Assieds-toi, le dos contre le dossier, et tiens les poignées, paumes face à face.",
+   "Ouvre les bras sur les côtés, les coudes légèrement fléchis.",
+   "Expire et ramène les mains l'une vers l'autre devant ta poitrine en contractant les pectoraux.",
+   "Maintiens une seconde.",
+   "Inspire et ouvre lentement les bras en contrôlant la charge."
+  ],
+  "de": [
+   "Setze dich mit dem Rücken an das Polster und halte die Griffe, die Handflächen zeigen zueinander.",
+   "Öffne die Arme zur Seite, die Ellbogen leicht gebeugt.",
+   "Atme aus und führe die Hände vor der Brust zusammen, während du die Brust anspannst.",
+   "Halte eine Sekunde lang.",
+   "Atme ein und öffne die Arme langsam und kontrolliert."
+  ],
+  "it": [
+   "Siediti con la schiena contro l'imbottitura e impugna le maniglie con i palmi rivolti l'uno verso l'altro.",
+   "Apri le braccia ai lati, con i gomiti leggermente flessi.",
+   "Espira e porta le mani una verso l'altra davanti al petto, contraendo il petto.",
+   "Mantieni per un secondo.",
+   "Inspira e apri lentamente le braccia, controllando il peso."
+  ],
+  "pt": [
+   "Sente-se com as costas apoiadas no encosto e segure as pegadas com as palmas voltadas uma para a outra.",
+   "Abra os braços para os lados, com os cotovelos levemente flexionados.",
+   "Expire e junte as mãos à frente do peito, contraindo o peito.",
+   "Mantenha por um segundo.",
+   "Inspire e abra os braços devagar, controlando o peso."
+  ]
+ },
+ "description": {
+  "en": "Place a bench between two cable pulleys and adjust the pulleys so they are at chest/shoulder height when you are seated.\nGrab the handles with a neutral grip and lean against the upright backrest.\nBring your arms together in front of your chest in a controlled motion, focusing on squeezing your chest muscles. Keep your elbows slightly bent throughout the movement.\nPause briefly at the top position.\nSlowly lower your arms back to the starting position while maintaining control of the movement.\nRepeat for reps.",
+  "es": "Coloca un banco entre dos poleas y ajústalas para que queden a la altura del pecho/hombros cuando estés sentado.\nAgarra las empuñaduras con un agarre neutro y apóyate contra el respaldo vertical.\nJunta los brazos delante del pecho con un movimiento controlado, concentrándote en apretar los músculos del pecho. Mantén los codos ligeramente flexionados durante todo el movimiento.\nHaz una breve pausa en la posición final.\nBaja lentamente los brazos de vuelta a la posición inicial manteniendo el control del movimiento.\nRepite las repeticiones.",
+  "fr": "Placez un banc entre deux poulies et réglez les poulies de sorte qu'elles se trouvent à hauteur de poitrine ou d'épaules une fois que vous êtes assis.\nSaisissez les poignées en prise neutre et appuyez-vous contre le dossier vertical.\nRapprochez vos bras devant la poitrine dans un mouvement contrôlé, en vous concentrant sur la contraction des pectoraux. Gardez les coudes légèrement fléchis tout au long du mouvement.\nMarquez une brève pause en position haute.\nRamenez lentement vos bras à la position de départ en gardant le contrôle du mouvement.\nRépétez pour le nombre de répétitions souhaité.",
+  "de": "Die Übung wird auch als \"Cable Fly\", \"Cable Crossover\" oder \"Butterfly am Kabelzug\" bezeichnet"
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon un banco con respaldo vertical entre las dos poleas y ajústalas a la altura del pecho o los hombros estando sentado. Usa un asa en cada polea.",
+   "feel": "Notarás el trabajo en el pecho, sobre todo en el centro.",
+   "mistakes": [
+    "Doblar y estirar los codos como en un press",
+    "Echar los hombros hacia delante",
+    "Soltar el peso de golpe al abrir"
+   ],
+   "safety": "No abras los brazos más allá de lo cómodo para los hombros."
+  },
+  "en": {
+   "setup": "Place an upright bench between the two pulleys and set them at chest or shoulder height when seated. Use one handle on each pulley.",
+   "feel": "You should feel it in your chest, mostly the middle.",
+   "mistakes": [
+    "Bending and straightening the elbows like a press",
+    "Rolling the shoulders forward",
+    "Letting the weight drop as you open"
+   ],
+   "safety": "Do not open your arms past what is comfortable for your shoulders."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "wger-237",
+  "wger-926",
+  "wger-129",
+  "everkinetic-234"
+ ],
+ "alternatives": [
+  "wger-238",
+  "wger-308",
+  "everkinetic-321",
+  "wger-186",
+  "wger-185",
+  "everkinetic-302"
+ ],
+ "images": {
+  "width": 612,
+  "height": 479,
+  "thumb": "images/wger-1922/thumb.webp",
+  "card": "images/wger-1922/card.webp",
+  "start": "images/wger-1922/start.webp",
+  "end": "images/wger-1922/end.webp",
+  "between": [
+   "images/wger-1922/between-1.webp",
+   "images/wger-1922/between-2.webp",
+   "images/wger-1922/between-3.webp",
+   "images/wger-1922/between-4.webp",
+   "images/wger-1922/between-5.webp"
+  ],
+  "animation": "images/wger-1922/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1922",
+  "uuid": "139772c6-e401-4281-8aa6-c7ff7fb49f6a",
+  "url": "https://wger.de/en/exercise/1922/view/",
+  "author": "shushu (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "shushu (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1922/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "shushu (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1922/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "shushu (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1922/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

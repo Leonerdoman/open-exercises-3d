@@ -1,0 +1,299 @@
+{
+ "id": "everkinetic-1011",
+ "name": {
+  "en": "Biceps Curl with Overhead Extension using Dumbbells on Stability Ball",
+  "es": "Curl de bíceps con extensión de tríceps sobre la cabeza con mancuernas sobre fitball",
+  "fr": "Curl biceps avec extension triceps au-dessus de la tête aux haltères sur ballon",
+  "de": "Bizepscurl mit Überkopf-Trizepsstrecken mit Kurzhanteln auf dem Gymnastikball",
+  "it": "Curl bicipiti con estensione sopra la testa con manubri su fitball",
+  "pt": "Rosca bíceps com extensão acima da cabeça com halteres na bola suíça"
+ },
+ "steps": {
+  "en": [
+   "Only try this if you can already balance while kneeling on a stability ball. Hold a dumbbell in each hand, palms facing up, and kneel on the ball with your abs drawn in and your back straight.",
+   "Raise one arm up over your shoulder and keep the other arm curled.",
+   "Bend the raised arm back as in a triceps extension, while lowering and curling the other arm.",
+   "Return to the starting position and repeat with the arms swapped. Ask a trainer or instructor to show you how to do it safely."
+  ],
+  "es": [
+   "Prueba esto solo si ya sabes mantener el equilibrio de rodillas sobre una pelota de estabilidad. Sujeta una mancuerna en cada mano con las palmas hacia arriba y ponte de rodillas sobre la pelota, con el abdomen metido y la espalda recta.",
+   "Sube un brazo por encima del hombro y mantén el otro brazo flexionado.",
+   "Flexiona hacia atrás el brazo elevado como en una extensión de tríceps, mientras bajas y flexionas el otro brazo.",
+   "Vuelve a la posición inicial y repite cambiando los brazos. Pide a un entrenador o instructor que te enseñe a hacerlo con seguridad."
+  ],
+  "fr": [
+   "Ne tente cet exercice que si tu tiens déjà en équilibre à genoux sur un ballon de stabilité. Tiens un haltère dans chaque main, paumes vers le haut, et mets-toi à genoux sur le ballon, les abdominaux rentrés et le dos plat.",
+   "Lève un bras au-dessus de l'épaule et garde l'autre bras fléchi.",
+   "Fléchis le bras levé vers l'arrière comme pour une extension triceps, tout en abaissant et en fléchissant l'autre bras.",
+   "Reviens à la position de départ et recommence en inversant les bras. Demande à un coach ou à un instructeur de te montrer comment le faire en sécurité."
+  ],
+  "de": [
+   "Versuche das nur, wenn du das Gleichgewicht im Knien auf einem Gymnastikball schon halten kannst. Nimm in jede Hand eine Kurzhantel, die Handflächen zeigen nach oben, und knie dich auf den Ball, der Bauch ist angespannt und der Rücken gerade.",
+   "Hebe einen Arm über die Schulter und halte den anderen Arm gebeugt.",
+   "Beuge den erhobenen Arm nach hinten wie bei einer Trizepsstreckung, während du den anderen Arm absenkst und curlst.",
+   "Kehre in die Ausgangsposition zurück und wiederhole die Bewegung mit vertauschten Armen. Lass dir von einem Trainer oder einer Trainerin zeigen, wie du sie sicher ausführst."
+  ],
+  "it": [
+   "Prova questo esercizio solo se riesci già a mantenere l'equilibrio in ginocchio su una palla da fitness. Prendi un manubrio per mano con i palmi verso l'alto e inginocchiati sulla palla, con l'addome contratto e la schiena dritta.",
+   "Solleva un braccio sopra la spalla e mantieni l'altro braccio piegato.",
+   "Piega all'indietro il braccio sollevato come in un'estensione per i tricipiti, mentre abbassi e pieghi l'altro braccio.",
+   "Torna alla posizione di partenza e ripeti scambiando le braccia. Chiedi a un istruttore di mostrarti come eseguirlo in sicurezza."
+  ],
+  "pt": [
+   "Tente isto apenas se você já consegue manter o equilíbrio de joelhos sobre uma bola de estabilidade. Segure um halter em cada mão, com as palmas voltadas para cima, e ajoelhe-se na bola, com o abdômen contraído e as costas retas.",
+   "Levante um braço acima do ombro e mantenha o outro braço flexionado.",
+   "Flexione para trás o braço levantado, como em uma extensão de tríceps, enquanto abaixa e flexiona o outro braço.",
+   "Volte à posição inicial e repita trocando os braços. Peça a um treinador ou instrutor que mostre como fazer com segurança."
+  ]
+ },
+ "description": {
+  "en": "This is an advanced exercise. This exercise requires you to be able to balance kneeling on a stability ball before you can correctly perform this exercise. Grasp a dumbbell in each hand with palms facing up. Kneel on a Stability Ball, drawing your abs in and keeping your back straight. Raise one arm up over your shoulder and keep your other arm curled. Bend your raised arm back as if performing a triceps extension while lowering your other arm and curling it back. Return to starting position and repeat arms. Note: Work with a Personal Trainer or Instructor to learn how to safely perform this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "triceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "triceps_long": 1,
+   "brachialis": 0.8,
+   "triceps_lateral": 0.8,
+   "triceps_medial": 0.8,
+   "brachioradialis": 0.5,
+   "anconeus": 0.4,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps",
+    "biceps"
+   ],
+   "secondary": [
+    "forearms"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl+overhead extension"
+ },
+ "similar": [
+  "everkinetic-1006",
+  "everkinetic-1008",
+  "everkinetic-1001",
+  "everkinetic-1002",
+  "everkinetic-996",
+  "everkinetic-994",
+  "everkinetic-1009",
+  "everkinetic-999"
+ ],
+ "alternatives": [
+  "everkinetic-1019",
+  "everkinetic-1000",
+  "everkinetic-989",
+  "everkinetic-976"
+ ],
+ "images": {
+  "width": 488,
+  "height": 610,
+  "thumb": "images/everkinetic-1011/thumb.webp",
+  "card": "images/everkinetic-1011/card.webp",
+  "start": "images/everkinetic-1011/start.webp",
+  "end": "images/everkinetic-1011/end.webp",
+  "between": [
+   "images/everkinetic-1011/between-1.webp",
+   "images/everkinetic-1011/between-2.webp",
+   "images/everkinetic-1011/between-3.webp",
+   "images/everkinetic-1011/between-4.webp",
+   "images/everkinetic-1011/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1011/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1011",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

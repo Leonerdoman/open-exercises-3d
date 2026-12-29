@@ -1,0 +1,350 @@
+{
+ "id": "wger-1830",
+ "name": {
+  "en": "Barbell Step Back Lunge",
+  "es": "Zancada hacia atrás con barra",
+  "fr": "Fente arrière à la barre",
+  "de": "Ausfallschritt nach hinten mit Langhantel",
+  "it": "Affondo con passo indietro e bilanciere",
+  "pt": "Passada para trás com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet hip-width apart, holding a barbell on your upper back.",
+   "Keep your back straight, chest up and core engaged.",
+   "Take a step back with one leg and lower your body by bending both knees, so that your back knee nearly touches the ground.",
+   "Push off your back foot to return to the starting position, then repeat with the other leg, alternating legs."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de las caderas, con una barra sobre la parte alta de la espalda.",
+   "Mantén la espalda recta, el pecho alto y el abdomen activo.",
+   "Da un paso atrás con una pierna y baja el cuerpo flexionando ambas rodillas, de modo que la rodilla trasera casi toque el suelo.",
+   "Empuja con el pie trasero para volver a la posición inicial y repite con la otra pierna, alternando."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des hanches, une barre sur le haut du dos.",
+   "Garde le dos plat, la poitrine haute et les abdominaux gainés.",
+   "Fais un pas en arrière avec une jambe et descends en fléchissant les deux genoux, de sorte que le genou arrière frôle presque le sol.",
+   "Pousse sur le pied arrière pour revenir à la position de départ, puis recommence avec l'autre jambe, en alternant."
+  ],
+  "de": [
+   "Stelle dich hüftbreit hin und halte eine Langhantel auf dem oberen Rücken.",
+   "Halte den Rücken gerade, die Brust oben und die Körpermitte angespannt.",
+   "Mache mit einem Bein einen Schritt zurück und senke den Körper, indem du beide Knie beugst, sodass das hintere Knie fast den Boden berührt.",
+   "Drücke dich über den hinteren Fuß zurück in die Ausgangsposition und wiederhole mit dem anderen Bein, abwechselnd."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle anche, con un bilanciere sulla parte alta della schiena.",
+   "Tieni la schiena dritta, il petto alto e il core attivo.",
+   "Fai un passo indietro con una gamba e scendi flettendo entrambe le ginocchia, in modo che il ginocchio dietro sfiori quasi il suolo.",
+   "Spingi con il piede dietro per tornare alla posizione di partenza, poi ripeti con l'altra gamba, alternando."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura do quadril, com uma barra na parte superior das costas.",
+   "Mantenha as costas retas, o peito erguido e o abdômen contraído.",
+   "Dê um passo para trás com uma perna e desça o corpo flexionando os dois joelhos, de modo que o joelho de trás quase toque o chão.",
+   "Empurre pelo pé de trás para voltar à posição inicial e repita com a outra perna, alternando."
+  ]
+ },
+ "description": {
+  "en": "Step 1: Stand with your feet hip-width apart, holding a barbell on your upper back.\nStep 2: Keep your back straight, chest up, and core engaged.\nStep 3: Take a step back with one leg and lower your body by bending both knees. Ensure that your back knee nearly touches the ground.\nStep 4: Push off your back foot to return to the starting position.\nStep 5: Repeat the movement with the other leg.\nContinue alternating between legs for the desired repetitions.",
+  "es": "Paso 1: Ponte de pie con los pies separados al ancho de las caderas, sujetando una barra sobre la parte alta de la espalda.\nPaso 2: Mantén la espalda recta, el pecho arriba y el core activado.\nPaso 3: Da un paso hacia atrás con una pierna y baja el cuerpo flexionando ambas rodillas. Asegúrate de que la rodilla trasera casi toque el suelo.\nPaso 4: Empuja con el pie trasero para volver a la posición inicial.\nPaso 5: Repite el movimiento con la otra pierna.\nContinúa alternando entre las piernas durante las repeticiones deseadas.",
+  "fr": "Étape 1 : Tenez-vous debout, les pieds écartés de la largeur des hanches, en maintenant une barre sur le haut du dos.\nÉtape 2 : Gardez le dos droit, la poitrine ouverte et la sangle abdominale engagée.\nÉtape 3 : Faites un pas en arrière avec une jambe et abaissez votre corps en pliant les deux genoux. Assurez-vous que le genou arrière touche presque le sol.\nÉtape 4 : Poussez sur le pied arrière pour revenir à la position de départ.\nÉtape 5 : Répétez le mouvement avec l'autre jambe.\nContinuez à alterner les jambes pour le nombre de répétitions souhaité.",
+  "de": "Schritt 1: Stehe mit hüftbreit aufgestellten Füßen und halte eine Langhantel auf deinem oberen Rücken.\nSchritt 2: Halte deinen Rücken gerade, die Brust aufgerichtet und den Rumpf angespannt.\nSchritt 3: Mache mit einem Bein einen Schritt nach hinten und senke deinen Körper, indem du beide Knie beugst. Achte darauf, dass dein hinteres Knie den Boden fast berührt.\nSchritt 4: Drücke dich mit dem hinteren Fuß ab, um in die Ausgangsposition zurückzukehren.\nSchritt 5: Wiederhole die Bewegung mit dem anderen Bein.\nWechsle weiter zwischen den Beinen für die gewünschte Anzahl an Wiederholungen ab."
+ },
+ "aliases": {
+  "en": [
+   "Barbell Reverse Lunge"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "wger-375",
+  "wger-369",
+  "wger-320",
+  "wger-43"
+ ],
+ "alternatives": [
+  "wger-203",
+  "wger-1976",
+  "wger-1858",
+  "wger-1857",
+  "wger-206",
+  "wger-1953"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-1830/thumb.webp",
+  "card": "images/wger-1830/card.webp",
+  "start": "images/wger-1830/start.webp",
+  "end": "images/wger-1830/end.webp",
+  "between": [
+   "images/wger-1830/between-1.webp",
+   "images/wger-1830/between-2.webp",
+   "images/wger-1830/between-3.webp",
+   "images/wger-1830/between-4.webp",
+   "images/wger-1830/between-5.webp"
+  ],
+  "animation": "images/wger-1830/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1830",
+  "uuid": "928eeae3-d849-4605-a470-048ca259a8c5",
+  "url": "https://wger.de/en/exercise/1830/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1830/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1830/view/"
+   }
+  }
+ }
+}

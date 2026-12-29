@@ -1,0 +1,318 @@
+{
+ "id": "wger-828",
+ "name": {
+  "en": "Incline Bench Reverse Fly",
+  "es": "Aperturas Inversas",
+  "fr": "Oiseau sur banc incliné",
+  "de": "Reverse Fly auf der Schrägbank",
+  "it": "Alzate posteriori",
+  "pt": "Crucifixo inverso no banco inclinado"
+ },
+ "steps": {
+  "en": [
+   "Set a bench to an incline and lie chest-down on it, holding a light dumbbell in each hand with your arms hanging toward the floor.",
+   "With a slight bend in your elbows, raise your arms out to the sides, squeezing your shoulder blades together.",
+   "Lower the dumbbells slowly back to the starting position.",
+   "Use light weights and high repetitions, such as 10-15 per set or more."
+  ],
+  "es": [
+   "Ajusta un banco inclinado y túmbate boca abajo sobre él, con una mancuerna ligera en cada mano y los brazos colgando hacia el suelo.",
+   "Con una ligera flexión de los codos, sube los brazos hacia los lados, juntando los omóplatos.",
+   "Baja las mancuernas despacio a la posición inicial.",
+   "Usa pesos ligeros y muchas repeticiones, por ejemplo 10-15 por serie o más."
+  ],
+  "fr": [
+   "Règle un banc incliné et allonge-toi dessus à plat ventre, un haltère léger dans chaque main, les bras pendant vers le sol.",
+   "Avec les coudes légèrement fléchis, lève les bras sur les côtés en rapprochant les omoplates.",
+   "Redescends lentement les haltères à la position de départ.",
+   "Utilise des charges légères et beaucoup de répétitions, par exemple 10-15 par série ou plus."
+  ],
+  "de": [
+   "Stelle eine Bank schräg und lege dich bäuchlings darauf, in jeder Hand eine leichte Kurzhantel, die Arme hängen zum Boden.",
+   "Hebe die Arme mit leicht gebeugten Ellbogen seitlich an und drücke dabei die Schulterblätter zusammen.",
+   "Senke die Kurzhanteln langsam zurück in die Ausgangsposition.",
+   "Nimm leichte Gewichte und viele Wiederholungen, zum Beispiel 10-15 pro Satz oder mehr."
+  ],
+  "it": [
+   "Regola una panca inclinata e sdraiati a pancia in giù, con un manubrio leggero per mano e le braccia che pendono verso il suolo.",
+   "Con i gomiti leggermente flessi, solleva le braccia di lato, avvicinando le scapole.",
+   "Abbassa lentamente i manubri alla posizione di partenza.",
+   "Usa pesi leggeri e molte ripetizioni, ad esempio 10-15 per serie o più."
+  ],
+  "pt": [
+   "Ajuste um banco inclinado e deite-se de bruços sobre ele, com um halter leve em cada mão e os braços pendurados em direção ao chão.",
+   "Com os cotovelos levemente flexionados, eleve os braços para os lados, juntando as escápulas.",
+   "Abaixe os halteres devagar até a posição inicial.",
+   "Use pesos leves e muitas repetições, por exemplo 10-15 por série ou mais."
+  ]
+ },
+ "description": {
+  "en": "The incline dumbbell reverse fly is an upper-body exercise targeting the posterior or rear deltoids, as well as the postural muscles of the upper back. Because it targets such small muscles, this exercise is usually performed with light weight for high reps, such as 10-15 reps per set or more.",
+  "es": "Los \"pájaros\" con mancuernas en banco inclinado son un ejercicio del tren superior que se enfoca en los deltoides posteriores, así como en los músculos posturales de la espalda alta. Para ejecutarlo, debes acostarte boca abajo sobre el banco inclinado, con el pecho firmemente apoyado.\nDebido a que trabaja músculos relativamente pequeños, este ejercicio se suele realizar con un peso ligero a cambio de un número alto de repeticiones, como series de 10 a 15 repeticiones o más.",
+  "fr": "L'oiseau à l'haltère sur banc incliné est un exercice du haut du corps qui cible les deltoïdes postérieurs (arrière de l'épaule), ainsi que les muscles posturaux du haut du dos. Comme il cible de si petits muscles, cet exercice se réalise généralement avec une charge légère et un nombre élevé de répétitions, par exemple 10 à 15 répétitions par série ou plus.",
+  "de": "Der Reverse Fly mit Kurzhanteln auf der Schrägbank ist eine Übung für den Oberkörper, die die hinteren Deltamuskeln sowie die Haltemuskulatur des oberen Rückens beansprucht. Da sie so kleine Muskeln anspricht, wird diese Übung üblicherweise mit leichtem Gewicht und vielen Wiederholungen ausgeführt, etwa 10-15 Wiederholungen pro Satz oder mehr.",
+  "it": "Le alzate posteriori sono un esercizio complementare e di isolamento per il deltoide posteriore. Essendo focalizzato su un muscolo specifico, solitamente, si usano pesi leggeri ripetizioni fra le 10 e le 15 per serie."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.7
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "traps_middle": 0.7,
+   "rhomboids": 0.6,
+   "teres_minor": 0.6,
+   "traps_lower": 0.4,
+   "delt_side": 0.3,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [
+  "wger-694",
+  "wger-691"
+ ],
+ "alternatives": [
+  "wger-1835",
+  "wger-822",
+  "wger-693"
+ ],
+ "images": {
+  "width": 620,
+  "height": 441,
+  "thumb": "images/wger-828/thumb.webp",
+  "card": "images/wger-828/card.webp",
+  "start": "images/wger-828/start.webp",
+  "end": "images/wger-828/end.webp",
+  "between": [
+   "images/wger-828/between-1.webp",
+   "images/wger-828/between-2.webp",
+   "images/wger-828/between-3.webp",
+   "images/wger-828/between-4.webp",
+   "images/wger-828/between-5.webp"
+  ],
+  "animation": "images/wger-828/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "828",
+  "uuid": "70c99a4e-3340-4993-a7f1-2d2709dada1a",
+  "url": "https://wger.de/en/exercise/828/view/",
+  "author": "cshep442 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/828/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cshep442 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/828/view/"
+    }
+   }
+  }
+ }
+}

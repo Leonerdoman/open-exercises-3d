@@ -1,0 +1,327 @@
+{
+ "id": "wger-1733",
+ "name": {
+  "en": "Isometric Squat to Failure",
+  "es": "Sentadilla isometrica al fallo",
+  "fr": "Squat isométrique jusqu'à l'échec",
+  "de": "Isometrische Kniebeuge bis zum Muskelversagen",
+  "it": "Squat isometrico fino al cedimento",
+  "pt": "Agachamento isométrico até a falha"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet about shoulder-width apart and lower into a squat.",
+   "Stop at the squat position you chose and hold it still, with your chest up and your weight in your heels.",
+   "Keep holding until your muscles can no longer sustain the contraction.",
+   "Stand back up carefully."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros más o menos y baja en sentadilla.",
+   "Detente en la posición de sentadilla elegida y mantenla quieta, con el pecho alto y el peso en los talones.",
+   "Sigue manteniendo hasta que tus músculos ya no puedan sostener la contracción.",
+   "Vuelve a ponerte de pie con cuidado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à peu près à la largeur des épaules, et descends en squat.",
+   "Arrête-toi à la position de squat choisie et maintiens-la sans bouger, la poitrine haute et le poids sur les talons.",
+   "Continue de tenir jusqu'à ce que tes muscles ne puissent plus soutenir la contraction.",
+   "Remonte avec précaution."
+  ],
+  "de": [
+   "Stelle dich etwa schulterbreit hin und gehe in die Kniebeuge.",
+   "Halte an der gewählten Position der Kniebeuge still, die Brust oben und das Gewicht auf den Fersen.",
+   "Halte so lange, bis deine Muskeln die Kontraktion nicht mehr aufrechterhalten können.",
+   "Richte dich vorsichtig wieder auf."
+  ],
+  "it": [
+   "Stai in piedi con i piedi più o meno alla larghezza delle spalle e scendi in squat.",
+   "Fermati nella posizione di squat scelta e mantienila ferma, con il petto alto e il peso sui talloni.",
+   "Continua a tenere finché i muscoli non riescono più a sostenere la contrazione.",
+   "Rialzati con attenzione."
+  ],
+  "pt": [
+   "Fique em pé com os pés mais ou menos na largura dos ombros e desça em um agachamento.",
+   "Pare na posição de agachamento escolhida e mantenha-a parada, com o peito erguido e o peso sobre os calcanhares.",
+   "Continue segurando até os músculos não conseguirem mais sustentar a contração.",
+   "Levante-se com cuidado."
+  ]
+ },
+ "description": {
+  "en": "sometric Squat to Failure: A Strength Training Technique\nDefinition\nThe isometric squat to failure is a variation of the squat exercise where you hold a static squat position at a specific angle, maintaining the position until your muscles can no longer sustain the contraction.",
+  "es": "Sentadilla Isométrica al Fallo\nDefinición\nLa sentadilla isométrica al fallo es una variante de ejercicio de sentadilla donde mantienes una posición estática de sentadilla en un ángulo específico, sosteniendo la posición hasta que los músculos no pueden mantener más la contracción.\nTipo de Contracción Isométrica (estática, sin movimiento)\nGrupos Musculares Principales Cuádriceps, glúteos, músculos posteriores del muslo\nIntensidad Muy alta, trabaja hasta el agotamiento muscular\nBeneficios Mejora fuerza, resistencia muscular, estabilidad\nTécnica de Ejecución\nColócate en posición de sentadilla con los pies separados al ancho de las caderas\nDesciende hasta formar un ángulo de 90 grados en las rodillas\nMantén esa posición completamente inmóvil\nResiste hasta que los músculos fallen y no puedas sostener más la posición\nBeneficios\nDesarrollo de fuerza máxima\nMejora de la resistencia muscular\nFortalecimiento de la estabilidad articular\nIncremento de la tolerancia al dolor muscular\nPrecauciones\nNo recomendado para principiantes\nRiesgo de fatiga muscular intensa\nConsultar con un profesional antes de implementarlo\nUsar con moderación en la rutina de entrenamiento",
+  "fr": "Squat isométrique jusqu'à l'échec : une technique d'entraînement en force\nDéfinition\nLe squat isométrique jusqu'à l'échec est une variante de l'exercice du squat dans laquelle vous maintenez une position de squat statique à un angle précis, en conservant la position jusqu'à ce que vos muscles ne puissent plus soutenir la contraction.",
+  "de": "Isometrische Kniebeuge bis zum Muskelversagen: eine Krafttrainingstechnik\nDefinition\nDie isometrische Kniebeuge bis zum Muskelversagen ist eine Variante der Kniebeuge, bei der du eine statische Hocke in einem bestimmten Winkel hältst und die Position so lange beibehältst, bis deine Muskeln die Kontraktion nicht mehr aufrechterhalten können."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "calves",
+   "hamstrings",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.6,
+   "calves": 0.3,
+   "hamstrings": 0.3,
+   "abs": 0.2,
+   "obliques": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.6,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "adductor_longus": 0.3,
+   "biceps_femoris": 0.3,
+   "glute_med": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3,
+   "external_oblique": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "squat"
+ },
+ "similar": [
+  "wger-999",
+  "wger-988",
+  "wger-984",
+  "wger-1747"
+ ],
+ "alternatives": [
+  "wger-1642",
+  "wger-1706",
+  "wger-1651",
+  "wger-1640"
+ ],
+ "images": {
+  "width": 489,
+  "height": 611,
+  "thumb": "images/wger-1733/thumb.webp",
+  "card": "images/wger-1733/card.webp",
+  "still": "images/wger-1733/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1733",
+  "uuid": "06cb77ba-e56d-4422-bc14-77cc367c9fd8",
+  "url": "https://wger.de/en/exercise/1733/view/",
+  "author": "Tierrasverdes (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1733/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1733/view/"
+    }
+   }
+  }
+ }
+}

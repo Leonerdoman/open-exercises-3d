@@ -1,0 +1,281 @@
+{
+ "id": "wger-1302",
+ "name": {
+  "en": "JM Press",
+  "es": "JM Press",
+  "fr": "JM Press",
+  "de": "JM Press",
+  "it": "JM press",
+  "pt": "JM press"
+ },
+ "steps": {
+  "en": [
+   "Lie on a bench and hold a barbell with a close grip over your chest, with your arms extended.",
+   "Keep your shoulders stationary and your elbows tucked in.",
+   "Bend your elbows to lower the bar toward your chin or upper chest, moving only at the elbows.",
+   "Extend your elbows to press the bar back up using your triceps."
+  ],
+  "es": [
+   "Túmbate en un banco y sujeta una barra con agarre cerrado sobre el pecho, con los brazos extendidos.",
+   "Mantén los hombros quietos y los codos pegados al cuerpo.",
+   "Flexiona los codos para bajar la barra hacia la barbilla o la parte alta del pecho, moviéndote solo por los codos.",
+   "Extiende los codos para empujar la barra de nuevo hacia arriba con los tríceps."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc et tiens une barre en prise serrée au-dessus de la poitrine, les bras tendus.",
+   "Garde les épaules immobiles et les coudes serrés.",
+   "Fléchis les coudes pour descendre la barre vers le menton ou le haut de la poitrine, en ne bougeant qu'au niveau des coudes.",
+   "Tends les coudes pour repousser la barre vers le haut avec les triceps."
+  ],
+  "de": [
+   "Lege dich auf eine Bank und halte eine Langhantel mit engem Griff über der Brust, die Arme gestreckt.",
+   "Halte die Schultern ruhig und die Ellbogen eng am Körper.",
+   "Beuge die Ellbogen, um die Stange zum Kinn oder zur oberen Brust zu senken, und bewege dich nur in den Ellbogen.",
+   "Strecke die Ellbogen, um die Stange mit dem Trizeps wieder nach oben zu drücken."
+  ],
+  "it": [
+   "Sdraiati su una panca e tieni un bilanciere con presa stretta sopra il petto, con le braccia tese.",
+   "Tieni le spalle ferme e i gomiti stretti al corpo.",
+   "Fletti i gomiti per abbassare il bilanciere verso il mento o la parte alta del petto, muovendoti solo con i gomiti.",
+   "Estendi i gomiti per spingere di nuovo il bilanciere verso l'alto con i tricipiti."
+  ],
+  "pt": [
+   "Deite-se em um banco e segure uma barra com pegada fechada acima do peito, com os braços estendidos.",
+   "Mantenha os ombros parados e os cotovelos junto ao corpo.",
+   "Flexione os cotovelos para abaixar a barra em direção ao queixo ou à parte superior do peito, movendo apenas os cotovelos.",
+   "Estenda os cotovelos para empurrar a barra de volta para cima usando os tríceps."
+  ]
+ },
+ "description": {
+  "en": "The JM press keeps your shoulders stationary, relying on the elbow flexion and extension to move the weight using your triceps strength. That means you get all the benefits of the best triceps-strengthening exercises without overtaxing that delicate shoulder joint. Classic win-win!",
+  "es": "En el JM Press tus hombros permanecen inmóviles y el peso se mueve únicamente gracias a la flexión y extensión del codo, utilizando la fuerza del tríceps. Así obtienes todos los beneficios de los mejores ejercicios para fortalecer el tríceps sin sobrecargar esa delicada articulación del hombro. ¡Un clásico de ganar-ganar!",
+  "fr": "Le JM press maintient vos épaules immobiles et repose sur la flexion et l'extension du coude pour déplacer la charge grâce à la force de vos triceps. Cela signifie que vous profitez de tous les avantages des meilleurs exercices de renforcement des triceps sans surmener cette articulation fragile qu'est l'épaule. Un grand classique, gagnant sur tous les plans !",
+  "de": "Beim JM Press bleiben deine Schultern unbewegt, während du das Gewicht allein durch die Beugung und Streckung der Ellbogen mit der Kraft deines Trizeps bewegst. So erhältst du alle Vorteile der besten Trizeps-Kräftigungsübungen, ohne das empfindliche Schultergelenk zu überlasten. Eine klassische Win-win-Situation!"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "triceps": 1,
+   "chest": 0.7,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "pec_lower": 0.7,
+   "triceps_long": 0.7,
+   "pec_abdominal": 0.6,
+   "pec_upper": 0.6,
+   "delt_front": 0.5,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "biceps",
+    "chest"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "close-grip press"
+ },
+ "similar": [
+  "wger-50",
+  "wger-76",
+  "wger-598",
+  "everkinetic-931",
+  "everkinetic-939",
+  "everkinetic-916"
+ ],
+ "alternatives": [
+  "wger-1000",
+  "wger-805",
+  "wger-803",
+  "wger-659"
+ ],
+ "images": {
+  "width": 613,
+  "height": 596,
+  "thumb": "images/wger-1302/thumb.webp",
+  "card": "images/wger-1302/card.webp",
+  "start": "images/wger-1302/start.webp",
+  "end": "images/wger-1302/end.webp",
+  "between": [
+   "images/wger-1302/between-1.webp",
+   "images/wger-1302/between-2.webp",
+   "images/wger-1302/between-3.webp",
+   "images/wger-1302/between-4.webp",
+   "images/wger-1302/between-5.webp"
+  ],
+  "animation": "images/wger-1302/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1302",
+  "uuid": "67c2fe41-f1e9-4f75-b2cb-72d1f2e092f7",
+  "url": "https://wger.de/en/exercise/1302/view/",
+  "author": "Epiphany8424 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Epiphany8424 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1302/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

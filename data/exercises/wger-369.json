@@ -1,0 +1,335 @@
+{
+ "id": "wger-369",
+ "name": {
+  "en": "Leg Extension",
+  "es": "Curl cuadriceps",
+  "fr": "Extension des jambes (leg extension)",
+  "de": "Beinstrecker (Leg Extension)",
+  "it": "Leg extension",
+  "pt": "Cadeira extensora"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back supported and your knees bent to 90 degrees.",
+   "Grip the handles and put the pad on your shins.",
+   "Breathe out and straighten your knees until almost fully straight.",
+   "Squeeze your thigh for a second.",
+   "Breathe in and lower slowly, without dropping the weight."
+  ],
+  "es": [
+   "Siéntate con la espalda apoyada y las rodillas dobladas a 90 grados.",
+   "Agarra las asas y pon el rodillo sobre las espinillas.",
+   "Suelta el aire y estira las rodillas hasta casi estirarlas del todo.",
+   "Aprieta el muslo un segundo.",
+   "Coge aire y baja despacio, sin dejar caer el peso."
+  ],
+  "fr": [
+   "Assieds-toi, le dos soutenu et les genoux fléchis à 90 degrés.",
+   "Saisis les poignées et place le coussin sur tes tibias.",
+   "Expire et tends les genoux jusqu'à ce que tes jambes soient presque tendues.",
+   "Contracte la cuisse pendant une seconde.",
+   "Inspire et redescends lentement, sans lâcher la charge."
+  ],
+  "de": [
+   "Setze dich mit gestütztem Rücken hin, die Knie im 90-Grad-Winkel gebeugt.",
+   "Greife die Griffe und lege das Polster auf deine Schienbeine.",
+   "Atme aus und strecke die Knie, bis die Beine fast gestreckt sind.",
+   "Spanne den Oberschenkel eine Sekunde lang an.",
+   "Atme ein und senke langsam ab, ohne das Gewicht fallen zu lassen."
+  ],
+  "it": [
+   "Siediti con la schiena sostenuta e le ginocchia flesse a 90 gradi.",
+   "Impugna le maniglie e appoggia il cuscinetto sugli stinchi.",
+   "Espira e distendi le ginocchia finché le gambe sono quasi tese.",
+   "Contrai la coscia per un secondo.",
+   "Inspira e abbassa lentamente, senza lasciar cadere il peso."
+  ],
+  "pt": [
+   "Sente-se com as costas apoiadas e os joelhos flexionados a 90 graus.",
+   "Segure as pegadas e coloque o apoio sobre as canelas.",
+   "Expire e estenda os joelhos até as pernas ficarem quase estendidas.",
+   "Contraia a coxa por um segundo.",
+   "Inspire e abaixe devagar, sem deixar o peso cair."
+  ]
+ },
+ "description": {
+  "en": "The leg extension is a resistance weight training exercise that targets the quadriceps muscle in the legs. The exercise is done using a machine called the Leg Extension Machine. There are various manufacturers of these machines and each one is slightly different. Most gym and weight rooms will have the machine in their facility. The leg extension is an isolated exercise targeting one specific muscle group, the quadriceps. It should not be considered as a total leg workout, such as the squat or deadlift. The exercise consists of bending the leg at the knee and extending the legs, then lowering them back to the original position.",
+  "es": "La extensión de piernas es un ejercicio de entrenamiento con pesas de resistencia que se enfoca en el músculo cuádriceps de las piernas. El ejercicio se realiza utilizando una máquina llamada Leg Extension Machine. Hay varios fabricantes de estas máquinas y cada uno es ligeramente diferente. La mayoría de los gimnasios y salas de pesas tendrán la máquina en sus instalaciones. La extensión de piernas es un ejercicio aislado dirigido a un grupo muscular específico, los cuádriceps. No debe considerarse como un entrenamiento total de piernas, como la sentadilla o el peso muerto. El ejercicio consiste en doblar la pierna a la altura de la rodilla y extender las piernas, para luego volver a bajarlas a la posición original.",
+  "fr": "L'extension des jambes est un exercice de musculation avec résistance qui cible les quadriceps des jambes. L'exercice se réalise à l'aide d'une machine appelée machine à extension des jambes. Il existe différents fabricants de ces machines et chacune est légèrement différente. La plupart des salles de sport et de musculation disposent de cette machine dans leurs installations. L'extension des jambes est un exercice isolé qui cible un groupe musculaire spécifique, les quadriceps. Il ne doit pas être considéré comme un entraînement complet des jambes, comme le squat ou le soulevé de terre. L'exercice consiste à fléchir la jambe au niveau du genou et à tendre les jambes, puis à les redescendre à la position initiale.",
+  "de": "Der Beinstrecker ist eine Krafttrainingsübung mit Widerstand, die auf die vordere Oberschenkelmuskulatur (Quadrizeps) abzielt. Die Übung wird an einer Maschine namens Beinstrecker-Maschine ausgeführt. Es gibt verschiedene Hersteller dieser Maschinen und jede ist ein wenig anders. Die meisten Fitnessstudios und Krafträume haben die Maschine in ihrer Einrichtung. Der Beinstrecker ist eine isolierte Übung, die auf eine spezifische Muskelgruppe abzielt, den Quadrizeps. Er sollte nicht als komplettes Beintraining betrachtet werden, wie etwa die Kniebeuge oder das Kreuzheben. Die Übung besteht darin, das Bein im Knie zu beugen und die Beine zu strecken und sie anschließend wieder in die Ausgangsposition abzusenken."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el respaldo para que las rodillas queden en el eje de la máquina y el rodillo sobre la parte baja de las espinillas, encima de los pies.",
+   "feel": "Notarás el trabajo en la parte delantera del muslo, el cuádriceps.",
+   "mistakes": [
+    "Levantar la cadera del asiento",
+    "Subir con impulso",
+    "Soltar el peso de golpe"
+   ],
+   "safety": "Empieza con poco peso y no bloquees las rodillas de golpe arriba."
+  },
+  "en": {
+   "setup": "Adjust the backrest so your knees line up with the machine's axis and the pad rests on your lower shins, above your feet.",
+   "feel": "You should feel it in the front of your thigh, the quadriceps.",
+   "mistakes": [
+    "Lifting your hips off the seat",
+    "Using momentum",
+    "Letting the weight crash down"
+   ],
+   "safety": "Start light and do not snap your knees into lockout."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "groups": {
+   "quads": 1
+  },
+  "shares": {
+   "rectus_femoris": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_extension",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg extension"
+ },
+ "similar": [
+  "wger-375",
+  "wger-1976",
+  "wger-320",
+  "wger-203",
+  "wger-1858",
+  "wger-1857"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 614,
+  "height": 606,
+  "thumb": "images/wger-369/thumb.webp",
+  "card": "images/wger-369/card.webp",
+  "start": "images/wger-369/start.webp",
+  "end": "images/wger-369/end.webp",
+  "between": [
+   "images/wger-369/between-1.webp",
+   "images/wger-369/between-2.webp",
+   "images/wger-369/between-3.webp",
+   "images/wger-369/between-4.webp",
+   "images/wger-369/between-5.webp"
+  ],
+  "animation": "images/wger-369/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "369",
+  "uuid": "62170477-90ec-463c-907e-9e523abc0a15",
+  "url": "https://wger.de/en/exercise/369/view/",
+  "author": "BFad07 (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/369/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/369/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "BFad07 (wger.de)",
+     "license": "CC0-1.0",
+     "url": "https://wger.de/en/exercise/369/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

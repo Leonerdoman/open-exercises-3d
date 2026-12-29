@@ -1,0 +1,338 @@
+{
+ "id": "wger-197",
+ "name": {
+  "en": "Dips Between Two Benches",
+  "es": "Fondos entre Bancos",
+  "fr": "Dips entre deux bancs",
+  "de": "Dips Zwischen 2 Bänke",
+  "it": "Dip tra due panche",
+  "pt": "Mergulho entre dois bancos"
+ },
+ "steps": {
+  "en": [
+   "Place two benches far enough apart that you can hold onto one with your hands and just reach the other with your feet.",
+   "Keep your legs completely straight throughout the exercise.",
+   "With your elbows pointing back, bend them as far as you can.",
+   "Push yourself back up, but do not lock out your arms."
+  ],
+  "es": [
+   "Coloca dos bancos separados de modo que puedas agarrarte a uno con las manos y alcanzar justo el otro con los pies.",
+   "Mantén las piernas completamente estiradas durante todo el ejercicio.",
+   "Con los codos apuntando hacia atrás, flexiónalos todo lo que puedas.",
+   "Empújate hacia arriba, pero sin bloquear los brazos."
+  ],
+  "fr": [
+   "Place deux bancs assez éloignés pour pouvoir t'agripper à l'un avec les mains et atteindre tout juste l'autre avec les pieds.",
+   "Garde les jambes complètement tendues pendant tout l'exercice.",
+   "Les coudes dirigés vers l'arrière, fléchis-les autant que possible.",
+   "Remonte en poussant, mais sans verrouiller les bras."
+  ],
+  "de": [
+   "Stelle zwei Bänke so weit auseinander, dass du dich mit den Händen an der einen festhalten und die andere gerade noch mit den Füßen erreichen kannst.",
+   "Halte die Beine während der ganzen Übung komplett gestreckt.",
+   "Die Ellbogen zeigen nach hinten, beuge sie so weit du kannst.",
+   "Drücke dich wieder nach oben, aber strecke die Arme nicht ganz durch."
+  ],
+  "it": [
+   "Posiziona due panche abbastanza distanti da poterti aggrappare a una con le mani e raggiungere appena l'altra con i piedi.",
+   "Mantieni le gambe completamente distese per tutto l'esercizio.",
+   "Con i gomiti rivolti all'indietro, piegali il più possibile.",
+   "Spingiti di nuovo in alto, ma senza bloccare le braccia."
+  ],
+  "pt": [
+   "Posicione dois bancos afastados de modo que você consiga segurar em um com as mãos e alcançar o outro apenas com os pés.",
+   "Mantenha as pernas completamente esticadas durante todo o exercício.",
+   "Com os cotovelos apontando para trás, flexione-os o máximo que puder.",
+   "Empurre-se para cima, mas sem travar os braços."
+  ]
+ },
+ "description": {
+  "en": "Put two benches so far appart, that you can hold onto one with your hands and are just able to reach the other with your feet. The legs stay during the exercise completely stretched. With your elbows facing back, bend them as much as you can. Push yourself up, but don't stretch out the arms.",
+  "es": "Esta es una excelente variante de los fondos para aislar y trabajar los tríceps utilizando únicamente bancos y tu peso corporal.\nInstrucciones\nPosición: Coloca dos bancos paralelos entre sí. Siéntate en uno y apoya las palmas de tus manos en el borde, junto a tu cadera. Extiende las piernas y apoya los talones sobre el otro banco. Levanta la cadera del banco, sosteniendo tu peso con los brazos.\nDescenso: Manteniendo los codos apuntando hacia atrás, flexiónalos para bajar tu cuerpo de forma controlada hasta que sientas un buen estiramiento en los tríceps (aproximadamente a un ángulo de 90 grados en el codo).\nAscenso: Empuja con fuerza a través de las palmas de tus manos para volver a la posición inicial, contrayendo los tríceps. Evita extender por completo los codos en la parte alta para mantener la tensión.\n(Para hacerlo más difícil, pide a un compañero que coloque un disco sobre tus muslos. Para hacerlo más fácil, apoya los pies en el suelo con las rodillas flexionadas).",
+  "fr": "Disposez deux bancs suffisamment éloignés l'un de l'autre pour que vous puissiez vous appuyer sur l'un avec les mains tout en parvenant tout juste à atteindre l'autre avec les pieds. Les jambes restent complètement tendues pendant l'exercice. Les coudes orientés vers l'arrière, fléchissez-les autant que possible. Repoussez-vous vers le haut, mais sans tendre complètement les bras.",
+  "de": "Stelle zwei Bänke so weit ausernander, dass du die Hände am Rand der einen und du die Füße auf der anderen noch knapp draufstellen kannst. Die Beine bleiben während der Übung ausgestreckt. Beuge nun die Arme und gehe so tief wie möglich runter, die Ellenbogen zeigen nach hinten. Hebe den Körper wieder, achte aber darauf, dass du die Arme nicht ganz austreckst."
+ },
+ "notes": {
+  "en": [
+   "Don't stretch your amrs completly",
+   "The elbows always point back, don't let them open sidewards"
+  ],
+  "de": [
+   "Arme nicht durchstrecken",
+   "Ellenbogen nach hinten"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "groups": {
+   "triceps": 1,
+   "chest": 0.5,
+   "shoulders": 0.5
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.7,
+   "delt_front": 0.5,
+   "pec_abdominal": 0.5,
+   "pec_lower": 0.5,
+   "anconeus": 0.4,
+   "pec_minor": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "triceps dips"
+ },
+ "similar": [
+  "wger-246",
+  "wger-805",
+  "wger-803",
+  "wger-659",
+  "wger-655",
+  "wger-1336",
+  "wger-1298",
+  "wger-1231"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 544,
+  "thumb": "images/wger-197/thumb.webp",
+  "card": "images/wger-197/card.webp",
+  "start": "images/wger-197/start.webp",
+  "end": "images/wger-197/end.webp",
+  "between": [
+   "images/wger-197/between-1.webp",
+   "images/wger-197/between-2.webp",
+   "images/wger-197/between-3.webp",
+   "images/wger-197/between-4.webp",
+   "images/wger-197/between-5.webp"
+  ],
+  "animation": "images/wger-197/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "197",
+  "uuid": "7c8eb1ac-2d7e-4ca7-919a-1848ba38e0f4",
+  "url": "https://wger.de/en/exercise/197/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/197/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/197/view/"
+   }
+  }
+ }
+}

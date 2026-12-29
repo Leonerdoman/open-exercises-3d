@@ -1,0 +1,326 @@
+{
+ "id": "wger-957",
+ "name": {
+  "en": "Quadriped Arm and Leg Raise",
+  "es": "Elevación de brazo y pierna en cuadrupedia",
+  "fr": "Élévation bras et jambe à quatre pattes",
+  "de": "Arm- und Beinheben im Vierfüßlerstand",
+  "it": "Alzata braccio e gamba in quadrupedia",
+  "pt": "Elevação de braço e perna em quatro apoios"
+ },
+ "steps": {
+  "en": [
+   "Get into a crawling posture on your hands and knees.",
+   "Draw your abdomen in, then raise your right leg and your left arm at the same time.",
+   "Keep your abdomen drawn in for 8 seconds.",
+   "After 8 seconds, slowly lower your arm and leg and relax, then repeat with the other arm and leg."
+  ],
+  "es": [
+   "Colócate a cuatro apoyos, sobre manos y rodillas.",
+   "Mete el abdomen y levanta a la vez la pierna derecha y el brazo izquierdo.",
+   "Mantén el abdomen metido durante 8 segundos.",
+   "Pasados los 8 segundos, baja despacio el brazo y la pierna y relájate; después repite con el otro brazo y la otra pierna."
+  ],
+  "fr": [
+   "Mets-toi à quatre pattes, sur les mains et les genoux.",
+   "Rentre le ventre, puis lève en même temps la jambe droite et le bras gauche.",
+   "Garde le ventre rentré pendant 8 secondes.",
+   "Après 8 secondes, redescends lentement le bras et la jambe et relâche, puis recommence avec l'autre bras et l'autre jambe."
+  ],
+  "de": [
+   "Gehe in den Vierfüßlerstand auf Händen und Knien.",
+   "Ziehe den Bauch ein und hebe dann gleichzeitig das rechte Bein und den linken Arm.",
+   "Halte den Bauch 8 Sekunden lang eingezogen.",
+   "Senke nach 8 Sekunden Arm und Bein langsam ab und entspanne dich, dann wiederhole mit dem anderen Arm und dem anderen Bein."
+  ],
+  "it": [
+   "Mettiti a quattro zampe, su mani e ginocchia.",
+   "Tira dentro l'addome, poi solleva contemporaneamente la gamba destra e il braccio sinistro.",
+   "Mantieni l'addome in dentro per 8 secondi.",
+   "Dopo 8 secondi, abbassa lentamente braccio e gamba e rilassati, poi ripeti con l'altro braccio e l'altra gamba."
+  ],
+  "pt": [
+   "Fique de quatro apoios, sobre as mãos e os joelhos.",
+   "Contraia o abdômen e depois eleve ao mesmo tempo a perna direita e o braço esquerdo.",
+   "Mantenha o abdômen contraído por 8 segundos.",
+   "Depois dos 8 segundos, abaixe devagar o braço e a perna e relaxe; depois repita com o outro braço e a outra perna."
+  ]
+ },
+ "description": {
+  "en": "In this exercise, the back muscles and the muscles of the back of the leg and back of the arm are activated by lifting the crossed arm and leg at the same time in the crawling position. It also improves balance and proprioception. The movement is done symmetrically.\nGet into a crawling posture.2. Draw your abdomen in, then raise your right leg and left arm.3. You should keep your abdomen in for 8 seconds.4. After 8 seconds, slowly lower your arm and leg.5. Then release your muscle.",
+  "es": "En este ejercicio se activan los músculos de la espalda y los músculos de la parte posterior de la pierna y del brazo al levantar al mismo tiempo el brazo y la pierna cruzados en posición de cuadrupedia. También mejora el equilibrio y la propiocepción. El movimiento se realiza de forma simétrica.\nColócate en posición de cuadrupedia.2. Mete el abdomen y luego levanta tu pierna derecha y tu brazo izquierdo.3. Debes mantener el abdomen metido durante 8 segundos.4. Después de 8 segundos, baja lentamente el brazo y la pierna.5. Luego relaja los músculos.",
+  "fr": "Dans cet exercice, les muscles du dos ainsi que les muscles de l'arrière de la jambe et de l'arrière du bras sont activés en levant simultanément le bras et la jambe opposés en position à quatre pattes. Il améliore aussi l'équilibre et la proprioception. Le mouvement s'effectue de façon symétrique.\nMettez-vous en position à quatre pattes.\nRentrez le ventre, puis levez votre jambe droite et votre bras gauche.\nVous devez garder le ventre rentré pendant 8 secondes.\nAu bout de 8 secondes, abaissez lentement votre bras et votre jambe.\nPuis relâchez vos muscles.",
+  "de": "Bei dieser Übung werden die Rückenmuskulatur sowie die Muskeln der Beinrückseite und der Armrückseite aktiviert, indem du im Vierfüßlerstand gleichzeitig den diagonal gegenüberliegenden Arm und das Bein anhebst. Sie verbessert außerdem das Gleichgewicht und die Propriozeption. Die Bewegung wird symmetrisch ausgeführt.\nBegib dich in den Vierfüßlerstand.2. Ziehe den Bauch ein und hebe dann dein rechtes Bein und deinen linken Arm an.3. Halte den Bauch 8 Sekunden lang eingezogen.4. Senke nach 8 Sekunden langsam deinen Arm und dein Bein.5. Entspanne anschließend deine Muskeln."
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "lower_back"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "shoulders",
+   "traps",
+   "hamstrings"
+  ],
+  "groups": {
+   "glutes": 1,
+   "lower_back": 1,
+   "abs": 0.5,
+   "obliques": 0.5,
+   "shoulders": 0.5,
+   "traps": 0.4,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "glute_max": 1,
+   "transversospinales": 0.8,
+   "delt_front": 0.5,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "transversus_abdominis": 0.5,
+   "glute_med": 0.4,
+   "traps_lower": 0.4,
+   "biceps_femoris": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "glutes",
+    "obliques",
+    "traps"
+   ],
+   "secondary": [
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back",
+  "core",
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "bird dog"
+ },
+ "similar": [
+  "wger-959",
+  "wger-1022"
+ ],
+ "alternatives": [
+  "wger-828",
+  "wger-1194",
+  "wger-960",
+  "wger-1835"
+ ],
+ "images": {
+  "width": 620,
+  "height": 413,
+  "thumb": "images/wger-957/thumb.webp",
+  "card": "images/wger-957/card.webp",
+  "start": "images/wger-957/start.webp",
+  "end": "images/wger-957/end.webp",
+  "animation": "images/wger-957/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "957",
+  "uuid": "80c167b9-3749-48a1-8686-fc2163a1e7fb",
+  "url": "https://wger.de/en/exercise/957/view/",
+  "author": "utkb (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "utkb (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/957/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "utkb (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/957/view/"
+    }
+   }
+  }
+ }
+}

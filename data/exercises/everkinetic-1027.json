@@ -1,0 +1,288 @@
+{
+ "id": "everkinetic-1027",
+ "name": {
+  "en": "Donkey Calf Raises",
+  "es": "Elevación de talones tipo burro",
+  "fr": "Extension mollets donkey",
+  "de": "Donkey Wadenheben",
+  "it": "Donkey calf raise",
+  "pt": "Elevação de panturrilha burro"
+ },
+ "steps": {
+  "en": [
+   "This is an advanced exercise that needs a partner. Bend at the waist and lean your arms on a weight rack or a bench at waist height.",
+   "Have a partner sit on top of your lower back.",
+   "Rise up on your toes, leaning slightly forward, and pause at the top.",
+   "Lower your heels to the floor. Ask a trainer to show you how to do it safely."
+  ],
+  "es": [
+   "Este es un ejercicio avanzado que necesita un compañero. Inclínate por la cintura y apoya los brazos en un rack o un banco a la altura de la cintura.",
+   "Pide a tu compañero que se siente sobre tu zona lumbar.",
+   "Elévate sobre las puntas de los pies, inclinándote ligeramente hacia delante, y haz una pausa arriba.",
+   "Baja los talones al suelo. Pide a un entrenador que te enseñe a hacerlo con seguridad."
+  ],
+  "fr": [
+   "C'est un exercice avancé qui demande un partenaire. Penche-toi à la taille et appuie les bras sur un rack ou un banc à hauteur de taille.",
+   "Demande à un partenaire de s'asseoir sur le bas de ton dos.",
+   "Monte sur la pointe des pieds en te penchant légèrement vers l'avant, et marque une pause en haut.",
+   "Redescends les talons au sol. Demande à un coach de te montrer comment le faire en sécurité."
+  ],
+  "de": [
+   "Dies ist eine fortgeschrittene Übung, für die du einen Partner brauchst. Beuge dich in der Hüfte und stütze die Arme auf einem Gewichtsständer oder einer Bank in Hüfthöhe ab.",
+   "Lass einen Partner oben auf deinem unteren Rücken sitzen.",
+   "Steige auf die Zehenspitzen und lehne dich leicht nach vorn, halte oben kurz inne.",
+   "Senke die Fersen zum Boden ab. Lass dir von einem Trainer zeigen, wie du die Übung sicher ausführst."
+  ],
+  "it": [
+   "È un esercizio avanzato che richiede un partner. Piegati in avanti dalla vita e appoggia le braccia a un rack o a una panca all'altezza della vita.",
+   "Chiedi a un partner di sedersi sulla parte bassa della tua schiena.",
+   "Sollevati sulle punte dei piedi, inclinandoti leggermente in avanti, e fai una pausa in alto.",
+   "Abbassa i talloni a terra. Fatti mostrare da un istruttore come eseguirlo in sicurezza."
+  ],
+  "pt": [
+   "Este é um exercício avançado que precisa de um parceiro. Incline o tronco na altura da cintura e apoie os braços em um rack ou banco na altura da cintura.",
+   "Peça a um parceiro que se sente sobre a parte baixa das suas costas.",
+   "Suba na ponta dos pés, inclinando-se levemente para a frente, e faça uma pausa no alto.",
+   "Baixe os calcanhares até o chão. Peça a um instrutor que mostre como fazer com segurança."
+  ]
+ },
+ "description": {
+  "en": "This is an old school gym exercise which requires the assistance of another person. This is an advanced exercise and not recommended for beginners. Bend your waist and lean your arms against a weight rack or bench that is waist height. Have a partner sit on top of your lower back. Raise up on your toes leaning slightly forward. Pause at the top and then lower your heels to the floor. Note: Have a Personal Trainer or Instructor show you how to perform this exercise safely."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1022",
+  "wger-622",
+  "wger-2015",
+  "wger-146",
+  "everkinetic-1030",
+  "everkinetic-1028"
+ ],
+ "alternatives": [
+  "everkinetic-1026",
+  "everkinetic-1034",
+  "everkinetic-1032",
+  "wger-1620",
+  "everkinetic-1033",
+  "everkinetic-1024"
+ ],
+ "images": {
+  "width": 536,
+  "height": 605,
+  "thumb": "images/everkinetic-1027/thumb.webp",
+  "card": "images/everkinetic-1027/card.webp",
+  "start": "images/everkinetic-1027/start.webp",
+  "end": "images/everkinetic-1027/end.webp",
+  "between": [
+   "images/everkinetic-1027/between-1.webp",
+   "images/everkinetic-1027/between-2.webp",
+   "images/everkinetic-1027/between-3.webp",
+   "images/everkinetic-1027/between-4.webp",
+   "images/everkinetic-1027/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1027/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1027",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

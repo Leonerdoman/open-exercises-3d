@@ -1,0 +1,366 @@
+{
+ "id": "everkinetic-346",
+ "name": {
+  "en": "Straight Arm Dumbbell Pullover",
+  "es": "Pullover con mancuerna con brazos rectos",
+  "fr": "Pull-over à l'haltère bras tendus",
+  "de": "Überzüge mit Kurzhantel, gestreckte Arme",
+  "it": "Pullover con manubrio a braccia tese",
+  "pt": "Pullover com halter e braços estendidos"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on a bench with your head at one end and your feet planted firmly on the ground.",
+   "Hold a dumbbell with both hands and extend your arms straight above your chest.",
+   "Keeping your arms straight, slowly lower the dumbbell behind your head in an arc-like motion.",
+   "Pause for a moment, then raise the dumbbell back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Túmbate en un banco con la cabeza en un extremo y los pies firmemente apoyados en el suelo.",
+   "Sujeta una mancuerna con ambas manos y extiende los brazos rectos por encima del pecho.",
+   "Manteniendo los brazos rectos, baja lentamente la mancuerna detrás de la cabeza con un movimiento en forma de arco.",
+   "Haz una pausa por un momento, luego levanta la mancuerna de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Allonge-toi à plat sur un banc, la tête à une extrémité et les pieds fermement ancrés au sol.",
+   "Tiens un haltère des deux mains et étends les bras droit au-dessus de ta poitrine.",
+   "En gardant les bras tendus, abaisse lentement l'haltère derrière ta tête dans un mouvement en arc.",
+   "Marque une pause, puis ramène l'haltère à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Lege dich flach auf eine Bank, der Kopf liegt am einen Ende und die Füße stehen fest auf dem Boden.",
+   "Halte eine Kurzhantel mit beiden Händen und strecke die Arme über der Brust aus.",
+   "Senke die Kurzhantel langsam in einem Bogen hinter den Kopf und halte die Arme dabei gestreckt.",
+   "Halte kurz inne und hebe die Kurzhantel dann zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Sdraiati disteso su una panchina con la testa a un'estremità e i piedi ben piantati a terra.",
+   "Tieni un manubrio con entrambe le mani e estendi le braccia dritte sopra il petto.",
+   "Tenendo le braccia dritte, abbassa lentamente il manubrio dietro la testa in un movimento ad arco.",
+   "Fermati un attimo, poi solleva il manubrio di nuovo alla posizione di partenza.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Deite-se em um banco reto com a cabeça em uma das extremidades e os pés firmes no chão.",
+   "Segure um halter com as duas mãos e estenda os braços acima do peito.",
+   "Mantendo os braços estendidos, abaixe o halter devagar atrás da cabeça em um movimento de arco.",
+   "Faça uma breve pausa e depois leve o halter de volta à posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "एक बेंच पर अपने सिर को एक छोर पर रखकर सीधे लेट जाएं और आपके पैर जमीन पर मजबूती से टिके हों।",
+   "दोनों हाथों से डम्बल पकड़ें और अपनी बाहों को सीधे अपनी छाती के ऊपर फैलाएँ।",
+   "अपनी भुजाओं को सीधा रखते हुए, धीरे-धीरे डम्बल को अपने सिर के पीछे एक चाप जैसी गति में नीचे लाएँ।",
+   "एक पल के लिए रुकें, फिर डम्बल को वापस प्रारंभिक स्थिति में उठाएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "벤치에 누워 머리를 한쪽 끝에 두고 발을 땅에 단단히 디딥니다.",
+   "양손으로 덤벨을 잡고 팔을 가슴 위에 곧게 펼칩니다.",
+   "팔을 곧게 유지하면서 덤벨을 호형의 동작으로 천천히 머리 뒤로 내립니다.",
+   "잠깐 멈춘 후 덤벨을 시작 위치로 들어올립니다.",
+   "원하는 반복 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Połóż się płasko na ławce, głową na jednym końcu, a stopami mocno opartymi na podłodze.",
+   "Trzymaj hantlę obiema dłońmi i wyprostuj ramiona prosto nad klatką piersiową.",
+   "Trzymając ramiona proste, powoli opuść hantlę za głowę, wykonując ruch po łuku.",
+   "Zatrzymaj się na chwilę, a następnie unieś hantlę z powrotem do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Лягте на скамью, положив голову на один конец и твердо поставив ноги на землю.",
+   "Возьмите гантель обеими руками и вытяните руки прямо над грудью.",
+   "Держа руки прямыми, медленно опустите гантель за голову дугообразным движением.",
+   "Сделайте паузу на мгновение, затем поднимите гантель обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Başınız bir ucunda ve ayaklarınız yere sağlam bir şekilde basacak şekilde bir bankın üzerine düz bir şekilde uzanın.",
+   "İki elinizle bir dambılı tutun ve kollarınızı göğsünüzün üzerine düz bir şekilde uzatın.",
+   "Kollarınızı düz tutarak dambılı yavaşça başınızın arkasına yay benzeri bir hareketle indirin.",
+   "Bir an duraklayın ve dambılı tekrar başlangıç pozisyonuna kaldırın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "平躺在长凳上，头朝一端，双脚牢牢踩在地上。",
+   "双手握住哑铃，将手臂伸直至胸部上方。",
+   "保持手臂伸直，以弧线动作慢慢将哑铃降低到脑后。",
+   "暂停片刻，然后将哑铃举回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Lie on a flat bench with your feet flat on the floor and your head at the end of the bench. Grasp a dumbbell and raise it over your chest. Keeping your elbows as straight as possible, lower the weight in an arc over your head and as low to the ground as possible with out any pain. Return to starting position. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "lats",
+   "triceps",
+   "abs"
+  ],
+  "groups": {
+   "chest": 1,
+   "lats": 0.8,
+   "triceps": 0.5,
+   "abs": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "latissimus": 0.8,
+   "teres_major": 0.6,
+   "serratus_anterior": 0.5,
+   "triceps_long": 0.5,
+   "pec_upper": 0.3,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pullover"
+ },
+ "similar": [
+  "everkinetic-228",
+  "everkinetic-350",
+  "wger-537",
+  "everkinetic-312",
+  "wger-75",
+  "everkinetic-282",
+  "everkinetic-260"
+ ],
+ "alternatives": [
+  "everkinetic-225",
+  "everkinetic-279",
+  "wger-73",
+  "wger-538",
+  "everkinetic-362",
+  "everkinetic-358"
+ ],
+ "images": {
+  "width": 621,
+  "height": 523,
+  "thumb": "images/everkinetic-346/thumb.webp",
+  "card": "images/everkinetic-346/card.webp",
+  "start": "images/everkinetic-346/start.webp",
+  "end": "images/everkinetic-346/end.webp",
+  "between": [
+   "images/everkinetic-346/between-1.webp",
+   "images/everkinetic-346/between-2.webp",
+   "images/everkinetic-346/between-3.webp",
+   "images/everkinetic-346/between-4.webp",
+   "images/everkinetic-346/between-5.webp"
+  ],
+  "animation": "images/everkinetic-346/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "346",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

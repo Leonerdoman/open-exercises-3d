@@ -1,0 +1,344 @@
+{
+ "id": "wger-1612",
+ "name": {
+  "en": "kettlebell sumo deadlift",
+  "es": "Sentadilla con pesa rusa",
+  "fr": "Soulevé de terre sumo à la kettlebell",
+  "de": "Sumo-Kreuzheben mit Kettlebell",
+  "it": "Stacco sumo con kettlebell",
+  "pt": "Levantamento terra sumô com kettlebell"
+ },
+ "steps": {
+  "en": [
+   "Place your feet wider than shoulder-width apart, with your toes pointing outward, and hold a kettlebell with both hands between your legs.",
+   "Keep your back straight, your shoulders back and your chest up.",
+   "Bend your knees and hips to lower the kettlebell, with your knees following the same direction as your toes and not moving forward.",
+   "Drive back up, contracting your glutes as you rise."
+  ],
+  "es": [
+   "Separa los pies más que la anchura de los hombros, con las puntas hacia fuera, y sujeta una pesa rusa con ambas manos entre las piernas.",
+   "Mantén la espalda recta, los hombros atrás y el pecho alto.",
+   "Flexiona rodillas y caderas para bajar la pesa, con las rodillas siguiendo la misma dirección que las puntas de los pies y sin adelantarse.",
+   "Sube empujando y contrae los glúteos al subir."
+  ],
+  "fr": [
+   "Écarte les pieds plus que la largeur des épaules, les orteils tournés vers l'extérieur, et tiens une kettlebell à deux mains entre les jambes.",
+   "Garde le dos plat, les épaules en arrière et la poitrine haute.",
+   "Fléchis les genoux et les hanches pour descendre la kettlebell, les genoux suivant la même direction que les orteils sans partir vers l'avant.",
+   "Remonte en poussant et contracte les fessiers en montant."
+  ],
+  "de": [
+   "Stelle die Füße weiter als schulterbreit auf, die Zehen zeigen nach außen, und halte eine Kettlebell mit beiden Händen zwischen den Beinen.",
+   "Halte den Rücken gerade, die Schultern zurück und die Brust oben.",
+   "Beuge Knie und Hüfte, um die Kettlebell abzusenken, die Knie folgen der Richtung der Zehen und wandern nicht nach vorn.",
+   "Drücke dich wieder nach oben und spanne dabei das Gesäß an."
+  ],
+  "it": [
+   "Posiziona i piedi più larghi delle spalle, con le punte rivolte verso l'esterno, e tieni una kettlebell con entrambe le mani tra le gambe.",
+   "Tieni la schiena dritta, le spalle indietro e il petto alto.",
+   "Piega ginocchia e fianchi per abbassare la kettlebell, con le ginocchia che seguono la stessa direzione delle punte dei piedi senza andare in avanti.",
+   "Risali spingendo e contrai i glutei mentre sali."
+  ],
+  "pt": [
+   "Posicione os pés mais afastados que a largura dos ombros, com as pontas voltadas para fora, e segure um kettlebell com as duas mãos entre as pernas.",
+   "Mantenha as costas retas, os ombros para trás e o peito erguido.",
+   "Dobre joelhos e quadris para baixar o kettlebell, com os joelhos seguindo a mesma direção das pontas dos pés, sem avançar.",
+   "Suba empurrando e contraia os glúteos ao subir."
+  ]
+ },
+ "description": {
+  "en": "Place your feet wider than shoulder-width apart, pointing your toes outward.\nKeep your back straight, shoulders back, and chest up.\nThe knees must follow the same direction as the toes and not move forward.\nWhen going up, it is advisable to contract your glutes to maximize the effectiveness of the exercise..",
+  "es": "Separar los pies a una distancia mayor que la anchura de los hombros, con los dedos de los pies apuntando hacia afuera.Manténer la espalda recta, los hombros hacia atrás y el pecho erguido.\nLas rodillas deben seguir la misma dirección que los dedos de los pies y no moverse hacia adelante.\nAl subir, es recomendable contraer los glúteos para maximizar la efectividad del ejercicio.",
+  "fr": "Placez les pieds plus écartés que la largeur des épaules, les orteils tournés vers l'extérieur.\nGardez le dos droit, les épaules en arrière et la poitrine relevée.\nLes genoux doivent suivre la même direction que les orteils et ne pas avancer.\nLors de la remontée, il est conseillé de contracter les fessiers pour maximiser l'efficacité de l'exercice.",
+  "de": "Stelle deine Füße weiter als schulterbreit auseinander und zeige mit den Zehen nach außen.\nHalte deinen Rücken gerade, die Schultern zurück und den Brustkorb aufgerichtet.\nDie Knie müssen in dieselbe Richtung wie die Zehen zeigen und dürfen sich nicht nach vorn bewegen.\nBeim Hochkommen ist es ratsam, deine Gesäßmuskulatur anzuspannen, um die Wirksamkeit der Übung zu maximieren."
+ },
+ "muscles": {
+  "primary": [
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "quads",
+   "forearms",
+   "hamstrings",
+   "traps",
+   "lats",
+   "obliques",
+   "calves"
+  ],
+  "groups": {
+   "adductors": 1,
+   "glutes": 1,
+   "lower_back": 0.8,
+   "quads": 0.8,
+   "forearms": 0.6,
+   "hamstrings": 0.6,
+   "traps": 0.5,
+   "lats": 0.3,
+   "obliques": 0.3,
+   "calves": 0.2
+  },
+  "shares": {
+   "adductor_magnus": 1,
+   "glute_max": 1,
+   "erector_spinae": 0.8,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "adductor_longus": 0.6,
+   "biceps_femoris": 0.6,
+   "finger_flexors": 0.6,
+   "semimembranosus": 0.6,
+   "semitendinosus": 0.6,
+   "transversospinales": 0.5,
+   "traps_upper": 0.5,
+   "adductor_brevis": 0.4,
+   "gracilis": 0.4,
+   "external_oblique": 0.3,
+   "hand": 0.3,
+   "latissimus": 0.3,
+   "wrist_flexors": 0.3,
+   "tibialis_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "kettlebell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "sumo deadlift"
+ },
+ "similar": [
+  "wger-630",
+  "wger-999",
+  "wger-988",
+  "wger-984",
+  "wger-2007",
+  "wger-1706",
+  "wger-1653"
+ ],
+ "alternatives": [
+  "wger-1940",
+  "wger-1801",
+  "wger-1604",
+  "wger-1088"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1612/thumb.webp",
+  "card": "images/wger-1612/card.webp",
+  "start": "images/wger-1612/start.webp",
+  "end": "images/wger-1612/end.webp",
+  "between": [
+   "images/wger-1612/between-1.webp",
+   "images/wger-1612/between-2.webp",
+   "images/wger-1612/between-3.webp",
+   "images/wger-1612/between-4.webp",
+   "images/wger-1612/between-5.webp"
+  ],
+  "animation": "images/wger-1612/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1612",
+  "uuid": "5cbaa028-114d-4a15-9a95-70d9b3146f30",
+  "url": "https://wger.de/en/exercise/1612/view/",
+  "author": "Tierrasverdes (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Tierrasverdes (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1612/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Tierrasverdes (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1612/view/"
+    }
+   }
+  }
+ }
+}

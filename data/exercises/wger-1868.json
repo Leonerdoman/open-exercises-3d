@@ -1,0 +1,216 @@
+{
+ "id": "wger-1868",
+ "name": {
+  "en": "Lunge with Twist Stretch",
+  "es": "Estiramiento en zancada con rotación",
+  "fr": "Étirement en fente avec rotation",
+  "de": "Dehnung im Ausfallschritt mit Rotation",
+  "it": "Stretching in affondo con rotazione",
+  "pt": "Alongamento em avanço com rotação"
+ },
+ "steps": {
+  "en": [
+   "Step one foot forward into a lunge, with your back leg extended behind you.",
+   "Bring your hands together in front of your chest.",
+   "Twist your upper body towards the side of your front leg until you feel a stretch, keeping your hips facing forward.",
+   "Hold, return to the centre, then switch legs."
+  ],
+  "es": [
+   "Da un paso adelante con un pie hasta una zancada, con la pierna de atrás extendida.",
+   "Junta las manos frente al pecho.",
+   "Gira la parte superior del cuerpo hacia el lado de la pierna delantera hasta notar un estiramiento, manteniendo las caderas mirando al frente.",
+   "Mantén la posición, vuelve al centro y cambia de pierna."
+  ],
+  "fr": [
+   "Fais un pas en avant avec un pied pour te placer en fente, la jambe arrière tendue derrière toi.",
+   "Joins les mains devant la poitrine.",
+   "Tourne le haut du corps vers le côté de la jambe avant jusqu'à sentir un étirement, en gardant les hanches face à l'avant.",
+   "Maintiens la position, reviens au centre, puis change de jambe."
+  ],
+  "de": [
+   "Mache einen Schritt nach vorn in den Ausfallschritt, das hintere Bein ist nach hinten gestreckt.",
+   "Führe die Hände vor der Brust zusammen.",
+   "Drehe den Oberkörper zur Seite des vorderen Beins, bis du eine Dehnung spürst, und halte die Hüfte nach vorn gerichtet.",
+   "Halte die Position, kehre zur Mitte zurück und wechsle dann das Bein."
+  ],
+  "it": [
+   "Fai un passo avanti con un piede in un affondo, con la gamba posteriore estesa dietro di te.",
+   "Unisci le mani davanti al petto.",
+   "Ruota la parte alta del corpo verso il lato della gamba anteriore finché senti uno stiramento, tenendo i fianchi rivolti in avanti.",
+   "Mantieni la posizione, torna al centro, poi cambia gamba."
+  ],
+  "pt": [
+   "Dê um passo à frente com um pé em um avanço, com a perna de trás estendida atrás de você.",
+   "Junte as mãos à frente do peito.",
+   "Gire a parte superior do corpo para o lado da perna da frente até sentir um alongamento, mantendo o quadril voltado para a frente.",
+   "Segure a posição, volte ao centro e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 525,
+  "thumb": "images/wger-1868/thumb.webp",
+  "card": "images/wger-1868/card.webp",
+  "still": "images/wger-1868/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1868",
+  "uuid": "558b3385-f1a2-47d2-8473-e1be2c7726aa",
+  "url": "https://wger.de/en/exercise/1868/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1868/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1868/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

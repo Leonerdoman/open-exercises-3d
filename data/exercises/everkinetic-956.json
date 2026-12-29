@@ -1,0 +1,318 @@
+{
+ "id": "everkinetic-956",
+ "name": {
+  "en": "Triceps Pushdown with V Bar and Cable",
+  "es": "Tríceps polea barra V",
+  "fr": "Pushdown triceps à la barre V à la poulie",
+  "de": "Trizepsdrücken mit V-Griff am Kabelzug",
+  "it": "Pushdown tricipiti con barra a V ai cavi",
+  "pt": "Tríceps pushdown com barra V na polia"
+ },
+ "steps": {
+  "en": [
+   "Grab the V bar by the ends, with your palms down or slightly facing each other.",
+   "Pin your elbows to your sides, draw your abs in and keep your back straight.",
+   "Breathe out and push the bar down until your arms are straight by your thighs.",
+   "Breathe in and let it rise slowly until your forearms reach chest height."
+  ],
+  "es": [
+   "Agarra la barra en V por los extremos, con las palmas hacia abajo o algo enfrentadas.",
+   "Pega los codos a los costados, mete el abdomen y mantén la espalda recta.",
+   "Suelta el aire y empuja la barra hacia abajo hasta estirar los brazos junto a los muslos.",
+   "Coge aire y sube despacio hasta que los antebrazos queden a la altura del pecho."
+  ],
+  "fr": [
+   "Saisis la barre en V par les extrémités, paumes vers le bas ou légèrement face à face.",
+   "Colle les coudes à tes côtés, rentre les abdominaux et garde le dos plat.",
+   "Expire et pousse la barre vers le bas jusqu'à avoir les bras tendus près des cuisses.",
+   "Inspire et laisse remonter lentement jusqu'à ce que tes avant-bras arrivent à hauteur de poitrine."
+  ],
+  "de": [
+   "Greife den V-Griff an den Enden, die Handflächen zeigen nach unten oder leicht zueinander.",
+   "Halte die Ellbogen fest an den Seiten, spanne den Bauch an und halte den Rücken gerade.",
+   "Atme aus und drücke die Stange nach unten, bis die Arme neben den Oberschenkeln gestreckt sind.",
+   "Atme ein und lasse sie langsam nach oben kommen, bis die Unterarme auf Brusthöhe sind."
+  ],
+  "it": [
+   "Afferra la barra a V dalle estremità, con i palmi verso il basso o leggermente uno di fronte all'altro.",
+   "Tieni i gomiti bloccati ai fianchi, porta gli addominali in dentro e tieni la schiena dritta.",
+   "Espira e spingi la barra verso il basso finché le braccia sono tese accanto alle cosce.",
+   "Inspira e lasciala risalire lentamente finché gli avambracci arrivano all'altezza del petto."
+  ],
+  "pt": [
+   "Segure a barra V pelas pontas, com as palmas para baixo ou levemente voltadas uma para a outra.",
+   "Prenda os cotovelos junto às laterais do corpo, contraia o abdômen e mantenha as costas retas.",
+   "Expire e empurre a barra para baixo até os braços ficarem estendidos ao lado das coxas.",
+   "Inspire e deixe-a subir devagar até os antebraços chegarem à altura do peito."
+  ]
+ },
+ "description": {
+  "en": "This exercise is the triceps pushdown uses a V shaped bar. Many people find this version easier on the elbows. Steps Stand in front of a cable machine and attach a V Bar to a high pulley. Grasp the bar with palms facing down. Draw your abs in and keep your back straight. Keeping your elbows at your side push the bar down towards your thighs. Pause for a moment and then return to the starting position. Note: You may want to stager one foot in front of the other for a better stance."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la barra en V en la polea alta. Colócate frente a la máquina, a un paso de ella, con poco peso.",
+   "feel": "En la parte de atrás de los brazos (tríceps).",
+   "mistakes": [
+    "Separar los codos del cuerpo.",
+    "Inclinarte hacia delante para empujar.",
+    "Usar demasiado peso."
+   ],
+   "safety": "Mantén las muñecas rectas y el peso bajo control."
+  },
+  "en": {
+   "setup": "Attach the V-bar to the high pulley. Stand facing the machine a step back with a light weight.",
+   "feel": "In the back of your arms (triceps).",
+   "mistakes": [
+    "Letting your elbows leave your sides.",
+    "Leaning forward to push.",
+    "Using too much weight."
+   ],
+   "safety": "Keep your wrists straight and the weight under control."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "triceps": 1,
+   "forearms": 0.2
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.7,
+   "anconeus": 0.5,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pushdown"
+ },
+ "similar": [
+  "everkinetic-955",
+  "everkinetic-911",
+  "everkinetic-938",
+  "everkinetic-926",
+  "everkinetic-925",
+  "everkinetic-912",
+  "everkinetic-924",
+  "everkinetic-948"
+ ],
+ "alternatives": [
+  "everkinetic-918",
+  "everkinetic-947",
+  "everkinetic-960",
+  "everkinetic-951",
+  "everkinetic-943",
+  "everkinetic-929"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/everkinetic-956/thumb.webp",
+  "card": "images/everkinetic-956/card.webp",
+  "start": "images/everkinetic-956/start.webp",
+  "end": "images/everkinetic-956/end.webp",
+  "between": [
+   "images/everkinetic-956/between-1.webp",
+   "images/everkinetic-956/between-2.webp",
+   "images/everkinetic-956/between-3.webp",
+   "images/everkinetic-956/between-4.webp",
+   "images/everkinetic-956/between-5.webp"
+  ],
+  "animation": "images/everkinetic-956/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "956",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

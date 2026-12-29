@@ -1,0 +1,289 @@
+{
+ "id": "wger-959",
+ "name": {
+  "en": "TRX Rows",
+  "es": "Remo en TRX",
+  "fr": "Rowing aux sangles TRX",
+  "de": "TRX-Rudern",
+  "it": "Trazioni orizzontali con trx",
+  "pt": "Remada no TRX"
+ },
+ "steps": {
+  "en": [
+   "Hold the TRX handles and lean back with your arms extended, feet on the floor and body in a straight line.",
+   "Pull your chest towards the handles, bending your elbows and squeezing your shoulder blades together.",
+   "Lower yourself slowly back to the starting position with control."
+  ],
+  "es": [
+   "Sujeta las asas del TRX e inclínate hacia atrás con los brazos extendidos, los pies en el suelo y el cuerpo en línea recta.",
+   "Tira del pecho hacia las asas, flexionando los codos y juntando los omóplatos.",
+   "Baja despacio y con control hasta la posición inicial."
+  ],
+  "fr": [
+   "Saisis les poignées du TRX et penche-toi en arrière, les bras tendus, les pieds au sol et le corps bien aligné.",
+   "Tire la poitrine vers les poignées en fléchissant les coudes et en serrant les omoplates.",
+   "Redescends lentement et avec contrôle à la position de départ."
+  ],
+  "de": [
+   "Greife die TRX-Griffe und lehne dich mit gestreckten Armen zurück, die Füße stehen auf dem Boden und der Körper bildet eine gerade Linie.",
+   "Ziehe die Brust zu den Griffen, beuge dabei die Ellbogen und drücke die Schulterblätter zusammen.",
+   "Senke dich langsam und kontrolliert zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Impugna le maniglie del TRX e inclinati all'indietro con le braccia distese, i piedi a terra e il corpo in linea retta.",
+   "Tira il petto verso le maniglie, piegando i gomiti e stringendo le scapole.",
+   "Abbassati lentamente e con controllo fino alla posizione di partenza."
+  ],
+  "pt": [
+   "Segure as alças do TRX e incline-se para trás com os braços estendidos, os pés no chão e o corpo em linha reta.",
+   "Puxe o peito em direção às alças, flexionando os cotovelos e juntando as escápulas.",
+   "Abaixe-se devagar e com controle até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "This exercise serves as a lead-up to Pull Ups.",
+  "es": "Ejercicio clave para construir la fuerza necesaria para las dominadas (pull-ups).\nSujeta las agarraderas del TRX e inclínate hacia atrás, manteniendo el cuerpo en una línea recta. Desde ahí, jala tu pecho hacia tus manos, contrayendo fuertemente los músculos de la espalda. La dificultad del ejercicio se ajusta con el ángulo de tu cuerpo: mientras más horizontal estés, más difícil será.",
+  "it": "È l'esercizio propedeutico dei Pull Up. I muscoli che vengono coinvolti in questo esercizio di tirata sono il gran dorsale, deltoide e bicipiti."
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps",
+   "forearms",
+   "abs",
+   "glutes",
+   "lower_back",
+   "hamstrings"
+  ],
+  "groups": {
+   "lats": 1,
+   "traps": 1,
+   "shoulders": 0.7,
+   "biceps": 0.5,
+   "forearms": 0.5,
+   "abs": 0.3,
+   "glutes": 0.3,
+   "lower_back": 0.3,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "latissimus": 1,
+   "rhomboids": 1,
+   "traps_middle": 1,
+   "delt_rear": 0.7,
+   "teres_major": 0.7,
+   "biceps_brachii": 0.5,
+   "brachialis": 0.5,
+   "brachioradialis": 0.5,
+   "infraspinatus": 0.5,
+   "traps_lower": 0.5,
+   "teres_minor": 0.4,
+   "erector_spinae": 0.3,
+   "finger_flexors": 0.3,
+   "glute_max": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "traps_upper": 0.3,
+   "biceps_femoris": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "biceps",
+    "upper_back"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "bodyweight row"
+ },
+ "similar": [
+  "wger-84",
+  "wger-83",
+  "wger-513",
+  "wger-1198"
+ ],
+ "alternatives": [
+  "wger-1639",
+  "wger-152",
+  "wger-1022"
+ ],
+ "images": {
+  "width": 489,
+  "height": 612,
+  "thumb": "images/wger-959/thumb.webp",
+  "card": "images/wger-959/card.webp",
+  "start": "images/wger-959/start.webp",
+  "end": "images/wger-959/end.webp",
+  "between": [
+   "images/wger-959/between-1.webp",
+   "images/wger-959/between-2.webp",
+   "images/wger-959/between-3.webp",
+   "images/wger-959/between-4.webp",
+   "images/wger-959/between-5.webp"
+  ],
+  "animation": "images/wger-959/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "959",
+  "uuid": "e2599e86-d8b0-434e-8a48-aa3c2df7e790",
+  "url": "https://wger.de/en/exercise/959/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/959/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

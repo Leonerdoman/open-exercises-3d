@@ -1,0 +1,313 @@
+{
+ "id": "everkinetic-112",
+ "name": {
+  "en": "Rear Deltoid Row Dumbbell",
+  "es": "Remo para deltoides posterior con mancuerna",
+  "fr": "Rowing deltoïdes postérieurs à l'haltère",
+  "de": "Rudern für die hintere Schulter mit Kurzhantel",
+  "it": "Rematore per deltoidi posteriori con manubrio",
+  "pt": "Remada para deltoide posterior com halter"
+ },
+ "steps": {
+  "en": [
+   "Place one foot on the floor and rest the opposite knee and hand on a flat bench.",
+   "Lean forward so your weight is supported by that arm and knee, and keep your back flat.",
+   "Reach down and pick up the dumbbell with your free hand. Raise that arm as close to your chest as possible, bending your elbow and bringing it back as far as you can.",
+   "Pause at the top for a moment, then lower the dumbbell in a controlled manner.",
+   "Switch sides and repeat."
+  ],
+  "es": [
+   "Apoya un pie en el suelo y descansa la rodilla y la mano contrarias en un banco plano.",
+   "Inclínate hacia delante para que el peso lo soporten ese brazo y esa rodilla, y mantén la espalda plana.",
+   "Agáchate y coge la mancuerna con la mano libre. Sube ese brazo lo más cerca posible del pecho, flexionando el codo y llevándolo hacia atrás tanto como puedas.",
+   "Haz una pausa arriba y baja la mancuerna de forma controlada.",
+   "Cambia de lado y repite."
+  ],
+  "fr": [
+   "Pose un pied au sol et appuie le genou et la main opposés sur un banc plat.",
+   "Penche-toi en avant pour que ton poids soit soutenu par ce bras et ce genou, et garde le dos plat.",
+   "Descends la main libre pour saisir l'haltère. Monte ce bras le plus près possible de la poitrine, en fléchissant le coude et en l'amenant le plus loin possible vers l'arrière.",
+   "Marque une pause en haut, puis redescends l'haltère de façon contrôlée.",
+   "Change de côté et recommence."
+  ],
+  "de": [
+   "Stelle einen Fuß auf den Boden und stütze das gegenüberliegende Knie und die gegenüberliegende Hand auf eine flache Bank.",
+   "Lehne dich nach vorn, sodass dein Gewicht von diesem Arm und diesem Knie getragen wird, und halte den Rücken flach.",
+   "Greife mit der freien Hand nach unten und nimm die Kurzhantel auf. Ziehe diesen Arm so nah wie möglich an die Brust, dabei beugst du den Ellbogen und führst ihn so weit wie möglich nach hinten.",
+   "Halte oben kurz inne und senke die Kurzhantel kontrolliert ab.",
+   "Wechsle die Seite und wiederhole."
+  ],
+  "it": [
+   "Appoggia un piede a terra e poggia il ginocchio e la mano opposti su una panca piana.",
+   "Inclinati in avanti in modo che il peso sia sostenuto da quel braccio e quel ginocchio, e tieni la schiena piatta.",
+   "Scendi con la mano libera e prendi il manubrio. Porta quel braccio il più vicino possibile al petto, piegando il gomito e portandolo indietro il più possibile.",
+   "Fai una pausa in alto, poi abbassa il manubrio in modo controllato.",
+   "Cambia lato e ripeti."
+  ],
+  "pt": [
+   "Apoie um pé no chão e descanse o joelho e a mão opostos em um banco reto.",
+   "Incline-se para a frente de modo que o peso fique apoiado nesse braço e nesse joelho, e mantenha as costas planas.",
+   "Estenda a mão livre para baixo e pegue o halter. Leve esse braço o mais perto possível do peito, dobrando o cotovelo e levando-o para trás o máximo que puder.",
+   "Faça uma pausa no alto e baixe o halter de forma controlada.",
+   "Troque de lado e repita."
+  ]
+ },
+ "description": {
+  "en": "Place your right foot on the floor, rest your left knee and hand on a flat bench. Lean forward so your body’s weight is supported by your left arm and knee. Keeping your back flat, reach down and pick up the dumbbell with your right hand. Raise your right arm as close to your chest as possible; while bending and bringing your elbow back as far as you can. Pause at the top for a moment and then lower the dumbbell in a controlled manner to the starting position. Switch arms by doing the opposite positioning. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps",
+   "forearms",
+   "lats"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.8,
+   "biceps": 0.4,
+   "forearms": 0.4,
+   "lats": 0.3
+  },
+  "shares": {
+   "delt_rear": 1,
+   "traps_middle": 0.8,
+   "rhomboids": 0.7,
+   "infraspinatus": 0.5,
+   "biceps_brachii": 0.4,
+   "brachialis": 0.4,
+   "brachioradialis": 0.4,
+   "teres_minor": 0.4,
+   "latissimus": 0.3,
+   "teres_major": 0.3,
+   "traps_upper": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "biceps",
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt row"
+ },
+ "similar": [
+  "everkinetic-170",
+  "everkinetic-167",
+  "everkinetic-143",
+  "wger-1338",
+  "everkinetic-146",
+  "everkinetic-137",
+  "wger-1956",
+  "everkinetic-90"
+ ],
+ "alternatives": [
+  "everkinetic-126",
+  "everkinetic-106",
+  "everkinetic-79",
+  "everkinetic-72",
+  "everkinetic-75",
+  "everkinetic-149"
+ ],
+ "images": {
+  "width": 617,
+  "height": 559,
+  "thumb": "images/everkinetic-112/thumb.webp",
+  "card": "images/everkinetic-112/card.webp",
+  "start": "images/everkinetic-112/start.webp",
+  "end": "images/everkinetic-112/end.webp",
+  "between": [
+   "images/everkinetic-112/between-1.webp",
+   "images/everkinetic-112/between-2.webp",
+   "images/everkinetic-112/between-3.webp",
+   "images/everkinetic-112/between-4.webp",
+   "images/everkinetic-112/between-5.webp"
+  ],
+  "animation": "images/everkinetic-112/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "112",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

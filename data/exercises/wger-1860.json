@@ -1,0 +1,269 @@
+{
+ "id": "wger-1860",
+ "name": {
+  "en": "Foam Roller Adductors",
+  "es": "Foam Roller Aductores",
+  "fr": "Rouleau de massage adducteurs",
+  "de": "Faszienrolle Adduktoren",
+  "it": "Foam roller adduttori",
+  "pt": "Rolo de espuma adutores"
+ },
+ "steps": {
+  "en": [
+   "Lie face down, propped on your forearms, with the foam roller on the floor beside you and one leg bent out to the side.",
+   "Place the inside of the bent thigh on the foam roller.",
+   "Slide slowly on the foam roller along your adductors, from near the groin to just above the knee.",
+   "Switch legs when you are done."
+  ],
+  "es": [
+   "Túmbate boca abajo, apoyado en los antebrazos, con el rodillo en el suelo a tu lado y una pierna doblada hacia fuera.",
+   "Coloca la cara interna del muslo doblado sobre el rodillo.",
+   "Desliza despacio el rodillo a lo largo de los aductores, desde cerca de la ingle hasta justo encima de la rodilla.",
+   "Cambia de pierna al terminar."
+  ],
+  "fr": [
+   "Allonge-toi sur le ventre, en appui sur les avant-bras, le rouleau au sol à côté de toi et une jambe pliée sur le côté.",
+   "Place l'intérieur de la cuisse pliée sur le rouleau.",
+   "Glisse lentement sur le rouleau le long des adducteurs, de près de l'aine jusqu'à juste au-dessus du genou.",
+   "Change de jambe quand tu as terminé."
+  ],
+  "de": [
+   "Lege dich auf den Bauch, auf die Unterarme gestützt, die Faszienrolle neben dir auf dem Boden und ein Bein zur Seite angewinkelt.",
+   "Lege die Innenseite des angewinkelten Oberschenkels auf die Rolle.",
+   "Rolle langsam entlang der Adduktoren, von der Leiste bis knapp über das Knie.",
+   "Wechsle danach das Bein."
+  ],
+  "it": [
+   "Sdraiati a pancia in giù, appoggiato sugli avambracci, con il foam roller a terra accanto a te e una gamba piegata di lato.",
+   "Appoggia l'interno della coscia piegata sul foam roller.",
+   "Scorri lentamente sul foam roller lungo gli adduttori, da vicino all'inguine fino a poco sopra il ginocchio.",
+   "Cambia gamba quando hai finito."
+  ],
+  "pt": [
+   "Deite-se de bruços, apoiado sobre os antebraços, com o rolo de espuma no chão ao seu lado e uma perna dobrada para o lado.",
+   "Coloque a parte interna da coxa dobrada sobre o rolo.",
+   "Deslize devagar sobre o rolo ao longo dos adutores, de perto da virilha até logo acima do joelho.",
+   "Troque de perna quando terminar."
+  ]
+ },
+ "description": {
+  "en": "Slide the Foam Roller over your Adductors. Is english please",
+  "es": "Deslizate sobre el Foam Roller sobre tus Aductores. Es castellano por favor"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 613,
+  "height": 408,
+  "thumb": "images/wger-1860/thumb.webp",
+  "card": "images/wger-1860/card.webp",
+  "start": "images/wger-1860/start.webp",
+  "end": "images/wger-1860/end.webp",
+  "between": [
+   "images/wger-1860/between-1.webp",
+   "images/wger-1860/between-2.webp",
+   "images/wger-1860/between-3.webp",
+   "images/wger-1860/between-4.webp",
+   "images/wger-1860/between-5.webp"
+  ],
+  "animation": "images/wger-1860/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1860",
+  "uuid": "165a79bc-f4bc-4439-a0ed-6a77cd71f5e6",
+  "url": "https://wger.de/en/exercise/1860/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1860/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1860/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1860/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1860/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Davidgj32 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1860/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "wger-1862",
+ "name": {
+  "en": "Hip Circles",
+  "es": "Círculos de cadera",
+  "fr": "Cercles de hanches",
+  "de": "Hüftkreisen",
+  "it": "Cerchi con i fianchi",
+  "pt": "Círculos de quadril"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart and your hands on your hips.",
+   "Move your hips in a large, slow circle.",
+   "Do several circles, then reverse the direction."
+  ],
+  "es": [
+   "Colócate de pie con los pies a la anchura de los hombros y las manos en las caderas.",
+   "Mueve las caderas en un círculo amplio y lento.",
+   "Haz varios círculos y luego cambia de dirección."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds à la largeur des épaules et les mains sur les hanches.",
+   "Décris un grand cercle lent avec les hanches.",
+   "Fais plusieurs cercles, puis inverse le sens."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin und stütze die Hände in die Hüften.",
+   "Kreise die Hüfte in einem großen, langsamen Kreis.",
+   "Mache mehrere Kreise und wechsle dann die Richtung."
+  ],
+  "it": [
+   "Mettiti in piedi con i piedi alla larghezza delle spalle e le mani sui fianchi.",
+   "Muovi i fianchi in un cerchio ampio e lento.",
+   "Fai diversi cerchi, poi inverti la direzione."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros e as mãos na cintura.",
+   "Mova o quadril em um círculo amplo e lento.",
+   "Faça vários círculos e depois inverta o sentido."
+  ]
+ },
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-1862/thumb.webp",
+  "card": "images/wger-1862/card.webp",
+  "start": "images/wger-1862/start.webp",
+  "end": "images/wger-1862/end.webp",
+  "between": [
+   "images/wger-1862/between-1.webp",
+   "images/wger-1862/between-2.webp",
+   "images/wger-1862/between-3.webp",
+   "images/wger-1862/between-4.webp",
+   "images/wger-1862/between-5.webp"
+  ],
+  "animation": "images/wger-1862/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1862",
+  "uuid": "477e2c23-880b-472f-b8e2-6c9423c82fac",
+  "url": "https://wger.de/en/exercise/1862/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1862/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1862/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

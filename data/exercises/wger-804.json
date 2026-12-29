@@ -1,0 +1,308 @@
+{
+ "id": "wger-804",
+ "name": {
+  "en": "Sloper hanging",
+  "es": "Suspensión en Romos",
+  "fr": "Suspension sur prises sloper",
+  "de": "Sloper hängen",
+  "it": "Sospensione su sloper",
+  "pt": "Suspensão em sloper"
+ },
+ "steps": {
+  "en": [
+   "Warm up your fingers and shoulders, then stand under a fingerboard with sloper holds.",
+   "Place both hands on the sloper holds with an open-hand grip.",
+   "Lift your feet off the floor and hang from the holds for the planned number of seconds.",
+   "Step down to the floor with control when your time is up."
+  ],
+  "es": [
+   "Calienta los dedos y los hombros y colócate bajo un fingerboard con presas sloper.",
+   "Pon las dos manos en las presas sloper con agarre de mano abierta.",
+   "Despega los pies del suelo y cuélgate de las presas durante el número de segundos previsto.",
+   "Baja al suelo con control cuando termine el tiempo."
+  ],
+  "fr": [
+   "Échauffe-toi les doigts et les épaules, puis place-toi sous une poutre de suspension avec des prises sloper.",
+   "Pose les deux mains sur les prises sloper en prise à main ouverte.",
+   "Décolle les pieds du sol et suspends-toi aux prises pendant le nombre de secondes prévu.",
+   "Redescends au sol de façon contrôlée quand le temps est écoulé."
+  ],
+  "de": [
+   "Wärme Finger und Schultern auf und stelle dich unter ein Fingerboard mit Sloper-Griffen.",
+   "Lege beide Hände mit offener Hand auf die Sloper-Griffe.",
+   "Hebe die Füße vom Boden ab und hänge die geplante Anzahl an Sekunden an den Griffen.",
+   "Steige kontrolliert auf den Boden ab, wenn die Zeit um ist."
+  ],
+  "it": [
+   "Riscalda dita e spalle, poi mettiti sotto un fingerboard con prese sloper.",
+   "Appoggia entrambe le mani sulle prese sloper con presa a mano aperta.",
+   "Solleva i piedi da terra e resta appeso alle prese per il numero di secondi previsto.",
+   "Scendi a terra con controllo quando il tempo è finito."
+  ],
+  "pt": [
+   "Aqueça os dedos e os ombros e fique sob um fingerboard com agarras sloper.",
+   "Coloque as duas mãos nas agarras sloper com pegada de mão aberta.",
+   "Tire os pés do chão e fique pendurado nas agarras durante o número de segundos planejado.",
+   "Desça ao chão com controle quando o tempo terminar."
+  ]
+ },
+ "description": {
+  "en": "Hanging on sloper holds of a fingerboard for a amount of seconds",
+  "es": "Este es un ejercicio avanzado específico de escalada, diseñado para fortalecer el agarre de mano abierta y la tensión corporal en presas redondeadas o inclinadas que no tienen un borde definido.\nPara realizarlo, cuélgate de los agarres romos (slopers) de una tabla de multipresas. La técnica es crucial: mantén los hombros activos (lejos de las orejas) y los codos ligeramente flexionados para proteger las articulaciones. A diferencia de otros agarres, en los romos es vital usar la mano lo más abierta posible para maximizar la superficie de contacto y la fricción. Contrae el core para mantener el cuerpo estable y sostén la posición durante los segundos indicados en tu rutina.",
+  "de": "Mit ausgestreckten Armen an Slopern des Fingerboards hängen für eine Anzahl an Sekunden"
+ },
+ "notes": {
+  "en": [
+   "get your hands on the holds of the fingerboard",
+   "now angling your legs up to hang on it"
+  ],
+  "de": [
+   "Greife die Griffe mit den Händen",
+   "Hänge dich mit angewinkelten Beinen an das Fingerboard"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "forearms"
+  ],
+  "secondary": [
+   "lats"
+  ],
+  "groups": {
+   "forearms": 1,
+   "lats": 0.3
+  },
+  "shares": {
+   "finger_flexors": 1,
+   "hand": 0.8,
+   "wrist_flexors": 0.6,
+   "wrist_extensors": 0.4,
+   "brachioradialis": 0.3,
+   "latissimus": 0.3,
+   "teres_major": 0.2
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "hang"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-804/thumb.webp",
+  "card": "images/wger-804/card.webp",
+  "still": "images/wger-804/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "804",
+  "uuid": "9f9edad8-7da0-448c-bfcb-ec61f2d28162",
+  "url": "https://wger.de/en/exercise/804/view/",
+  "author": "marcelbader (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "marcelbader (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/804/view/"
+    }
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "marcelbader (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/804/view/"
+   }
+  }
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "id": "wger-975",
+ "name": {
+  "en": "one-handed kettlebell curls",
+  "es": "Curl de Bíceps con Kettlebell a una Mano",
+  "fr": "Curls à une main à la kettlebell",
+  "de": "Einarmige Kettlebell-Curls",
+  "it": "Curl con kettlebell una sola mano",
+  "pt": "Rosca com kettlebell a uma mão"
+ },
+ "steps": {
+  "en": [
+   "Stand holding a kettlebell in one hand, arm fully extended.",
+   "Bend your arm at the elbow and curl the kettlebell up until your hand reaches shoulder height.",
+   "Lower it back to the fully extended position and repeat.",
+   "Do not push with your back or body; let your arm do the work."
+  ],
+  "es": [
+   "Colócate de pie con una kettlebell en una mano y el brazo totalmente extendido.",
+   "Flexiona el brazo por el codo y sube la kettlebell hasta que la mano llegue a la altura del hombro.",
+   "Bájala de nuevo hasta la posición de brazo extendido y repite.",
+   "No empujes con la espalda ni con el cuerpo; deja que el brazo haga el trabajo."
+  ],
+  "fr": [
+   "Tiens-toi debout avec une kettlebell dans une main, le bras complètement tendu.",
+   "Fléchis le bras au niveau du coude et monte la kettlebell jusqu'à ce que ta main arrive à hauteur d'épaule.",
+   "Redescends jusqu'à la position bras tendu et recommence.",
+   "Ne pousse pas avec le dos ni avec le corps : laisse le bras faire le travail."
+  ],
+  "de": [
+   "Stell dich hin und halte eine Kettlebell in einer Hand, der Arm ist ganz gestreckt.",
+   "Beuge den Arm im Ellbogen und curle die Kettlebell, bis die Hand Schulterhöhe erreicht.",
+   "Senke sie zurück in die gestreckte Position und wiederhole die Bewegung.",
+   "Drücke nicht mit dem Rücken oder dem Körper mit, der Arm macht die Arbeit."
+  ],
+  "it": [
+   "Mettiti in piedi tenendo un kettlebell in una mano, con il braccio completamente disteso.",
+   "Piega il braccio al gomito e solleva il kettlebell finché la mano arriva all'altezza della spalla.",
+   "Abbassalo fino alla posizione a braccio disteso e ripeti.",
+   "Non spingere con la schiena o con il corpo: lascia che sia il braccio a fare il lavoro."
+  ],
+  "pt": [
+   "Fique em pé segurando uma kettlebell em uma mão, com o braço totalmente estendido.",
+   "Flexione o braço no cotovelo e suba a kettlebell até a mão chegar à altura do ombro.",
+   "Abaixe até a posição de braço estendido e repita.",
+   "Não empurre com as costas nem com o corpo; deixe o braço fazer o trabalho."
+  ]
+ },
+ "description": {
+  "en": "Standing with the kettlebell in one hand and bent at the elbow, start from a fully extended position until your hand reaches shoulder height. To perform the movement correctly, try not to push with your back or body.",
+  "es": "De pie, sostén una kettlebell en una mano con el brazo totalmente extendido. Comienza el movimiento flexionando el codo y levantando la pesa hasta que tu mano alcance la altura del hombro, contrayendo fuertemente el bíceps.\nPara realizar el ejercicio correctamente, evita impulsarte con la espalda o balancear el cuerpo; el codo debe permanecer relativamente fijo a un costado de tu torso. El movimiento debe ser controlado, enfocándose únicamente en la fuerza del brazo.",
+  "fr": "Debout, la kettlebell dans une main et le coude fléchi, partez d'une position complètement tendue jusqu'à ce que la main atteigne la hauteur de l'épaule. Pour exécuter le mouvement correctement, essayez de ne pas pousser avec le dos ni avec le corps.",
+  "de": "Stehe mit der Kettlebell in einer Hand und im Ellbogen angewinkelt. Beginne aus einer vollständig gestreckten Position, bis deine Hand die Schulterhöhe erreicht. Um die Bewegung korrekt auszuführen, versuche nicht, mit dem Rücken oder dem Körper Schwung zu holen.",
+  "it": "In piedi con il kettlebell in una mano e piega il gomito, parti da una posizione completamente distesa fino a quando la mano raggiunge l'altezza delle spalle. Per eseguire il movimento in modo corretto cerca di non spingere con la schiena o con il corpo."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "kettlebell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl"
+ },
+ "similar": [
+  "wger-1012",
+  "wger-912",
+  "wger-1290",
+  "wger-1225",
+  "wger-1192",
+  "wger-958",
+  "wger-95"
+ ],
+ "alternatives": [
+  "wger-465",
+  "wger-272",
+  "wger-94",
+  "wger-92",
+  "wger-91",
+  "wger-1289"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-975/thumb.webp",
+  "card": "images/wger-975/card.webp",
+  "start": "images/wger-975/start.webp",
+  "end": "images/wger-975/end.webp",
+  "between": [
+   "images/wger-975/between-1.webp",
+   "images/wger-975/between-2.webp",
+   "images/wger-975/between-3.webp",
+   "images/wger-975/between-4.webp",
+   "images/wger-975/between-5.webp"
+  ],
+  "animation": "images/wger-975/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "975",
+  "uuid": "d7d4fc16-08cd-4568-87e7-d9e4e2f77393",
+  "url": "https://wger.de/en/exercise/975/view/",
+  "author": "clafal (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "clafal (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/975/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "clafal (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/975/view/"
+    }
+   }
+  }
+ }
+}

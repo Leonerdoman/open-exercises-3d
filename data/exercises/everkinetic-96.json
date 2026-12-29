@@ -1,0 +1,300 @@
+{
+ "id": "everkinetic-96",
+ "name": {
+  "en": "Back Fly's with Exercise Band",
+  "es": "Aperturas posteriores con banda elástica",
+  "fr": "Oiseau avec bande élastique",
+  "de": "Reverse Fly mit Widerstandsband",
+  "it": "Croci inverse con elastico",
+  "pt": "Crucifixo inverso com faixa elástica"
+ },
+ "steps": {
+  "en": [
+   "Loop an exercise band around a post or machine at mid-chest height.",
+   "Stand with your feet shoulder-width apart, abs drawn in and knees slightly bent, far enough from the post for the band to be under tension.",
+   "Hold the band with your arms extended in front of you and a slight bend in your elbows.",
+   "Bring your arms back in a controlled motion until they are at your sides, in line with your shoulders.",
+   "Slowly return your arms to the front of your chest and repeat."
+  ],
+  "es": [
+   "Pasa una banda elástica alrededor de un poste o una máquina a la altura de la mitad del pecho.",
+   "Ponte de pie con los pies a la anchura de los hombros, el abdomen contraído y las rodillas ligeramente flexionadas, lo bastante lejos del poste para que la banda quede tensa.",
+   "Sujeta la banda con los brazos extendidos delante de ti y los codos ligeramente flexionados.",
+   "Lleva los brazos hacia atrás con un movimiento controlado hasta que queden a los lados, en línea con los hombros.",
+   "Vuelve despacio con los brazos delante del pecho y repite."
+  ],
+  "fr": [
+   "Passe une bande élastique autour d'un poteau ou d'une machine à hauteur du milieu de la poitrine.",
+   "Tiens-toi debout, pieds écartés à la largeur des épaules, ventre rentré et genoux légèrement fléchis, assez loin du poteau pour que la bande soit tendue.",
+   "Tiens la bande, les bras tendus devant toi et les coudes légèrement fléchis.",
+   "Ramène les bras en arrière de façon contrôlée jusqu'à ce qu'ils soient sur les côtés, dans l'alignement des épaules.",
+   "Reviens lentement avec les bras devant la poitrine et recommence."
+  ],
+  "de": [
+   "Lege ein Widerstandsband in Brusthöhe um einen Pfosten oder ein Gerät.",
+   "Stelle dich schulterbreit hin, mit angespanntem Bauch und leicht gebeugten Knien, so weit vom Pfosten entfernt, dass das Band gespannt ist.",
+   "Halte das Band mit vor dir ausgestreckten Armen und leicht gebeugten Ellbogen.",
+   "Führe die Arme kontrolliert nach hinten, bis sie seitlich auf einer Linie mit den Schultern sind.",
+   "Führe die Arme langsam wieder vor die Brust und wiederhole."
+  ],
+  "it": [
+   "Fissa un elastico attorno a un palo o a un macchinario all'altezza di metà petto.",
+   "Stai in piedi con i piedi alla larghezza delle spalle, l'addome in dentro e le ginocchia leggermente flesse, abbastanza lontano dal palo da mettere in tensione l'elastico.",
+   "Impugna l'elastico con le braccia tese davanti a te e i gomiti leggermente flessi.",
+   "Porta le braccia indietro con un movimento controllato finché sono ai lati, in linea con le spalle.",
+   "Riporta lentamente le braccia davanti al petto e ripeti."
+  ],
+  "pt": [
+   "Passe uma faixa elástica em volta de um poste ou aparelho na altura do meio do peito.",
+   "Fique em pé com os pés na largura dos ombros, o abdômen contraído e os joelhos levemente flexionados, longe o bastante do poste para a faixa ficar tensionada.",
+   "Segure a faixa com os braços estendidos à frente e os cotovelos levemente flexionados.",
+   "Leve os braços para trás com um movimento controlado até ficarem ao lado do corpo, alinhados com os ombros.",
+   "Volte devagar com os braços à frente do peito e repita."
+  ]
+ },
+ "description": {
+  "en": "Place an exercise band around a post or machine at mid chest height. Stand with your feet shoulder width apart, abs drawn in and knees slightly bent. Stand back from the post so there is tension in the band, grasping the band with your arms extended in front of you and a slight bend in your elbows; this is your starting position. Bring your arms back in a controlled motion till they are parallel at your sides and in line with your shoulders. Slowly return your arms to the starting position in front of your chest. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.7
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "traps_middle": 0.7,
+   "rhomboids": 0.6,
+   "teres_minor": 0.6,
+   "traps_lower": 0.4,
+   "delt_side": 0.3,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "triceps",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [
+  "wger-543",
+  "wger-916",
+  "wger-915",
+  "wger-572"
+ ],
+ "alternatives": [
+  "everkinetic-42",
+  "everkinetic-407",
+  "wger-418",
+  "everkinetic-93",
+  "everkinetic-87",
+  "everkinetic-167"
+ ],
+ "images": {
+  "width": 531,
+  "height": 613,
+  "thumb": "images/everkinetic-96/thumb.webp",
+  "card": "images/everkinetic-96/card.webp",
+  "start": "images/everkinetic-96/start.webp",
+  "end": "images/everkinetic-96/end.webp",
+  "between": [
+   "images/everkinetic-96/between-1.webp",
+   "images/everkinetic-96/between-2.webp",
+   "images/everkinetic-96/between-3.webp",
+   "images/everkinetic-96/between-4.webp",
+   "images/everkinetic-96/between-5.webp"
+  ],
+  "animation": "images/everkinetic-96/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "96",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

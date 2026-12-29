@@ -1,0 +1,303 @@
+{
+ "id": "wger-366",
+ "name": {
+  "en": "Leg Curls (sitting)",
+  "es": "Curl femoral sentado",
+  "fr": "Leg curl assis",
+  "de": "Beinbeugen sitzend",
+  "it": "Leg curl da seduto",
+  "pt": "Cadeira flexora sentado"
+ },
+ "steps": {
+  "en": [
+   "Sit with your back against the pad and your legs straight over the roller.",
+   "Lower the pad over your thighs and grip the handles.",
+   "Breathe out and bend your knees, bringing your heels down and back.",
+   "Squeeze the back of your thigh for a second.",
+   "Breathe in and return slowly, without dropping the weight."
+  ],
+  "es": [
+   "Siéntate con la espalda en el respaldo y las piernas estiradas sobre el rodillo.",
+   "Baja el cojín sobre los muslos y agarra las asas.",
+   "Suelta el aire y flexiona las rodillas, llevando los talones hacia abajo y atrás.",
+   "Aprieta el muslo un segundo.",
+   "Coge aire y vuelve despacio, sin dejar caer el peso."
+  ],
+  "fr": [
+   "Assieds-toi le dos contre le dossier, les jambes tendues au-dessus du rouleau.",
+   "Abaisse le coussin sur tes cuisses et saisis les poignées.",
+   "Expire et fléchis les genoux en ramenant les talons vers le bas et l'arrière.",
+   "Contracte l'arrière de la cuisse pendant une seconde.",
+   "Inspire et reviens lentement, sans lâcher la charge."
+  ],
+  "de": [
+   "Setze dich mit dem Rücken gegen das Polster, die Beine gestreckt über der Rolle.",
+   "Senke das Polster über die Oberschenkel und greife die Griffe.",
+   "Atme aus und beuge die Knie, dabei führst du die Fersen nach unten und hinten.",
+   "Spanne die Oberschenkelrückseite eine Sekunde lang an.",
+   "Atme ein und kehre langsam zurück, ohne das Gewicht fallen zu lassen."
+  ],
+  "it": [
+   "Siediti con la schiena contro l'imbottitura e le gambe tese sopra il rullo.",
+   "Abbassa il cuscino sulle cosce e impugna le maniglie.",
+   "Espira e piega le ginocchia, portando i talloni in basso e indietro.",
+   "Contrai la parte posteriore della coscia per un secondo.",
+   "Inspira e torna lentamente, senza lasciar cadere il peso."
+  ],
+  "pt": [
+   "Sente-se com as costas contra o encosto e as pernas estendidas sobre o rolo.",
+   "Baixe o apoio sobre as coxas e segure as manoplas.",
+   "Expire e dobre os joelhos, levando os calcanhares para baixo e para trás.",
+   "Contraia a parte de trás da coxa por um segundo.",
+   "Inspire e volte devagar, sem deixar o peso cair."
+  ]
+ },
+ "description": {
+  "es": "Ajusta la palanca de la máquina para adaptarla a tu altura y siéntate en la máquina con la espalda contra la almohadilla de respaldo. Coloca los tobillos sobre los cojines , los muslos debajo del cojinete de sujeción justo por encima de las rodillas y las manos en los agarres.Al inspirar realiza una flexión de las rodillas. Mantener la espalda inmóvil en todo momento únicamente solo debe movilizarse los pies por la flexión de rodilla. Mantén la posición contraída por un segundo. Lentamente regresa a la posición inicial. Espirar al final del movimiento."
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta el respaldo para que las rodillas queden alineadas con el eje de la máquina y el rodillo sobre los gemelos, encima de los talones. Baja el cojín de los muslos.",
+   "feel": "Notarás el trabajo en la parte de atrás del muslo, los isquiotibiales.",
+   "mistakes": [
+    "Despegar la espalda del respaldo",
+    "Usar impulso",
+    "Subir el peso de golpe al volver"
+   ],
+   "safety": "No estires las rodillas de golpe al volver."
+  },
+  "en": {
+   "setup": "Adjust the backrest so your knees line up with the machine's axis, and put the roller on your calves just above the heels. Lower the thigh pad.",
+   "feel": "You should feel it in the back of your thigh, the hamstrings.",
+   "mistakes": [
+    "Lifting your back off the pad",
+    "Using momentum",
+    "Letting the weight snap up on the way back"
+   ],
+   "safety": "Do not snap your knees straight on the way back."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "calves": 0.3
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "gastrocnemius": 0.3,
+   "popliteus": 0.18,
+   "plantaris": 0.12
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "leg_curl",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg curl"
+ },
+ "similar": [
+  "wger-367",
+  "wger-365",
+  "wger-1392"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 610,
+  "height": 609,
+  "thumb": "images/wger-366/thumb.webp",
+  "card": "images/wger-366/card.webp",
+  "start": "images/wger-366/start.webp",
+  "end": "images/wger-366/end.webp",
+  "between": [
+   "images/wger-366/between-1.webp",
+   "images/wger-366/between-2.webp",
+   "images/wger-366/between-3.webp",
+   "images/wger-366/between-4.webp",
+   "images/wger-366/between-5.webp"
+  ],
+  "animation": "images/wger-366/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "366",
+  "uuid": "440a5184-de58-4a86-a7ba-76ddeafaa855",
+  "url": "https://wger.de/en/exercise/366/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/366/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/366/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/366/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

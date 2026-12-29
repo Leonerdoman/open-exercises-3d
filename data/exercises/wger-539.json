@@ -1,0 +1,260 @@
+{
+ "id": "wger-539",
+ "name": {
+  "en": "Incline Bench Press - MP",
+  "es": "Press inclinado en multipower",
+  "fr": "Développé incliné à la Multipower",
+  "de": "Schrägbankdrücken MP",
+  "it": "Distensione su Panca Piana Imp Stretta",
+  "pt": "Supino inclinado na multipower"
+ },
+ "steps": {
+  "en": [
+   "Set an incline bench in the middle of the machine, aligned so the bar comes down to your upper chest.",
+   "Lie back with your feet flat on the floor and grasp the bar with your hands slightly wider than shoulder-width apart.",
+   "Unlock the bar and lower it slowly to your upper chest.",
+   "Press the bar back up until your arms are extended."
+  ],
+  "es": [
+   "Coloca un banco inclinado en el centro de la máquina, alineado para que la barra baje hasta la parte alta del pecho.",
+   "Túmbate con los pies planos en el suelo y agarra la barra con las manos algo más separadas que los hombros.",
+   "Desbloquea la barra y bájala despacio hasta la parte alta del pecho.",
+   "Empuja la barra hacia arriba hasta extender los brazos."
+  ],
+  "fr": [
+   "Place un banc incliné au centre de la machine, aligné de façon que la barre descende vers le haut de la poitrine.",
+   "Allonge-toi, les pieds à plat au sol, et saisis la barre les mains un peu plus écartées que la largeur des épaules.",
+   "Déverrouille la barre et descends-la lentement vers le haut de la poitrine.",
+   "Repousse la barre vers le haut jusqu'à tendre les bras."
+  ],
+  "de": [
+   "Stelle eine Schrägbank mittig in die Maschine und richte sie so aus, dass die Stange zum oberen Teil der Brust herunterkommt.",
+   "Lege dich zurück, die Füße stehen flach auf dem Boden, und greife die Stange etwas weiter als schulterbreit.",
+   "Entriegele die Stange und senke sie langsam zum oberen Teil der Brust.",
+   "Drücke die Stange wieder nach oben, bis die Arme gestreckt sind."
+  ],
+  "it": [
+   "Posiziona una panca inclinata al centro della macchina, allineata in modo che il bilanciere scenda sulla parte alta del petto.",
+   "Sdraiati con i piedi ben appoggiati a terra e impugna il bilanciere con le mani un po' più larghe delle spalle.",
+   "Sblocca il bilanciere e abbassalo lentamente sulla parte alta del petto.",
+   "Spingi il bilanciere verso l'alto finché le braccia sono distese."
+  ],
+  "pt": [
+   "Posicione um banco inclinado no centro da máquina, alinhado de modo que a barra desça até a parte superior do peito.",
+   "Deite-se com os pés apoiados no chão e segure a barra com as mãos um pouco mais afastadas do que a largura dos ombros.",
+   "Destrave a barra e abaixe-a devagar até a parte superior do peito.",
+   "Empurre a barra para cima até estender os braços."
+  ]
+ },
+ "description": {
+  "de": "Selbe Ausführung wie beim Schrägbankdrücken mit der Langhantel, aber in der Multipresse eben: Setze dich auf die Bank, die Füße sind fest auf dem Boden und geben Halt der Kopf liegt auf der Bank. Nehme die Stange etwas mehr als Schulterbreit aus der Halterung raus und drücke sie nach oben. Bringe die Stange nach unten, bis sie die Brust kurz berührt. Drücke das Gewicht wieder nach oben."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "biceps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.8,
+   "triceps": 0.6,
+   "biceps": 0.3
+  },
+  "shares": {
+   "pec_upper": 1,
+   "delt_front": 0.8,
+   "pec_lower": 0.7,
+   "pec_abdominal": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "serratus_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "smith_machine",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "incline press"
+ },
+ "similar": [
+  "wger-538",
+  "wger-537",
+  "wger-1773",
+  "wger-73",
+  "everkinetic-355",
+  "everkinetic-282",
+  "everkinetic-350",
+  "everkinetic-305"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 616,
+  "thumb": "images/wger-539/thumb.webp",
+  "card": "images/wger-539/card.webp",
+  "start": "images/wger-539/start.webp",
+  "end": "images/wger-539/end.webp",
+  "between": [
+   "images/wger-539/between-1.webp",
+   "images/wger-539/between-2.webp",
+   "images/wger-539/between-3.webp",
+   "images/wger-539/between-4.webp",
+   "images/wger-539/between-5.webp"
+  ],
+  "animation": "images/wger-539/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "539",
+  "uuid": "60e9a0c0-5458-46cd-ab41-7d7b85225cf8",
+  "url": "https://wger.de/en/exercise/539/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/539/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/539/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/539/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/539/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

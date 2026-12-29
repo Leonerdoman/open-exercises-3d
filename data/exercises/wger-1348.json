@@ -1,0 +1,257 @@
+{
+ "id": "wger-1348",
+ "name": {
+  "en": "Lower Back Extensions",
+  "es": "Extensiones de espalda baja",
+  "fr": "Extensions du bas du dos",
+  "de": "Rückenstrecker (unterer Rücken)",
+  "it": "Estensioni della schiena bassa",
+  "pt": "Extensões lombares"
+ },
+ "steps": {
+  "en": [
+   "Position yourself on a back extension bench with your hips on the pad and your feet secured, with your upper body hanging down.",
+   "Tighten your back muscles and slowly raise your upper body, keeping it straight, until your body is in a straight line.",
+   "Lower slowly under control, without using momentum."
+  ],
+  "es": [
+   "Colócate en un banco de extensiones de espalda con las caderas sobre el apoyo y los pies sujetos, con el torso colgando hacia abajo.",
+   "Contrae los músculos de la espalda y sube el torso despacio, manteniéndolo recto, hasta que el cuerpo quede en línea recta.",
+   "Baja despacio y con control, sin usar impulso."
+  ],
+  "fr": [
+   "Place-toi sur un banc d'extension du dos, les hanches sur le coussin et les pieds calés, le buste pendant vers le bas.",
+   "Contracte les muscles du dos et relève lentement le buste en le gardant aligné, jusqu'à ce que ton corps forme une ligne.",
+   "Redescends lentement avec contrôle, sans élan."
+  ],
+  "de": [
+   "Lege dich auf eine Rückenstrecker-Bank, die Hüften liegen auf dem Polster und die Füße sind fixiert, der Oberkörper hängt nach unten.",
+   "Spanne die Rückenmuskulatur an und hebe den Oberkörper langsam, ohne ihn zu krümmen, bis dein Körper eine gerade Linie bildet.",
+   "Senke dich langsam und kontrolliert ab, ohne Schwung zu nutzen."
+  ],
+  "it": [
+   "Mettiti su una panca per estensioni della schiena, con i fianchi sul cuscino e i piedi bloccati, con il busto che pende verso il basso.",
+   "Contrai i muscoli della schiena e solleva lentamente il busto, tenendolo dritto, finché il corpo forma una linea retta.",
+   "Abbassati lentamente e con controllo, senza usare slancio."
+  ],
+  "pt": [
+   "Posicione-se em um banco de extensão lombar com o quadril sobre o apoio e os pés presos, com o tronco pendurado para baixo.",
+   "Contraia os músculos das costas e levante o tronco devagar, mantendo-o reto, até o corpo formar uma linha reta.",
+   "Abaixe devagar e com controle, sem usar impulso."
+  ]
+ },
+ "description": {
+  "en": "Engage the muscles\nLift your bottom slightly\nControlled movement\nSlow movement\nDon't use momentum\nKeep your upper body straight",
+  "es": "Activa la musculatura\nLevanta un poco los glúteos\nMovimiento controlado\nMovimiento lento\nNo uses impulso\nMantén el torso recto",
+  "fr": "Engagez les muscles\nSoulevez légèrement le bassin\nMouvement contrôlé\nMouvement lent\nN'utilisez pas d'élan\nGardez le haut du corps droit",
+  "de": "Muskulatur anspannen\nHintern ein wenig anheben\nKontrollierte Bewegung\nLangsame Bewegung\nKein Schwung holen\nOberkörper gerade halten"
+ },
+ "muscles": {
+  "primary": [
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "groups": {
+   "lower_back": 1,
+   "glutes": 0.5,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "erector_spinae": 1,
+   "transversospinales": 0.8,
+   "glute_max": 0.5,
+   "biceps_femoris": 0.3,
+   "quadratus_lumborum": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "back extension"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 580,
+  "height": 609,
+  "thumb": "images/wger-1348/thumb.webp",
+  "card": "images/wger-1348/card.webp",
+  "start": "images/wger-1348/start.webp",
+  "end": "images/wger-1348/end.webp",
+  "between": [
+   "images/wger-1348/between-1.webp",
+   "images/wger-1348/between-2.webp",
+   "images/wger-1348/between-3.webp",
+   "images/wger-1348/between-4.webp",
+   "images/wger-1348/between-5.webp"
+  ],
+  "animation": "images/wger-1348/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1348",
+  "uuid": "50a8f1f6-6772-4319-be9d-3bad1374dadf",
+  "url": "https://wger.de/en/exercise/1348/view/",
+  "author": "Anastasious (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anastasious (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1348/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

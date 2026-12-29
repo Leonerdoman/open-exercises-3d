@@ -1,0 +1,210 @@
+{
+ "id": "wger-1861",
+ "name": {
+  "en": "Side stretch",
+  "es": "Estiramiento lateral",
+  "fr": "Étirement latéral",
+  "de": "Seitliche Dehnung",
+  "it": "Stretching laterale",
+  "pt": "Alongamento lateral"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with your feet apart.",
+   "Raise one arm overhead and lean sideways to the opposite side until you feel a stretch along your side.",
+   "Hold the stretch without bouncing, then come back up and switch sides."
+  ],
+  "es": [
+   "De pie, erguido, con los pies separados.",
+   "Levanta un brazo sobre la cabeza e inclínate hacia el lado contrario hasta notar un estiramiento a lo largo del costado.",
+   "Mantén el estiramiento sin rebotar, luego vuelve a subir y cambia de lado."
+  ],
+  "fr": [
+   "Tiens-toi bien debout, les pieds écartés.",
+   "Lève un bras au-dessus de la tête et penche-toi sur le côté opposé jusqu'à sentir un étirement le long du flanc.",
+   "Maintiens l'étirement sans à-coups, puis reviens en position verticale et change de côté."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, die Füße auseinander.",
+   "Hebe einen Arm über den Kopf und neige dich zur gegenüberliegenden Seite, bis du eine Dehnung an der Körperseite spürst.",
+   "Halte die Dehnung ohne zu wippen, richte dich dann wieder auf und wechsle die Seite."
+  ],
+  "it": [
+   "Stai in piedi, eretto, con i piedi divaricati.",
+   "Solleva un braccio sopra la testa e inclinati verso il lato opposto finché senti uno stiramento lungo il fianco.",
+   "Mantieni lo stiramento senza molleggiare, poi torna in posizione eretta e cambia lato."
+  ],
+  "pt": [
+   "Fique em pé, ereto, com os pés afastados.",
+   "Levante um braço acima da cabeça e incline-se para o lado oposto até sentir um alongamento ao longo da lateral do corpo.",
+   "Mantenha o alongamento sem balançar, depois volte à posição ereta e troque de lado."
+  ]
+ },
+ "description": {
+  "en": "View the video to undestand the exercise"
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-1861/thumb.webp",
+  "card": "images/wger-1861/card.webp",
+  "still": "images/wger-1861/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1861",
+  "uuid": "e3f424e1-4c9f-4892-8df2-230624680439",
+  "url": "https://wger.de/en/exercise/1861/view/",
+  "author": "Davidgj32 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1861/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Davidgj32 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1861/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

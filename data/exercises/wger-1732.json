@@ -1,0 +1,321 @@
+{
+ "id": "wger-1732",
+ "name": {
+  "en": "Face pulls with yellow/green band",
+  "es": "Face pulls con banda amarilla/verde",
+  "fr": "Face pulls avec élastique jaune/vert",
+  "de": "Face Pulls mit gelbem/grünem Band",
+  "it": "Face pull con banda gialla/verde",
+  "pt": "Face pull com faixa amarela/verde"
+ },
+ "steps": {
+  "en": [
+   "Stand facing the band, anchored at face height, and grab it.",
+   "Pull your elbows high and wide towards your face.",
+   "Squeeze your shoulder blades together.",
+   "Return slowly to the starting position."
+  ],
+  "es": [
+   "Colócate de pie frente a la banda, anclada a la altura de la cara, y agárrala.",
+   "Tira de los codos hacia la cara, altos y abiertos.",
+   "Junta los omóplatos.",
+   "Vuelve despacio a la posición inicial."
+  ],
+  "fr": [
+   "Tiens-toi debout face à l'élastique, fixé à hauteur du visage, et saisis-le.",
+   "Tire les coudes vers ton visage, hauts et écartés.",
+   "Rapproche les omoplates.",
+   "Reviens lentement à la position de départ."
+  ],
+  "de": [
+   "Stelle dich vor das auf Gesichtshöhe befestigte Band und greife es.",
+   "Ziehe die Ellbogen hoch und weit Richtung Gesicht.",
+   "Ziehe die Schulterblätter zusammen.",
+   "Kehre langsam in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Stai in piedi di fronte alla banda, fissata all'altezza del viso, e afferrala.",
+   "Tira i gomiti verso il viso, alti e larghi.",
+   "Avvicina le scapole.",
+   "Torna lentamente alla posizione di partenza."
+  ],
+  "pt": [
+   "Fique em pé de frente para a faixa, presa na altura do rosto, e segure-a.",
+   "Puxe os cotovelos em direção ao rosto, altos e abertos.",
+   "Junte as escápulas.",
+   "Volte devagar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Face pulls with band – standing horizontal pull. Grab the band at face height, pull elbows high and wide towards your face while squeezing shoulder blades together. Trains upper back, rear shoulders and improves posture.",
+  "es": "Face pulls con banda – tracción horizontal de pie. Agarra la banda a la altura de la cara, tira de los codos hacia arriba y hacia afuera en dirección a tu cara mientras juntas los omóplatos. Trabaja la parte superior de la espalda y los hombros posteriores, y mejora la postura.",
+  "fr": "Face pulls à l'élastique – tirage horizontal debout. Saisissez l'élastique à hauteur du visage, tirez les coudes haut et large vers votre visage tout en resserrant les omoplates. Sollicite le haut du dos et l'arrière des épaules, et améliore la posture.",
+  "de": "Face Pulls mit Band – stehender horizontaler Zug. Greife das Band auf Gesichtshöhe, ziehe die Ellbogen hoch und weit nach außen in Richtung deines Gesichts und ziehe dabei die Schulterblätter zusammen. Trainiert den oberen Rücken und die hintere Schultermuskulatur und verbessert die Haltung."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps",
+   "biceps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.8,
+   "biceps": 0.3
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.8,
+   "traps_middle": 0.8,
+   "teres_minor": 0.7,
+   "rhomboids": 0.6,
+   "traps_lower": 0.5,
+   "traps_upper": 0.4,
+   "biceps_brachii": 0.3,
+   "brachialis": 0.3,
+   "delt_side": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "face pull"
+ },
+ "similar": [
+  "wger-1725",
+  "wger-1120",
+  "wger-1119",
+  "wger-512",
+  "wger-1726",
+  "wger-1696",
+  "wger-1695"
+ ],
+ "alternatives": [
+  "wger-695",
+  "wger-1186",
+  "wger-1117",
+  "wger-81",
+  "wger-475"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1732/thumb.webp",
+  "card": "images/wger-1732/card.webp",
+  "start": "images/wger-1732/start.webp",
+  "end": "images/wger-1732/end.webp",
+  "between": [
+   "images/wger-1732/between-1.webp",
+   "images/wger-1732/between-2.webp",
+   "images/wger-1732/between-3.webp",
+   "images/wger-1732/between-4.webp",
+   "images/wger-1732/between-5.webp"
+  ],
+  "animation": "images/wger-1732/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1732",
+  "uuid": "7bf4e131-d4a3-44c0-8fca-9e10002492e7",
+  "url": "https://wger.de/en/exercise/1732/view/",
+  "author": "54str (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "54str (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1732/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "54str (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1732/view/"
+    }
+   }
+  }
+ }
+}

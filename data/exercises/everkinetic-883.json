@@ -1,0 +1,321 @@
+{
+ "id": "everkinetic-883",
+ "name": {
+  "en": "Single Leg Squat with Barbell",
+  "es": "Sentadilla monopodal con barra",
+  "fr": "Squat unipodal avec barre",
+  "de": "Einbein-Kniebeuge mit Langhantel",
+  "it": "Squat monopodalico con bilanciere",
+  "pt": "Agachamento unipodal com barra"
+ },
+ "steps": {
+  "en": [
+   "Place a barbell on your upper back with a wide grip.",
+   "Cross the lower leg of your free leg over the knee of your supporting leg.",
+   "Squat down as low as you are able on the supporting leg.",
+   "Straighten your hip and knee to slowly return upright, then switch legs and repeat."
+  ],
+  "es": [
+   "Coloca una barra sobre la parte alta de la espalda, con un agarre ancho.",
+   "Cruza la parte baja de la pierna libre sobre la rodilla de la pierna de apoyo.",
+   "Baja en sentadilla tan profundo como puedas con la pierna de apoyo.",
+   "Estira la cadera y la rodilla para volver despacio a la posición erguida. Cambia de pierna y repite."
+  ],
+  "fr": [
+   "Place une barre sur le haut du dos, avec une prise large.",
+   "Croise le bas de la jambe libre au-dessus du genou de la jambe d'appui.",
+   "Descends en squat aussi bas que tu peux sur la jambe d'appui.",
+   "Tends la hanche et le genou pour remonter lentement, puis change de jambe et recommence."
+  ],
+  "de": [
+   "Lege die Langhantel mit weitem Griff auf deinen oberen Rücken.",
+   "Lege den Unterschenkel des freien Beins über das Knie des Standbeins.",
+   "Gehe auf dem Standbein so tief in die Kniebeuge, wie du kannst.",
+   "Strecke Hüfte und Knie, um dich langsam wieder aufzurichten. Wechsle dann das Bein und wiederhole."
+  ],
+  "it": [
+   "Appoggia il bilanciere sulla parte alta della schiena, con presa larga.",
+   "Incrocia la parte inferiore della gamba libera sopra il ginocchio della gamba d'appoggio.",
+   "Scendi in squat il più in basso possibile sulla gamba d'appoggio.",
+   "Estendi anca e ginocchio per risalire lentamente, poi cambia gamba e ripeti."
+  ],
+  "pt": [
+   "Apoie a barra na parte superior das costas, com pegada larga.",
+   "Cruze a parte inferior da perna livre sobre o joelho da perna de apoio.",
+   "Agache o mais fundo que conseguir na perna de apoio.",
+   "Estenda o quadril e o joelho para subir devagar, depois troque de perna e repita."
+  ]
+ },
+ "description": {
+  "en": "This is an advanced exercise and modification of the basic squat. Mastery of the squat is recommended before attempting this exercise. Place a barbell on your back, above your shoulders with a wide grip. Cross the lower leg above the knee of your supporting leg (the leg you will squat with). Squat down as low as you are able. Slowly return to an upright position by straightening your hip and knee. Switch legs and repeat."
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 1,
+   "adductors": 0.7,
+   "hamstrings": 0.4,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "adductor_magnus": 0.7,
+   "glute_med": 0.6,
+   "rectus_femoris": 0.6,
+   "adductor_longus": 0.4,
+   "biceps_femoris": 0.4,
+   "glute_min": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "erector_spinae": 0.3,
+   "gastrocnemius": 0.3,
+   "soleus": 0.3,
+   "tfl": 0.3,
+   "external_oblique": 0.2,
+   "fibularis": 0.2,
+   "foot": 0.2,
+   "hip_rotators": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "lunge"
+ },
+ "similar": [
+  "everkinetic-889",
+  "everkinetic-908",
+  "everkinetic-898",
+  "everkinetic-885",
+  "everkinetic-890",
+  "everkinetic-884",
+  "everkinetic-485",
+  "everkinetic-897"
+ ],
+ "alternatives": [
+  "everkinetic-895",
+  "everkinetic-902",
+  "everkinetic-870",
+  "everkinetic-894",
+  "everkinetic-896",
+  "everkinetic-888"
+ ],
+ "images": {
+  "width": 614,
+  "height": 561,
+  "thumb": "images/everkinetic-883/thumb.webp",
+  "card": "images/everkinetic-883/card.webp",
+  "start": "images/everkinetic-883/start.webp",
+  "end": "images/everkinetic-883/end.webp",
+  "between": [
+   "images/everkinetic-883/between-1.webp",
+   "images/everkinetic-883/between-2.webp",
+   "images/everkinetic-883/between-3.webp",
+   "images/everkinetic-883/between-4.webp",
+   "images/everkinetic-883/between-5.webp"
+  ],
+  "animation": "images/everkinetic-883/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "883",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

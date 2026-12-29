@@ -1,0 +1,248 @@
+{
+ "id": "wger-1521",
+ "name": {
+  "en": "Pendular hack",
+  "es": "Pendular hack",
+  "fr": "Hack squat pendulaire",
+  "de": "Pendulum Hack Squat",
+  "it": "Hack squat a pendolo",
+  "pt": "Hack pendular"
+ },
+ "steps": {
+  "en": [
+   "Step into the pendulum squat machine with your back against the backrest, your shoulders under the pads and your feet on the platform.",
+   "Release the safety and straighten your legs without locking your knees.",
+   "Bend your knees and lower under control, letting the machine swing along its arc.",
+   "Push through your feet to return to the starting position."
+  ],
+  "es": [
+   "Colócate en la máquina de sentadilla pendular con la espalda en el respaldo, los hombros bajo las almohadillas y los pies en la plataforma.",
+   "Suelta el seguro y estira las piernas sin bloquear las rodillas.",
+   "Flexiona las rodillas y baja con control, dejando que la máquina se desplace por su arco.",
+   "Empuja con los pies para volver a la posición inicial."
+  ],
+  "fr": [
+   "Installe-toi dans la machine de squat pendulaire, le dos contre le dossier, les épaules sous les coussins et les pieds sur la plateforme.",
+   "Libère la sécurité et tends les jambes sans verrouiller les genoux.",
+   "Fléchis les genoux et descends de façon contrôlée, en laissant la machine suivre son arc.",
+   "Pousse à travers les pieds pour revenir à la position de départ."
+  ],
+  "de": [
+   "Stelle dich in die Pendelkniebeugen-Maschine, den Rücken an der Lehne, die Schultern unter den Polstern und die Füße auf der Plattform.",
+   "Löse die Sicherung und strecke die Beine, ohne die Knie durchzudrücken.",
+   "Beuge die Knie und senke dich kontrolliert ab, während die Maschine ihrem Bogen folgt.",
+   "Drücke dich über die Füße zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Entra nella macchina per lo squat a pendolo, con la schiena contro lo schienale, le spalle sotto i cuscinetti e i piedi sulla pedana.",
+   "Sgancia la sicurezza e distendi le gambe senza bloccare le ginocchia.",
+   "Fletti le ginocchia e scendi con controllo, lasciando che la macchina segua il suo arco.",
+   "Spingi attraverso i piedi per tornare alla posizione di partenza."
+  ],
+  "pt": [
+   "Posicione-se na máquina de agachamento pendular, com as costas no encosto, os ombros sob as almofadas e os pés na plataforma.",
+   "Solte a trava de segurança e estenda as pernas sem travar os joelhos.",
+   "Flexione os joelhos e desça com controle, deixando a máquina seguir seu arco.",
+   "Empurre pelos pés para voltar à posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Pendulum hack, made on a pendulum machine",
+  "es": "Pendular hack, realizado en máquina pendular"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.6,
+   "adductors": 0.3
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.6,
+   "rectus_femoris": 0.5,
+   "adductor_magnus": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "pendulum_squat",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hack squat"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 494,
+  "height": 617,
+  "thumb": "images/wger-1521/thumb.webp",
+  "card": "images/wger-1521/card.webp",
+  "start": "images/wger-1521/start.webp",
+  "end": "images/wger-1521/end.webp",
+  "between": [
+   "images/wger-1521/between-1.webp",
+   "images/wger-1521/between-2.webp",
+   "images/wger-1521/between-3.webp",
+   "images/wger-1521/between-4.webp",
+   "images/wger-1521/between-5.webp"
+  ],
+  "animation": "images/wger-1521/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1521",
+  "uuid": "daaf1459-e748-4c95-8990-ed3101b2e20d",
+  "url": "https://wger.de/en/exercise/1521/view/",
+  "author": "polloperro (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "polloperro (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1521/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "polloperro (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1521/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "polloperro (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1521/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "polloperro (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1521/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

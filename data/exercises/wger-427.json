@@ -1,0 +1,304 @@
+{
+ "id": "wger-427",
+ "name": {
+  "en": "Negative Crunches",
+  "es": "Crunches negativos",
+  "fr": "Crunchs négatifs",
+  "de": "Crunches an Negativbank",
+  "it": "Crunch negativi",
+  "pt": "Abdominais negativos"
+ },
+ "steps": {
+  "en": [
+   "Sit on a decline bench, fix your legs under the pads and lie back.",
+   "Cross your arms over your chest.",
+   "Roll your upper body up in one smooth movement, then go straight back down with a slow movement, without a pause.",
+   "Do not let your head move during the exercise."
+  ],
+  "es": [
+   "Siéntate en un banco declinado, sujeta las piernas bajo los rodillos y échate hacia atrás.",
+   "Cruza los brazos sobre el pecho.",
+   "Sube el tronco enrollando la espalda en un solo movimiento y baja de nuevo con un movimiento lento, sin pausa.",
+   "No muevas la cabeza durante el ejercicio."
+  ],
+  "fr": [
+   "Assieds-toi sur un banc décliné, cale les jambes sous les rouleaux et allonge-toi vers l'arrière.",
+   "Croise les bras sur la poitrine.",
+   "Monte le buste en t'enroulant d'un seul mouvement, puis redescends lentement, sans pause.",
+   "Ne bouge pas la tête pendant l'exercice."
+  ],
+  "de": [
+   "Setze dich auf eine Negativbank, fixiere die Beine unter den Polstern und lehne dich zurück.",
+   "Verschränke die Arme vor der Brust.",
+   "Rolle den Oberkörper in einer fließenden Bewegung nach oben und gehe dann ohne Pause langsam wieder nach unten.",
+   "Bewege den Kopf während der Übung nicht."
+  ],
+  "it": [
+   "Siediti su una panca declinata, blocca le gambe sotto i rulli e sdraiati all'indietro.",
+   "Incrocia le braccia sul petto.",
+   "Porta il busto in alto con un movimento di arrotolamento fluido, poi scendi subito con un movimento lento, senza pausa.",
+   "Non muovere la testa durante l'esercizio."
+  ],
+  "pt": [
+   "Sente-se em um banco declinado, prenda as pernas sob os apoios e deite-se para trás.",
+   "Cruze os braços sobre o peito.",
+   "Suba o tronco enrolando a coluna em um único movimento e depois desça devagar, sem pausa.",
+   "Não mexa a cabeça durante o exercício."
+  ]
+ },
+ "description": {
+  "en": "Sit yourself on the decline bench and fix your legs. Cross your arms over the chest and bring with a rolling movement your upper body up, go now without a pause and with a slow movement down again. Don't let your head move during the exercise.",
+  "es": "Siéntate en el banco declinado y fija las piernas. Cruza los brazos sobre el pecho y eleva el torso con un movimiento de enrollamiento; baja ahora de nuevo sin pausa y con un movimiento lento. No dejes que la cabeza se mueva durante el ejercicio.",
+  "fr": "Asseyez-vous sur le banc décliné et bloquez vos jambes. Croisez les bras sur la poitrine et relevez le haut du corps par un mouvement d'enroulement, puis redescendez sans pause et par un mouvement lent. Ne laissez pas votre tête bouger pendant l'exercice.",
+  "de": "Setze dich auf die Negativbank und fixiere deine Beine. Kreuze deine Arme über die Brust und bringe den Oberkörper nach oben, den Kopf dabei nicht nach vorn kippen. Gehe langsam wieder runter."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.6
+  },
+  "shares": {
+   "rectus_upper": 1,
+   "rectus_lower": 0.9,
+   "internal_oblique": 0.6,
+   "external_oblique": 0.4,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "crunch"
+ },
+ "similar": [
+  "wger-171",
+  "wger-976",
+  "wger-1889",
+  "wger-1377",
+  "wger-167"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 536,
+  "height": 612,
+  "thumb": "images/wger-427/thumb.webp",
+  "card": "images/wger-427/card.webp",
+  "start": "images/wger-427/start.webp",
+  "end": "images/wger-427/end.webp",
+  "between": [
+   "images/wger-427/between-1.webp",
+   "images/wger-427/between-2.webp",
+   "images/wger-427/between-3.webp",
+   "images/wger-427/between-4.webp",
+   "images/wger-427/between-5.webp"
+  ],
+  "animation": "images/wger-427/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "427",
+  "uuid": "cbc5fbc9-9bca-4766-941d-4b6903d4a521",
+  "url": "https://wger.de/en/exercise/427/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/427/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/427/view/"
+    }
+   }
+  }
+ }
+}

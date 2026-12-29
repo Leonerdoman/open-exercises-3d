@@ -1,0 +1,330 @@
+{
+ "id": "wger-375",
+ "name": {
+  "en": "Leg Press on Hackenschmidt Machine",
+  "es": "Prensa hack",
+  "fr": "Presse à cuisses sur machine Hackenschmidt",
+  "de": "Kniebeuge an Hackenschmidtmaschine",
+  "it": "Leg press su macchina Hackenschmidt",
+  "pt": "Leg press na máquina Hackenschmidt"
+ },
+ "steps": {
+  "en": [
+   "Rest your back and shoulders on the pads and your feet on the platform, shoulder-width.",
+   "Grip the handles and release the safety stops.",
+   "Breathe in and lower by bending your knees to about 90 degrees, without your back leaving the pad.",
+   "Breathe out and push through your heels until your legs are almost straight.",
+   "Do not lock your knees at the top."
+  ],
+  "es": [
+   "Apoya la espalda y los hombros en los cojines y los pies en la plataforma, a la anchura de los hombros.",
+   "Agarra las asas y quita los seguros.",
+   "Coge aire y baja doblando las rodillas hasta unos 90 grados, sin despegar la espalda.",
+   "Suelta el aire y empuja con los talones hasta casi estirar las piernas.",
+   "No bloquees las rodillas arriba."
+  ],
+  "fr": [
+   "Appuie le dos et les épaules sur les coussins et les pieds sur la plateforme, à la largeur des épaules.",
+   "Saisis les poignées et libère les butées de sécurité.",
+   "Inspire et descends en fléchissant les genoux jusqu'à environ 90 degrés, sans que ton dos quitte le coussin.",
+   "Expire et pousse à travers les talons jusqu'à ce que tes jambes soient presque tendues.",
+   "Ne verrouille pas les genoux en haut."
+  ],
+  "de": [
+   "Lehne Rücken und Schultern an die Polster und stelle die Füße schulterbreit auf die Plattform.",
+   "Greife die Griffe und löse die Sicherungsanschläge.",
+   "Atme ein und senke dich ab, indem du die Knie bis etwa 90 Grad beugst, ohne dass dein Rücken das Polster verlässt.",
+   "Atme aus und drücke dich über die Fersen, bis deine Beine fast gestreckt sind.",
+   "Drücke die Knie oben nicht durch."
+  ],
+  "it": [
+   "Appoggia la schiena e le spalle sui cuscinetti e i piedi sulla pedana, alla larghezza delle spalle.",
+   "Impugna le maniglie e sgancia i fermi di sicurezza.",
+   "Inspira e scendi flettendo le ginocchia fino a circa 90 gradi, senza staccare la schiena dal cuscinetto.",
+   "Espira e spingi attraverso i talloni finché le gambe sono quasi tese.",
+   "Non bloccare le ginocchia in alto."
+  ],
+  "pt": [
+   "Apoie as costas e os ombros nas almofadas e os pés na plataforma, na largura dos ombros.",
+   "Segure as pegadas e solte os batentes de segurança.",
+   "Inspire e desça flexionando os joelhos até cerca de 90 graus, sem as costas saírem da almofada.",
+   "Expire e empurre pelos calcanhares até as pernas ficarem quase estendidas.",
+   "Não trave os joelhos no alto."
+  ]
+ },
+ "description": {
+  "de": "Setze dich in die Maschine und drücke deine Schultern auf das Polster. Deine Füße sind etwa Schulterbreit auseinander und zeigen leicht nach außen. Gehe nun langsam nach unten in die Knie bis sich, wie bei der regulären Kniebeuge, einen Winken von ca. 90° ergibt. Drücke dich wieder nach oben und wiederhole die Bewegung. Wichtig ist hier, dass du die Knie nicht ganz ausstreckst."
+ },
+ "notes": {
+  "de": [
+   "Beine nicht ausstrecken, Knie sollten immer angewinkelt bleiben"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Ajusta los hombros y la espalda bien apoyados en los cojines. Pon los pies en la plataforma a la anchura de los hombros y quita los seguros.",
+   "feel": "Notarás el trabajo en los muslos, sobre todo delante, y en los glúteos.",
+   "mistakes": [
+    "Despegar la espalda del cojín",
+    "Bloquear las rodillas",
+    "Dejar que las rodillas se vayan hacia dentro"
+   ],
+   "safety": "Recoloca bien los seguros al terminar la serie."
+  },
+  "en": {
+   "setup": "Make sure your back and shoulders are firmly against the pads. Put your feet on the platform shoulder-width apart and release the safety stops.",
+   "feel": "You should feel it in your thighs, mostly the front, and in your glutes.",
+   "mistakes": [
+    "Lifting your back off the pad",
+    "Locking the knees",
+    "Letting the knees cave inward"
+   ],
+   "safety": "Re-engage the safety stops properly after the set."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.4,
+   "calves": 0.2,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "rectus_femoris": 0.5,
+   "adductor_magnus": 0.4,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2,
+   "soleus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "hack_squat",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "hack squat"
+ },
+ "similar": [
+  "wger-369",
+  "wger-320",
+  "wger-203",
+  "wger-1976",
+  "wger-1858",
+  "wger-1857",
+  "wger-1830"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 617,
+  "height": 572,
+  "thumb": "images/wger-375/thumb.webp",
+  "card": "images/wger-375/card.webp",
+  "start": "images/wger-375/start.webp",
+  "end": "images/wger-375/end.webp",
+  "between": [
+   "images/wger-375/between-1.webp",
+   "images/wger-375/between-2.webp",
+   "images/wger-375/between-3.webp",
+   "images/wger-375/between-4.webp",
+   "images/wger-375/between-5.webp"
+  ],
+  "animation": "images/wger-375/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "375",
+  "uuid": "18104387-4567-4c1e-8d03-db0b274646dd",
+  "url": "https://wger.de/en/exercise/375/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/375/view/"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/375/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/375/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/375/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

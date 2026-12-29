@@ -1,0 +1,457 @@
+{
+ "id": "wger-323",
+ "name": {
+  "en": "Cable Cross-over",
+  "es": "Aperturas en polea",
+  "fr": "Écarté à la poulie (cable cross-over)",
+  "de": "Kabelcross",
+  "it": "Cable crossover",
+  "pt": "Crossover na polia"
+ },
+ "steps": {
+  "en": [
+   "Adjust the cable pulleys to chest height.",
+   "Stand in the center of the cable machine with one foot in front of the other.",
+   "Grasp the handles with your palms facing down and your arms extended out to the sides.",
+   "Take a step forward, keeping your arms slightly bent.",
+   "With a slight bend in your elbows, bring your hands together in front of your chest.",
+   "Pause for a moment, then slowly return your arms back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ajusta las poleas del cable a la altura del pecho.",
+   "Ponte de pie en el centro de la máquina de cable con un pie delante del otro.",
+   "Sujeta las agarraderas con las palmas hacia abajo y los brazos extendidos hacia los lados.",
+   "Da un paso hacia adelante, manteniendo los brazos ligeramente flexionados.",
+   "Con una ligera flexión en los codos, junta las manos frente al pecho.",
+   "Haz una pausa breve, luego vuelve lentamente los brazos a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Règle les poulies du câble à hauteur de la poitrine.",
+   "Tiens-toi au centre de la machine à câble, un pied devant l'autre.",
+   "Saisis les poignées avec les paumes tournées vers le bas et les bras étendus sur les côtés.",
+   "Fais un pas en avant, en gardant les bras légèrement fléchis.",
+   "Avec une légère flexion dans tes coudes, ramène tes mains l'une contre l'autre devant ta poitrine.",
+   "Marque une pause, puis ramène lentement tes bras à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle die Kabelzüge auf Brusthöhe ein.",
+   "Stelle dich in die Mitte des Kabelturms, einen Fuß vor den anderen.",
+   "Greife die Griffe mit den Handflächen nach unten und die Arme seitlich ausgestreckt.",
+   "Mache einen Schritt nach vorn und halte die Arme leicht gebeugt.",
+   "Führe die Hände mit leicht gebeugten Ellbogen vor der Brust zusammen.",
+   "Halte kurz inne und führe die Arme dann langsam zurück in die Ausgangsposition.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Regola le carrucole a cavo all'altezza del petto.",
+   "Stai al centro della macchina per cavi con un piede davanti all'altro.",
+   "Afferra le maniglie con i palmi rivolti verso il basso e le braccia estese ai lati.",
+   "Fai un passo avanti, tenendo le braccia leggermente piegate.",
+   "Con una leggera piega dei gomiti, unisci le mani davanti al petto.",
+   "Fermati un attimo, poi lentamente riporta le braccia alla posizione iniziale.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Ajuste as polias do cabo na altura do peito.",
+   "Fique em pé no centro da máquina de cabos, com um pé à frente do outro.",
+   "Segure as pegadas com as palmas voltadas para baixo e os braços estendidos para os lados.",
+   "Dê um passo à frente, mantendo os braços levemente flexionados.",
+   "Com os cotovelos levemente flexionados, junte as mãos à frente do peito.",
+   "Faça uma pausa breve e depois volte devagar os braços à posição inicial.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "केबल पुली को छाती की ऊंचाई तक समायोजित करें।",
+   "केबल मशीन के केंद्र में एक पैर दूसरे के सामने रखकर खड़े हो जाएं।",
+   "अपनी हथेलियों को नीचे की ओर रखते हुए और अपनी बाहों को बगल की ओर फैलाकर हैंडल को पकड़ें।",
+   "अपनी बाहों को थोड़ा झुकाते हुए एक कदम आगे बढ़ाएं।",
+   "अपनी कोहनियों को थोड़ा मोड़ते हुए, अपने हाथों को अपनी छाती के सामने एक साथ लाएँ।",
+   "एक पल के लिए रुकें, फिर धीरे-धीरे अपनी भुजाओं को प्रारंभिक स्थिति में वापस लौटाएँ।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "케이블 풀리를 가슴 높이로 조정합니다.",
+   "케이블 머신 중앙에 서서 한쪽 발을 다른 발 앞으로 놓습니다.",
+   "손바닥이 아래를 향하도록 핸들을 잡고 팔을 옆으로 펼칩니다.",
+   "앞으로 한 발 나아가되 팔을 약간 구부린 상태를 유지합니다.",
+   "팔꿈치를 약간 구부린 상태에서 두 손을 가슴 앞으로 모아 가져옵니다.",
+   "잠깐 멈추었다가 팔을 천천히 시작 위치로 돌아갑니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Ustaw bloczki wyciągu na wysokości klatki piersiowej.",
+   "Stań na środku wyciągu, z jedną stopą przed drugą.",
+   "Chwyć uchwyty dłońmi skierowanymi w dół, a ramionami wyprostowanymi na boki.",
+   "Zrób krok do przodu, trzymając ramiona lekko ugięte.",
+   "Z lekkim zgięciem w łokciach, przybliż dłonie do siebie przed klatką piersiową.",
+   "Zatrzymaj się na chwilę, a następnie powoli wróć ramionami do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Отрегулируйте шкивы троса на высоту груди.",
+   "Встаньте в центр канатной машины, поставив одну ногу перед другой.",
+   "Возьмитесь за ручки ладонями вниз и вытяните руки в стороны.",
+   "Сделайте шаг вперед, держа руки слегка согнутыми.",
+   "Слегка согнув локти, соедините руки перед грудью.",
+   "Сделайте паузу на мгновение, затем медленно верните руки в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Kablo makaralarını göğüs yüksekliğine ayarlayın.",
+   "Bir ayağınız diğerinin önünde olacak şekilde kablo makinesinin ortasında durun.",
+   "Avuçlarınız aşağıya bakacak ve kollarınız yanlara doğru uzatılacak şekilde tutamaçları kavrayın.",
+   "Kollarınızı hafifçe bükerek ileri doğru bir adım atın.",
+   "Dirseklerinizi hafif bükerek ellerinizi göğsünüzün önünde birleştirin.",
+   "Bir an duraklayın, ardından kollarınızı yavaşça başlangıç pozisyonuna geri getirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "将电缆滑轮调整至胸部高度。",
+   "站在电缆机的中央，一只脚在另一只脚前面。",
+   "手掌朝下抓住手柄，手臂向两侧伸展。",
+   "向前迈出一步，保持手臂稍微弯曲。",
+   "肘部稍微弯曲，双手并拢放在胸前。",
+   "暂停片刻，然后慢慢将手臂放回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Begin with cables at about shoulder height, one in each hand. Take a step forward so that one foot is in front of the other, for stability, and so that there is tension on the cables. Bring hands together in front of you. Try to make your hands overlap (so that the cables cross) a few inches.",
+  "es": "Este ejercicio trabaja y tensa todo el músculo del pecho. Este entrenamiento de pecho es bueno, pero el equipo generalmente solo se encuentra en gimnasios públicos.",
+  "fr": "Commencez avec les câbles à environ hauteur d'épaules, un dans chaque main. Faites un pas en avant de manière à ce qu'un pied soit devant l'autre, pour la stabilité et pour que les câbles soient sous tension. Amenez les mains l'une vers l'autre devant vous. Essayez de faire en sorte que vos mains se chevauchent (de façon à ce que les câbles se croisent) de quelques centimètres."
+ },
+ "aliases": {
+  "de": [
+   "Kabelziehen Über Kreuz"
+  ]
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon las dos poleas arriba con un asa en cada una. Colócate en el centro, un pie algo adelantado, con el tronco inclinado hacia delante.",
+   "feel": "Notarás el trabajo en el pecho.",
+   "mistakes": [
+    "Doblar y estirar los codos como en un press",
+    "Echar los hombros hacia delante",
+    "Soltar el peso de golpe al abrir"
+   ],
+   "safety": "Controla la vuelta; no dejes que el peso te tire los hombros hacia atrás.",
+   "steps": [
+    "Agarra las asas con los brazos abiertos a los lados y los codos ligeramente flexionados.",
+    "Inclina el tronco hacia delante y mantén la espalda recta.",
+    "Suelta el aire y baja las manos en arco hasta juntarlas delante de las caderas.",
+    "Aprieta el pecho un segundo.",
+    "Coge aire y abre los brazos despacio."
+   ]
+  },
+  "en": {
+   "setup": "Set both pulleys high with a handle on each. Stand in the middle with one foot slightly forward and your torso leaning forward.",
+   "feel": "You should feel it in your chest.",
+   "mistakes": [
+    "Bending and straightening the elbows like a press",
+    "Rolling the shoulders forward",
+    "Letting the weight drop as you open"
+   ],
+   "safety": "Control the return; do not let the weight pull your shoulders back.",
+   "steps": [
+    "Hold the handles with your arms open to the sides and elbows slightly bent.",
+    "Lean your torso forward and keep your back straight.",
+    "Breathe out and sweep your hands down in an arc until they meet in front of your hips.",
+    "Squeeze your chest for a second.",
+    "Breathe in and open your arms slowly."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "biceps",
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "biceps": 0.4,
+   "shoulders": 0.4
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "coracobrachialis": 0.4,
+   "delt_front": 0.4,
+   "biceps_brachii": 0.2,
+   "serratus_anterior": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "fly"
+ },
+ "similar": [
+  "wger-1296",
+  "everkinetic-234",
+  "everkinetic-273",
+  "wger-237",
+  "wger-1922"
+ ],
+ "alternatives": [
+  "everkinetic-299",
+  "everkinetic-260",
+  "wger-75",
+  "wger-73"
+ ],
+ "images": {
+  "width": 612,
+  "height": 504,
+  "thumb": "images/wger-323/thumb.webp",
+  "card": "images/wger-323/card.webp",
+  "start": "images/wger-323/start.webp",
+  "end": "images/wger-323/end.webp",
+  "between": [
+   "images/wger-323/between-1.webp",
+   "images/wger-323/between-2.webp",
+   "images/wger-323/between-3.webp",
+   "images/wger-323/between-4.webp",
+   "images/wger-323/between-5.webp"
+  ],
+  "animation": "images/wger-323/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "323",
+  "uuid": "b16e3e5d-8401-4d2b-919c-15b536f9ec5e",
+  "url": "https://wger.de/en/exercise/323/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/323/view/"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

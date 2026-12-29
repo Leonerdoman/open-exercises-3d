@@ -1,0 +1,301 @@
+{
+ "id": "everkinetic-1021",
+ "name": {
+  "en": "Biceps Curl V Sit on Dome with Dumbbells",
+  "es": "Curl de bíceps en V sentado sobre Bosu con mancuernas",
+  "fr": "Curl biceps assis en V sur Bosu aux haltères",
+  "de": "Bizepscurl im V-Sitz auf dem Bosu mit Kurzhanteln",
+  "it": "Curl bicipiti seduto a V su Bosu con manubri",
+  "pt": "Rosca bíceps sentado em V no Bosu com halteres"
+ },
+ "steps": {
+  "en": [
+   "Grasp a dumbbell in each hand and sit on a dome (Bosu ball), dome side up, with your legs together and your knees bent.",
+   "Draw in and hold your abs and keep your back straight, so that your body forms a V.",
+   "With your arms extended at your sides, curl the dumbbells, bringing your forearms towards your shoulders and contracting your biceps.",
+   "Slowly return to the starting position, keeping your balance steady and your legs still."
+  ],
+  "es": [
+   "Sujeta una mancuerna en cada mano y siéntate sobre un Bosu (cúpula hacia arriba), con las piernas juntas y las rodillas flexionadas.",
+   "Mete el abdomen y mantenlo firme, con la espalda recta, de modo que el cuerpo forme una V.",
+   "Con los brazos extendidos a los lados, sube las mancuernas acercando los antebrazos a los hombros y contrae los bíceps.",
+   "Vuelve despacio a la posición inicial, manteniendo el equilibrio y sin mover las piernas."
+  ],
+  "fr": [
+   "Tiens un haltère dans chaque main et assieds-toi sur un Bosu (dôme vers le haut), les jambes jointes et les genoux fléchis.",
+   "Rentre les abdominaux et garde-les contractés, le dos plat, pour que ton corps forme un V.",
+   "Les bras tendus sur les côtés, monte les haltères en rapprochant les avant-bras des épaules et contracte les biceps.",
+   "Reviens lentement à la position de départ en gardant l'équilibre et sans bouger les jambes."
+  ],
+  "de": [
+   "Nimm in jede Hand eine Kurzhantel und setz dich auf einen Bosu (Kuppel nach oben), die Beine sind zusammen und die Knie gebeugt.",
+   "Ziehe den Bauch ein und halte ihn angespannt, der Rücken bleibt gerade, sodass dein Körper ein V bildet.",
+   "Strecke die Arme seitlich aus, curle die Kurzhanteln und bringe die Unterarme zu den Schultern, dabei spannst du den Bizeps an.",
+   "Kehre langsam in die Ausgangsposition zurück, halte das Gleichgewicht und bewege die Beine nicht."
+  ],
+  "it": [
+   "Prendi un manubrio per mano e siediti su un Bosu (cupola verso l'alto), con le gambe unite e le ginocchia piegate.",
+   "Contrai l'addome e mantienilo teso, con la schiena dritta, in modo che il corpo formi una V.",
+   "Con le braccia distese ai lati, solleva i manubri avvicinando gli avambracci alle spalle e contrai i bicipiti.",
+   "Torna lentamente alla posizione di partenza, mantenendo l'equilibrio e senza muovere le gambe."
+  ],
+  "pt": [
+   "Segure um halter em cada mão e sente-se em um Bosu (com a cúpula para cima), com as pernas juntas e os joelhos flexionados.",
+   "Contraia o abdômen e mantenha-o firme, com as costas retas, de modo que o corpo forme um V.",
+   "Com os braços estendidos para os lados, suba os halteres aproximando os antebraços dos ombros e contraia o bíceps.",
+   "Volte devagar à posição inicial, mantendo o equilíbrio e sem mover as pernas."
+  ]
+ },
+ "description": {
+  "en": "This exercise uses a Dome (or Bosu) as a seat forcing you to engage and contract your abs throughout the exercise. The name comes from having our body in the shape of a “V”. Grasp a dumbbell in each hand and sit on a dome. Keep your legs together and your knees bent. Draw in and hold your abs and keep your back straight. With you arms extended to your sides, curl and contract your biceps, bringing your forearms towards your shoulders. Slowly return to the starting position. Note: Try to keep your balance steady and not move your legs throughout this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "abs",
+   "forearms",
+   "quads"
+  ],
+  "groups": {
+   "biceps": 1,
+   "abs": 0.5,
+   "forearms": 0.5,
+   "quads": 0.4
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "rectus_lower": 0.5,
+   "rectus_upper": 0.5,
+   "iliopsoas": 0.4,
+   "wrist_flexors": 0.3,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "curl on a dome"
+ },
+ "similar": [
+  "everkinetic-977",
+  "everkinetic-1008",
+  "everkinetic-985",
+  "everkinetic-981",
+  "everkinetic-975",
+  "everkinetic-990",
+  "everkinetic-964",
+  "everkinetic-1001"
+ ],
+ "alternatives": [
+  "everkinetic-1019",
+  "everkinetic-984",
+  "everkinetic-995",
+  "everkinetic-988",
+  "everkinetic-965",
+  "everkinetic-983"
+ ],
+ "images": {
+  "width": 597,
+  "height": 605,
+  "thumb": "images/everkinetic-1021/thumb.webp",
+  "card": "images/everkinetic-1021/card.webp",
+  "start": "images/everkinetic-1021/start.webp",
+  "end": "images/everkinetic-1021/end.webp",
+  "between": [
+   "images/everkinetic-1021/between-1.webp",
+   "images/everkinetic-1021/between-2.webp",
+   "images/everkinetic-1021/between-3.webp",
+   "images/everkinetic-1021/between-4.webp",
+   "images/everkinetic-1021/between-5.webp"
+  ],
+  "animation": "images/everkinetic-1021/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "1021",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

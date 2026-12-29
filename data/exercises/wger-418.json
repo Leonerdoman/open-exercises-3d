@@ -1,0 +1,342 @@
+{
+ "id": "wger-418",
+ "name": {
+  "en": "Military Press mit SZ-Bar",
+  "es": "Press militar",
+  "fr": "Développé militaire à la barre EZ",
+  "de": "Military Press mit SZ-Stange",
+  "it": "Military press con barra EZ",
+  "pt": "Desenvolvimento militar com barra EZ"
+ },
+ "steps": {
+  "en": [
+   "Hold an EZ bar with your hands on the outside of each bend and stand with your arms straight down, palms facing your legs.",
+   "Bend your arms at the elbow and pull the bar up to your chest.",
+   "Push the bar above your head until your arms are as straight as possible.",
+   "Lower the bar back to your chest by bending your elbows, then lower it to the starting position with your arms straight down."
+  ],
+  "es": [
+   "Agarra una barra Z con las manos en el exterior de cada curva y ponte de pie con los brazos estirados hacia abajo y las palmas hacia las piernas.",
+   "Flexiona los brazos por los codos y sube la barra hasta el pecho.",
+   "Empuja la barra por encima de la cabeza hasta dejar los brazos lo más extendidos posible.",
+   "Baja la barra al pecho flexionando los codos y después hasta la posición inicial, con los brazos estirados hacia abajo."
+  ],
+  "fr": [
+   "Tiens une barre EZ, les mains à l'extérieur de chaque courbure, debout, les bras tendus vers le bas, paumes face aux jambes.",
+   "Fléchis les bras au niveau des coudes et monte la barre jusqu'à la poitrine.",
+   "Pousse la barre au-dessus de la tête jusqu'à tendre les bras au maximum.",
+   "Redescends la barre vers la poitrine en fléchissant les coudes, puis jusqu'à la position de départ, bras tendus vers le bas."
+  ],
+  "de": [
+   "Greife eine SZ-Stange mit den Händen außen an jeder Biegung und stelle dich mit nach unten gestreckten Armen hin, die Handflächen zeigen zu den Beinen.",
+   "Beuge die Arme im Ellbogen und ziehe die Stange bis zur Brust.",
+   "Drücke die Stange über den Kopf, bis die Arme so gestreckt wie möglich sind.",
+   "Senke die Stange durch Beugen der Ellbogen zurück zur Brust und dann in die Ausgangsposition, die Arme hängen gestreckt nach unten."
+  ],
+  "it": [
+   "Impugna una barra EZ con le mani all'esterno di ciascuna curva e stai in piedi con le braccia distese verso il basso e i palmi rivolti alle gambe.",
+   "Piega le braccia ai gomiti e porta la barra al petto.",
+   "Spingi la barra sopra la testa finché le braccia sono il più distese possibile.",
+   "Riporta la barra al petto piegando i gomiti, poi alla posizione di partenza con le braccia distese verso il basso."
+  ],
+  "pt": [
+   "Segure uma barra EZ com as mãos na parte externa de cada curva e fique em pé com os braços estendidos para baixo e as palmas voltadas para as pernas.",
+   "Flexione os cotovelos e puxe a barra até o peito.",
+   "Empurre a barra acima da cabeça até os braços ficarem o mais estendidos possível.",
+   "Abaixe a barra até o peito flexionando os cotovelos e depois até a posição inicial, com os braços estendidos para baixo."
+  ]
+ },
+ "description": {
+  "en": "On an SZ-bar grip your hands on the outside of each bend and stand with your arms straight down, palms facing your legs. Pull the bar (bending your arms at the elbow) to your chest, and the push the bar above your head (arms as straight as possible). Return the bar to your chest by dropping your arms at the elbows. Return the bar to it's origional position (stand with your arms straight down, palms facing your legs.)",
+  "es": "En una barra SZ, tome sus manos en el exterior de cada curva y párese con los brazos rectos hacia abajo, con las palmas hacia las piernas. Tire de la barra (doblando los brazos por el codo) hacia el pecho y empuje la barra por encima de la cabeza (los brazos lo más rectos posible). Regrese la barra a su pecho dejando caer los brazos a la altura de los codos. Regrese la barra a su posición original (párese con los brazos hacia abajo, las palmas hacia las piernas).",
+  "fr": "Sur une barre EZ, placez vos mains à l'extérieur de chaque courbure et tenez-vous debout, les bras tendus vers le bas, paumes tournées vers vos jambes. Tirez la barre vers votre poitrine (en pliant les bras au niveau des coudes), puis poussez la barre au-dessus de votre tête (bras aussi tendus que possible). Ramenez la barre vers votre poitrine en abaissant vos bras par les coudes. Ramenez la barre à sa position d'origine (debout, les bras tendus vers le bas, paumes tournées vers vos jambes).",
+  "de": "Greife bei einer SZ-Stange mit den Händen jeweils an der Außenseite der Biegungen und stehe mit gerade nach unten hängenden Armen, die Handflächen zu den Beinen gerichtet. Ziehe die Stange (indem du die Arme im Ellenbogen beugst) zur Brust und drücke die Stange dann über den Kopf (Arme so gerade wie möglich). Führe die Stange zurück zur Brust, indem du die Arme im Ellenbogen absenkst. Bringe die Stange in ihre Ausgangsposition zurück (stehe mit gerade nach unten hängenden Armen, die Handflächen zu den Beinen gerichtet)."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "traps",
+   "abs",
+   "lower_back",
+   "obliques",
+   "glutes"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "triceps": 0.7,
+   "chest": 0.6,
+   "traps": 0.5,
+   "abs": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "pec_upper": 0.5,
+   "traps_upper": 0.5,
+   "triceps_long": 0.5,
+   "supraspinatus": 0.4,
+   "anconeus": 0.3,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.3,
+   "transversus_abdominis": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "traps",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "ez_bar"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "overhead press"
+ },
+ "similar": [
+  "wger-543",
+  "everkinetic-93",
+  "everkinetic-87",
+  "wger-916",
+  "wger-567",
+  "wger-566",
+  "wger-1893",
+  "everkinetic-137"
+ ],
+ "alternatives": [
+  "everkinetic-42",
+  "wger-1956",
+  "everkinetic-170",
+  "everkinetic-167",
+  "everkinetic-96"
+ ],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-418/thumb.webp",
+  "card": "images/wger-418/card.webp",
+  "start": "images/wger-418/start.webp",
+  "end": "images/wger-418/end.webp",
+  "between": [
+   "images/wger-418/between-1.webp",
+   "images/wger-418/between-2.webp",
+   "images/wger-418/between-3.webp",
+   "images/wger-418/between-4.webp",
+   "images/wger-418/between-5.webp"
+  ],
+  "animation": "images/wger-418/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "418",
+  "uuid": "7b1e458f-1857-4c2f-8463-7d67d4b2db93",
+  "url": "https://wger.de/en/exercise/418/view/",
+  "author": "mbozi1 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "mbozi1 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/418/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "mbozi1 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/418/view/"
+    }
+   }
+  }
+ }
+}

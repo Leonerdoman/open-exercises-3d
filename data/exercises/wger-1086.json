@@ -1,0 +1,333 @@
+{
+ "id": "wger-1086",
+ "name": {
+  "en": "Close-grip Press-ups",
+  "es": "Flexiones con agarre estrecho",
+  "fr": "Pompes prise serrée",
+  "de": "Liegestütze mit engem Griff",
+  "it": "Piegamenti a presa stretta",
+  "pt": "Flexão com pegada fechada"
+ },
+ "steps": {
+  "en": [
+   "Get into a strong plank position, with your hands close together until they are almost touching.",
+   "Bend your elbows to slowly bring your chest to the floor, keeping your elbows close to your body.",
+   "Push back up with power.",
+   "Repeat, taking your time lowering on each rep and keeping your form sharp."
+  ],
+  "es": [
+   "Colócate en una plancha firme, con las manos juntas hasta casi tocarse.",
+   "Flexiona los codos para bajar el pecho despacio hasta el suelo, con los codos cerca del cuerpo.",
+   "Empuja hacia arriba con fuerza.",
+   "Repite, bajando con calma en cada repetición y manteniendo una técnica limpia."
+  ],
+  "fr": [
+   "Mets-toi en position de planche solide, les mains rapprochées jusqu'à presque se toucher.",
+   "Fléchis les coudes pour amener lentement la poitrine au sol, en gardant les coudes près du corps.",
+   "Repousse vers le haut avec puissance.",
+   "Recommence en prenant ton temps à la descente à chaque répétition et en gardant une exécution propre."
+  ],
+  "de": [
+   "Gehe in eine stabile Plankenposition, die Hände dicht zusammen, bis sie sich fast berühren.",
+   "Beuge die Ellbogen, um die Brust langsam zum Boden zu bringen, und halte die Ellbogen nah am Körper.",
+   "Drücke dich kraftvoll wieder nach oben.",
+   "Wiederhole und nimm dir bei jeder Wiederholung Zeit für das Absenken, mit sauberer Technik."
+  ],
+  "it": [
+   "Mettiti in una plank solida, con le mani vicine fino a sfiorarsi quasi.",
+   "Fletti i gomiti per portare lentamente il petto al pavimento, tenendo i gomiti vicini al corpo.",
+   "Risali con forza.",
+   "Ripeti, prendendoti il tempo per scendere a ogni ripetizione e mantenendo una tecnica pulita."
+  ],
+  "pt": [
+   "Fique em uma prancha firme, com as mãos juntas até quase se tocarem.",
+   "Flexione os cotovelos para levar o peito devagar até o chão, mantendo os cotovelos junto ao corpo.",
+   "Empurre de volta para cima com força.",
+   "Repita, descendo com calma a cada repetição e mantendo a técnica precisa."
+  ]
+ },
+ "description": {
+  "en": "Drop into a strong plank position, bringing your hands close together until they're almost touching. (picture 1)Bend your elbows to slowly bring your chest to the floor (picture 2). Keep your elbows close to your body as you push back up explosively. Repeat. Ensure you take your time lowering on each rep, keeping your form sharp.",
+  "es": "Colócate en una posición de plancha firme, llevando las manos cerca la una de la otra hasta que casi se toquen. (imagen 1) Flexiona los codos para bajar lentamente el pecho hacia el suelo (imagen 2). Mantén los codos cerca del cuerpo mientras te empujas de nuevo hacia arriba de forma explosiva. Repite. Asegúrate de tomarte tu tiempo al bajar en cada repetición, manteniendo una técnica precisa.",
+  "fr": "Placez-vous dans une position de planche solide, en rapprochant les mains jusqu'à ce qu'elles se touchent presque (image 1). Pliez les coudes pour amener lentement votre poitrine vers le sol (image 2). Gardez les coudes près du corps tout en poussant de manière explosive pour remonter. Répétez. Veillez à prendre votre temps à la descente de chaque répétition, en gardant une exécution irréprochable.",
+  "de": "Begib dich in eine stabile Plank-Position und bringe deine Hände nah zusammen, bis sie sich fast berühren. (Bild 1) Beuge deine Ellbogen, um deine Brust langsam zum Boden zu bringen (Bild 2). Halte deine Ellbogen nah am Körper, während du dich explosiv wieder nach oben drückst. Wiederhole. Achte darauf, dass du dir beim Absenken jeder Wiederholung Zeit lässt und deine Ausführung sauber hältst."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "triceps": 1,
+   "chest": 0.7,
+   "shoulders": 0.5,
+   "abs": 0.3,
+   "obliques": 0.3
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "pec_lower": 0.7,
+   "triceps_long": 0.7,
+   "pec_abdominal": 0.6,
+   "pec_upper": 0.6,
+   "delt_front": 0.5,
+   "serratus_anterior": 0.5,
+   "anconeus": 0.4,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps",
+    "upper_back",
+    "chest",
+    "traps"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back",
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "close-grip push-up"
+ },
+ "similar": [
+  "wger-1198",
+  "everkinetic-340",
+  "wger-1982",
+  "wger-1983",
+  "wger-1902",
+  "wger-1554",
+  "wger-1551",
+  "everkinetic-238"
+ ],
+ "alternatives": [
+  "wger-1283",
+  "wger-152"
+ ],
+ "images": {
+  "width": 639,
+  "height": 426,
+  "thumb": "images/wger-1086/thumb.webp",
+  "card": "images/wger-1086/card.webp",
+  "start": "images/wger-1086/start.webp",
+  "end": "images/wger-1086/end.webp",
+  "between": [
+   "images/wger-1086/between-1.webp",
+   "images/wger-1086/between-2.webp",
+   "images/wger-1086/between-3.webp",
+   "images/wger-1086/between-4.webp",
+   "images/wger-1086/between-5.webp"
+  ],
+  "animation": "images/wger-1086/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1086",
+  "uuid": "44cfa56c-d8c2-4f2c-8b5a-f29810fd60e7",
+  "url": "https://wger.de/en/exercise/1086/view/",
+  "author": "philip (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1086/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1086/view/"
+    }
+   }
+  }
+ }
+}

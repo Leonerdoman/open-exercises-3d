@@ -1,0 +1,321 @@
+{
+ "id": "everkinetic-87",
+ "name": {
+  "en": "Bent-over Lateral Cable Raises",
+  "es": "Pájaro en polea",
+  "fr": "Élévations latérales buste penché à la poulie",
+  "de": "Vorgebeugtes Seitheben am Kabelzug",
+  "it": "Alzate laterali ai cavi con busto flesso",
+  "pt": "Elevação lateral curvado no cabo"
+ },
+ "steps": {
+  "en": [
+   "Bend forward from the hips until your torso is nearly parallel to the floor, knees slightly bent.",
+   "Rest your other hand on your thigh and let the working arm hang with a slight elbow bend.",
+   "Breathe out and raise your arm out to the side up to shoulder height.",
+   "Lower slowly while breathing in. Finish your reps and switch arms."
+  ],
+  "es": [
+   "Inclina el tronco hacia delante desde la cadera, casi paralelo al suelo, con las rodillas algo flexionadas.",
+   "Apoya la otra mano en el muslo y deja el brazo colgando con el codo algo flexionado.",
+   "Suelta el aire y sube el brazo hacia un lado hasta la altura del hombro.",
+   "Baja despacio mientras coges aire. Termina las repeticiones y cambia de brazo."
+  ],
+  "fr": [
+   "Penche-toi en avant depuis les hanches jusqu'à ce que ton buste soit presque parallèle au sol, les genoux légèrement fléchis.",
+   "Pose l'autre main sur ta cuisse et laisse le bras de travail pendre, le coude légèrement fléchi.",
+   "Expire et lève le bras sur le côté jusqu'à la hauteur de l'épaule.",
+   "Redescends lentement en inspirant. Termine tes répétitions, puis change de bras."
+  ],
+  "de": [
+   "Beuge dich aus der Hüfte nach vorn, bis dein Oberkörper fast parallel zum Boden ist, die Knie leicht gebeugt.",
+   "Lege die andere Hand auf den Oberschenkel und lass den Arbeitsarm mit leicht gebeugtem Ellbogen hängen.",
+   "Atme aus und hebe den Arm seitlich bis auf Schulterhöhe.",
+   "Senke ihn langsam und atme dabei ein. Beende deine Wiederholungen und wechsle dann den Arm."
+  ],
+  "it": [
+   "Piegati in avanti dai fianchi finché il busto è quasi parallelo al suolo, con le ginocchia leggermente flesse.",
+   "Appoggia l'altra mano sulla coscia e lascia pendere il braccio che lavora, con il gomito leggermente flesso.",
+   "Espira e solleva il braccio di lato fino all'altezza della spalla.",
+   "Abbassa lentamente inspirando. Completa le ripetizioni, poi cambia braccio."
+  ],
+  "pt": [
+   "Incline-se para a frente a partir do quadril até o tronco ficar quase paralelo ao chão, com os joelhos levemente flexionados.",
+   "Apoie a outra mão na coxa e deixe o braço que trabalha pendurado, com o cotovelo levemente flexionado.",
+   "Expire e eleve o braço para o lado até a altura do ombro.",
+   "Abaixe devagar enquanto inspira. Termine as repetições e depois troque de braço."
+  ]
+ },
+ "description": {
+  "en": "Grasp the handle of the low pulley with your right hand. Bend forward from the waist; your upper body should be nearly parallel with the floor. Bend your knees slightly and place your left hand on your left thigh. Let your right arm hang from your shoulder in front of you with your elbow slightly bent. This is your starting position. Lift your right arm, keeping your elbow slightly bent. Keep moving your arm until it is parallel to the floor, in line with your right ear. Slowly bring the weight back down to the starting position. Perform exercise on left arm and then repeat."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea baja con un asa. Colócate junto a la torre y agarra el asa con una mano, con poco peso.",
+   "feel": "En la parte de atrás del hombro y la zona alta de la espalda.",
+   "mistakes": [
+    "Levantar el tronco para ayudarte.",
+    "Usar demasiado peso.",
+    "Doblar mucho el codo."
+   ],
+   "safety": "Mantén la espalda recta y el cuello alineado con el cuerpo."
+  },
+  "en": {
+   "setup": "Set the low pulley with a handle. Stand next to the stack and take the handle in one hand, using a light weight.",
+   "feel": "In the back of your shoulder and upper back.",
+   "mistakes": [
+    "Standing up to help yourself.",
+    "Using too much weight.",
+    "Bending the elbow too much."
+   ],
+   "safety": "Keep your back straight and your neck in line with your body."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "traps": 0.7
+  },
+  "shares": {
+   "delt_rear": 1,
+   "infraspinatus": 0.7,
+   "traps_middle": 0.7,
+   "rhomboids": 0.6,
+   "teres_minor": 0.6,
+   "traps_lower": 0.4,
+   "delt_side": 0.3,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "traps",
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "rear-delt fly"
+ },
+ "similar": [
+  "wger-1378",
+  "wger-349",
+  "everkinetic-152",
+  "everkinetic-56",
+  "wger-1745"
+ ],
+ "alternatives": [
+  "everkinetic-407",
+  "everkinetic-170",
+  "wger-348",
+  "wger-418",
+  "everkinetic-96",
+  "everkinetic-143"
+ ],
+ "images": {
+  "width": 616,
+  "height": 486,
+  "thumb": "images/everkinetic-87/thumb.webp",
+  "card": "images/everkinetic-87/card.webp",
+  "start": "images/everkinetic-87/start.webp",
+  "end": "images/everkinetic-87/end.webp",
+  "between": [
+   "images/everkinetic-87/between-1.webp",
+   "images/everkinetic-87/between-2.webp",
+   "images/everkinetic-87/between-3.webp",
+   "images/everkinetic-87/between-4.webp",
+   "images/everkinetic-87/between-5.webp"
+  ],
+  "animation": "images/everkinetic-87/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "87",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

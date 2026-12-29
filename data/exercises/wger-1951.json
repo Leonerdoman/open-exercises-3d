@@ -1,0 +1,355 @@
+{
+ "id": "wger-1951",
+ "name": {
+  "en": "Slow Squat",
+  "es": "Sentadilla lenta",
+  "fr": "Squat lent",
+  "de": "Langsame Kniebeuge",
+  "it": "Squat lento",
+  "pt": "Agachamento lento"
+ },
+ "steps": {
+  "en": [
+   "Stand tall with your chest up and your weight in your heels.",
+   "Descend slowly for 3 seconds.",
+   "Hold at the bottom for 1 second.",
+   "Return to the starting position at a normal pace."
+  ],
+  "es": [
+   "Ponte de pie con el pecho alto y el peso en los talones.",
+   "Desciende despacio durante 3 segundos.",
+   "Mantén abajo durante 1 segundo.",
+   "Vuelve a la posición inicial a un ritmo normal."
+  ],
+  "fr": [
+   "Tiens-toi bien debout, la poitrine haute et le poids sur les talons.",
+   "Descends lentement pendant 3 secondes.",
+   "Maintiens en bas pendant 1 seconde.",
+   "Reviens à la position de départ à un rythme normal."
+  ],
+  "de": [
+   "Stelle dich aufrecht hin, die Brust oben und das Gewicht auf den Fersen.",
+   "Gehe langsam in 3 Sekunden nach unten.",
+   "Halte unten 1 Sekunde lang.",
+   "Kehre in normalem Tempo in die Ausgangsposition zurück."
+  ],
+  "it": [
+   "Stai in piedi dritto con il petto alto e il peso sui talloni.",
+   "Scendi lentamente in 3 secondi.",
+   "Resta fermo in basso per 1 secondo.",
+   "Torna alla posizione di partenza a un ritmo normale."
+  ],
+  "pt": [
+   "Fique em pé com o peito erguido e o peso sobre os calcanhares.",
+   "Desça devagar durante 3 segundos.",
+   "Segure embaixo por 1 segundo.",
+   "Volte à posição inicial em ritmo normal."
+  ]
+ },
+ "description": {
+  "en": "A tempo-based squat that uses controlled movement to increase muscle tension and improve lower-body stability.\nLower: Descend slowly for 3 seconds.\nPause: Hold at the bottom for 1 second.\nStand: Return to the starting position at a normal pace.\nForm: Keep your chest up and weight in your heels.",
+  "es": "Una sentadilla basada en el tempo que utiliza un movimiento controlado para aumentar la tensión muscular y mejorar la estabilidad del tren inferior.\nBajada: Desciende lentamente durante 3 segundos.\nPausa: Mantén la posición abajo durante 1 segundo.\nSubida: Vuelve a la posición inicial a un ritmo normal.\nTécnica: Mantén el pecho erguido y el peso sobre los talones.",
+  "fr": "Un squat basé sur le tempo qui utilise un mouvement contrôlé pour augmenter la tension musculaire et améliorer la stabilité du bas du corps.\nDescente : Descendez lentement pendant 3 secondes.\nPause : Maintenez la position basse pendant 1 seconde.\nRemontée : Revenez à la position de départ à un rythme normal.\nTechnique : Gardez la poitrine ouverte et le poids dans les talons.",
+  "de": "Eine tempobasierte Kniebeuge, die durch eine kontrollierte Bewegung die Muskelspannung erhöht und die Stabilität des Unterkörpers verbessert.\nAbsenken: Senke dich 3 Sekunden lang langsam ab.\nPause: Halte unten 1 Sekunde lang inne.\nAufstehen: Kehre in normalem Tempo in die Ausgangsposition zurück.\nHaltung: Halte deine Brust aufrecht und das Gewicht auf den Fersen."
+ },
+ "aliases": {
+  "en": [
+   "Tempo Squat",
+   "​3-1-1 Squat"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "calves",
+   "hamstrings",
+   "abs",
+   "obliques"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.6,
+   "calves": 0.3,
+   "hamstrings": 0.3,
+   "abs": 0.2,
+   "obliques": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.6,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "adductor_longus": 0.3,
+   "biceps_femoris": 0.3,
+   "glute_med": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3,
+   "external_oblique": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "glutes",
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "squat"
+ },
+ "similar": [
+  "wger-1953",
+  "wger-909",
+  "wger-1858",
+  "wger-1857"
+ ],
+ "alternatives": [
+  "wger-43",
+  "wger-206",
+  "wger-203",
+  "wger-1976",
+  "wger-1830"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1951/thumb.webp",
+  "card": "images/wger-1951/card.webp",
+  "start": "images/wger-1951/start.webp",
+  "end": "images/wger-1951/end.webp",
+  "between": [
+   "images/wger-1951/between-1.webp",
+   "images/wger-1951/between-2.webp",
+   "images/wger-1951/between-3.webp",
+   "images/wger-1951/between-4.webp",
+   "images/wger-1951/between-5.webp"
+  ],
+  "animation": "images/wger-1951/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1951",
+  "uuid": "2398e14f-02a6-4fdc-9f69-029e52dfe033",
+  "url": "https://wger.de/en/exercise/1951/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "Anon#2 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1951/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "Anon#2 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1951/view/"
+   }
+  }
+ }
+}

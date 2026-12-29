@@ -1,0 +1,326 @@
+{
+ "id": "wger-194",
+ "name": {
+  "en": "Dips",
+  "es": "Fondos en Paralelas",
+  "fr": "Dips",
+  "de": "Dips",
+  "it": "Dips",
+  "pt": "Fundos Para Tríceps"
+ },
+ "steps": {
+  "en": [
+   "Grip the parallel bars and lift yourself up until your arms are straight.",
+   "Keep your body steady and lower yourself by bending your elbows.",
+   "Push yourself back up until your arms are straight again.",
+   "Keep your arms about shoulder-width apart to train the triceps, or wider to put more emphasis on the chest."
+  ],
+  "es": [
+   "Agarra las barras paralelas y elévate hasta tener los brazos estirados.",
+   "Mantén el cuerpo estable y bájate flexionando los codos.",
+   "Empújate de nuevo hacia arriba hasta volver a estirar los brazos.",
+   "Mantén los brazos separados aproximadamente a la anchura de los hombros para trabajar los tríceps, o más abiertos para dar más énfasis al pecho."
+  ],
+  "fr": [
+   "Saisis les barres parallèles et hisse-toi jusqu'à avoir les bras tendus.",
+   "Garde le corps stable et descends en fléchissant les coudes.",
+   "Repousse-toi vers le haut jusqu'à tendre de nouveau les bras.",
+   "Garde les bras écartés à peu près à la largeur des épaules pour travailler les triceps, ou plus larges pour mettre davantage l'accent sur les pectoraux."
+  ],
+  "de": [
+   "Greife die Barren und stütze dich hoch, bis deine Arme gestreckt sind.",
+   "Halte den Körper ruhig und senke dich, indem du die Ellbogen beugst.",
+   "Drücke dich wieder nach oben, bis die Arme erneut gestreckt sind.",
+   "Halte die Arme etwa schulterbreit, um den Trizeps zu trainieren, oder weiter außen, um die Brust stärker zu betonen."
+  ],
+  "it": [
+   "Impugna le parallele e sollevati finché le braccia sono tese.",
+   "Mantieni il corpo stabile e abbassati flettendo i gomiti.",
+   "Spingiti di nuovo verso l'alto finché le braccia sono di nuovo tese.",
+   "Tieni le braccia a circa la larghezza delle spalle per allenare i tricipiti, oppure più larghe per dare più enfasi al petto."
+  ],
+  "pt": [
+   "Segure as barras paralelas e eleve-se até os braços ficarem estendidos.",
+   "Mantenha o corpo estável e desça flexionando os cotovelos.",
+   "Empurre-se de volta para cima até os braços ficarem estendidos de novo.",
+   "Mantenha os braços afastados cerca da largura dos ombros para trabalhar os tríceps, ou mais abertos para dar mais ênfase ao peito."
+  ]
+ },
+ "description": {
+  "en": "A dip is an upper-body strength exercise. Narrow, shoulder-width dips primarily train the triceps, with major synergists being the anterior deltoid, the pectoralis muscles (sternal, clavicular, and minor), and the rhomboid muscles of the back (in that order).[1] Wide arm training places additional emphasis on the pectoral muscles, similar in respect to the way a wide grip bench press would focus more on the pectorals and less on the triceps.",
+  "es": "Los fondos son un ejercicio fundamental con peso corporal para desarrollar fuerza de empuje, enfocándose en el pecho, los tríceps y los hombros. La forma en que se realiza determina qué músculo se lleva el mayor énfasis.\nInstrucciones\nPosición: Sostén tu cuerpo sobre las barras paralelas con los brazos completamente extendidos.\nDescenso: Flexiona los codos y baja tu cuerpo de forma controlada hasta que tus hombros queden ligeramente por debajo de tus codos, sintiendo un estiramiento en el pecho.\nAscenso: Empuja con fuerza para volver a la posición inicial hasta extender los brazos.\nPara enfocar en el pecho: Usa un agarre más ancho, inclina el torso hacia adelante durante el movimiento y permite que los codos se abran un poco.\nPara enfocar en los tríceps: Usa un agarre al ancho de los hombros, mantén el torso lo más vertical posible y los codos pegados al cuerpo.",
+  "fr": "Le dip est un exercice de musculation pour le haut du corps. Les dips à prise serrée, à largeur d'épaules, sollicitent principalement les triceps, les principaux muscles synergistes étant le deltoïde antérieur, les muscles pectoraux (sternal, claviculaire et petit pectoral) et les rhomboïdes du dos (dans cet ordre).[1] Un entraînement bras écartés met davantage l'accent sur les pectoraux, de la même manière qu'un développé couché à prise large sollicite davantage les pectoraux et moins les triceps.",
+  "de": "Greife die Stangen an einer engen Stelle und drücke dich hoch. Strecke dabei die Arme nicht ganz aus, dann bleiben während des gesamten Bewegungablaufs die Muskeln immer unter Spannung. Beuge nun die Arme und gehe so tief wie möglich runter, die Ellenbogen zeigen nach hinten. Du kannst an dieser Stelle einige Sekunden bleiben, bevor du die Übung weitermachst.",
+  "it": "È un esercizio di forza della parte superiore del corpo. Dip stretti, alla larghezza delle spalle, allenano principalmente i tricipiti, con i principali sinergici che sono il deltoide anteriore, i muscoli pettorali (sternale, clavicolare e minore) e i muscoli romboidali della schiena (in quest'ordine).[1] L'allenamento con le braccia larghe pone ulteriore enfasi sui muscoli pettorali, in modo simile al modo in cui una panca con presa larga si concentrerebbe maggiormente sui pettorali e meno sui tricipiti.",
+  "pt": "Levante-se em barras paralelas mantenha pressionado por 1 segundo, abaixe lentamente e controle por 4 segundos, depois volte sem descanso"
+ },
+ "aliases": {
+  "en": [
+   "Weighted Dips"
+  ]
+ },
+ "notes": {
+  "de": [
+   "Arme oben nicht ganz ausstrecken"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders",
+   "lats",
+   "traps"
+  ],
+  "groups": {
+   "chest": 1,
+   "triceps": 0.8,
+   "shoulders": 0.6,
+   "lats": 0.2,
+   "traps": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "triceps_lateral": 0.8,
+   "triceps_medial": 0.8,
+   "delt_front": 0.6,
+   "triceps_long": 0.6,
+   "pec_minor": 0.5,
+   "anconeus": 0.4,
+   "pec_upper": 0.3,
+   "latissimus": 0.2,
+   "rhomboids": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "dips"
+ },
+ "similar": [
+  "wger-1902",
+  "everkinetic-263",
+  "wger-1982",
+  "everkinetic-340",
+  "everkinetic-910"
+ ],
+ "alternatives": [
+  "wger-1353",
+  "everkinetic-318"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-194/thumb.webp",
+  "card": "images/wger-194/card.webp",
+  "start": "images/wger-194/start.webp",
+  "end": "images/wger-194/end.webp",
+  "between": [
+   "images/wger-194/between-1.webp",
+   "images/wger-194/between-2.webp",
+   "images/wger-194/between-3.webp",
+   "images/wger-194/between-4.webp",
+   "images/wger-194/between-5.webp"
+  ],
+  "animation": "images/wger-194/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "194",
+  "uuid": "09dd3e3c-e53a-4e2c-a2e3-645d334f53e2",
+  "url": "https://wger.de/en/exercise/194/view/",
+  "author": "BFad07 (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   }
+  },
+  "notes": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/194/view/"
+   }
+  }
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "id": "everkinetic-324",
+ "name": {
+  "en": "One Armed Biased Push Up",
+  "es": "Flexión con una mano sobre Bosu",
+  "fr": "Pompes avec une main sur Bosu",
+  "de": "Liegestütze mit einer Hand auf dem Bosu",
+  "it": "Flessioni con una mano sul Bosu",
+  "pt": "Flexão com uma mão no Bosu"
+ },
+ "steps": {
+  "en": [
+   "Place the Bosu ball flat side down on the floor.",
+   "Get into a push-up position with one hand on the dome and the other hand on the floor, arms extended and body straight.",
+   "Keeping your abs drawn in and your body straight, lower your chest towards the ball.",
+   "Pause for a moment, then return to the starting position and repeat."
+  ],
+  "es": [
+   "Coloca el Bosu con la cara plana hacia abajo en el suelo.",
+   "Colócate en posición de flexión con una mano sobre la cúpula y la otra en el suelo, con los brazos extendidos y el cuerpo recto.",
+   "Con el abdomen metido y el cuerpo recto, baja el pecho hacia la pelota.",
+   "Haz una breve pausa, vuelve a la posición inicial y repite."
+  ],
+  "fr": [
+   "Place le Bosu face plate contre le sol.",
+   "Mets-toi en position de pompe, une main sur le dôme et l'autre au sol, les bras tendus et le corps aligné.",
+   "Les abdominaux rentrés et le corps aligné, descends la poitrine vers le ballon.",
+   "Marque une courte pause, puis reviens à la position de départ et recommence."
+  ],
+  "de": [
+   "Lege den Bosu-Ball mit der flachen Seite nach unten auf den Boden.",
+   "Gehe in die Liegestütz-Position, eine Hand auf der Kuppel und die andere auf dem Boden, die Arme sind gestreckt und der Körper gerade.",
+   "Halte den Bauch angespannt und den Körper gerade und senke die Brust Richtung Ball.",
+   "Halte kurz inne, kehre dann in die Ausgangsposition zurück und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Appoggia il Bosu con il lato piatto verso il basso sul pavimento.",
+   "Mettiti in posizione di flessione con una mano sulla cupola e l'altra a terra, con le braccia distese e il corpo in linea.",
+   "Con l'addome contratto e il corpo in linea, abbassa il petto verso la palla.",
+   "Fai una breve pausa, poi torna alla posizione di partenza e ripeti."
+  ],
+  "pt": [
+   "Coloque o Bosu com o lado plano para baixo no chão.",
+   "Assuma a posição de flexão com uma mão sobre a cúpula e a outra no chão, com os braços estendidos e o corpo reto.",
+   "Com o abdômen contraído e o corpo reto, abaixe o peito em direção à bola.",
+   "Faça uma breve pausa, volte à posição inicial e repita."
+  ]
+ },
+ "description": {
+  "en": "Arrange the ball so that as you begin the exercise, one hand on the Bosu ball and the other on the floor. Place the ball flat side down on the floor. Kneel on the floor with your arms fully extended on the dome, and body straight. Keeping your abs drawn in and your body straight, lower your chest to the ball. Pause for a moment and then return to starting position. Repeat."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "obliques",
+   "abs",
+   "biceps",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "obliques": 0.4,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "external_oblique": 0.4,
+   "internal_oblique": 0.4,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "ball"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "one-arm push-up"
+ },
+ "similar": [
+  "everkinetic-315",
+  "everkinetic-337",
+  "wger-1112",
+  "wger-75",
+  "wger-73",
+  "wger-539",
+  "wger-538",
+  "wger-537"
+ ],
+ "alternatives": [
+  "wger-1551",
+  "wger-1554",
+  "wger-1983",
+  "everkinetic-340",
+  "wger-1982",
+  "everkinetic-312"
+ ],
+ "images": {
+  "width": 629,
+  "height": 580,
+  "thumb": "images/everkinetic-324/thumb.webp",
+  "card": "images/everkinetic-324/card.webp",
+  "start": "images/everkinetic-324/start.webp",
+  "end": "images/everkinetic-324/end.webp",
+  "between": [
+   "images/everkinetic-324/between-1.webp",
+   "images/everkinetic-324/between-2.webp",
+   "images/everkinetic-324/between-3.webp",
+   "images/everkinetic-324/between-4.webp",
+   "images/everkinetic-324/between-5.webp"
+  ],
+  "animation": "images/everkinetic-324/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "324",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

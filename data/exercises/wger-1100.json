@@ -1,0 +1,326 @@
+{
+ "id": "wger-1100",
+ "name": {
+  "en": "Wall balls",
+  "es": "Lanzamientos de balón medicinal a la pared",
+  "fr": "Wall balls",
+  "de": "Wall Balls",
+  "it": "Wall ball",
+  "pt": "Wall ball"
+ },
+ "steps": {
+  "en": [
+   "Stand facing a wall with your feet shoulder-width apart, holding a medicine ball at your chest.",
+   "Squat down.",
+   "Stand up and thrust the ball as high as possible against the wall.",
+   "Catch the ball and go straight into the next squat."
+  ],
+  "es": [
+   "Ponte de pie frente a una pared con los pies a la anchura de los hombros, sujetando un balón medicinal a la altura del pecho.",
+   "Baja en sentadilla.",
+   "Sube y lanza el balón lo más alto posible contra la pared.",
+   "Atrapa el balón y pasa directamente a la siguiente sentadilla."
+  ],
+  "fr": [
+   "Tiens-toi face à un mur, pieds écartés à la largeur des épaules, un médecine-ball à hauteur de poitrine.",
+   "Descends en squat.",
+   "Remonte et lance le ballon aussi haut que possible contre le mur.",
+   "Rattrape le ballon et enchaîne directement le squat suivant."
+  ],
+  "de": [
+   "Stelle dich schulterbreit vor eine Wand und halte einen Medizinball vor der Brust.",
+   "Gehe in die Kniebeuge.",
+   "Richte dich auf und wirf den Ball so hoch wie möglich gegen die Wand.",
+   "Fange den Ball auf und gehe direkt in die nächste Kniebeuge."
+  ],
+  "it": [
+   "Stai in piedi di fronte a un muro con i piedi alla larghezza delle spalle, tenendo una palla medica all'altezza del petto.",
+   "Scendi in squat.",
+   "Risali e lancia la palla il più in alto possibile contro il muro.",
+   "Prendi la palla e passa direttamente allo squat successivo."
+  ],
+  "pt": [
+   "Fique em pé de frente para uma parede com os pés na largura dos ombros, segurando uma bola medicinal na altura do peito.",
+   "Agache.",
+   "Levante-se e lance a bola o mais alto possível contra a parede.",
+   "Pegue a bola e passe direto para o próximo agachamento."
+  ]
+ },
+ "description": {
+  "en": "Get a medicine ball, shoulder width stance, squat, thrust the ball as high as possible against the wall and catch"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "shoulders",
+   "triceps",
+   "adductors",
+   "calves",
+   "chest",
+   "lower_back",
+   "abs",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.8,
+   "shoulders": 0.8,
+   "triceps": 0.6,
+   "adductors": 0.5,
+   "calves": 0.4,
+   "chest": 0.4,
+   "lower_back": 0.4,
+   "abs": 0.3,
+   "hamstrings": 0.3
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "delt_front": 0.8,
+   "glute_max": 0.8,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "adductor_magnus": 0.5,
+   "delt_side": 0.4,
+   "erector_spinae": 0.4,
+   "gastrocnemius": 0.4,
+   "rectus_femoris": 0.4,
+   "serratus_anterior": 0.4,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "biceps_femoris": 0.3,
+   "pec_upper": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "semimembranosus": 0.3,
+   "semitendinosus": 0.3,
+   "soleus": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "biceps",
+    "chest",
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "ball"
+ ],
+ "machine": null,
+ "region": [
+  "legs",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "wall ball"
+ },
+ "similar": [
+  "wger-1747",
+  "wger-988",
+  "wger-984",
+  "wger-2007",
+  "wger-1706",
+  "wger-1653",
+  "wger-1651"
+ ],
+ "alternatives": [
+  "wger-960",
+  "wger-1640",
+  "wger-1733",
+  "wger-1642",
+  "wger-999"
+ ],
+ "images": {
+  "width": 489,
+  "height": 611,
+  "thumb": "images/wger-1100/thumb.webp",
+  "card": "images/wger-1100/card.webp",
+  "start": "images/wger-1100/start.webp",
+  "end": "images/wger-1100/end.webp",
+  "animation": "images/wger-1100/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1100",
+  "uuid": "f20ab712-f953-4705-8710-9681392ddd07",
+  "url": "https://wger.de/en/exercise/1100/view/",
+  "author": "philip (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1100/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "philip (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1100/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "philip (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1100/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "id": "wger-916",
+ "name": {
+  "en": "Smith Press",
+  "es": "Prensa Smith",
+  "fr": "Développé à la Smith machine",
+  "de": "Schulterdrücken an der Smith-Maschine",
+  "it": "Press alla Smith machine",
+  "pt": "Desenvolvimento no Smith"
+ },
+ "steps": {
+  "en": [
+   "Sit on a bench with the backrest almost upright and the bar of the Smith machine in front of you at shoulder height.",
+   "Grip the bar slightly wider than your shoulders and unlock it.",
+   "Press the bar straight up until your arms are almost fully extended.",
+   "Lower it slowly back to shoulder height and repeat."
+  ],
+  "es": [
+   "Siéntate en un banco con el respaldo casi vertical y la barra de la máquina Smith delante de ti, a la altura de los hombros.",
+   "Agarra la barra algo más separada que los hombros y desbloquéala.",
+   "Empuja la barra en vertical hasta casi extender del todo los brazos.",
+   "Bájala despacio hasta la altura de los hombros y repite."
+  ],
+  "fr": [
+   "Assieds-toi sur un banc au dossier presque vertical, la barre de la Smith machine devant toi à hauteur d'épaules.",
+   "Saisis la barre un peu plus large que les épaules et déverrouille-la.",
+   "Pousse la barre à la verticale jusqu'à presque tendre complètement les bras.",
+   "Redescends-la lentement à hauteur d'épaules et recommence."
+  ],
+  "de": [
+   "Setz dich auf eine Bank mit fast senkrechter Rückenlehne, die Stange der Smith-Maschine befindet sich vor dir auf Schulterhöhe.",
+   "Greife die Stange etwas weiter als schulterbreit und entriegele sie.",
+   "Drücke die Stange senkrecht nach oben, bis die Arme fast ganz gestreckt sind.",
+   "Senke sie langsam zurück auf Schulterhöhe und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Siediti su una panca con lo schienale quasi verticale e il bilanciere della Smith machine davanti a te all'altezza delle spalle.",
+   "Impugna il bilanciere un po' più largo delle spalle e sbloccalo.",
+   "Spingi il bilanciere in verticale finché le braccia sono quasi completamente distese.",
+   "Abbassalo lentamente fino all'altezza delle spalle e ripeti."
+  ],
+  "pt": [
+   "Sente-se em um banco com o encosto quase vertical e a barra do Smith à sua frente, na altura dos ombros.",
+   "Segure a barra um pouco mais afastada do que a largura dos ombros e destrave-a.",
+   "Empurre a barra na vertical até os braços ficarem quase totalmente estendidos.",
+   "Abaixe-a devagar até a altura dos ombros e repita."
+  ]
+ },
+ "description": {
+  "en": "Sitting almost 90 degree angle, smith machine",
+  "es": "Sentado en un ángulo de casi 90 grados, máquina Smith"
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "traps"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "triceps": 0.7,
+   "chest": 0.6,
+   "traps": 0.5
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "pec_upper": 0.5,
+   "traps_upper": 0.5,
+   "triceps_long": 0.5,
+   "supraspinatus": 0.4,
+   "anconeus": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "smith_machine"
+ ],
+ "machine": null,
+ "region": [
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "seated overhead press"
+ },
+ "similar": [
+  "everkinetic-164",
+  "everkinetic-109",
+  "wger-567",
+  "wger-566",
+  "wger-1893",
+  "everkinetic-215",
+  "everkinetic-137",
+  "wger-915"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-916/thumb.webp",
+  "card": "images/wger-916/card.webp",
+  "start": "images/wger-916/start.webp",
+  "end": "images/wger-916/end.webp",
+  "between": [
+   "images/wger-916/between-1.webp",
+   "images/wger-916/between-2.webp",
+   "images/wger-916/between-3.webp",
+   "images/wger-916/between-4.webp",
+   "images/wger-916/between-5.webp"
+  ],
+  "animation": "images/wger-916/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "916",
+  "uuid": "cbf4cf16-f188-4a60-a223-aa50b163f4b7",
+  "url": "https://wger.de/en/exercise/916/view/",
+  "author": "novadani (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/916/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/916/view/"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/916/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "novadani (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/916/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

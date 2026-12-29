@@ -1,0 +1,406 @@
+{
+ "id": "wger-203",
+ "name": {
+  "en": "Dumbbell Goblet Squat",
+  "es": "Sentadilla con disco",
+  "fr": "Squat goblet avec haltère",
+  "de": "Goblet Squat mit Kurzhantel",
+  "it": "Goblet squat con manubrio",
+  "pt": "Agachamento goblet com halter"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, holding a dumbbell vertically against your chest with both hands.",
+   "Keeping your chest up and core engaged, lower your body down into a squat position by pushing your hips back and bending your knees.",
+   "Continue lowering until your thighs are parallel to the ground, or as low as you can comfortably go.",
+   "Pause for a moment at the bottom, then push through your heels to return to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Ponte de pie con los pies separados a la altura de los hombros, sosteniendo una mancuerna verticalmente contra el pecho con ambas manos.",
+   "Manteniendo el pecho erguido y el core activado, baja el cuerpo a una posición de sentadilla empujando las caderas hacia atrás y flexionando las rodillas.",
+   "Continúa bajando hasta que los muslos queden paralelos al suelo, o tan abajo como puedas hacerlo cómodamente.",
+   "Haz una pausa por un momento en la parte inferior, luego empuja con los talones para regresar a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Tiens-toi debout, les pieds écartés à la largeur des épaules, en tenant un haltère verticalement contre ta poitrine à deux mains.",
+   "En gardant la poitrine relevée et la sangle abdominale gainée, abaisse ton corps en position de squat en poussant tes hanches vers l'arrière et en fléchissant tes genoux.",
+   "Continue à descendre jusqu'à ce que tes cuisses soient parallèles au sol, ou aussi bas que tu peux confortablement aller.",
+   "Marque une pause en bas, puis pousse sur tes talons pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stell dich schulterbreit hin und halte eine Kurzhantel senkrecht mit beiden Händen vor der Brust.",
+   "Halte die Brust oben und die Körpermitte angespannt und gehe in die Kniebeuge, indem du die Hüfte nach hinten schiebst und die Knie beugst.",
+   "Gehe weiter nach unten, bis die Oberschenkel parallel zum Boden sind, oder so tief, wie es angenehm möglich ist.",
+   "Halte unten kurz inne und drücke dich dann über die Fersen zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Stai con i piedi a larghezza delle spalle, tenendo un manubrio verticalmente contro il petto con entrambe le mani.",
+   "Mantenendo il petto sollevato e il core attivo, abbassa il corpo in posizione squat spingendo indietro i fianchi e piegando le ginocchia.",
+   "Continua ad abbassare finché le cosce non sono parallele al suolo, o il più in basso che puoi comodamente.",
+   "Fermati un attimo in fondo, poi spingi attraverso i talloni per tornare alla posizione di partenza.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, segurando um halter na vertical junto ao peito com as duas mãos.",
+   "Mantendo o peito erguido e o abdômen firme, desça em um agachamento levando o quadril para trás e flexionando os joelhos.",
+   "Continue descendo até as coxas ficarem paralelas ao chão ou até onde conseguir com conforto.",
+   "Faça uma breve pausa embaixo e depois empurre pelos calcanhares para voltar à posição inicial.",
+   "Repita o número de repetições desejado."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े हो जाएं, दोनों हाथों से डंबल को अपनी छाती पर सीधा पकड़ लें।",
+   "अपनी छाती को ऊपर और कोर को व्यस्त रखते हुए, अपने कूल्हों को पीछे धकेलते हुए और अपने घुटनों को मोड़ते हुए अपने शरीर को स्क्वाट स्थिति में नीचे लाएँ।",
+   "तब तक नीचे उतरना जारी रखें जब तक कि आपकी जांघें ज़मीन के समानांतर न हो जाएं, या उतना नीचे न आ जाएं जितना आप आराम से जा सकें।",
+   "नीचे एक पल के लिए रुकें, फिर प्रारंभिक स्थिति में लौटने के लिए अपनी एड़ियों से धक्का दें।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "어깨너비로 발을 벌리고 서서 덤벨을 양손으로 수직으로 잡아 가슴에 안깁니다.",
+   "가슴을 위로 유지하고 코어를 조이면서 엉덩이를 뒤로 밀고 무릎을 굽혀 몸을 스쿼트 자세로 내립니다.",
+   "허벅지가 지면과 평행해질 때까지 또는 편안한 범위까지 계속 내립니다.",
+   "바닥에서 잠깐 멈춘 후 발꿈치를 밀어 시작 위치로 돌아옵니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Stań w rozkroku na szerokość barków, trzymając hantlę pionowo przy klatce piersiowej obiema rękami.",
+   "Trzymając uniesioną klatkę piersiową i napięty brzuch, opuść ciało do przysiadu, cofając biodra i uginając kolana.",
+   "Kontynuuj opuszczanie, aż uda będą równoległe do podłogi, lub tak nisko, jak pozwala Ci komfort.",
+   "Zatrzymaj się na chwilę w najniższym punkcie, a następnie odepchnij się piętami, aby wrócić do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Встаньте, ноги на ширине плеч, удерживая гантель вертикально у груди обеими руками.",
+   "Удерживая грудь поднятой и напряженным корпус, опустите тело в присед, отведя бедра назад и согнув колени.",
+   "Продолжайте опускаться до тех пор, пока ваши бедра не станут параллельны земле или настолько низко, насколько вам будет удобно.",
+   "Задержитесь на мгновение внизу, затем оттолкнитесь пятками, чтобы вернуться в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınızı omuz genişliğinde açın ve iki elinizle dambılı göğsünüze dik olarak tutun.",
+   "Göğsünüzü yukarıda ve göbek bölgenizi meşgul tutarak, kalçalarınızı geriye doğru iterek ve dizlerinizi bükerek vücudunuzu çömelme pozisyonuna indirin.",
+   "Uyluklarınız yere paralel veya rahatça gidebileceğiniz kadar alçalana kadar alçaltmaya devam edin.",
+   "Altta bir an duraklayın, ardından başlangıç pozisyonuna dönmek için topuklarınızı itin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "双脚分开与肩同宽站立，双手握住哑铃垂直放在胸前。",
+   "保持胸部挺直，核心收紧，通过向后推臀部并弯曲膝盖，将身体降低至蹲姿。",
+   "继续降低，直到大腿与地面平行，或者尽可能低。",
+   "在底部停顿片刻，然后推动脚后跟回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Grasp dumbbell with both hands at the sides of the upper plates. Hold dumbbell in front of chest, close to torso. Place feet about shoulderwide apart, keep knees slightly bent.\nSquat down until thighs are parallel to floor. Keep back straight, bend and move hips backward to keep knees above feet. Return, keep knees slightly flexed. Repeat.\nKeep bodyweight on heels and look ahead or slightly above to keep back straight.",
+  "es": "Tipos de sentadillas con disco\nGoblet Squat:\nEs la sentadilla con disco más común, donde el disco se sostiene a la altura del pecho, ayudando a mantener una buena postura y mejorando la estabilidad del tobillo.\nOverhead Plate Squat:\nEn esta variación, el disco se mantiene por encima de la cabeza durante todo el movimiento de la sentadilla, lo que aumenta la demanda de movilidad y estabilidad del hombro.",
+  "fr": "Saisissez l'haltère des deux mains, au niveau des bords des disques supérieurs. Tenez l'haltère devant la poitrine, près du torse. Placez les pieds à environ la largeur des épaules, en gardant les genoux légèrement fléchis.\nDescendez en squat jusqu'à ce que les cuisses soient parallèles au sol. Gardez le dos droit, fléchissez et reculez les hanches pour que les genoux restent au-dessus des pieds. Remontez en gardant les genoux légèrement fléchis. Répétez.\nGardez le poids du corps sur les talons et regardez devant vous ou légèrement vers le haut afin de garder le dos droit.",
+  "de": "Greife die Kurzhantel mit beiden Händen an den Seiten der oberen Gewichtsscheiben. Halte die Kurzhantel vor der Brust, nah am Oberkörper. Stelle die Füße etwa schulterbreit auseinander und halte die Knie leicht gebeugt.\nGehe in die Hocke, bis die Oberschenkel parallel zum Boden sind. Halte den Rücken gerade, beuge dich und schiebe die Hüfte nach hinten, damit die Knie über den Füßen bleiben. Komme wieder hoch und halte die Knie leicht gebeugt. Wiederhole die Bewegung.\nVerlagere dein Körpergewicht auf die Fersen und blicke geradeaus oder leicht nach oben, um den Rücken gerade zu halten."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "abs",
+   "biceps",
+   "calves",
+   "obliques",
+   "shoulders",
+   "hamstrings",
+   "traps"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.6,
+   "lower_back": 0.5,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "calves": 0.3,
+   "obliques": 0.3,
+   "shoulders": 0.3,
+   "hamstrings": 0.2,
+   "traps": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "adductor_magnus": 0.6,
+   "erector_spinae": 0.5,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "biceps_brachii": 0.3,
+   "brachialis": 0.3,
+   "delt_front": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "soleus": 0.3,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "goblet squat"
+ },
+ "similar": [
+  "wger-206",
+  "wger-375",
+  "wger-369",
+  "wger-320"
+ ],
+ "alternatives": [
+  "wger-1976",
+  "wger-1858",
+  "wger-1857",
+  "wger-1830",
+  "wger-1951",
+  "everkinetic-907"
+ ],
+ "images": {
+  "width": 490,
+  "height": 613,
+  "thumb": "images/wger-203/thumb.webp",
+  "card": "images/wger-203/card.webp",
+  "start": "images/wger-203/start.webp",
+  "end": "images/wger-203/end.webp",
+  "between": [
+   "images/wger-203/between-1.webp",
+   "images/wger-203/between-2.webp",
+   "images/wger-203/between-3.webp",
+   "images/wger-203/between-4.webp",
+   "images/wger-203/between-5.webp"
+  ],
+  "animation": "images/wger-203/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "203",
+  "uuid": "b7c6a444-90ea-4f5b-9fea-748311606eaa",
+  "url": "https://wger.de/en/exercise/203/view/",
+  "author": "ataraxie67 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "ataraxie67 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/203/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "id": "wger-1392",
+ "name": {
+  "en": "Good Morning",
+  "es": "Good Morning",
+  "fr": "Good morning",
+  "de": "Good Morning",
+  "it": "Good morning",
+  "pt": "Bom dia"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet more than shoulder-width apart and place your hands on your hips.",
+   "Hinge at your hips and lower your upper body toward the ground, keeping your back straight.",
+   "Come back up to standing and repeat."
+  ],
+  "es": [
+   "Ponte de pie con los pies más separados que la anchura de los hombros y coloca las manos en las caderas.",
+   "Haz una bisagra de cadera y baja el torso hacia el suelo, manteniendo la espalda recta.",
+   "Vuelve a ponerte de pie y repite."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds plus écartés que la largeur des épaules, les mains sur les hanches.",
+   "Fais une charnière au niveau des hanches et descends le buste vers le sol en gardant le dos plat.",
+   "Redresse-toi et recommence."
+  ],
+  "de": [
+   "Stelle dich mit mehr als schulterbreitem Stand hin und lege die Hände auf die Hüften.",
+   "Klappe aus der Hüfte nach vorn und senke den Oberkörper in Richtung Boden, mit geradem Rücken.",
+   "Richte dich wieder auf und wiederhole."
+  ],
+  "it": [
+   "Stai in piedi con i piedi più larghi delle spalle e metti le mani sui fianchi.",
+   "Fai una cerniera sulle anche e abbassa il busto verso il pavimento, mantenendo la schiena dritta.",
+   "Torna in piedi e ripeti."
+  ],
+  "pt": [
+   "Fique em pé com os pés mais afastados que a largura dos ombros e coloque as mãos na cintura.",
+   "Faça a dobradiça de quadril e abaixe o tronco em direção ao chão, mantendo as costas retas.",
+   "Volte a ficar em pé e repita."
+  ]
+ },
+ "description": {
+  "en": "Stand with your feet more than shoulder-width apart (wider stance) and place your hands on your hips. Hinge at your hips and lower your upper body towards the ground while keeping your back straight then come back up.",
+  "es": "Ponte de pie con los pies separados más que el ancho de los hombros (postura ancha) y coloca las manos en las caderas. Flexiona desde las caderas y baja el torso hacia el suelo manteniendo la espalda recta, luego vuelve a subir.",
+  "fr": "Tenez-vous debout, les pieds écartés au-delà de la largeur des épaules (position large), et placez vos mains sur vos hanches. Fléchissez au niveau des hanches et abaissez le haut du corps vers le sol en gardant le dos droit, puis redressez-vous.",
+  "de": "Stelle dich mit den Füßen mehr als schulterbreit auseinander hin (breiter Stand) und lege deine Hände auf die Hüften. Beuge dich aus der Hüfte und senke deinen Oberkörper in Richtung Boden, während du den Rücken gerade hältst, und richte dich anschließend wieder auf."
+ },
+ "aliases": {
+  "en": [
+   "Hip Hinge"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Keep your back straight throughout the movement"
+  ]
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "glutes",
+   "adductors",
+   "abs",
+   "traps"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "lower_back": 0.9,
+   "glutes": 0.8,
+   "adductors": 0.7,
+   "abs": 0.2,
+   "traps": 0.2
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "erector_spinae": 0.9,
+   "glute_max": 0.8,
+   "adductor_magnus": 0.7,
+   "transversospinales": 0.6,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "traps_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "good morning"
+ },
+ "similar": [
+  "wger-367"
+ ],
+ "alternatives": [
+  "everkinetic-892",
+  "everkinetic-477",
+  "everkinetic-474",
+  "everkinetic-468"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-1392/thumb.webp",
+  "card": "images/wger-1392/card.webp",
+  "start": "images/wger-1392/start.webp",
+  "end": "images/wger-1392/end.webp",
+  "between": [
+   "images/wger-1392/between-1.webp",
+   "images/wger-1392/between-2.webp",
+   "images/wger-1392/between-3.webp",
+   "images/wger-1392/between-4.webp",
+   "images/wger-1392/between-5.webp"
+  ],
+  "animation": "images/wger-1392/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1392",
+  "uuid": "77a56810-d050-4083-9501-d648f773376a",
+  "url": "https://wger.de/en/exercise/1392/view/",
+  "author": "captive0592 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "captive0592 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1392/view/"
+    }
+   }
+  },
+  "aliases": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "captive0592 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1392/view/"
+   }
+  }
+ }
+}

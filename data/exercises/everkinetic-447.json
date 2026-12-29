@@ -1,0 +1,307 @@
+{
+ "id": "everkinetic-447",
+ "name": {
+  "en": "Bridging",
+  "es": "Puente",
+  "fr": "Pont",
+  "de": "Brücke",
+  "it": "Ponte",
+  "pt": "Ponte"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back with your knees bent and your feet flat on the floor.",
+   "Draw your abs in and keep your glutes tight.",
+   "Lift your hips off the floor.",
+   "Lower back down with control."
+  ],
+  "es": [
+   "Túmbate boca arriba con las rodillas flexionadas y los pies planos en el suelo.",
+   "Mete el abdomen y mantén los glúteos apretados.",
+   "Levanta las caderas del suelo.",
+   "Baja de nuevo con control."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos, les genoux fléchis et les pieds à plat au sol.",
+   "Rentre les abdominaux et garde les fessiers contractés.",
+   "Décolle les hanches du sol.",
+   "Redescends avec contrôle."
+  ],
+  "de": [
+   "Lege dich auf den Rücken, die Knie sind gebeugt und die Füße stehen flach auf dem Boden.",
+   "Spanne den Bauch an und halte das Gesäß fest angespannt.",
+   "Hebe die Hüfte vom Boden ab.",
+   "Senke dich kontrolliert wieder ab."
+  ],
+  "it": [
+   "Sdraiati sulla schiena con le ginocchia piegate e i piedi appoggiati a terra.",
+   "Porta gli addominali in dentro e tieni i glutei contratti.",
+   "Solleva i fianchi da terra.",
+   "Abbassati di nuovo con controllo."
+  ],
+  "pt": [
+   "Deite-se de costas com os joelhos dobrados e os pés apoiados no chão.",
+   "Contraia o abdômen e mantenha os glúteos firmes.",
+   "Levante o quadril do chão.",
+   "Volte a descer com controle."
+  ]
+ },
+ "description": {
+  "en": "Lie on your back with your knees bent and your feet flat on the floor. Lift up hips and bum off the floor as you draw your abs in and keep your gluts tight."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings",
+   "lower_back",
+   "quads",
+   "abs"
+  ],
+  "groups": {
+   "glutes": 1,
+   "adductors": 0.5,
+   "hamstrings": 0.5,
+   "lower_back": 0.4,
+   "quads": 0.3,
+   "abs": 0.2
+  },
+  "shares": {
+   "glute_max": 1,
+   "adductor_magnus": 0.5,
+   "biceps_femoris": 0.5,
+   "glute_med": 0.5,
+   "erector_spinae": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "glute_min": 0.3,
+   "transversospinales": 0.3,
+   "vastus_intermedius": 0.3,
+   "vastus_lateralis": 0.3,
+   "vastus_medialis": 0.3,
+   "rectus_femoris": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "abs"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "glute bridge"
+ },
+ "similar": [
+  "everkinetic-450",
+  "wger-1859",
+  "wger-990",
+  "wger-1452"
+ ],
+ "alternatives": [
+  "everkinetic-453",
+  "wger-257",
+  "wger-1641",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "images": {
+  "width": 618,
+  "height": 412,
+  "thumb": "images/everkinetic-447/thumb.webp",
+  "card": "images/everkinetic-447/card.webp",
+  "start": "images/everkinetic-447/start.webp",
+  "end": "images/everkinetic-447/end.webp",
+  "between": [
+   "images/everkinetic-447/between-1.webp",
+   "images/everkinetic-447/between-2.webp",
+   "images/everkinetic-447/between-3.webp",
+   "images/everkinetic-447/between-4.webp",
+   "images/everkinetic-447/between-5.webp"
+  ],
+  "animation": "images/everkinetic-447/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "447",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "everkinetic",
+     "author": "Everkinetic (Greg Priday)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/everkinetic/data"
+    }
+   }
+  }
+ }
+}

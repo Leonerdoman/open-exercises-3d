@@ -1,0 +1,324 @@
+{
+ "id": "wger-1141",
+ "name": {
+  "en": "Arabesque",
+  "es": "Arabesco",
+  "fr": "Arabesque",
+  "de": "Arabeske",
+  "it": "Arabesque",
+  "pt": "Arabesque"
+ },
+ "steps": {
+  "en": [
+   "Take all your weight onto one leg and keep that position, keeping your hips and pelvis level the whole time.",
+   "With your back in a neutral position, tilt forward while kicking your other leg back and up.",
+   "Slowly use your glutes to bring yourself back up to neutral.",
+   "Finish your reps, then switch legs."
+  ],
+  "es": [
+   "Carga todo el peso sobre una pierna y mantén esa posición, con las caderas y la pelvis niveladas todo el tiempo.",
+   "Con la espalda en posición neutra, inclínate hacia delante mientras lanzas la otra pierna hacia atrás y arriba.",
+   "Usa despacio los glúteos para volver a la posición neutra.",
+   "Termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Reporte tout ton poids sur une jambe et garde cette position, les hanches et le bassin à niveau tout du long.",
+   "Le dos en position neutre, penche-toi vers l'avant en envoyant l'autre jambe vers l'arrière et le haut.",
+   "Utilise lentement les fessiers pour revenir à la position neutre.",
+   "Termine tes répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Verlagere dein ganzes Gewicht auf ein Bein und halte diese Position, Hüfte und Becken dabei die ganze Zeit waagerecht.",
+   "Neige dich mit neutralem Rücken nach vorn und schwinge dabei das andere Bein nach hinten oben.",
+   "Richte dich langsam mit dem Gesäß wieder in die neutrale Position auf.",
+   "Beende deine Wiederholungen und wechsle dann das Bein."
+  ],
+  "it": [
+   "Porta tutto il peso su una gamba e mantieni quella posizione, con fianchi e bacino in piano per tutto il tempo.",
+   "Con la schiena in posizione neutra, inclinati in avanti mentre porti l'altra gamba indietro e in alto.",
+   "Usa lentamente i glutei per tornare alla posizione neutra.",
+   "Completa le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Transfira todo o peso para uma perna e mantenha essa posição, com o quadril e a pelve nivelados o tempo todo.",
+   "Com as costas em posição neutra, incline-se para a frente enquanto leva a outra perna para trás e para cima.",
+   "Use devagar os glúteos para voltar à posição neutra.",
+   "Termine as repetições e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Take all your weight onto one leg and you're going to maintain that position, keeping your hips and pelvis level the whole time. With your back in a neutral position you want to tilt yourself forward kicking your leg back up and then slowly with your glutes bring yourself back up to neutral.",
+  "es": "Lleva todo tu peso sobre una pierna y mantén esa posición, conservando la cadera y la pelvis niveladas durante todo el ejercicio. Con la espalda en posición neutra, inclínate hacia delante mientras llevas la otra pierna hacia atrás y arriba. Después, con la fuerza de los glúteos, vuelve lentamente a la posición neutra.",
+  "fr": "Reportez tout votre poids sur une seule jambe et maintenez cette position, en gardant les hanches et le bassin à niveau pendant toute la durée du mouvement. Le dos en position neutre, penchez-vous vers l'avant en projetant votre jambe vers l'arrière, puis revenez lentement à la position neutre en contractant vos fessiers.",
+  "de": "Verlagere dein gesamtes Gewicht auf ein Bein und halte diese Position, wobei Hüfte und Becken die ganze Zeit über waagerecht bleiben. Halte deinen Rücken in einer neutralen Position und neige dich nach vorne, während du das andere Bein nach hinten oben streckst. Anschließend richtest du dich langsam mit der Kraft deiner Gesäßmuskulatur wieder in die neutrale Ausgangsposition auf."
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back",
+   "adductors",
+   "calves"
+  ],
+  "groups": {
+   "glutes": 1,
+   "hamstrings": 0.7,
+   "lower_back": 0.6,
+   "adductors": 0.4,
+   "calves": 0.3
+  },
+  "shares": {
+   "glute_max": 1,
+   "biceps_femoris": 0.7,
+   "semimembranosus": 0.7,
+   "semitendinosus": 0.7,
+   "erector_spinae": 0.6,
+   "glute_med": 0.6,
+   "adductor_magnus": 0.4,
+   "transversospinales": 0.4,
+   "fibularis": 0.3,
+   "foot": 0.3,
+   "hip_rotators": 0.3,
+   "soleus": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "arabesque"
+ },
+ "similar": [
+  "wger-364",
+  "wger-990",
+  "wger-456",
+  "wger-1452",
+  "wger-1387"
+ ],
+ "alternatives": [
+  "wger-1736",
+  "wger-1652",
+  "wger-1616",
+  "wger-507",
+  "wger-1088"
+ ],
+ "images": {
+  "width": 602,
+  "height": 613,
+  "thumb": "images/wger-1141/thumb.webp",
+  "card": "images/wger-1141/card.webp",
+  "start": "images/wger-1141/start.webp",
+  "end": "images/wger-1141/end.webp",
+  "between": [
+   "images/wger-1141/between-1.webp",
+   "images/wger-1141/between-2.webp",
+   "images/wger-1141/between-3.webp",
+   "images/wger-1141/between-4.webp",
+   "images/wger-1141/between-5.webp"
+  ],
+  "animation": "images/wger-1141/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1141",
+  "uuid": "7dd7a735-c1fe-4ca0-a6e8-e825d897b065",
+  "url": "https://wger.de/en/exercise/1141/view/",
+  "author": "cleen (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1141/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1141/view/"
+    }
+   }
+  }
+ }
+}

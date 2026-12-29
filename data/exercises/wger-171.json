@@ -1,0 +1,311 @@
+{
+ "id": "wger-171",
+ "name": {
+  "en": "Incline Crunches",
+  "es": "Abdominales en Banco Inclinado",
+  "fr": "Crunchs sur banc incliné",
+  "de": "Crunches an Schrägbank",
+  "it": "Addominali su panca inclinata",
+  "pt": "Abdominal no banco inclinado"
+ },
+ "steps": {
+  "en": [
+   "Lie on your back on an inclined bench, with your feet at one end of the bench.",
+   "Ask a partner, or use something like a barbell, to keep your feet fixed, and place your hands behind your head.",
+   "Move your upper body up, rolling up your back, until your head or elbows touch your knees.",
+   "Lower back down with control and repeat."
+  ],
+  "es": [
+   "Túmbate boca arriba en un banco inclinado, con los pies en uno de los extremos del banco.",
+   "Pide a un compañero que te sujete los pies, o usa algo como una barra, para mantenerlos fijos, y coloca las manos detrás de la cabeza.",
+   "Sube el tronco, enrollando la espalda, hasta que la cabeza o los codos toquen las rodillas.",
+   "Baja de nuevo con control y repite."
+  ],
+  "fr": [
+   "Allonge-toi sur le dos sur un banc incliné, les pieds à une extrémité du banc.",
+   "Demande à un partenaire, ou utilise quelque chose comme une barre, pour maintenir tes pieds en place, et place les mains derrière la tête.",
+   "Monte le buste en enroulant le dos jusqu'à ce que la tête ou les coudes touchent les genoux.",
+   "Redescends de façon contrôlée et recommence."
+  ],
+  "de": [
+   "Lege dich rücklings auf eine schräge Bank, die Füße an einem Ende der Bank.",
+   "Bitte einen Partner, deine Füße festzuhalten, oder nutze etwas wie eine Langhantel, um sie zu fixieren, und lege die Hände hinter den Kopf.",
+   "Hebe den Oberkörper an, indem du den Rücken einrollst, bis Kopf oder Ellbogen die Knie berühren.",
+   "Senke dich kontrolliert wieder ab und wiederhole."
+  ],
+  "it": [
+   "Sdraiati supino su una panca inclinata, con i piedi a un'estremità della panca.",
+   "Chiedi a un compagno, oppure usa qualcosa come un bilanciere, per tenere fermi i piedi, e metti le mani dietro la testa.",
+   "Porta il busto in alto arrotolando la schiena, finché la testa o i gomiti toccano le ginocchia.",
+   "Scendi con controllo e ripeti."
+  ],
+  "pt": [
+   "Deite-se de costas em um banco inclinado, com os pés em uma das pontas do banco.",
+   "Peça a um parceiro, ou use algo como uma barra, para manter os pés fixos, e coloque as mãos atrás da cabeça.",
+   "Suba o tronco, enrolando a coluna, até a cabeça ou os cotovelos tocarem os joelhos.",
+   "Desça com controle e repita."
+  ]
+ },
+ "description": {
+  "en": "Lay down on your back on a inclined bench, feet are on one end of the bench. Ask a partner or use some other help (barbell, etc.) to keep them fixed, your hands are behind your head. From this position move your upper body up till your head or elbows touch your knees. Do this movement by rolling up your back.",
+  "es": "Este ejercicio aumenta la intensidad del trabajo abdominal y de los flexores de cadera gracias al ángulo del banco.\nInstrucciones:\nAcuéstate en un banco inclinado, asegurando firmemente tus pies en los soportes de la parte superior. Coloca las manos a los lados de la cabeza (sin jalar el cuello) o cruzadas sobre el pecho.\nContrae el abdomen y levanta tu torso \"enrollando\" la espalda, hasta que tus codos se acerquen a las rodillas. Baja de forma lenta y controlada a la posición inicial, sin dejarte caer.\n(Nota: Para un crunch inclinado, solo se levantan los hombros y la parte alta de la espalda del banco, es un movimiento mucho más corto).",
+  "fr": "Allongez-vous sur le dos sur un banc incliné, les pieds à une extrémité du banc. Demandez à un partenaire ou utilisez un autre moyen (une barre, etc.) pour les maintenir en place, vos mains derrière la tête. À partir de cette position, relevez le haut du corps jusqu'à ce que votre tête ou vos coudes touchent vos genoux. Effectuez ce mouvement en enroulant le dos.",
+  "de": "Der Ablauf der Übung ist im Prinzip wie bei den normalen Crunches, nur legst du dich auf eine Schrägbank oder eine andere geeignete Fläche. Stelle sicher, dass du nicht rutschen kannst indem du die Beine über den Rand anwikelst oder sonstwo festhalten kannst. Halte die Hände hinter dem Nacken verschränkt. Aus dieser Position führe den Oberkörper so weit nach oben, bis Kopf oder Ellenbogen die Knie berühren.\nEs ist wichtig, dass dieser Vorgang mit einer rollenden Bewegung durchgeführt wird: die Wirbelsäule sollte sich Wirbel für Wirbel von der Matte lösen. Ein Hohlkreuz ist stets zu vermeiden.",
+  "it": "Sdraiarsi sulla schiena su una panca inclinata, i piedi sono su un'estremità della panca. Chiedete a un compagno o utilizzate un altro aiuto (bilanciere, ecc.) per tenerli fissi, le mani sono dietro la testa. Da questa posizione, muovete il busto verso l'alto finché la testa o i gomiti non toccano le ginocchia. Eseguire questo movimento arrotolando la schiena."
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "groups": {
+   "abs": 1,
+   "obliques": 0.6
+  },
+  "shares": {
+   "rectus_upper": 1,
+   "rectus_lower": 0.9,
+   "internal_oblique": 0.6,
+   "external_oblique": 0.4,
+   "transversus_abdominis": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "crunch"
+ },
+ "similar": [
+  "wger-1889",
+  "wger-427",
+  "wger-976",
+  "wger-1377",
+  "wger-167"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 547,
+  "height": 611,
+  "thumb": "images/wger-171/thumb.webp",
+  "card": "images/wger-171/card.webp",
+  "start": "images/wger-171/start.webp",
+  "end": "images/wger-171/end.webp",
+  "between": [
+   "images/wger-171/between-1.webp",
+   "images/wger-171/between-2.webp",
+   "images/wger-171/between-3.webp",
+   "images/wger-171/between-4.webp",
+   "images/wger-171/between-5.webp"
+  ],
+  "animation": "images/wger-171/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "171",
+  "uuid": "7de7b8a8-313d-465f-bb22-8527ae45110a",
+  "url": "https://wger.de/en/exercise/171/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/171/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/171/view/"
+    }
+   }
+  }
+ }
+}

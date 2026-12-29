@@ -1,0 +1,302 @@
+{
+ "id": "wger-1581",
+ "name": {
+  "en": "Trap press",
+  "es": "Press de trapecio",
+  "fr": "Développé trapèzes",
+  "de": "Trapez-Press",
+  "it": "Press per i trapezi",
+  "pt": "Press de trapézio"
+ },
+ "steps": {
+  "en": [
+   "Lie flat on your back holding a weight with your arm pointing straight up and your elbow fully extended.",
+   "Using only your shoulder, raise the weight as high as is comfortable.",
+   "Lower it back to rest."
+  ],
+  "es": [
+   "Túmbate boca arriba y sujeta un peso con el brazo apuntando hacia arriba y el codo totalmente extendido.",
+   "Usando solo el hombro, sube el peso todo lo que te resulte cómodo.",
+   "Bájalo de nuevo hasta descansar."
+  ],
+  "fr": [
+   "Allonge-toi à plat sur le dos en tenant une charge, le bras pointé vers le haut et le coude complètement tendu.",
+   "En utilisant uniquement l'épaule, monte la charge aussi haut que c'est confortable.",
+   "Redescends-la au repos."
+  ],
+  "de": [
+   "Lege dich flach auf den Rücken und halte ein Gewicht, der Arm zeigt senkrecht nach oben und der Ellbogen ist vollständig gestreckt.",
+   "Hebe das Gewicht nur mit der Schulter so hoch, wie es angenehm ist.",
+   "Senke es zurück in die Ruheposition."
+  ],
+  "it": [
+   "Sdraiati supino tenendo un peso, con il braccio puntato verso l'alto e il gomito completamente esteso.",
+   "Usando solo la spalla, solleva il peso fin dove è comodo.",
+   "Riportalo giù a riposo."
+  ],
+  "pt": [
+   "Deite-se de costas segurando um peso, com o braço apontando para cima e o cotovelo totalmente estendido.",
+   "Usando apenas o ombro, levante o peso o mais alto que for confortável.",
+   "Baixe-o de volta ao repouso."
+  ]
+ },
+ "description": {
+  "en": "Laying flat with arm pointing straight upwards, elbow fully extended, use only your shoulder to raise the weight as high as comfortable and back to rest.",
+  "es": "Tumbado boca arriba con el brazo apuntando recto hacia arriba y el codo completamente extendido, usa únicamente el hombro para levantar el peso tan alto como te resulte cómodo y bájalo de nuevo hasta la posición de reposo.",
+  "fr": "Allongé à plat, le bras pointé droit vers le haut et le coude complètement tendu, utilisez uniquement l'épaule pour soulever le poids aussi haut que possible sans inconfort, puis revenez à la position de repos.",
+  "de": "Lege dich flach hin, der Arm zeigt gerade nach oben und der Ellbogen ist vollständig gestreckt. Hebe das Gewicht nur mit der Schulter so weit wie angenehm möglich an und senke es wieder ab."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.3
+  },
+  "shares": {
+   "serratus_anterior": 1,
+   "pec_minor": 0.5,
+   "delt_front": 0.3,
+   "pec_abdominal": 0.2,
+   "pec_lower": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "barbell",
+  "dumbbell",
+  "bench"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "protraction"
+ },
+ "similar": [
+  "wger-1582",
+  "wger-79",
+  "wger-478",
+  "wger-301"
+ ],
+ "alternatives": [
+  "wger-570",
+  "wger-1519"
+ ],
+ "images": {
+  "width": 620,
+  "height": 563,
+  "thumb": "images/wger-1581/thumb.webp",
+  "card": "images/wger-1581/card.webp",
+  "start": "images/wger-1581/start.webp",
+  "end": "images/wger-1581/end.webp",
+  "between": [
+   "images/wger-1581/between-1.webp",
+   "images/wger-1581/between-2.webp",
+   "images/wger-1581/between-3.webp",
+   "images/wger-1581/between-4.webp",
+   "images/wger-1581/between-5.webp"
+  ],
+  "animation": "images/wger-1581/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1581",
+  "uuid": "41b9f5a5-73de-414d-b08a-54025eccedc6",
+  "url": "https://wger.de/en/exercise/1581/view/",
+  "author": "CptnFatbeard (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "CptnFatbeard (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1581/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "CptnFatbeard (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1581/view/"
+    }
+   }
+  }
+ }
+}

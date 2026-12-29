@@ -1,0 +1,334 @@
+{
+ "id": "wger-1902",
+ "name": {
+  "en": "Weighted push-ups",
+  "es": "Flexiones con peso",
+  "fr": "Pompes lestées",
+  "de": "Liegestütze mit Zusatzgewicht",
+  "it": "Flessioni con sovraccarico",
+  "pt": "Flexão com peso"
+ },
+ "steps": {
+  "en": [
+   "Start in a standard plank position with a weight plate balanced securely on your upper back.",
+   "Keep a straight line from your head to your heels and brace your core so your back does not sag.",
+   "Lower your body until your chest nearly touches the floor, keeping your elbows at about 45 degrees to your body.",
+   "Press through your palms to return to the starting position, fully extending your arms."
+  ],
+  "es": [
+   "Colócate en posición de plancha estándar con un disco de peso apoyado con seguridad en la parte alta de la espalda.",
+   "Mantén una línea recta de la cabeza a los talones y activa el abdomen para que la espalda no se hunda.",
+   "Baja el cuerpo hasta que el pecho casi toque el suelo, con los codos a unos 45 grados del cuerpo.",
+   "Empuja con las palmas para volver a la posición inicial, extendiendo del todo los brazos."
+  ],
+  "fr": [
+   "Mets-toi en position de gainage standard avec un disque de poids posé de façon stable sur le haut du dos.",
+   "Garde une ligne alignée de la tête aux talons et gaine les abdominaux pour que le dos ne se creuse pas.",
+   "Descends le corps jusqu'à ce que la poitrine frôle presque le sol, les coudes à environ 45 degrés du corps.",
+   "Pousse sur les paumes pour revenir à la position de départ en tendant complètement les bras."
+  ],
+  "de": [
+   "Gehe in die normale Plank-Position und lege dir eine Hantelscheibe sicher auf den oberen Rücken.",
+   "Halte eine gerade Linie vom Kopf bis zu den Fersen und spanne die Körpermitte an, damit der Rücken nicht durchhängt.",
+   "Senke den Körper, bis die Brust fast den Boden berührt, die Ellbogen bleiben dabei bei etwa 45 Grad zum Körper.",
+   "Drücke dich über die Handflächen zurück in die Ausgangsposition und strecke die Arme dabei ganz."
+  ],
+  "it": [
+   "Mettiti in posizione di plank standard con un disco di peso appoggiato in modo sicuro sulla parte alta della schiena.",
+   "Mantieni una linea retta dalla testa ai talloni e contrai l'addome in modo che la schiena non ceda.",
+   "Abbassa il corpo finché il petto sfiora quasi il pavimento, tenendo i gomiti a circa 45 gradi dal corpo.",
+   "Spingi sui palmi per tornare alla posizione di partenza, distendendo completamente le braccia."
+  ],
+  "pt": [
+   "Fique na posição de prancha padrão com uma anilha apoiada com segurança na parte superior das costas.",
+   "Mantenha uma linha reta da cabeça aos calcanhares e contraia o abdômen para que as costas não cedam.",
+   "Abaixe o corpo até o peito quase tocar o chão, mantendo os cotovelos a cerca de 45 graus do corpo.",
+   "Empurre com as palmas das mãos para voltar à posição inicial, estendendo totalmente os braços."
+  ]
+ },
+ "description": {
+  "en": "Setup: Begin in a standard plank position with a weight plate balanced securely on your upper back.\nAlignment: Maintain a straight line from your head to your heels, engaging your core to prevent your back from sagging.\nExecution: Lower your body until your chest nearly touches the floor, keeping your elbows at a forty-five degrees.\nAscent: Press through your palms to return to the starting position, fully extending your arms.",
+  "es": "Preparación: Comienza en una posición de plancha estándar con un disco de peso equilibrado de forma segura sobre la parte alta de la espalda.\nAlineación: Mantén una línea recta desde la cabeza hasta los talones, activando el core para evitar que la espalda se hunda.\nEjecución: Baja el cuerpo hasta que el pecho casi toque el suelo, manteniendo los codos a cuarenta y cinco grados.\nAscenso: Empuja a través de las palmas para volver a la posición inicial, estirando completamente los brazos.",
+  "fr": "Mise en place : Commencez en position de planche classique avec un disque de poids posé de façon stable sur le haut du dos.\nAlignement : Maintenez une ligne droite de la tête aux talons, en engageant la sangle abdominale pour éviter que le dos ne s'affaisse.\nExécution : Abaissez votre corps jusqu'à ce que la poitrine touche presque le sol, en gardant les coudes à quarante-cinq degrés.\nMontée : Poussez à travers les paumes pour revenir à la position de départ, en tendant complètement les bras.",
+  "de": "Aufbau: Beginne in einer normalen Plank-Position mit einer Gewichtsscheibe, die sicher auf deinem oberen Rücken balanciert.\nAusrichtung: Halte eine gerade Linie vom Kopf bis zu den Fersen und spanne deinen Rumpf an, damit dein Rücken nicht durchhängt.\nAusführung: Senke deinen Körper, bis deine Brust den Boden fast berührt, und halte die Ellbogen in einem 45-Grad-Winkel.\nAufwärtsbewegung: Drücke dich über die Handflächen zurück in die Ausgangsposition und strecke die Arme vollständig durch."
+ },
+ "muscles": {
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps",
+   "abs",
+   "biceps",
+   "obliques",
+   "glutes",
+   "quads"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 0.6,
+   "triceps": 0.6,
+   "abs": 0.3,
+   "biceps": 0.3,
+   "obliques": 0.3,
+   "glutes": 0.2,
+   "quads": 0.2
+  },
+  "shares": {
+   "pec_abdominal": 1,
+   "pec_lower": 1,
+   "pec_upper": 0.7,
+   "delt_front": 0.6,
+   "serratus_anterior": 0.6,
+   "triceps_lateral": 0.6,
+   "triceps_medial": 0.6,
+   "triceps_long": 0.4,
+   "anconeus": 0.3,
+   "coracobrachialis": 0.3,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "transversus_abdominis": 0.3,
+   "glute_max": 0.2,
+   "internal_oblique": 0.2,
+   "rectus_femoris": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "chest"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push-up"
+ },
+ "similar": [
+  "everkinetic-340",
+  "wger-1982",
+  "wger-1983",
+  "wger-1551",
+  "wger-1554",
+  "everkinetic-337"
+ ],
+ "alternatives": [
+  "everkinetic-318",
+  "wger-75"
+ ],
+ "images": {
+  "width": 634,
+  "height": 423,
+  "thumb": "images/wger-1902/thumb.webp",
+  "card": "images/wger-1902/card.webp",
+  "start": "images/wger-1902/start.webp",
+  "end": "images/wger-1902/end.webp",
+  "between": [
+   "images/wger-1902/between-1.webp",
+   "images/wger-1902/between-2.webp",
+   "images/wger-1902/between-3.webp",
+   "images/wger-1902/between-4.webp",
+   "images/wger-1902/between-5.webp"
+  ],
+  "animation": "images/wger-1902/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1902",
+  "uuid": "37abbe32-2fab-4818-8355-fffcff2dc3e3",
+  "url": "https://wger.de/en/exercise/1902/view/",
+  "author": "nishant0712 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "nishant0712 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1902/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "nishant0712 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1902/view/"
+    }
+   }
+  }
+ }
+}

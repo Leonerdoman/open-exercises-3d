@@ -1,0 +1,335 @@
+{
+ "id": "wger-1641",
+ "name": {
+  "en": "Kettlebell One Legged Deadlift",
+  "es": "Peso muerto a una pierna con pesa rusa",
+  "fr": "Soulevé de terre unilatéral",
+  "de": "Einbeiniges Kreuzheben mit Kettlebell",
+  "it": "Stacco a una gamba con kettlebell",
+  "pt": "Levantamento terra unilateral com kettlebell"
+ },
+ "steps": {
+  "en": [
+   "Stand on one leg, holding a kettlebell in one hand.",
+   "Hinge forward at your hips, keeping your back straight, and extend your free leg behind you for balance.",
+   "Reach down until the kettlebell touches the ground.",
+   "Return to standing, finish your reps, then switch legs."
+  ],
+  "es": [
+   "Ponte de pie sobre una pierna, sujetando una kettlebell con una mano.",
+   "Inclínate hacia delante desde las caderas, con la espalda recta, y estira la pierna libre hacia atrás para mantener el equilibrio.",
+   "Baja hasta que la kettlebell toque el suelo.",
+   "Vuelve a ponerte de pie, termina las repeticiones y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens-toi debout sur une jambe, un kettlebell dans une main.",
+   "Penche-toi en avant depuis les hanches, le dos plat, et tends la jambe libre vers l'arrière pour l'équilibre.",
+   "Descends jusqu'à ce que le kettlebell touche le sol.",
+   "Reviens debout, termine tes répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Stelle dich auf ein Bein und halte eine Kettlebell in einer Hand.",
+   "Klappe aus der Hüfte nach vorn, den Rücken gerade, und strecke das freie Bein zum Gleichgewicht nach hinten.",
+   "Gehe nach unten, bis die Kettlebell den Boden berührt.",
+   "Richte dich wieder auf, beende deine Wiederholungen und wechsle dann das Bein."
+  ],
+  "it": [
+   "Stai in piedi su una gamba, tenendo un kettlebell in una mano.",
+   "Piegati in avanti dalle anche, con la schiena dritta, e porta la gamba libera indietro per l'equilibrio.",
+   "Scendi finché il kettlebell tocca terra.",
+   "Torna in piedi, completa le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Fique em pé sobre uma perna, segurando um kettlebell em uma mão.",
+   "Incline-se para a frente a partir do quadril, com as costas retas, e estenda a perna livre para trás para se equilibrar.",
+   "Desça até o kettlebell tocar o chão.",
+   "Volte a ficar em pé, termine as repetições e depois troque de perna."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves holding a kettlebell in one hand and standing on one leg while bending forward to touch the kettlebell to the ground. It targets the hamstrings, glutes, and lower back while also improving balance and stability.",
+  "es": "En este ejercicio sostienes una pesa rusa en una mano y te mantienes de pie sobre una pierna mientras te inclinas hacia delante para acercar la pesa rusa al suelo. Trabaja los isquiotibiales, los glúteos y la zona lumbar, a la vez que mejora el equilibrio y la estabilidad.",
+  "fr": "Cet exercice consiste à tenir un kettlebell (ou une cloche) dans une main et à se tenir sur une jambe tout en se penchant vers l'avant pour toucher le sol avec le kettlebell. Il cible les ischio-jambiers, les fessiers et le bas du dos, tout en améliorant également l'équilibre et la stabilité.",
+  "de": "Bei dieser Übung hältst du eine Kettlebell in einer Hand und stehst auf einem Bein, während du dich nach vorne beugst, um die Kettlebell zum Boden zu führen. Sie trainiert die hintere Oberschenkelmuskulatur, die Gesäßmuskulatur und den unteren Rücken und verbessert zugleich Gleichgewicht und Stabilität."
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "forearms",
+   "calves",
+   "traps",
+   "lats",
+   "obliques"
+  ],
+  "groups": {
+   "hamstrings": 1,
+   "glutes": 0.9,
+   "adductors": 0.8,
+   "lower_back": 0.8,
+   "forearms": 0.4,
+   "calves": 0.3,
+   "traps": 0.3,
+   "lats": 0.2,
+   "obliques": 0.2
+  },
+  "shares": {
+   "biceps_femoris": 1,
+   "semimembranosus": 1,
+   "semitendinosus": 1,
+   "glute_max": 0.9,
+   "adductor_magnus": 0.8,
+   "erector_spinae": 0.8,
+   "glute_med": 0.6,
+   "transversospinales": 0.5,
+   "finger_flexors": 0.4,
+   "glute_min": 0.4,
+   "fibularis": 0.3,
+   "foot": 0.3,
+   "hip_rotators": 0.3,
+   "traps_upper": 0.3,
+   "external_oblique": 0.2,
+   "gastrocnemius": 0.2,
+   "hand": 0.2,
+   "internal_oblique": 0.2,
+   "latissimus": 0.2,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "dumbbell",
+  "kettlebell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "single-leg RDL"
+ },
+ "similar": [
+  "wger-1748",
+  "wger-12"
+ ],
+ "alternatives": [
+  "wger-1859",
+  "wger-1613",
+  "wger-1131"
+ ],
+ "images": {
+  "width": 602,
+  "height": 613,
+  "thumb": "images/wger-1641/thumb.webp",
+  "card": "images/wger-1641/card.webp",
+  "start": "images/wger-1641/start.webp",
+  "end": "images/wger-1641/end.webp",
+  "between": [
+   "images/wger-1641/between-1.webp",
+   "images/wger-1641/between-2.webp",
+   "images/wger-1641/between-3.webp",
+   "images/wger-1641/between-4.webp",
+   "images/wger-1641/between-5.webp"
+  ],
+  "animation": "images/wger-1641/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1641",
+  "uuid": "20b17b71-6d91-4b56-978a-04b7f94c04cc",
+  "url": "https://wger.de/en/exercise/1641/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1641/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1641/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "id": "wger-622",
+ "name": {
+  "en": "Standing Calf Raises",
+  "es": "Elevación de talón de pie",
+  "fr": "Extension des mollets debout",
+  "de": "Wadenheben Stehend",
+  "it": "Sollevamento dei polpacci in piedi",
+  "pt": "Elevação de panturrilha em pé"
+ },
+ "steps": {
+  "en": [
+   "Set up on the calf raise machine so that you can lower your heels fully and stretch your calves.",
+   "Stand tall, without arching your lower back and without bending your legs.",
+   "Push yourself up as high as you can.",
+   "Pause for 1 to 2 seconds, then lower slowly."
+  ],
+  "es": [
+   "Colócate en la máquina de elevación de talones de modo que puedas bajar los talones por completo y estirar los gemelos.",
+   "Mantente erguido, sin arquear la zona lumbar y sin flexionar las piernas.",
+   "Elévate tanto como puedas.",
+   "Haz una pausa de 1 a 2 segundos y baja despacio."
+  ],
+  "fr": [
+   "Installe-toi sur la machine à mollets de façon à pouvoir descendre complètement les talons et étirer les mollets.",
+   "Tiens-toi bien debout, sans cambrer le bas du dos et sans fléchir les jambes.",
+   "Monte aussi haut que tu peux.",
+   "Marque une pause de 1 à 2 secondes, puis redescends lentement."
+  ],
+  "de": [
+   "Stelle dich so an die Wadenmaschine, dass du die Fersen ganz absenken und die Waden dehnen kannst.",
+   "Stehe aufrecht, ohne ins Hohlkreuz zu gehen und ohne die Beine zu beugen.",
+   "Drücke dich so hoch wie möglich nach oben.",
+   "Halte 1 bis 2 Sekunden inne und senke dich dann langsam ab."
+  ],
+  "it": [
+   "Posizionati sulla macchina per i polpacci in modo da poter abbassare completamente i talloni e stirare i polpacci.",
+   "Stai in posizione eretta, senza inarcare la zona lombare e senza piegare le gambe.",
+   "Spingiti in alto il più possibile.",
+   "Fai una pausa di 1 o 2 secondi, poi scendi lentamente."
+  ],
+  "pt": [
+   "Posicione-se na máquina de panturrilha de modo que possa baixar os calcanhares por completo e alongar as panturrilhas.",
+   "Fique ereto, sem arquear a lombar e sem dobrar as pernas.",
+   "Suba o mais alto que conseguir.",
+   "Faça uma pausa de 1 a 2 segundos e desça devagar."
+  ]
+ },
+ "description": {
+  "en": "Get onto the calf raises machine, you should able to completely push your calves down. Stand straight, don't make a hollow back and don't bend your legs. Pull yourself up as high as you can. Make a small pause of 1 - 2 seconds and go slowly down.",
+  "es": "Mire hacia la máquina y coloque las puntas de los pies en el borde más cercano del escalón con los pies paralelos entre sí.\nSumerja su cuerpo debajo de las hombreras y póngase de pie con el cuerpo completamente erguido.\nPermita que sus talones caigan más abajo que el escalón hasta que sienta un estiramiento.\nNo permita que le bloqueen las rodillas. Movimiento hacia arriba\nPonga los dedos de los pies en punta para levantar los talones arriba.\nMantenga su cuerpo erguido y no mire hacia abajo ni se incline hacia adelante o hacia atrás. Movimiento descendente\nPermita que sus talones vuelvan a caer a la posición inicial.\nMantenga su cuerpo completamente erguido y no rebote desde la posición más baja para comenzar el movimiento ascendente.",
+  "fr": "Installez-vous sur la machine à mollets ; vous devez pouvoir abaisser complètement vos mollets. Tenez-vous bien droit, ne creusez pas le dos et ne pliez pas les jambes. Montez le plus haut possible. Marquez une courte pause de 1 à 2 secondes, puis redescendez lentement.",
+  "de": "Die Füße werden auf die in der Maschine dafür vorgesehene Stelle positioniert, wobei man die Fersen (und damit die Wadenmuskeln) komplett nach unten austrecken kann. Halte den Körper gerade, mache kein Hohlkreuz und beuge die Beine nicht.\nZiehe nun die Wadenmuskeln zusammen und gehe so hoch es geht. Mache auf dem höchsten Punkt eine kurze Pause (1-2 sek.) und gehe dann runter.",
+  "it": "Salite sulla macchina per i sollevamenti dei polpacci, dovreste essere in grado di spingere completamente i polpacci verso il basso. State dritti, non inarcate la schiena e non piegate le gambe. Tiratevi su il più possibile. Fate una piccola pausa di 1-2 secondi e scendete lentamente."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "gastrocnemius": 1,
+   "soleus": 0.8,
+   "deep_calf": 0.4,
+   "fibularis": 0.4,
+   "plantaris": 0.4,
+   "foot": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "calf",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "calf raise"
+ },
+ "similar": [
+  "everkinetic-1034",
+  "everkinetic-1027",
+  "everkinetic-1026",
+  "everkinetic-1033",
+  "everkinetic-1032",
+  "everkinetic-1030",
+  "wger-2015",
+  "wger-1620"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/wger-622/thumb.webp",
+  "card": "images/wger-622/card.webp",
+  "start": "images/wger-622/start.webp",
+  "end": "images/wger-622/end.webp",
+  "between": [
+   "images/wger-622/between-1.webp",
+   "images/wger-622/between-2.webp",
+   "images/wger-622/between-3.webp",
+   "images/wger-622/between-4.webp",
+   "images/wger-622/between-5.webp"
+  ],
+  "animation": "images/wger-622/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "622",
+  "uuid": "7ce443b6-eb84-4f65-b05f-461c1cc8bcc0",
+  "url": "https://wger.de/en/exercise/622/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/622/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/622/view/"
+    }
+   }
+  }
+ }
+}

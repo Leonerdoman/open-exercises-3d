@@ -1,0 +1,286 @@
+{
+ "id": "wger-2006",
+ "name": {
+  "en": "Single-Leg Soft-Landing Holds",
+  "es": "Aterrizajes suaves a una pierna con retención",
+  "fr": "Réceptions douces sur une jambe avec maintien",
+  "de": "Weiche Einbeinlandungen mit Halten",
+  "it": "Atterraggi morbidi su una gamba con tenuta",
+  "pt": "Aterrissagens suaves em uma perna com sustentação"
+ },
+ "steps": {
+  "en": [
+   "Stand on a stable surface or a box.",
+   "Step off the box or surface with one leg, making sure you do not jump.",
+   "Land softly on one leg, letting your knee and hip bend slightly.",
+   "Hold your balance in the landed position for up to 2 seconds, then return to the starting position and repeat.",
+   "Keep your chest up and your core engaged, align your knee with the midline of your foot, and control the descent to minimize impact."
+  ],
+  "es": [
+   "Colócate de pie sobre una superficie estable o un cajón.",
+   "Baja del cajón o de la superficie con una pierna, asegurándote de no saltar.",
+   "Aterriza suavemente sobre una pierna, dejando que la rodilla y la cadera se flexionen ligeramente.",
+   "Mantén el equilibrio en la posición de aterrizaje hasta 2 segundos, luego vuelve a la posición inicial y repite.",
+   "Mantén el pecho alto y el abdomen activado, alinea la rodilla con la línea media del pie y controla el descenso para reducir el impacto."
+  ],
+  "fr": [
+   "Tiens-toi debout sur une surface stable ou sur un box.",
+   "Descends du box ou de la surface avec une jambe, sans sauter.",
+   "Réceptionne-toi en douceur sur une jambe en laissant le genou et la hanche fléchir légèrement.",
+   "Garde l'équilibre dans la position de réception jusqu'à 2 secondes, puis reviens à la position de départ et recommence.",
+   "Garde la poitrine haute et les abdominaux engagés, aligne le genou avec l'axe du pied et contrôle la descente pour réduire l'impact."
+  ],
+  "de": [
+   "Stell dich auf eine stabile Fläche oder einen Kasten.",
+   "Steige mit einem Bein vom Kasten oder von der Fläche, ohne zu springen.",
+   "Lande weich auf einem Bein und lass Knie und Hüfte leicht nachgeben.",
+   "Halte das Gleichgewicht in der Landeposition bis zu 2 Sekunden, kehre dann in die Ausgangsposition zurück und wiederhole die Bewegung.",
+   "Halte die Brust oben und die Körpermitte angespannt, richte das Knie an der Mittellinie des Fußes aus und kontrolliere den Abstieg, um den Aufprall zu mindern."
+  ],
+  "it": [
+   "Mettiti in piedi su una superficie stabile o su un box.",
+   "Scendi dal box o dalla superficie con una gamba, senza saltare.",
+   "Atterra dolcemente su una gamba, lasciando che ginocchio e anca si pieghino leggermente.",
+   "Mantieni l'equilibrio nella posizione di atterraggio fino a 2 secondi, poi torna alla posizione di partenza e ripeti.",
+   "Tieni il petto alto e l'addome contratto, allinea il ginocchio con la linea mediana del piede e controlla la discesa per ridurre l'impatto."
+  ],
+  "pt": [
+   "Fique em pé sobre uma superfície estável ou um caixote.",
+   "Desça do caixote ou da superfície com uma perna, sem saltar.",
+   "Aterrisse suavemente em uma perna, deixando o joelho e o quadril flexionarem levemente.",
+   "Mantenha o equilíbrio na posição de aterrissagem por até 2 segundos, depois volte à posição inicial e repita.",
+   "Mantenha o peito erguido e o abdômen contraído, alinhe o joelho com a linha média do pé e controle a descida para reduzir o impacto."
+  ]
+ },
+ "description": {
+  "en": "Single-Leg Soft-Landing Holds\nSingle-leg soft-landing holds are exercises that focus on balance and stability by landing softly on one leg and holding the position. This exercise helps improve proprioception and can be beneficial for rehabilitation and athletic training.\nOverview\nSingle-leg soft-landing holds are exercises designed to enhance balance, stability, and proprioception. They involve landing softly on one leg and maintaining that position for a brief period. This exercise is particularly useful in rehabilitation settings and for athletes looking to improve their performance.\nBenefits\nImproves balance: Enhances stability by training the body to control weight distribution on one leg.\nEnhances proprioception: Increases awareness of body position, which is crucial for injury prevention.\nSupports rehabilitation: Helps individuals recover from lower-limb injuries by strengthening muscles and improving joint stability.\nHow to Perform Single-Leg Soft-Landing Holds\nSteps\nPreparation: Stand on a stable surface or a box.\nTakeoff: Step off the box or surface with one leg, ensuring that you do not jump.\nLanding: Land softly on the target leg, allowing the knee and hip to bend slightly.\nHold position: Maintain balance in the landed position for up to 2 seconds.\nReset: Return to the starting position and repeat.\nKey Points to Remember\nKeep your chest up and engage your core for better stability.\nEnsure your knee aligns with the midline of your foot during landing.\nFocus on a controlled descent to minimize impact.\nConclusion\nIncorporating single-leg soft-landing holds into your training routine can significantly enhance your balance and stability, making it a valuable exercise for both rehabilitation and athletic performance."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "calves",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.8,
+   "calves": 0.7,
+   "hamstrings": 0.4
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.8,
+   "glute_med": 0.8,
+   "soleus": 0.7,
+   "gastrocnemius": 0.6,
+   "biceps_femoris": 0.4,
+   "fibularis": 0.4,
+   "foot": 0.4,
+   "glute_min": 0.4,
+   "hip_rotators": 0.4,
+   "semimembranosus": 0.4,
+   "semitendinosus": 0.4,
+   "tibialis_anterior": 0.3
+  },
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "landing"
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-2006/thumb.webp",
+  "card": "images/wger-2006/card.webp",
+  "still": "images/wger-2006/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2006",
+  "uuid": "eb8d3fa8-8cfc-4961-8e3d-5bf0a5081797",
+  "url": "https://wger.de/en/exercise/2006/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2006/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "aboksz (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2006/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "aboksz (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/2006/view/"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "id": "everkinetic-972",
+ "name": {
+  "en": "Drag Curl with Barbell",
+  "es": "Curl arrastrado con barra",
+  "fr": "Drag curl à la barre",
+  "de": "Drag Curl mit Langhantel",
+  "it": "Drag curl con bilanciere",
+  "pt": "Rosca arrastada com barra"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, knees slightly bent and abs drawn in, holding a barbell with an underhand grip about shoulder-width apart.",
+   "Let the bar hang at arm's length against your thighs.",
+   "Drag the bar up along your body toward your chest, letting your elbows move back and keeping them close to your sides.",
+   "Touch the bar to your chest, then slowly lower it back along your body to your thighs."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, las rodillas ligeramente flexionadas y el abdomen contraído, sujetando una barra con agarre supino a la anchura de los hombros.",
+   "Deja que la barra cuelgue con los brazos extendidos contra los muslos.",
+   "Arrastra la barra hacia arriba pegada al cuerpo en dirección al pecho, dejando que los codos se muevan hacia atrás y manteniéndolos cerca de los costados.",
+   "Toca el pecho con la barra y bájala despacio pegada al cuerpo hasta los muslos."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des épaules, genoux légèrement fléchis et ventre rentré, une barre en supination à peu près à la largeur des épaules.",
+   "Laisse la barre pendre bras tendus contre les cuisses.",
+   "Fais remonter la barre le long du corps vers la poitrine, en laissant les coudes partir vers l'arrière et en les gardant près des flancs.",
+   "Touche la poitrine avec la barre, puis redescends-la lentement le long du corps jusqu'aux cuisses."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin, die Knie leicht gebeugt und der Bauch angespannt, und halte eine Langhantel im Untergriff etwa schulterbreit.",
+   "Lass die Stange mit gestreckten Armen an den Oberschenkeln hängen.",
+   "Ziehe die Stange am Körper entlang nach oben in Richtung Brust, dabei gehen die Ellbogen nach hinten und bleiben nah an den Seiten.",
+   "Berühre mit der Stange die Brust und senke sie dann langsam am Körper entlang zu den Oberschenkeln ab."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, le ginocchia leggermente flesse e l'addome in dentro, tenendo un bilanciere in presa supina a circa la larghezza delle spalle.",
+   "Lascia pendere il bilanciere a braccia tese contro le cosce.",
+   "Fai salire il bilanciere lungo il corpo verso il petto, lasciando che i gomiti vadano indietro e tenendoli vicino ai fianchi.",
+   "Tocca il petto con il bilanciere, poi riabbassalo lentamente lungo il corpo fino alle cosce."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, os joelhos levemente flexionados e o abdômen contraído, segurando uma barra com pegada supinada na largura dos ombros.",
+   "Deixe a barra pendurada com os braços estendidos junto às coxas.",
+   "Arraste a barra para cima, rente ao corpo, em direção ao peito, deixando os cotovelos irem para trás e mantendo-os junto às laterais.",
+   "Toque o peito com a barra e depois abaixe-a devagar, rente ao corpo, até as coxas."
+  ]
+ },
+ "description": {
+  "en": "This exercise is credited to the late Vince Gironda, the “Iron Guru”. It not only blasts the biceps and works the forearms as well. Stand with your feet shoulder width apart, your knees slightly bent, and your abs drawn in. Grasp the bar with palms down, shoulder width apart. Extend your arms fully so they are against your thighs. Slowly raise your arms, palms down, to touch your chest. Note: Do not move your elbows or shoulders during this exercise."
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms",
+   "shoulders"
+  ],
+  "groups": {
+   "biceps": 1,
+   "forearms": 0.5,
+   "shoulders": 0.2
+  },
+  "shares": {
+   "biceps_brachii": 1,
+   "brachialis": 0.8,
+   "brachioradialis": 0.5,
+   "wrist_flexors": 0.3,
+   "delt_rear": 0.2,
+   "finger_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "forearms"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "drag curl"
+ },
+ "similar": [
+  "everkinetic-989",
+  "everkinetic-976",
+  "everkinetic-968",
+  "everkinetic-1000",
+  "everkinetic-1005",
+  "everkinetic-969",
+  "everkinetic-995",
+  "everkinetic-965"
+ ],
+ "alternatives": [
+  "everkinetic-967",
+  "everkinetic-1001",
+  "everkinetic-982",
+  "everkinetic-1008",
+  "everkinetic-1002",
+  "everkinetic-999"
+ ],
+ "images": {
+  "width": 492,
+  "height": 614,
+  "thumb": "images/everkinetic-972/thumb.webp",
+  "card": "images/everkinetic-972/card.webp",
+  "start": "images/everkinetic-972/start.webp",
+  "end": "images/everkinetic-972/end.webp",
+  "between": [
+   "images/everkinetic-972/between-1.webp",
+   "images/everkinetic-972/between-2.webp",
+   "images/everkinetic-972/between-3.webp",
+   "images/everkinetic-972/between-4.webp",
+   "images/everkinetic-972/between-5.webp"
+  ],
+  "animation": "images/everkinetic-972/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "everkinetic",
+  "id": "972",
+  "url": "https://github.com/everkinetic/data",
+  "author": "Everkinetic (Greg Priday)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

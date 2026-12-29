@@ -1,0 +1,296 @@
+{
+ "id": "wger-1325",
+ "name": {
+  "en": "Lateral Push Off",
+  "es": "Salto lateral a una pierna",
+  "fr": "Sauts latéraux d'une jambe à l'autre",
+  "de": "Seitliche Sprünge von Bein zu Bein",
+  "it": "Salti laterali da una gamba all'altra",
+  "pt": "Salto lateral de uma perna para a outra"
+ },
+ "steps": {
+  "en": [
+   "Stand on one leg with a slight bend in your knee.",
+   "Push off the ground and jump sideways.",
+   "Land on the other leg and regain your balance.",
+   "Then jump sideways back to the first leg and repeat."
+  ],
+  "es": [
+   "Ponte sobre una pierna con una ligera flexión de rodilla.",
+   "Impúlsate desde el suelo y salta hacia un lado.",
+   "Aterriza sobre la otra pierna y recupera el equilibrio.",
+   "Después salta hacia el otro lado de vuelta a la primera pierna y repite."
+  ],
+  "fr": [
+   "Tiens-toi sur une jambe, le genou légèrement fléchi.",
+   "Pousse sur le sol et saute sur le côté.",
+   "Reçois-toi sur l'autre jambe et retrouve ton équilibre.",
+   "Puis saute sur le côté en revenant sur la première jambe et recommence."
+  ],
+  "de": [
+   "Stelle dich auf ein Bein mit leicht gebeugtem Knie.",
+   "Drücke dich vom Boden ab und springe zur Seite.",
+   "Lande auf dem anderen Bein und finde dein Gleichgewicht wieder.",
+   "Springe dann zur Seite zurück auf das erste Bein und wiederhole."
+  ],
+  "it": [
+   "Stai su una gamba con il ginocchio leggermente flesso.",
+   "Spingi sul pavimento e salta di lato.",
+   "Atterra sull'altra gamba e ritrova l'equilibrio.",
+   "Poi salta di lato tornando sulla prima gamba e ripeti."
+  ],
+  "pt": [
+   "Fique sobre uma perna com o joelho levemente flexionado.",
+   "Empurre o chão e salte para o lado.",
+   "Aterrisse na outra perna e recupere o equilíbrio.",
+   "Depois salte para o lado de volta à primeira perna e repita."
+  ]
+ },
+ "description": {
+  "en": "Push off the ground and land on one leg and regain balance before jumping to the other leg"
+ },
+ "muscles": {
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "quads",
+   "calves",
+   "adductors"
+  ],
+  "groups": {
+   "glutes": 1,
+   "quads": 0.8,
+   "calves": 0.7,
+   "adductors": 0.4
+  },
+  "shares": {
+   "glute_med": 1,
+   "glute_max": 0.9,
+   "vastus_intermedius": 0.8,
+   "vastus_lateralis": 0.8,
+   "vastus_medialis": 0.8,
+   "gastrocnemius": 0.7,
+   "soleus": 0.6,
+   "adductor_longus": 0.4,
+   "adductor_magnus": 0.4,
+   "fibularis": 0.4,
+   "tfl": 0.4,
+   "foot": 0.3,
+   "hip_rotators": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "skater"
+ },
+ "similar": [
+  "wger-1854",
+  "wger-1804",
+  "wger-1274",
+  "wger-1243",
+  "wger-1239",
+  "wger-1285",
+  "everkinetic-1029"
+ ],
+ "alternatives": [
+  "wger-1620",
+  "everkinetic-1034",
+  "everkinetic-1033"
+ ],
+ "images": {
+  "width": 510,
+  "height": 609,
+  "thumb": "images/wger-1325/thumb.webp",
+  "card": "images/wger-1325/card.webp",
+  "start": "images/wger-1325/start.webp",
+  "end": "images/wger-1325/end.webp",
+  "animation": "images/wger-1325/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1325",
+  "uuid": "45e44940-d4a0-4c66-8cbb-7afe785d5610",
+  "url": "https://wger.de/en/exercise/1325/view/",
+  "author": "cleen (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1325/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cleen (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1325/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "cleen (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1325/view/"
+    }
+   }
+  }
+ }
+}

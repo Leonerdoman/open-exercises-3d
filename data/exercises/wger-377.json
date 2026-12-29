@@ -1,0 +1,319 @@
+{
+ "id": "wger-377",
+ "name": {
+  "en": "Leg Raises, Lying",
+  "es": "Elevaciones de piernas tumbado",
+  "fr": "Relevés de jambes, allongé",
+  "de": "Beinheben Liegend",
+  "it": "Sollevamento gambe da sdraiato",
+  "pt": "Elevação de pernas deitado"
+ },
+ "steps": {
+  "en": [
+   "Lie down on a bench and hold on to the bench with your hands to stay stable.",
+   "Keep your legs straight and lift them until they make an angle of about 45 degrees.",
+   "Pause for 1 second.",
+   "Lower your legs slowly to the starting position."
+  ],
+  "es": [
+   "Túmbate en un banco y agárrate al banco con las manos para mantenerte estable.",
+   "Mantén las piernas estiradas y súbelas hasta formar un ángulo de unos 45 grados.",
+   "Haz una pausa de 1 segundo.",
+   "Baja las piernas despacio a la posición inicial."
+  ],
+  "fr": [
+   "Allonge-toi sur un banc et agrippe le banc avec les mains pour rester stable.",
+   "Garde les jambes tendues et monte-les jusqu'à former un angle d'environ 45 degrés.",
+   "Marque une pause de 1 seconde.",
+   "Redescends lentement les jambes à la position de départ."
+  ],
+  "de": [
+   "Lege dich auf eine Bank und halte dich mit den Händen an der Bank fest, um stabil zu bleiben.",
+   "Halte die Beine gestreckt und hebe sie, bis sie einen Winkel von etwa 45 Grad bilden.",
+   "Halte 1 Sekunde lang inne.",
+   "Senke die Beine langsam zurück in die Ausgangsposition."
+  ],
+  "it": [
+   "Sdraiati su una panca e tieniti alla panca con le mani per restare stabile.",
+   "Tieni le gambe tese e sollevale fino a formare un angolo di circa 45 gradi.",
+   "Fai una pausa di 1 secondo.",
+   "Abbassa lentamente le gambe alla posizione di partenza."
+  ],
+  "pt": [
+   "Deite-se em um banco e segure-se no banco com as mãos para ficar estável.",
+   "Mantenha as pernas estendidas e levante-as até formarem um ângulo de cerca de 45 graus.",
+   "Faça uma pausa de 1 segundo.",
+   "Baixe as pernas devagar até a posição inicial."
+  ]
+ },
+ "description": {
+  "en": "Lay down on a bench and hold onto the recliner with your hands to keep you stable. Hold your legs straight and lift them till they make an angle of about 45°. Make a short pause of 1 sec. and go slowly down to the initial position. To increase the intensity you can make a longer pause of 7 sec. every 5th time.",
+  "es": "Túmbate en un banco y sujétate al respaldo con las manos para mantenerte estable. Mantén las piernas rectas y elévalas hasta que formen un ángulo de unos 45°. Haz una breve pausa de 1 seg. y baja lentamente hasta la posición inicial. Para aumentar la intensidad puedes hacer una pausa más larga de 7 seg. cada 5 repeticiones.",
+  "fr": "Allongez-vous sur un banc et tenez-vous au dossier avec les mains pour rester stable. Gardez vos jambes tendues et levez-les jusqu'à ce qu'elles forment un angle d'environ 45°. Marquez une courte pause d'une seconde et redescendez lentement à la position initiale. Pour augmenter l'intensité, vous pouvez marquer une pause plus longue de 7 secondes toutes les 5 répétitions.",
+  "de": "Lege dich auf die Bank und greife mit den Armen die Lehne o.Ä. damit du stabil liegst. Halte die Beine ausgestreckt und hebe sie, bis sie einen Winkel von etwa 45° bilden. Mache eine kleine Pause von ca. 1 sek. und gehe langsam wieder runter. Du kannst zur Steigerung z.B. jedes 5. Mal, eine längere Pause von 7 Sekunden machen."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "abs",
+   "obliques",
+   "glutes",
+   "adductors"
+  ],
+  "groups": {
+   "quads": 1,
+   "abs": 0.8,
+   "obliques": 0.5,
+   "glutes": 0.3,
+   "adductors": 0.2
+  },
+  "shares": {
+   "iliopsoas": 1,
+   "rectus_lower": 0.8,
+   "rectus_upper": 0.8,
+   "rectus_femoris": 0.6,
+   "external_oblique": 0.5,
+   "internal_oblique": 0.5,
+   "sartorius": 0.3,
+   "tfl": 0.3,
+   "transversus_abdominis": 0.3,
+   "adductor_longus": 0.2,
+   "pectineus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "upper_back"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight",
+  "mat"
+ ],
+ "machine": null,
+ "region": [
+  "core"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "leg raise"
+ },
+ "similar": [
+  "wger-167",
+  "wger-978",
+  "wger-580",
+  "wger-1573",
+  "wger-1105"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 619,
+  "height": 412,
+  "thumb": "images/wger-377/thumb.webp",
+  "card": "images/wger-377/card.webp",
+  "start": "images/wger-377/start.webp",
+  "end": "images/wger-377/end.webp",
+  "between": [
+   "images/wger-377/between-1.webp",
+   "images/wger-377/between-2.webp",
+   "images/wger-377/between-3.webp",
+   "images/wger-377/between-4.webp",
+   "images/wger-377/between-5.webp"
+  ],
+  "animation": "images/wger-377/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "377",
+  "uuid": "9e34bc01-9cec-4ee2-a9bb-9c937a471c24",
+  "url": "https://wger.de/en/exercise/377/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/377/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/377/view/"
+    }
+   }
+  }
+ }
+}

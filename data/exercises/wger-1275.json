@@ -1,0 +1,139 @@
+{
+ "id": "wger-1275",
+ "name": {
+  "en": "Plantarflexion Stretch with Band",
+  "es": "Estiramiento de flexión plantar con banda",
+  "fr": "Étirement en flexion plantaire avec élastique",
+  "de": "Plantarflexions-Dehnung mit Band",
+  "it": "Stretching in flessione plantare con banda",
+  "pt": "Alongamento de flexão plantar com faixa"
+ },
+ "steps": {},
+ "description": {
+  "en": "This stretch is for the ankles, as well as Tibialis anterior."
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "band"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "mobility",
+  "pattern": null
+ },
+ "similar": [],
+ "alternatives": [],
+ "images": {
+  "width": 618,
+  "height": 456,
+  "thumb": "images/wger-1275/thumb.webp",
+  "card": "images/wger-1275/card.webp",
+  "start": "images/wger-1275/start.webp",
+  "end": "images/wger-1275/end.webp",
+  "between": [
+   "images/wger-1275/between-1.webp",
+   "images/wger-1275/between-2.webp",
+   "images/wger-1275/between-3.webp",
+   "images/wger-1275/between-4.webp",
+   "images/wger-1275/between-5.webp"
+  ],
+  "animation": "images/wger-1275/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1275",
+  "uuid": "f397656d-6f26-47c6-9e4c-221687f3f2fa",
+  "url": "https://wger.de/en/exercise/1275/view/",
+  "author": "erikocobra (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1275/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "erikocobra (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1275/view/"
+   }
+  }
+ }
+}

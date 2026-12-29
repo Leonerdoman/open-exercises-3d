@@ -1,0 +1,276 @@
+{
+ "id": "wger-1916",
+ "name": {
+  "en": "Tuck planche",
+  "es": "Tuck planche",
+  "fr": "Planche groupée",
+  "de": "Tuck Planche",
+  "it": "Tuck planche",
+  "pt": "Tuck planche"
+ },
+ "steps": {
+  "en": [
+   "Crouch down and place your hands on the floor beside your hips, with your arms straight.",
+   "Tuck your knees in toward your chest.",
+   "Lean your shoulders forward over your hands and lift your feet off the floor, balancing on your hands.",
+   "Hold the position as long as you can with control, then lower your feet to the floor."
+  ],
+  "es": [
+   "Ponte en cuclillas y apoya las manos en el suelo junto a las caderas, con los brazos estirados.",
+   "Lleva las rodillas hacia el pecho.",
+   "Inclina los hombros hacia delante sobre las manos y despega los pies del suelo, manteniendo el equilibrio sobre las manos.",
+   "Mantén la posición todo el tiempo que puedas con control y baja los pies al suelo."
+  ],
+  "fr": [
+   "Accroupis-toi et pose les mains au sol à côté des hanches, les bras tendus.",
+   "Ramène les genoux vers la poitrine.",
+   "Penche les épaules vers l'avant au-dessus des mains et décolle les pieds du sol, en t'équilibrant sur les mains.",
+   "Tiens la position aussi longtemps que tu peux en contrôle, puis repose les pieds au sol."
+  ],
+  "de": [
+   "Gehe in die Hocke und setze die Hände neben den Hüften auf den Boden, die Arme gestreckt.",
+   "Ziehe die Knie zur Brust.",
+   "Verlagere die Schultern nach vorn über die Hände und hebe die Füße vom Boden ab, im Gleichgewicht auf den Händen.",
+   "Halte die Position so lange, wie du sie kontrolliert halten kannst, und setze dann die Füße wieder auf den Boden."
+  ],
+  "it": [
+   "Accovacciati e appoggia le mani a terra accanto ai fianchi, con le braccia tese.",
+   "Porta le ginocchia verso il petto.",
+   "Inclina le spalle in avanti sopra le mani e solleva i piedi da terra, bilanciandoti sulle mani.",
+   "Mantieni la posizione finché riesci con controllo, poi riappoggia i piedi a terra."
+  ],
+  "pt": [
+   "Agache-se e apoie as mãos no chão ao lado do quadril, com os braços estendidos.",
+   "Leve os joelhos em direção ao peito.",
+   "Incline os ombros para a frente sobre as mãos e tire os pés do chão, equilibrando-se sobre as mãos.",
+   "Mantenha a posição o máximo que conseguir com controle e depois volte a apoiar os pés no chão."
+  ]
+ },
+ "description": {
+  "en": "Basic calisthenics progression for the full planche"
+ },
+ "muscles": {
+  "primary": [
+   "chest",
+   "shoulders"
+  ],
+  "secondary": [
+   "abs",
+   "forearms",
+   "triceps",
+   "biceps",
+   "obliques",
+   "quads",
+   "lats",
+   "traps"
+  ],
+  "groups": {
+   "chest": 1,
+   "shoulders": 1,
+   "abs": 0.7,
+   "forearms": 0.5,
+   "triceps": 0.5,
+   "biceps": 0.4,
+   "obliques": 0.4,
+   "quads": 0.4,
+   "lats": 0.3,
+   "traps": 0.3
+  },
+  "shares": {
+   "delt_front": 1,
+   "serratus_anterior": 1,
+   "rectus_lower": 0.7,
+   "rectus_upper": 0.7,
+   "pec_upper": 0.6,
+   "pec_abdominal": 0.5,
+   "pec_lower": 0.5,
+   "triceps_lateral": 0.5,
+   "triceps_medial": 0.5,
+   "wrist_flexors": 0.5,
+   "biceps_brachii": 0.4,
+   "external_oblique": 0.4,
+   "iliopsoas": 0.4,
+   "triceps_long": 0.4,
+   "finger_flexors": 0.3,
+   "internal_oblique": 0.3,
+   "latissimus": 0.3,
+   "traps_lower": 0.3
+  },
+  "source_tag": {
+   "primary": [
+    "shoulders",
+    "abs",
+    "obliques"
+   ],
+   "secondary": [
+    "chest",
+    "triceps"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "core",
+  "shoulders"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "planche"
+ },
+ "similar": [
+  "wger-458",
+  "wger-1479",
+  "wger-282",
+  "wger-1956"
+ ],
+ "alternatives": [
+  "wger-1194",
+  "wger-1089",
+  "wger-1022",
+  "wger-1193"
+ ],
+ "images": {
+  "width": 625,
+  "height": 529,
+  "thumb": "images/wger-1916/thumb.webp",
+  "card": "images/wger-1916/card.webp",
+  "still": "images/wger-1916/still.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1916",
+  "uuid": "3e9973f6-c218-4dd4-850b-da6f4f1622bb",
+  "url": "https://wger.de/en/exercise/1916/view/",
+  "author": "ISSACS (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ISSACS (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1916/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "ISSACS (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1916/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

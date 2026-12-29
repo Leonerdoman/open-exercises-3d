@@ -1,0 +1,246 @@
+{
+ "id": "wger-2015",
+ "name": {
+  "en": "Machine Seated Calf Raise",
+  "es": "Elevación de talones sentado en máquina",
+  "fr": "Mollets assis à la machine",
+  "de": "Wadenheben sitzend an der Maschine",
+  "it": "Calf raise seduto alla macchina",
+  "pt": "Elevação de panturrilha sentado na máquina"
+ },
+ "steps": {
+  "en": [
+   "Sit at the machine with your knees under the pads and the balls of your feet on the platform.",
+   "Release the safety and let your heels drop slowly to feel a stretch in your calves.",
+   "Raise your heels as high as you can, squeezing your calves.",
+   "Lower your heels slowly under control and repeat."
+  ],
+  "es": [
+   "Siéntate en la máquina con las rodillas bajo las almohadillas y la parte delantera de los pies en la plataforma.",
+   "Suelta el seguro y deja bajar los talones despacio hasta notar el estiramiento de las pantorrillas.",
+   "Sube los talones tan alto como puedas, apretando las pantorrillas.",
+   "Baja los talones despacio y con control, y repite."
+  ],
+  "fr": [
+   "Assieds-toi dans la machine, les genoux sous les coussins et l'avant des pieds sur la plateforme.",
+   "Libère la sécurité et laisse descendre lentement les talons pour sentir l'étirement des mollets.",
+   "Monte les talons aussi haut que possible en contractant les mollets.",
+   "Redescends lentement les talons de façon contrôlée et recommence."
+  ],
+  "de": [
+   "Setze dich in die Maschine, die Knie unter den Polstern und die Fußballen auf der Plattform.",
+   "Löse die Sicherung und lass die Fersen langsam absinken, bis du die Dehnung in den Waden spürst.",
+   "Hebe die Fersen so hoch du kannst und spanne dabei die Waden an.",
+   "Senke die Fersen langsam und kontrolliert ab und wiederhole."
+  ],
+  "it": [
+   "Siediti alla macchina con le ginocchia sotto i cuscinetti e la parte anteriore dei piedi sulla pedana.",
+   "Sgancia la sicurezza e lascia scendere lentamente i talloni fino a sentire lo stiramento dei polpacci.",
+   "Solleva i talloni il più in alto possibile, contraendo i polpacci.",
+   "Abbassa lentamente i talloni con controllo e ripeti."
+  ],
+  "pt": [
+   "Sente-se na máquina com os joelhos sob as almofadas e a parte da frente dos pés na plataforma.",
+   "Solte a trava de segurança e deixe os calcanhares descerem devagar até sentir o alongamento das panturrilhas.",
+   "Eleve os calcanhares o mais alto que puder, contraindo as panturrilhas.",
+   "Abaixe os calcanhares devagar e com controle e repita."
+  ]
+ },
+ "description": {
+  "en": "Custom description created by the Integrated Conditioning routine importer for wger."
+ },
+ "muscles": {
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "groups": {
+   "calves": 1
+  },
+  "shares": {
+   "soleus": 1,
+   "deep_calf": 0.4,
+   "gastrocnemius": 0.4,
+   "fibularis": 0.3,
+   "foot": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "calves"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "machine"
+ ],
+ "machine": "calf",
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "seated calf raise"
+ },
+ "similar": [
+  "wger-1620",
+  "everkinetic-1024",
+  "everkinetic-1028",
+  "everkinetic-1033",
+  "wger-146",
+  "everkinetic-1034",
+  "everkinetic-1032",
+  "everkinetic-1030"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 480,
+  "height": 600,
+  "thumb": "images/wger-2015/thumb.webp",
+  "card": "images/wger-2015/card.webp",
+  "start": "images/wger-2015/start.webp",
+  "end": "images/wger-2015/end.webp",
+  "between": [
+   "images/wger-2015/between-1.webp",
+   "images/wger-2015/between-2.webp",
+   "images/wger-2015/between-3.webp",
+   "images/wger-2015/between-4.webp",
+   "images/wger-2015/between-5.webp"
+  ],
+  "animation": "images/wger-2015/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "2015",
+  "uuid": "8aae635b-cb15-4129-bc09-6951fa376274",
+  "url": "https://wger.de/en/exercise/2015/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2015/view/"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/2015/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "written",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

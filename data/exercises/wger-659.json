@@ -1,0 +1,343 @@
+{
+ "id": "wger-659",
+ "name": {
+  "en": "Triceps Extensions on Cable",
+  "es": "Extension de triceps polea",
+  "fr": "Extensions des triceps à la poulie",
+  "de": "Trizeps Seildrücken",
+  "it": "Estensioni tricipiti ai cavi",
+  "pt": "Extensão de tríceps na polia"
+ },
+ "steps": {
+  "en": [
+   "Hold the bar shoulder-width with your elbows against your body.",
+   "Lean your torso forward slightly, back straight.",
+   "Breathe out and push the bar down until your elbows are straight.",
+   "Squeeze your triceps for a second.",
+   "Breathe in and rise slowly without moving your elbows."
+  ],
+  "es": [
+   "Agarra la barra con las manos a la anchura de los hombros y los codos pegados al cuerpo.",
+   "Inclina un poco el tronco hacia delante, con la espalda recta.",
+   "Suelta el aire y empuja la barra hacia abajo hasta estirar los codos.",
+   "Aprieta el tríceps un segundo.",
+   "Coge aire y sube despacio sin mover los codos."
+  ],
+  "fr": [
+   "Tiens la barre à la largeur des épaules, les coudes contre le corps.",
+   "Penche légèrement le buste vers l'avant, le dos plat.",
+   "Expire et pousse la barre vers le bas jusqu'à ce que les coudes soient tendus.",
+   "Contracte les triceps pendant une seconde.",
+   "Inspire et remonte lentement sans bouger les coudes."
+  ],
+  "de": [
+   "Halte die Stange schulterbreit, die Ellbogen am Körper.",
+   "Beuge den Oberkörper leicht nach vorn, der Rücken bleibt gerade.",
+   "Atme aus und drücke die Stange nach unten, bis die Ellbogen gestreckt sind.",
+   "Spanne den Trizeps eine Sekunde lang an.",
+   "Atme ein und komme langsam nach oben, ohne die Ellbogen zu bewegen."
+  ],
+  "it": [
+   "Tieni la barra alla larghezza delle spalle, con i gomiti contro il corpo.",
+   "Inclina leggermente il busto in avanti, con la schiena dritta.",
+   "Espira e spingi la barra verso il basso finché i gomiti sono distesi.",
+   "Contrai i tricipiti per un secondo.",
+   "Inspira e risali lentamente senza muovere i gomiti."
+  ],
+  "pt": [
+   "Segure a barra na largura dos ombros, com os cotovelos junto ao corpo.",
+   "Incline levemente o tronco para a frente, com as costas retas.",
+   "Expire e empurre a barra para baixo até os cotovelos ficarem estendidos.",
+   "Contraia os tríceps por um segundo.",
+   "Inspire e suba devagar sem mover os cotovelos."
+  ]
+ },
+ "description": {
+  "en": "Grab the cable, stand with your feet shoulder wide, keep your back straight and lean forward a little. Push the bar down, making sure the elbows don't move during the exercise. Rotate your hands outwards at the very end and go back to the initial position without pause.",
+  "es": "Coge el cable, párate con los pies a la altura de los hombros, mantén la espalda recta e inclínate un poco hacia delante. Empuje la barra hacia abajo, asegurándose de que los codos no se muevan durante el ejercicio. Gire las manos hacia afuera al final y vuelva a la posición inicial sin pausa.",
+  "fr": "Saisissez le câble, tenez-vous debout, les pieds écartés de la largeur des épaules, gardez le dos droit et penchez-vous légèrement vers l'avant. Poussez la barre vers le bas en veillant à ce que les coudes ne bougent pas pendant l'exercice. Tournez les mains vers l'extérieur tout à la fin, puis revenez à la position initiale sans pause.",
+  "de": "Stelle dich mit schulterbreitem Stand vor dem Kabelzug, beuge den Rücken sehr leicht nach vorn und greife das Seil. Ziehe nun nach unten, wobei die Ellenbogen sich während der ganzen Übung nicht von der Stelle bewegen sollen. Wenn die Arme ausgestreckt sind, drehe die Hände nach außen. Gehe langsam zur Ausgansposition zurück."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la polea arriba con una barra recta. Colócate de pie de frente, a un paso, con los pies a la anchura de los hombros.",
+   "feel": "Notarás el trabajo en la parte de atrás del brazo, el tríceps.",
+   "mistakes": [
+    "Abrir los codos hacia fuera",
+    "Inclinarte y empujar con el peso del cuerpo",
+    "Subir demasiado las manos al volver"
+   ],
+   "safety": "Mantén los codos fijos y no uses más peso del que controlas."
+  },
+  "en": {
+   "setup": "Set the pulley high with a straight bar. Stand facing it, one step back, feet shoulder-width apart.",
+   "feel": "You should feel it in the back of your arm, the triceps.",
+   "mistakes": [
+    "Flaring the elbows out",
+    "Leaning in and pushing with body weight",
+    "Letting the hands rise too high on the way back"
+   ],
+   "safety": "Keep your elbows fixed and do not use more weight than you can control."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "triceps": 1,
+   "forearms": 0.2
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.7,
+   "anconeus": 0.5,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pushdown"
+ },
+ "similar": [
+  "wger-803",
+  "wger-1185",
+  "wger-805",
+  "wger-1298"
+ ],
+ "alternatives": [
+  "wger-1336",
+  "wger-1231",
+  "wger-1230",
+  "wger-655",
+  "wger-246"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-659/thumb.webp",
+  "card": "images/wger-659/card.webp",
+  "start": "images/wger-659/start.webp",
+  "end": "images/wger-659/end.webp",
+  "between": [
+   "images/wger-659/between-1.webp",
+   "images/wger-659/between-2.webp",
+   "images/wger-659/between-3.webp",
+   "images/wger-659/between-4.webp",
+   "images/wger-659/between-5.webp"
+  ],
+  "animation": "images/wger-659/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "659",
+  "uuid": "3188868c-84e2-4a3b-b7dc-f79d8650988d",
+  "url": "https://wger.de/en/exercise/659/view/",
+  "author": "wger.de contributors",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "wger.de contributors",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/659/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/659/view/"
+    }
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "wger.de contributors",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/659/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

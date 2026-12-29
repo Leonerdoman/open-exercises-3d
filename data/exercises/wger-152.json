@@ -1,0 +1,431 @@
+{
+ "id": "wger-152",
+ "name": {
+  "en": "Chin Up",
+  "es": "Dominadas con Agarre Supino",
+  "fr": "Traction en supination",
+  "de": "Chin-ups",
+  "it": "Trazioni alla sbarra",
+  "pt": "Barra fixa supinada"
+ },
+ "steps": {
+  "en": [
+   "Hang from a pull-up bar with your palms facing towards you and your hands shoulder-width apart.",
+   "Engage your core and pull your body up towards the bar, leading with your chest.",
+   "Continue pulling until your chin is above the bar.",
+   "Pause for a moment at the top, then slowly lower your body back down to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Cuélgate de una barra de dominadas con las palmas mirando hacia ti y las manos separadas a la altura de los hombros.",
+   "Activa el core y tira de tu cuerpo hacia arriba, hacia la barra, guiando con el pecho.",
+   "Continúa subiendo hasta que la barbilla quede por encima de la barra.",
+   "Haz una pausa por un momento en la parte superior, luego baja lentamente el cuerpo de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Suspends-toi à une barre de traction, les paumes tournées vers toi et les mains écartées à la largeur des épaules.",
+   "Gaine ta sangle abdominale et tire ton corps vers la barre, en menant avec ta poitrine.",
+   "Continue à tirer jusqu'à ce que ton menton soit au-dessus de la barre.",
+   "Marque une pause en haut, puis abaisse lentement ton corps pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Hänge dich an eine Klimmzugstange, die Handflächen zeigen zu dir und die Hände sind schulterbreit.",
+   "Spanne die Körpermitte an und ziehe deinen Körper in Richtung der Stange, die Brust voran.",
+   "Ziehe weiter, bis dein Kinn über der Stange ist.",
+   "Halte oben kurz inne und senke den Körper dann langsam wieder in die Ausgangsposition ab.",
+   "Wiederhole für die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Appenditi a una barra per trazioni con i palmi rivolti verso di te e le mani distanti alla larghezza delle spalle.",
+   "Attiva il core e tira il corpo verso la barra, iniziando con il petto.",
+   "Continua a tirare finché il mento non è sopra il bilanciere.",
+   "Fermati un attimo in cima, poi abbassa lentamente il corpo fino alla posizione iniziale.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Pendure-se em uma barra fixa com as palmas voltadas para você e as mãos na largura dos ombros.",
+   "Contraia o abdômen e puxe o corpo em direção à barra, levando o peito à frente.",
+   "Continue puxando até o queixo ficar acima da barra.",
+   "Faça uma pausa breve no alto e depois abaixe devagar o corpo de volta à posição inicial.",
+   "Repita pelo número de repetições desejado."
+  ],
+  "hi": [
+   "अपनी हथेलियों को अपनी ओर रखते हुए और अपने हाथों को कंधे की चौड़ाई से अलग रखते हुए पुल-अप बार से लटकें।",
+   "अपने कोर को संलग्न करें और अपने शरीर को अपनी छाती की ओर ले जाते हुए बार की ओर ऊपर खींचें।",
+   "तब तक खींचते रहें जब तक आपकी ठुड्डी बार के ऊपर न आ जाए।",
+   "शीर्ष पर एक पल के लिए रुकें, फिर धीरे-धीरे अपने शरीर को वापस प्रारंभिक स्थिति में ले आएं।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "손가락이 자신을 향하도록 하고 손을 어깨 너비로 떨어뜨려서 풀업 바에 매달립니다.",
+   "복근을 긴장시키고 가슴을 앞으로 내밀면서 몸을 바 쪽으로 들어올립니다.",
+   "턱이 바 위로 올 때까지 계속 들어올립니다.",
+   "꼭대기에서 잠깐 멈춘 후 천천히 몸을 시작 위치로 내려놓습니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Zawiśnij na drążku do podciągania, dłonie skierowane do siebie, na szerokość barków.",
+   "Napnij mięśnie brzucha i podciągnij ciało w kierunku drążka, prowadząc ruch klatką piersiową.",
+   "Kontynuuj podciąganie, aż broda znajdzie się nad drążkiem.",
+   "Zatrzymaj się na chwilę w górnej pozycji, a następnie powoli opuść ciało z powrotem do pozycji wyjściowej.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Повисните на перекладине, повернув ладонями к себе и расставив руки на ширине плеч.",
+   "Напрягите корпус и подтяните тело к перекладине, ведя грудью.",
+   "Продолжайте тянуть, пока подбородок не окажется над перекладиной.",
+   "Задержитесь на мгновение в верхней точке, затем медленно опустите тело обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Avuç içleriniz size doğru bakacak ve elleriniz omuz genişliğinde açık olacak şekilde barfiks barına asın.",
+   "Merkez bölgenizi devreye sokun ve vücudunuzu göğsünüzle birlikte bara doğru yukarı çekin.",
+   "Çeneniz çubuğun üstüne çıkana kadar çekmeye devam edin.",
+   "Tepe noktasında bir an duraklayın, ardından vücudunuzu yavaşça başlangıç pozisyonuna indirin.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "悬挂在引体向上杆上，手掌朝向自己，双手与肩同宽。",
+   "启动核心肌群，将身体拉向杠铃杆，以胸部为主导。",
+   "继续拉，直到下巴位于杠铃上方。",
+   "在顶部停顿片刻，然后慢慢将身体放回起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "The chin-up (also known as a chin or chinup) is a strength training exercise. People frequently do this exercise with the intention of strengthening muscles such as the latissimus dorsi and biceps, which extend the shoulder and flex the elbow, respectively. In this maneuver, the palms are faced towards the body. It is a form of pull-up in which the range of motion is established in relation to a person's chin.",
+  "es": "Esta es una variante de la dominada que se caracteriza por el tipo de agarre, lo cual involucra de forma muy activa a los bíceps junto con los músculos de la espalda (dorsales). A menudo resulta más accesible que la dominada con agarre prono (pull-up).\nInstrucciones:\nSujeta la barra con las palmas de las manos mirando hacia ti (agarre supino), con una separación similar al ancho de tus hombros.\nDesde una posición colgado con los brazos extendidos, jala tu cuerpo hacia arriba hasta que tu mentón o barbilla sobrepase la barra. Baja de forma controlada hasta la extensión completa para terminar la repetición.",
+  "fr": "La traction en supination est un exercice de musculation. On le pratique fréquemment dans le but de renforcer des muscles comme le grand dorsal et les biceps, qui assurent respectivement l'extension de l'épaule et la flexion du coude. Dans ce mouvement, les paumes sont tournées vers le corps. Il s'agit d'une forme de traction dont l'amplitude de mouvement est définie par rapport au menton de la personne.",
+  "de": "Wie normale Klimmzüge, aber im Untergriff.",
+  "it": "Il chin-up (noto anche come mento o chinup) è un esercizio di allenamento della forza. Le persone spesso eseguono questo esercizio con l'intenzione di rafforzare muscoli come il gran dorsale e il bicipite, che rispettivamente estendono la spalla e flettono il gomito. In questa manovra, i palmi sono rivolti verso il corpo. È una forma di pull-up in cui il range di movimento è stabilito in relazione al mento di una persona."
+ },
+ "guide": {
+  "es": {
+   "setup": "Usa la barra de dominadas, o la máquina de dominadas asistidas si aún no te salen. Agárrala con las palmas hacia ti.",
+   "feel": "En la espalda ancha (dorsales) y en los bíceps.",
+   "mistakes": [
+    "Balancearte para coger impulso.",
+    "Bajar solo a medias.",
+    "Subir el cuello hacia la barra en lugar del pecho."
+   ],
+   "safety": "Baja siempre con control y no te sueltes de golpe.",
+   "steps": [
+    "Agarra la barra con las palmas mirando hacia ti y las manos a la anchura de los hombros.",
+    "Cuelga con los brazos estirados, el pecho algo alto y las piernas cruzadas por detrás.",
+    "Suelta el aire y tira de los codos hacia abajo y atrás hasta que la barbilla pase la barra.",
+    "Baja despacio mientras coges aire, hasta estirar los brazos del todo."
+   ]
+  },
+  "en": {
+   "setup": "Use the pull-up bar, or the assisted pull-up machine if you cannot do them yet. Grip it with your palms facing you.",
+   "feel": "In your wide back muscles (lats) and your biceps.",
+   "mistakes": [
+    "Swinging to get momentum.",
+    "Only lowering halfway.",
+    "Craning your neck up instead of lifting your chest."
+   ],
+   "safety": "Always lower with control and do not drop off the bar.",
+   "steps": [
+    "Grip the bar with palms facing you and hands shoulder-width apart.",
+    "Hang with your arms straight, chest slightly up and legs crossed behind you.",
+    "Breathe out and pull your elbows down and back until your chin goes above the bar.",
+    "Lower slowly while you breathe in, until your arms are fully straight."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "groups": {
+   "lats": 1,
+   "biceps": 0.8,
+   "forearms": 0.3
+  },
+  "shares": {
+   "latissimus": 1,
+   "biceps_brachii": 0.8,
+   "teres_major": 0.7,
+   "brachialis": 0.6,
+   "finger_flexors": 0.3,
+   "brachioradialis": 0.225,
+   "wrist_flexors": 0.15
+  },
+  "source_tag": {
+   "primary": [
+    "biceps",
+    "upper_back"
+   ],
+   "secondary": [
+    "traps"
+   ]
+  }
+ },
+ "equipment": [
+  "pullup_bar"
+ ],
+ "machine": null,
+ "region": [
+  "arms",
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "chin-up"
+ },
+ "similar": [
+  "wger-475",
+  "wger-1120",
+  "wger-1119"
+ ],
+ "alternatives": [
+  "wger-1283",
+  "wger-695",
+  "wger-1186"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-152/thumb.webp",
+  "card": "images/wger-152/card.webp",
+  "start": "images/wger-152/start.webp",
+  "end": "images/wger-152/end.webp",
+  "between": [
+   "images/wger-152/between-1.webp",
+   "images/wger-152/between-2.webp",
+   "images/wger-152/between-3.webp",
+   "images/wger-152/between-4.webp",
+   "images/wger-152/between-5.webp"
+  ],
+  "animation": "images/wger-152/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "152",
+  "uuid": "87e6abc5-a701-442a-b4fb-bb2a7598a754",
+  "url": "https://wger.de/en/exercise/152/view/",
+  "author": "BFad07 (wger.de)",
+  "license": "CC0-1.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "BFad07 (wger.de)",
+    "license": "CC0-1.0",
+    "url": "https://wger.de/en/exercise/152/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

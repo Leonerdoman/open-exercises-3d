@@ -1,0 +1,379 @@
+{
+ "id": "wger-50",
+ "name": {
+  "en": "Barbell Triceps Extension",
+  "es": "Extensión de triceps",
+  "fr": "Extension des triceps à la barre",
+  "de": "Trizepsdrücken KH Über Kopf",
+  "it": "Estensione dei Tricipiti con Bilanciere",
+  "pt": "Extensão de tríceps com barra"
+ },
+ "steps": {
+  "en": [
+   "Start by standing with your feet shoulder-width apart and holding the barbell with an overhand grip.",
+   "Raise the barbell above your head, fully extending your arms.",
+   "Keeping your upper arms close to your head, slowly lower the barbell behind your head by bending your elbows.",
+   "Pause for a moment, then extend your arms back to the starting position.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Comienza de pie con los pies separados a la altura de los hombros y sosteniendo la barra con un agarre prono.",
+   "Levanta la barra por encima de la cabeza, extendiendo completamente los brazos.",
+   "Manteniendo los brazos superiores cerca de la cabeza, baja lentamente la barra detrás de la cabeza flexionando los codos.",
+   "Haz una pausa por un momento y luego extiende los brazos de vuelta a la posición inicial.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Commence debout, les pieds écartés à la largeur des épaules, en tenant la barre en prise pronation.",
+   "Lève la barre au-dessus de ta tête en tendant complètement tes bras.",
+   "En gardant le haut des bras près de la tête, abaisse lentement la barre derrière ta tête en fléchissant tes coudes.",
+   "Marque une pause, puis étends tes bras pour revenir à la position de départ.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Stelle dich mit schulterbreit gespreizten Füßen hin und halte die Langhantel im Obergriff.",
+   "Hebe die Langhantel über den Kopf und strecke die Arme vollständig.",
+   "Halte die Oberarme nah am Kopf und senke die Langhantel langsam hinter den Kopf, indem du die Ellbogen beugst.",
+   "Halte kurz inne und strecke die Arme wieder in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Inizia stando in piedi con i piedi alla larghezza delle spalle e tenendo il bilanciere con una presa prona.",
+   "Solleva il bilanciere sopra la testa, estendendo completamente le braccia.",
+   "Tenendo la parte superiore delle braccia vicino alla testa, abbassa lentamente il bilanciere dietro la testa piegando i gomiti.",
+   "Fai una pausa per un momento, quindi stendi le braccia nella posizione iniziale.",
+   "Ripetere per il numero di ripetizioni desiderato."
+  ],
+  "pt": [
+   "Comece em pé, com os pés na largura dos ombros, segurando a barra com pegada pronada.",
+   "Levante a barra acima da cabeça, estendendo totalmente os braços.",
+   "Mantendo os braços junto à cabeça, baixe a barra devagar atrás da cabeça dobrando os cotovelos.",
+   "Faça uma pausa e estenda os braços de volta à posição inicial.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "अपने पैरों को कंधे की चौड़ाई पर फैलाकर खड़े होकर और बारबेल को ऊपरी पकड़ से पकड़कर शुरुआत करें।",
+   "अपनी बाहों को पूरी तरह फैलाते हुए बारबेल को अपने सिर के ऊपर उठाएं।",
+   "अपनी ऊपरी भुजाओं को अपने सिर के पास रखते हुए, अपनी कोहनियों को मोड़कर बारबेल को धीरे-धीरे अपने सिर के पीछे नीचे करें।",
+   "एक पल के लिए रुकें, फिर अपनी भुजाओं को वापस प्रारंभिक स्थिति में फैलाएँ।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "발을 어깨 너비로 벌리고 서서 손바닥이 앞을 향하도록 바벨을 잡습니다.",
+   "바벨을 머리 위로 올려 팔을 완전히 펼칩니다.",
+   "팔의 윗부분을 머리 근처에 가깝게 유지하면서 팔꿈치를 구부려 머리 뒤로 바벨을 천천히 내립니다.",
+   "잠시 멈추었다가 팔을 시작 위치로 펼칩니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Zacznij, stojąc w rozkroku na szerokość barków i trzymając sztangę nachwytem.",
+   "Unieś sztangę nad głowę, w pełni prostując ramiona.",
+   "Trzymając górne części ramion blisko głowy, powoli opuść sztangę za głowę, uginając łokcie.",
+   "Zatrzymaj się na chwilę, a następnie wyprostuj ramiona z powrotem do pozycji wyjściowej.",
+   "Powtórz zadaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Начните с того, что встаньте, поставив ноги на ширине плеч и удерживая штангу хватом сверху.",
+   "Поднимите штангу над головой, полностью выпрямив руки.",
+   "Держа плечи близко к голове, медленно опустите штангу за голову, сгибая локти.",
+   "Сделайте паузу на мгновение, затем вытяните руки обратно в исходное положение.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Ayaklarınızı omuz genişliğinde açarak ve halteri üstten kavrayarak tutarak başlayın.",
+   "Halteri başınızın üzerine kaldırın, kollarınızı tamamen uzatın.",
+   "Üst kollarınızı başınıza yakın tutarak, dirseklerinizi bükerek halteri yavaşça başınızın arkasına indirin.",
+   "Bir an duraklayın, ardından kollarınızı başlangıç pozisyonuna geri uzatın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "首先，双脚分开与肩同宽站立，并用正手握住杠铃。",
+   "将杠铃举过头顶，充分伸展双臂。",
+   "保持上臂靠近头部，弯曲肘部，慢慢将杠铃降低到脑后。",
+   "暂停片刻，然后将手臂伸回到起始位置。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "Position barbell overhead with narrow overhand grip.\nLower forearm behind upper arm with elbows remaining overhead. Extend forearm overhead. Lower and repeat.",
+  "es": "Coloque la barra sobre la cabeza con un agarre en pronación estrecho. Baje el antebrazo detrás de la parte superior del brazo con los codos sobre la cabeza. Extienda el antebrazo por encima de la cabeza. Baja y repite.",
+  "fr": "Placez la barre au-dessus de la tête, en prise pronation serrée.\nAbaissez les avant-bras derrière les bras en gardant les coudes pointés vers le haut. Tendez les avant-bras au-dessus de la tête. Abaissez et répétez.",
+  "de": "Setze dich auf eine Bank und nehme eine Kurzhantel in die Hand. Strecke den Arm fast vollständig aus und lasse nun das Gewicht langsam bis hinter dem Kopf herunter. Während der Übung darf nur der Trizeps die Arbeit machen, achte darauf, dass sich die Ellenbogen nicht bewegen. Zur Stabilisierung kannst du den freien Arm nehmen.",
+  "it": "Posizionare il bilanciere in alto con una presa stretta.\nAbbassare l'avambraccio dietro il braccio superiore mantenendo i gomiti in alto. Estendere l'avambraccio sopra la testa. Abbassare e ripetere."
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "groups": {
+   "triceps": 1
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.9,
+   "anconeus": 0.4
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "chest",
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "lying extension"
+ },
+ "similar": [
+  "wger-76",
+  "wger-1302",
+  "everkinetic-931",
+  "wger-598",
+  "everkinetic-939",
+  "everkinetic-922",
+  "everkinetic-950"
+ ],
+ "alternatives": [
+  "wger-1000",
+  "wger-1185",
+  "wger-659",
+  "wger-1336"
+ ],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-50/thumb.webp",
+  "card": "images/wger-50/card.webp",
+  "start": "images/wger-50/start.webp",
+  "end": "images/wger-50/end.webp",
+  "between": [
+   "images/wger-50/between-1.webp",
+   "images/wger-50/between-2.webp",
+   "images/wger-50/between-3.webp",
+   "images/wger-50/between-4.webp",
+   "images/wger-50/between-5.webp"
+  ],
+  "animation": "images/wger-50/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "50",
+  "uuid": "13234b53-ea0c-41f1-9069-776865ea8eff",
+  "url": "https://wger.de/en/exercise/50/view/",
+  "author": "sevae (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "sevae (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/50/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  }
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "id": "wger-805",
+ "name": {
+  "en": "Tricep Pushdown on Cable",
+  "es": "Empuje de tríceps en cable",
+  "fr": "Extension triceps à la poulie",
+  "de": "Trizepsdrücken am Kabelzug",
+  "it": "Flessioni dei Tricipiti al Cavo",
+  "pt": "Tríceps pushdown na polia"
+ },
+ "steps": {
+  "en": [
+   "Attach a v-bar attachment to the cable machine at the highest setting.",
+   "Stand facing the cable machine with your feet shoulder-width apart.",
+   "Grasp the v-bar with an overhand grip, palms facing down, and your hands shoulder-width apart.",
+   "Keep your elbows close to your sides and your upper arms stationary throughout the exercise.",
+   "Engage your triceps and exhale as you push the v-bar down until your arms are fully extended.",
+   "Pause for a moment at the bottom of the movement, squeezing your triceps.",
+   "Inhale as you slowly return the v-bar to the starting position, maintaining control.",
+   "Repeat for the desired number of repetitions."
+  ],
+  "es": [
+   "Coloca un accesorio en V en la máquina de cable en el ajuste más alto.",
+   "Ponte de pie frente a la máquina de cable con los pies separados a la altura de los hombros.",
+   "Agarra el accesorio en V con un agarre prono, con las palmas hacia abajo y las manos separadas a la altura de los hombros.",
+   "Mantén los codos cerca de los costados y los brazos superiores quietos durante todo el ejercicio.",
+   "Activa los tríceps y exhala mientras empujas el accesorio en V hacia abajo hasta que los brazos estén completamente extendidos.",
+   "Haz una pausa breve en la parte baja del movimiento, apretando los tríceps.",
+   "Inhala mientras regresas lentamente el accesorio en V a la posición inicial, manteniendo el control.",
+   "Repite el número de repeticiones deseado."
+  ],
+  "fr": [
+   "Fixe une barre en V à la machine à câble au réglage le plus haut.",
+   "Tiens-toi face à la machine à câble, les pieds écartés à la largeur des épaules.",
+   "Saisis la barre en V avec une prise en pronation, les paumes tournées vers le bas, et les mains écartées à la largeur des épaules.",
+   "Garde tes coudes près de tes flancs et le haut de tes bras immobile tout au long de l'exercice.",
+   "Contracte tes triceps et expire en poussant la barre en V vers le bas jusqu'à ce que tes bras soient complètement tendus.",
+   "Marque une pause en bas du mouvement, en contractant tes triceps.",
+   "Inspire pendant que tu ramènes lentement la barre en V à la position de départ, en gardant le contrôle.",
+   "Répète le nombre de répétitions souhaité."
+  ],
+  "de": [
+   "Befestige einen V-Griff am Kabelzug in der höchsten Einstellung.",
+   "Stelle dich mit dem Gesicht zum Kabelzug hin, die Füße schulterbreit auseinander.",
+   "Greife den V-Griff im Obergriff, die Handflächen zeigen nach unten und die Hände sind schulterbreit auseinander.",
+   "Halte die Ellbogen nah am Körper und die Oberarme während der ganzen Übung ruhig.",
+   "Spanne den Trizeps an und atme aus, während du den V-Griff nach unten drückst, bis die Arme vollständig gestreckt sind.",
+   "Halte unten kurz inne und spanne dabei den Trizeps fest an.",
+   "Atme ein und führe den V-Griff langsam und kontrolliert zurück in die Ausgangsposition.",
+   "Wiederhole die gewünschte Anzahl an Wiederholungen."
+  ],
+  "it": [
+   "Collega un attacco a V-bar alla macchina a cavo al massimo dei punti.",
+   "Stai di fronte alla macchina per cavi con i piedi a larghezza delle spalle.",
+   "Afferra la V-bar con una presa sopra la mano, i palmi rivolti verso il basso e le mani alla larghezza delle spalle.",
+   "Tieni i gomiti vicini ai fianchi e le braccia superiori ferme durante l'esercizio.",
+   "Attiva i tricipiti ed espira mentre spingi la V-bar verso il basso finché le braccia non sono completamente estese.",
+   "Fermati un attimo alla base del movimento, stringendo i tricipiti.",
+   "Inspira mentre riporti lentamente la V-bar alla posizione di partenza, mantenendo il controllo.",
+   "Ripeti per il numero desiderato di ripetizioni."
+  ],
+  "pt": [
+   "Prenda uma barra V à polia na posição mais alta.",
+   "Fique de frente para a máquina, com os pés na largura dos ombros.",
+   "Segure a barra V com pegada pronada, com as palmas voltadas para baixo e as mãos na largura dos ombros.",
+   "Mantenha os cotovelos junto ao corpo e os braços superiores parados durante todo o exercício.",
+   "Ative os tríceps e expire enquanto empurra a barra V para baixo até os braços ficarem totalmente estendidos.",
+   "Faça uma pausa embaixo, contraindo os tríceps.",
+   "Inspire enquanto volta devagar com a barra V à posição inicial, mantendo o controle.",
+   "Repita o número desejado de repetições."
+  ],
+  "hi": [
+   "उच्चतम सेटिंग पर केबल मशीन में वी-बार अटैचमेंट संलग्न करें।",
+   "अपने पैरों को कंधे की चौड़ाई से अलग रखते हुए केबल मशीन की ओर मुंह करके खड़े हो जाएं।",
+   "वी-बार को ओवरहैंड ग्रिप से पकड़ें, हथेलियाँ नीचे की ओर हों और आपके हाथ कंधे की चौड़ाई से अलग हों।",
+   "पूरे अभ्यास के दौरान अपनी कोहनियों को अपनी भुजाओं के पास और अपनी ऊपरी भुजाओं को स्थिर रखें।",
+   "अपने ट्राइसेप्स को संलग्न करें और वी-बार को नीचे धकेलते हुए सांस छोड़ें जब तक कि आपकी भुजाएं पूरी तरह से विस्तारित न हो जाएं।",
+   "अपने ट्राइसेप्स को निचोड़ते हुए, आंदोलन के निचले भाग में एक पल के लिए रुकें।",
+   "श्वास लेते हुए आप नियंत्रण बनाए रखते हुए धीरे-धीरे वी-बार को प्रारंभिक स्थिति में लौटाएँ।",
+   "दोहराव की वांछित संख्या के लिए दोहराएँ।"
+  ],
+  "ko": [
+   "케이블 머신의 최고 높이에 V자 바 부착물을 연결합니다.",
+   "머신을 향해 서서 어깨너비만큼 발을 벌립니다.",
+   "오버그립으로 V자 바를 잡고 손바닥이 아래를 향하게 하며 손을 어깨너비만큼 벌립니다.",
+   "팔꿈치를 몸통 옆에 가깝게 유지하고 상완을 운동 전체에 걸쳐 고정합니다.",
+   "삼두근을 단련하고 숨을 내쉬면서 V자 바를 아래로 밀어 팔을 완전히 뻗을 때까지 내립니다.",
+   "동작의 최하단에서 잠시 멈춰 삼두근을 짜냅니다.",
+   "숨을 들이마시면서 V자 바를 처음 위치로 천천히 돌려놓고 조절을 유지합니다.",
+   "원하는 횟수만큼 반복합니다."
+  ],
+  "pl": [
+   "Podłącz uchwyt typu V do wyciągu na najwyższym ustawieniu.",
+   "Stań przodem do wyciągu, ustawiając stopy na szerokość barków.",
+   "Chwyć uchwyt typu V chwytem nachwytem, dłonie skierowane w dół, dłonie na szerokość barków.",
+   "Trzymaj łokcie blisko tułowia, a ramiona górne nieruchome przez cały czas trwania ćwiczenia.",
+   "Napnij mięśnie tricepsa i wykonaj wydech, popychając uchwyt typu V w dół, aż ramiona będą w pełni wyprostowane.",
+   "Zatrzymaj się na chwilę w dolnej fazie ruchu, napinając triceps.",
+   "Wykonaj wdech, powoli wracając uchwytem typu V do pozycji wyjściowej, zachowując kontrolę.",
+   "Powtórz zalecaną liczbę powtórzeń."
+  ],
+  "ru": [
+   "Прикрепите V-образную насадку к тросовому станку на самой высокой скорости.",
+   "Встаньте лицом к канатному тренажеру, поставив ноги на ширине плеч.",
+   "Возьмитесь за V-образную перекладину хватом сверху, ладонями вниз, руки на ширине плеч.",
+   "На протяжении всего упражнения держите локти близко к бокам, а плечи неподвижными.",
+   "Задействуйте трицепсы и на выдохе опускайте V-образную планку вниз, пока руки полностью не выпрямятся.",
+   "Задержитесь на мгновение в нижней части движения, напрягая трицепсы.",
+   "На вдохе медленно возвращайте V-образную планку в исходное положение, сохраняя контроль.",
+   "Повторите необходимое количество повторений."
+  ],
+  "tr": [
+   "Kablo makinesine en yüksek ayarda bir v-bar eklentisi takın.",
+   "Ayaklarınız omuz genişliğinde açık olacak şekilde kablo makinesine dönük durun.",
+   "V-bar'ı üstten kavrayarak, avuçlarınız aşağıya bakacak şekilde ve elleriniz omuz genişliğinde açık olacak şekilde kavrayın.",
+   "Egzersiz boyunca dirseklerinizi yanlarınıza yakın ve üst kollarınızı sabit tutun.",
+   "Trisepslerinizi devreye sokun ve kollarınız tamamen uzayıncaya kadar V-bar'ı aşağı doğru iterken nefes verin.",
+   "Hareketin alt noktasında bir an duraklayın ve tricepslerinizi sıkın.",
+   "Kontrolü koruyarak V-bar'ı yavaşça başlangıç pozisyonuna döndürürken nefes alın.",
+   "İstenilen sayıda tekrar için tekrarlayın."
+  ],
+  "zh": [
+   "在最高设置下将 V 形杆附件连接到电缆机上。",
+   "面对电缆机站立，双脚与肩同宽。",
+   "正手握住 V 形杆，手掌朝下，双手与肩同宽。",
+   "在整个练习过程中，保持肘部靠近身体两侧，上臂保持静止。",
+   "收紧三头肌并呼气，同时向下推 V 形杆，直到手臂完全伸展。",
+   "在动作的底部暂停片刻，挤压你的三头肌。",
+   "吸气，同时缓慢地将 V 形杆返回到起始位置，保持控制。",
+   "重复所需的重复次数。"
+  ]
+ },
+ "description": {
+  "en": "The cable rope push-down is a popular exercise targeting the triceps muscles. It's easy to learn and perform, making it a favorite for everyone from beginners to advanced lifters. It is usually performed for moderate to high reps, such as 8-12 reps or more per set, as part of an upper-body or arm-focused workout.",
+  "es": "El empuje hacia abajo de la cuerda del cable es un ejercicio popular dirigido a los músculos tríceps. Es fácil de aprender y realizar, lo que lo convierte en el favorito de todos, desde principiantes hasta levantadores avanzados. Por lo general, se realiza para repeticiones de moderadas a altas, como 8-12 repeticiones o más por serie, como parte de un entrenamiento centrado en la parte superior del cuerpo o en los brazos.",
+  "fr": "L'extension triceps à la corde à la poulie est un exercice populaire qui cible les triceps. Il est facile à apprendre et à exécuter, ce qui en fait un favori aussi bien des débutants que des pratiquants confirmés. Il se réalise généralement sur un nombre modéré à élevé de répétitions, par exemple 8 à 12 répétitions ou plus par série, dans le cadre d'un entraînement du haut du corps ou axé sur les bras.",
+  "de": "Das Trizepsdrücken mit dem Seil am Kabelzug ist eine beliebte Übung, die die Trizepsmuskulatur beansprucht. Sie ist leicht zu erlernen und auszuführen, was sie sowohl bei Anfängern als auch bei Fortgeschrittenen beliebt macht. Sie wird üblicherweise mit mittlerer bis hoher Wiederholungszahl ausgeführt, etwa 8-12 Wiederholungen oder mehr pro Satz, als Teil eines Trainings für den Oberkörper oder mit Fokus auf die Arme.",
+  "it": "Il push-down con la corda è un esercizio molto popolare per i tricipiti. È facile da imparare e da eseguire, per cui è il preferito da tutti, dai sollevatori principianti agli esperti. Di solito viene eseguito con ripetizioni moderate o elevate, come 8-12 ripetizioni o più per serie, parte di un allenamento per la parte superiore del corpo o incentrato per le braccia."
+ },
+ "guide": {
+  "es": {
+   "setup": "Pon la barra corta en la polea alta. Ajusta el peso y colócate de frente a la máquina, a un paso de ella.",
+   "feel": "En la parte de atrás de los brazos (tríceps).",
+   "mistakes": [
+    "Separar los codos del cuerpo.",
+    "Inclinarte hacia delante para empujar con el peso del cuerpo.",
+    "Subir la barra demasiado y soltarla de golpe."
+   ],
+   "safety": "Mantén las muñecas rectas y el peso bajo control.",
+   "steps": [
+    "Agarra la barra con las palmas hacia abajo, las manos cerca una de otra.",
+    "Pega los codos a los costados, mete el abdomen y mantén la espalda recta.",
+    "Suelta el aire y empuja la barra hacia abajo hasta estirar los brazos junto a los muslos.",
+    "Coge aire y sube la barra despacio hasta que los antebrazos queden a la altura del pecho."
+   ]
+  },
+  "en": {
+   "setup": "Put the short bar on the high pulley. Set the weight and stand facing the machine, a step back.",
+   "feel": "In the back of your arms (triceps).",
+   "mistakes": [
+    "Letting your elbows drift away from your body.",
+    "Leaning forward to push with your body weight.",
+    "Letting the bar fly up and dropping it."
+   ],
+   "safety": "Keep your wrists straight and the weight under control.",
+   "steps": [
+    "Grip the bar with your palms facing down, hands close together.",
+    "Pin your elbows to your sides, draw your abs in and keep your back straight.",
+    "Breathe out and push the bar down until your arms are straight by your thighs.",
+    "Breathe in and let the bar come up slowly until your forearms reach chest level."
+   ]
+  }
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "groups": {
+   "triceps": 1,
+   "forearms": 0.2
+  },
+  "shares": {
+   "triceps_lateral": 1,
+   "triceps_medial": 1,
+   "triceps_long": 0.7,
+   "anconeus": 0.5,
+   "wrist_flexors": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "triceps"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "cable"
+ ],
+ "machine": null,
+ "region": [
+  "arms"
+ ],
+ "movement": {
+  "kind": "isolation",
+  "pattern": "pushdown"
+ },
+ "similar": [
+  "wger-1298",
+  "wger-1185",
+  "wger-659",
+  "wger-803"
+ ],
+ "alternatives": [
+  "wger-655",
+  "wger-246",
+  "wger-1336",
+  "wger-1231",
+  "wger-1230"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-805/thumb.webp",
+  "card": "images/wger-805/card.webp",
+  "start": "images/wger-805/start.webp",
+  "end": "images/wger-805/end.webp",
+  "between": [
+   "images/wger-805/between-1.webp",
+   "images/wger-805/between-2.webp",
+   "images/wger-805/between-3.webp",
+   "images/wger-805/between-4.webp",
+   "images/wger-805/between-5.webp"
+  ],
+  "animation": "images/wger-805/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "805",
+  "uuid": "ea63d85c-8579-4dda-b99f-c4c8930f9af6",
+  "url": "https://wger.de/en/exercise/805/view/",
+  "author": "cshep442 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "cshep442 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/805/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "es": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "fr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "it": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "exercises-dataset",
+     "author": "Hasan Emir Yıldırım",
+     "license": "MIT",
+     "url": "https://github.com/hasaneyldrm/exercises-dataset"
+    }
+   },
+   "hi": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ko": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "pl": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "ru": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "tr": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   },
+   "zh": {
+    "status": "source",
+    "source": "exercises-dataset",
+    "author": "Hasan Emir Yıldırım",
+    "license": "MIT",
+    "url": "https://github.com/hasaneyldrm/exercises-dataset"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

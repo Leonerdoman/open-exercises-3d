@@ -1,0 +1,330 @@
+{
+ "id": "wger-478",
+ "name": {
+  "en": "Push Press",
+  "es": "Press de hombro con mancuernas",
+  "fr": "Push press",
+  "de": "Push Press",
+  "it": "Push press",
+  "pt": "Push press"
+ },
+ "steps": {
+  "en": [
+   "Clean the dumbbells onto your shoulders, palms facing in. Take a breath and brace your core.",
+   "Dip at the knees and use your legs to help you press the dumbbells overhead.",
+   "Lower the dumbbells to your shoulders under control, with a slow tempo, and repeat."
+  ],
+  "es": [
+   "Sube las mancuernas hasta los hombros con un clean, con las palmas hacia dentro. Toma aire y activa el abdomen.",
+   "Flexiona las rodillas y usa las piernas para ayudarte a empujar las mancuernas por encima de la cabeza.",
+   "Baja las mancuernas hasta los hombros con control y de forma lenta, y repite."
+  ],
+  "fr": [
+   "Amène les haltères aux épaules en épaulé, les paumes tournées vers l'intérieur. Inspire et gaine les abdominaux.",
+   "Fléchis légèrement les genoux et utilise les jambes pour t'aider à pousser les haltères au-dessus de la tête.",
+   "Redescends les haltères jusqu'aux épaules avec contrôle et lentement, puis recommence."
+  ],
+  "de": [
+   "Bringe die Kurzhanteln per Umsetzen auf die Schultern, die Handflächen zeigen zueinander. Atme ein und spanne die Körpermitte an.",
+   "Gehe leicht in die Knie und nutze die Beine, um die Kurzhanteln über den Kopf zu drücken.",
+   "Senke die Kurzhanteln kontrolliert und langsam zurück zu den Schultern und wiederhole die Bewegung."
+  ],
+  "it": [
+   "Porta i manubri sulle spalle con uno slancio (clean), con i palmi rivolti verso l'interno. Inspira e contrai l'addome.",
+   "Piega leggermente le ginocchia e usa le gambe per aiutarti a spingere i manubri sopra la testa.",
+   "Riporta i manubri alle spalle con controllo e lentamente, poi ripeti."
+  ],
+  "pt": [
+   "Leve os halteres aos ombros com um clean, com as palmas voltadas para dentro. Inspire e contraia o abdômen.",
+   "Flexione os joelhos e use as pernas para ajudar a empurrar os halteres acima da cabeça.",
+   "Abaixe os halteres até os ombros com controle e de forma lenta, e repita."
+  ]
+ },
+ "description": {
+  "en": "Clean your dumbbells onto your shoulders, palms facing in. Take a breath and brace your core. (picture 1)Dip at the knees and use your legs to help (picture 2) press your dumbbells overhead. Lower under control with a slow tempo to your shoulders and repeat.",
+  "es": "El press de hombro con mancuernas es un\nejercicio fundamental para fortalecer los deltoides, tríceps y músculos estabilizadores, que se puede realizar sentado o de pie, implicando empujar mancuernas desde la altura de los hombros hasta la extensión casi completa de los brazos, manteniendo la espalda recta y los codos ligeramente hacia adelante para proteger el manguito rotador, y bajando de forma controlada",
+  "fr": "Amenez vos haltères sur vos épaules par un mouvement d'épaulé, paumes tournées vers l'intérieur. Inspirez et gainez votre sangle abdominale (image 1). Fléchissez les genoux et utilisez vos jambes pour aider (image 2) à pousser vos haltères au-dessus de la tête. Redescendez-les sous contrôle, à un rythme lent, jusqu'à vos épaules, puis répétez.",
+  "de": "Bringe deine Kurzhanteln im Cleanen auf deine Schultern, die Handflächen zeigen nach innen. Atme ein und spanne deinen Rumpf an. (Bild 1) Gehe in die Knie und nutze deine Beine, um die Kurzhanteln (Bild 2) über den Kopf zu drücken. Senke sie kontrolliert und in langsamem Tempo wieder zu deinen Schultern ab und wiederhole."
+ },
+ "muscles": {
+  "primary": [
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "quads",
+   "traps",
+   "glutes",
+   "abs",
+   "calves",
+   "lower_back",
+   "obliques"
+  ],
+  "groups": {
+   "shoulders": 1,
+   "triceps": 0.7,
+   "chest": 0.6,
+   "quads": 0.5,
+   "traps": 0.5,
+   "glutes": 0.4,
+   "abs": 0.3,
+   "calves": 0.3,
+   "lower_back": 0.3,
+   "obliques": 0.3
+  },
+  "shares": {
+   "delt_front": 1,
+   "delt_side": 0.7,
+   "triceps_lateral": 0.7,
+   "triceps_medial": 0.7,
+   "serratus_anterior": 0.6,
+   "pec_upper": 0.5,
+   "traps_upper": 0.5,
+   "triceps_long": 0.5,
+   "vastus_intermedius": 0.5,
+   "vastus_lateralis": 0.5,
+   "vastus_medialis": 0.5,
+   "glute_max": 0.4,
+   "supraspinatus": 0.4,
+   "anconeus": 0.3,
+   "erector_spinae": 0.3,
+   "external_oblique": 0.3,
+   "gastrocnemius": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "soleus": 0.3,
+   "transversus_abdominis": 0.3,
+   "traps_lower": 0.3,
+   "delt_rear": 0.2,
+   "internal_oblique": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "traps"
+   ],
+   "secondary": [
+    "glutes"
+   ]
+  }
+ },
+ "equipment": [
+  "barbell"
+ ],
+ "machine": null,
+ "region": [
+  "back"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "push press"
+ },
+ "similar": [
+  "wger-1581",
+  "wger-79",
+  "wger-570",
+  "wger-1582"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 492,
+  "height": 615,
+  "thumb": "images/wger-478/thumb.webp",
+  "card": "images/wger-478/card.webp",
+  "start": "images/wger-478/start.webp",
+  "end": "images/wger-478/end.webp",
+  "steps": [
+   "images/wger-478/step-1.webp"
+  ],
+  "animation": "images/wger-478/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "478",
+  "uuid": "4284336c-6cfa-4c4d-a440-26b30db035d1",
+  "url": "https://wger.de/en/exercise/478/view/",
+  "author": "sistab2 (wger.de)",
+  "license": "CC-BY-SA-3.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "sistab2 (wger.de)",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://wger.de/en/exercise/478/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "sistab2 (wger.de)",
+     "license": "CC-BY-SA-3.0",
+     "url": "https://wger.de/en/exercise/478/view/"
+    }
+   }
+  }
+ }
+}

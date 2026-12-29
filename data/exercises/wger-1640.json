@@ -1,0 +1,341 @@
+{
+ "id": "wger-1640",
+ "name": {
+  "en": "Dumbbell Front Squat",
+  "es": "Sentadilla frontal con mancuernas",
+  "fr": "Squat avant avec haltères",
+  "de": "Frontkniebeuge mit Kurzhanteln",
+  "it": "Front squat con manubri",
+  "pt": "Agachamento frontal com halteres"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet shoulder-width apart, holding a dumbbell in each hand at shoulder height.",
+   "Keep your chest up and your core engaged.",
+   "Squat down by bending your knees and pushing your hips back.",
+   "Push through your heels to stand back up."
+  ],
+  "es": [
+   "Ponte de pie con los pies a la anchura de los hombros, sujetando una mancuerna en cada mano a la altura de los hombros.",
+   "Mantén el pecho alto y el abdomen activo.",
+   "Baja en sentadilla flexionando las rodillas y llevando las caderas hacia atrás.",
+   "Empuja con los talones para volver a ponerte de pie."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds écartés à la largeur des épaules, un haltère dans chaque main à hauteur des épaules.",
+   "Garde la poitrine haute et les abdominaux gainés.",
+   "Descends en squat en fléchissant les genoux et en envoyant les hanches vers l'arrière.",
+   "Pousse à travers les talons pour te relever."
+  ],
+  "de": [
+   "Stelle dich schulterbreit hin und halte in jeder Hand eine Kurzhantel auf Schulterhöhe.",
+   "Halte die Brust oben und die Körpermitte angespannt.",
+   "Gehe in die Kniebeuge, indem du die Knie beugst und die Hüfte nach hinten schiebst.",
+   "Drücke dich über die Fersen wieder nach oben."
+  ],
+  "it": [
+   "Stai in piedi con i piedi alla larghezza delle spalle, con un manubrio per mano all'altezza delle spalle.",
+   "Tieni il petto alto e il core attivo.",
+   "Scendi in squat flettendo le ginocchia e spingendo i fianchi indietro.",
+   "Spingi attraverso i talloni per rialzarti."
+  ],
+  "pt": [
+   "Fique em pé com os pés na largura dos ombros, segurando um halter em cada mão na altura dos ombros.",
+   "Mantenha o peito erguido e o abdômen ativo.",
+   "Agache flexionando os joelhos e levando o quadril para trás.",
+   "Empurre pelos calcanhares para voltar a ficar em pé."
+  ]
+ },
+ "description": {
+  "en": "This exercise involves holding a dumbbell in each hand at shoulder height and performing a squat. It targets the lower body muscles, including the quads, hamstrings, and glutes, while also engaging the core and upper body.",
+  "es": "En este ejercicio sostienes una mancuerna en cada mano a la altura de los hombros y realizas una sentadilla. Trabaja la musculatura del tren inferior, incluidos los cuádriceps, los isquiotibiales y los glúteos, al tiempo que activa el core y el tren superior.",
+  "fr": "Cet exercice consiste à tenir un haltère dans chaque main à hauteur d'épaule et à effectuer un squat. Il cible les muscles du bas du corps, notamment les quadriceps, les ischio-jambiers et les fessiers, tout en engageant également le tronc (le core) et le haut du corps.",
+  "de": "Bei dieser Übung hältst du in jeder Hand eine Kurzhantel auf Schulterhöhe und führst eine Kniebeuge aus. Sie trainiert die Muskulatur des Unterkörpers, einschließlich der vorderen Oberschenkelmuskulatur (Quadrizeps), der hinteren Oberschenkelmuskulatur und der Gesäßmuskulatur, und beansprucht zugleich den Rumpf und den Oberkörper."
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "adductors",
+   "lower_back",
+   "abs",
+   "calves",
+   "obliques",
+   "traps",
+   "hamstrings"
+  ],
+  "groups": {
+   "quads": 1,
+   "glutes": 0.7,
+   "adductors": 0.6,
+   "lower_back": 0.5,
+   "abs": 0.3,
+   "calves": 0.3,
+   "obliques": 0.3,
+   "traps": 0.3,
+   "hamstrings": 0.2
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_max": 0.7,
+   "adductor_magnus": 0.6,
+   "erector_spinae": 0.5,
+   "rectus_femoris": 0.5,
+   "transversospinales": 0.4,
+   "external_oblique": 0.3,
+   "rectus_lower": 0.3,
+   "rectus_upper": 0.3,
+   "soleus": 0.3,
+   "traps_upper": 0.3,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "internal_oblique": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders"
+   ]
+  }
+ },
+ "equipment": [
+  "dumbbell"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "front squat"
+ },
+ "similar": [
+  "wger-1642",
+  "wger-1706",
+  "wger-1651",
+  "wger-1653",
+  "wger-1747",
+  "wger-2007"
+ ],
+ "alternatives": [
+  "wger-1733",
+  "wger-999",
+  "wger-988",
+  "wger-984"
+ ],
+ "images": {
+  "width": 491,
+  "height": 613,
+  "thumb": "images/wger-1640/thumb.webp",
+  "card": "images/wger-1640/card.webp",
+  "start": "images/wger-1640/start.webp",
+  "end": "images/wger-1640/end.webp",
+  "between": [
+   "images/wger-1640/between-1.webp",
+   "images/wger-1640/between-2.webp",
+   "images/wger-1640/between-3.webp",
+   "images/wger-1640/between-4.webp",
+   "images/wger-1640/between-5.webp"
+  ],
+  "animation": "images/wger-1640/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "1640",
+  "uuid": "4621b41f-0d32-4033-acff-dc079c792606",
+  "url": "https://wger.de/en/exercise/1640/view/",
+  "author": "AlucardEvil40 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "AlucardEvil40 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/1640/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "AlucardEvil40 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/1640/view/"
+    }
+   }
+  }
+ }
+}

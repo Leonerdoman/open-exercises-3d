@@ -1,0 +1,528 @@
+{
+ "id": "wger-320",
+ "name": {
+  "en": "Jumping Jacks",
+  "es": "Polichilenas",
+  "fr": "Sauts en étoile",
+  "de": "Hampelmann",
+  "it": "Jumping jack",
+  "pt": "Polichinelos",
+  "ar": "قفز الرافعات",
+  "cs": "Skákací panák",
+  "el": "Eκτάσεις-ανατάσεις με αναπήδηση",
+  "fa": "پروانه",
+  "he": "קפיצות פתיחה־סגירה",
+  "hr": "Skokovi s raskorakom",
+  "id": "Jumping jack",
+  "nl": "Klapsprongen",
+  "ru": "Джампинг-Джек",
+  "sv": "Hoppande jacks",
+  "tr": "Jack zıplama",
+  "zh": "跳爆竹"
+ },
+ "steps": {
+  "en": [
+   "Stand with your feet together and your arms at your sides.",
+   "Jump to a position with your legs spread wide and your hands going overhead, sometimes in a clap.",
+   "Jump again to return to the starting position, with your feet together and your arms at your sides.",
+   "Repeat at a steady rhythm."
+  ],
+  "es": [
+   "Ponte de pie con los pies juntos y los brazos a los costados.",
+   "Salta hasta una posición con las piernas bien separadas y las manos por encima de la cabeza, a veces juntándolas en una palmada.",
+   "Salta de nuevo para volver a la posición inicial, con los pies juntos y los brazos a los costados.",
+   "Repite a un ritmo constante."
+  ],
+  "fr": [
+   "Tiens-toi debout, pieds joints et bras le long du corps.",
+   "Saute pour écarter largement les jambes et lever les mains au-dessus de la tête, parfois en tapant dans les mains.",
+   "Saute de nouveau pour revenir à la position de départ, pieds joints et bras le long du corps.",
+   "Recommence à un rythme régulier."
+  ],
+  "de": [
+   "Stelle dich mit geschlossenen Füßen hin, die Arme an den Seiten.",
+   "Springe in eine Position mit weit gespreizten Beinen und die Hände gehen über den Kopf, manchmal mit einem Klatschen.",
+   "Springe erneut zurück in die Ausgangsposition, mit geschlossenen Füßen und den Armen an den Seiten.",
+   "Wiederhole in gleichmäßigem Rhythmus."
+  ],
+  "it": [
+   "Stai in piedi con i piedi uniti e le braccia lungo i fianchi.",
+   "Salta in una posizione con le gambe molto divaricate e le mani sopra la testa, a volte battendole.",
+   "Salta di nuovo per tornare alla posizione di partenza, con i piedi uniti e le braccia lungo i fianchi.",
+   "Ripeti a un ritmo costante."
+  ],
+  "pt": [
+   "Fique em pé com os pés juntos e os braços ao lado do corpo.",
+   "Salte para uma posição com as pernas bem afastadas e as mãos acima da cabeça, às vezes batendo palmas.",
+   "Salte de novo para voltar à posição inicial, com os pés juntos e os braços ao lado do corpo.",
+   "Repita em um ritmo constante."
+  ]
+ },
+ "description": {
+  "en": "A jumping jack or star jump, also called side-straddle hop in the US military, is a physical jumping exercise performed by jumping to a position with the legs spread wide and the hands going overhead, sometimes in a clap, and then returning to a position with the feet together and the arms at the sides",
+  "es": "Párese con los pies juntos y los brazos a los lados\nSalte a una posición con las piernas abiertas y las manos tocandose por encima de la cabeza\nRepita",
+  "fr": "Debout, pieds joints et bras le long du corps\nSauter jusqu'à une position où les jambes sont écartées et les mains se touchent au-dessus de la tête.\nRépétez",
+  "de": "Sprungübung mit abwechselnd Füße schulterbreit und zusammen, entsprechend Hände auf Oberschenkel und über dem Kopf zusammen klatschen.",
+  "it": "Stai in piedi, a piedi uniti e con le braccia lunghi i fianchi, ginocchia e gomiti leggermente piegati\nFai un piccolo salto, nel mentre divarica le gambe alla larghezza delle spalle e porta le braccia sopra la testa fino a toccarsi\nRipeti",
+  "pt": "Fique com seus pés juntos e os braços em repouso de cada lado\nPule para uma posição em que suas pernas fiquem abertas e as mãos toquem sob sua cabeça\nRepita",
+  "ar": "وضع البداية:\nقفي بالقدمين معًا ، وظهرك مستقيماً ، وذراعيك على الجانبين.\nخطوات:\nالقفز إلى وضع مع انتشار الساقين على نطاق واسع ولمس اليدين فوق الرأس.\nالعودة إلى نقطة البداية.\nكرر.",
+  "cs": "Stůj vzpřímeně, nohy těsně vedle sebe a ruce podél těla\nSkoč na místě a roztáhni přitom nohy bez prohnutí kolen a rukama tleskni nad hlavou\nSkoč zpět a neustále opakuj",
+  "el": "Σταθείτε με τα πόδια ενωμένα και τα χέρια στα πλάγια\nΠηδήξτε σε μια θέση με τα πόδια ανοιχτά και τα χέρια να εφάπτονται από επάνω\nΕπαναλάβετε",
+  "fa": "۱. بایستید و پاها را جفت کنید و دست‌ها را در طرفین قرار دهید۲. بپرید به نحوی که پاها باز شوند و دست‌ها بالای سر یکدیگر را لمس کنند۳. تکرار کنید",
+  "he": "לעמוד עם שתי הרגליים יחד ועם ידיים צמודות\nלקפוץ לתנוחה בה הרגליים מתרחקות זו מזו והידיים מגיעות מעל לגובה הראש\nלחזור על הפעולות",
+  "hr": "Stani ravno sa skupljenim nogama i rukama uz tijelo\nSkoči u položaj s raširenim nogama i dodirni ruke iznad glave\nPonovi",
+  "id": "Berdiri dengan kaki bersama-sama dan lengan di sisi\nMelompat ke posisi dengan kaki melebar dan tangan menyentuh di atas kepala\nUlangi",
+  "nl": "Staan met voeten samen en armen aan de zijkanten\nSpring naar een positie met de benen wijd uitgespreid en de handen raken overhead\nHerhalen",
+  "ru": "Встаньте так, чтобы ноги были вместе, а руки по бокам\nПрыгните в положение, когда ноги широко расставлены, а руки касаются над головой\nПовторите",
+  "sv": "Stå med fötterna ihop och armarna utmed sidorna\nHoppa till en position där benen är brett isär och händerna rör vid varandra ovanför huvudet\nUpprepa",
+  "tr": "Ayaklar bir arada ve kollar yanlarda olacak şekilde ayakta durun\nBacaklar geniş açılacak ve eller baş üzerinde birbirine değecek şekilde zıplayın\nTekrarlayın",
+  "zh": "起始姿势：双脚并拢站立，背部挺直，手臂放在两侧。\n步骤：\n双腿张开，双手过顶跳到某个位置。\n跳回起始位置。\n重复。"
+ },
+ "aliases": {
+  "de": [
+   "Hampelmänner",
+   "Jumping Jack"
+  ]
+ },
+ "notes": {
+  "en": [
+   "Stretch your arms out and over your head as you jump"
+  ]
+ },
+ "muscles": {
+  "primary": [],
+  "secondary": [],
+  "groups": {},
+  "shares": {},
+  "source_tag": {
+   "primary": [
+    "quads"
+   ],
+   "secondary": []
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "cardio",
+  "pattern": null
+ },
+ "similar": [
+  "wger-375",
+  "wger-369",
+  "wger-203",
+  "wger-1976",
+  "wger-1858",
+  "wger-1857",
+  "wger-1830"
+ ],
+ "alternatives": [],
+ "images": {
+  "width": 522,
+  "height": 615,
+  "thumb": "images/wger-320/thumb.webp",
+  "card": "images/wger-320/card.webp",
+  "start": "images/wger-320/start.webp",
+  "end": "images/wger-320/end.webp",
+  "between": [
+   "images/wger-320/between-1.webp",
+   "images/wger-320/between-2.webp",
+   "images/wger-320/between-3.webp",
+   "images/wger-320/between-4.webp",
+   "images/wger-320/between-5.webp"
+  ],
+  "animation": "images/wger-320/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "wger",
+  "id": "320",
+  "uuid": "4d255f25-f199-401a-bc81-7ffab1d0ed24",
+  "url": "https://wger.de/en/exercise/320/view/",
+  "author": "student1234 (wger.de)",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "fa": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "sv": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   }
+  },
+  "description": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "es": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "fr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "it": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "pt": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "ar": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "cs": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "el": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "fa": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "he": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "hr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "id": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "nl": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "ru": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "sv": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "tr": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   },
+   "zh": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "machine",
+    "method": "rewrite",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   },
+   "es": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "wger",
+     "author": "student1234 (wger.de)",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://wger.de/en/exercise/320/view/"
+    }
+   }
+  },
+  "aliases": {
+   "de": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   }
+  },
+  "notes": {
+   "en": {
+    "status": "source",
+    "source": "wger",
+    "author": "student1234 (wger.de)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://wger.de/en/exercise/320/view/"
+   }
+  }
+ }
+}
