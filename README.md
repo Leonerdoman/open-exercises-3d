@@ -1,8 +1,8 @@
 <h1 align="center">open-exercises-3d</h1>
 
-<p align="center"><b>548 exercises on one 3D body, and they move.</b><br>Pictures, animations, muscles and steps in six languages. Free for any project, with credit and the same licence.</p>
+<p align="center"><b>549 exercises on one 3D body, and they move.</b><br>Pictures, animations, muscles and steps in six languages. Free for any project, with credit and the same licence.</p>
 
-<p align="center"><img src="https://img.shields.io/badge/exercises-548-ff6a2b" alt="548 exercises"> <img src="https://img.shields.io/badge/animations-513-ff6a2b" alt="513 animations"> <img src="https://img.shields.io/badge/languages-22-4d5b63" alt="22 languages"> <img src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-4d5b63" alt="Data under CC BY-SA 4.0"> <img src="https://img.shields.io/badge/code-MIT-4d5b63" alt="Code under MIT"></p>
+<p align="center"><img src="https://img.shields.io/badge/exercises-549-ff6a2b" alt="549 exercises"> <img src="https://img.shields.io/badge/animations-514-ff6a2b" alt="514 animations"> <img src="https://img.shields.io/badge/languages-22-4d5b63" alt="22 languages"> <img src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-4d5b63" alt="Data under CC BY-SA 4.0"> <img src="https://img.shields.io/badge/code-MIT-4d5b63" alt="Code under MIT"></p>
 
 <p align="center">
 <a href="https://yupipi93.github.io/open-exercises-3d/#wger-1801"><img src="images/wger-1801/animation.webp" alt="Barbell squat, moving" width="24%"></a>
@@ -24,7 +24,7 @@
 ## Use it
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/yupipi93/open-exercises-3d@1.1.0/';
+const base = 'https://cdn.jsdelivr.net/gh/yupipi93/open-exercises-3d@1.2.0/';
 const { exercises } = await (await fetch(base + 'data/exercises.json')).json();
 const picture = base + exercises.find(x => x.id === 'wger-1801').images.animation;
 ```
@@ -36,9 +36,9 @@ look right side by side. The background is transparent: they work on light and o
 
 | Part | What you get |
 |---|---|
-| **Exercises** | 522 from wger and Everkinetic, and 26 written for gym-week: walking, running, balance, floor and hand work |
-| **Pictures** | 546 exercises: small, card, start, end and the positions between |
-| **Animations** | 513, from start to end and back without a seam, or round and round for a stride. Half of them weigh under 75 KB |
+| **Exercises** | 522 from wger and Everkinetic, and 27 written for gym-week: walking, running, balance, floor and hand work |
+| **Pictures** | 547 exercises: small, card, start, end and the positions between |
+| **Animations** | 514, from start to end and back without a seam, or round and round for a stride. Half of them weigh under 75 KB |
 | **Texts** | 22 languages. Names and steps complete in six, for 544 exercises |
 | **Muscles** | How much each one works, from 0 to 1. The pictures light the same numbers |
 | **Links** | Similar exercises, and what to do instead |
@@ -47,7 +47,7 @@ look right side by side. The background is transparent: they work on light and o
 <details><summary><b>With curl or Python</b></summary>
 
 ```bash
-BASE=https://cdn.jsdelivr.net/gh/yupipi93/open-exercises-3d@1.1.0
+BASE=https://cdn.jsdelivr.net/gh/yupipi93/open-exercises-3d@1.2.0
 curl -s $BASE/data/exercises/wger-1801.json     # one exercise
 curl -s $BASE/data/lang/es.json                 # everything in one language
 curl -sO $BASE/images/wger-1801/animation.webp  # its animation
@@ -55,7 +55,7 @@ curl -sO $BASE/images/wger-1801/animation.webp  # its animation
 
 ```python
 import json, urllib.request
-base = 'https://raw.githubusercontent.com/yupipi93/open-exercises-3d/1.1.0/'
+base = 'https://raw.githubusercontent.com/yupipi93/open-exercises-3d/1.2.0/'
 spanish = json.load(urllib.request.urlopen(base + 'data/lang/es.json'))['exercises']
 ```
 
@@ -120,12 +120,12 @@ Records since 1.1.0 may also say `"one_side": true` (one side at a time, one sid
 
 | Language | Names: source | project | machine | Steps: source | project | machine |
 |---|---:|---:|---:|---:|---:|---:|
-| English (`en`) | 522 | 26 | 0 | 100 | 116 | 328 |
-| Spanish (`es`) | 250 | 80 | 218 | 100 | 116 | 328 |
-| French (`fr`) | 218 | 0 | 330 | 100 | 0 | 444 |
-| German (`de`) | 228 | 0 | 320 | 0 | 0 | 544 |
-| Italian (`it`) | 65 | 0 | 483 | 100 | 0 | 444 |
-| Portuguese (`pt`) | 29 | 0 | 519 | 0 | 0 | 544 |
+| English (`en`) | 522 | 27 | 0 | 100 | 117 | 328 |
+| Spanish (`es`) | 250 | 81 | 218 | 100 | 117 | 328 |
+| French (`fr`) | 218 | 0 | 331 | 100 | 0 | 445 |
+| German (`de`) | 228 | 0 | 321 | 0 | 0 | 545 |
+| Italian (`it`) | 65 | 0 | 484 | 100 | 0 | 445 |
+| Portuguese (`pt`) | 29 | 0 | 520 | 0 | 0 | 545 |
 
 `source` is the text of the source as published. `project` was written for gym-week, with AI help. `machine` was written or
 translated by an AI model for this database, and no native speaker has reviewed it. The names of the sources are kept as they are, and some are wrong. `community` was written or corrected by a person here. `provenance` says which one each text is.

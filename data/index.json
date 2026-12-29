@@ -1,9 +1,9 @@
 {
  "name": "open-exercises-3d",
- "version": "1.1.0",
+ "version": "1.2.0",
  "license": "CC-BY-SA-4.0",
  "url": "https://github.com/yupipi93/open-exercises-3d",
- "count": 548,
+ "count": 549,
  "languages": [
   "en",
   "es",
@@ -40,19 +40,19 @@
   "en": {
    "name": {
     "source": 522,
-    "project": 26,
+    "project": 27,
     "machine": 0,
     "community": 0
    },
    "steps": {
     "source": 100,
-    "project": 116,
+    "project": 117,
     "machine": 328,
     "community": 0
    },
    "description": {
     "source": 511,
-    "project": 26,
+    "project": 27,
     "machine": 0,
     "community": 0
    }
@@ -60,19 +60,19 @@
   "es": {
    "name": {
     "source": 250,
-    "project": 80,
+    "project": 81,
     "machine": 218,
     "community": 0
    },
    "steps": {
     "source": 100,
-    "project": 116,
+    "project": 117,
     "machine": 328,
     "community": 0
    },
    "description": {
     "source": 245,
-    "project": 26,
+    "project": 27,
     "machine": 0,
     "community": 0
    }
@@ -81,13 +81,13 @@
    "name": {
     "source": 218,
     "project": 0,
-    "machine": 330,
+    "machine": 331,
     "community": 0
    },
    "steps": {
     "source": 100,
     "project": 0,
-    "machine": 444,
+    "machine": 445,
     "community": 0
    },
    "description": {
@@ -101,13 +101,13 @@
    "name": {
     "source": 228,
     "project": 0,
-    "machine": 320,
+    "machine": 321,
     "community": 0
    },
    "steps": {
     "source": 0,
     "project": 0,
-    "machine": 544,
+    "machine": 545,
     "community": 0
    },
    "description": {
@@ -121,13 +121,13 @@
    "name": {
     "source": 65,
     "project": 0,
-    "machine": 483,
+    "machine": 484,
     "community": 0
    },
    "steps": {
     "source": 100,
     "project": 0,
-    "machine": 444,
+    "machine": 445,
     "community": 0
    },
    "description": {
@@ -141,13 +141,13 @@
    "name": {
     "source": 29,
     "project": 0,
-    "machine": 519,
+    "machine": 520,
     "community": 0
    },
    "steps": {
     "source": 0,
     "project": 0,
-    "machine": 544,
+    "machine": 545,
     "community": 0
    },
    "description": {
@@ -479,8 +479,8 @@
   }
  },
  "pictures": {
-  "exercises_with_pictures": 546,
-  "animations": 513
+  "exercises_with_pictures": 547,
+  "animations": 514
  },
  "without_steps": [
   "wger-1022",
@@ -741,6 +741,7 @@
   "gw-single-leg-calf-raise",
   "gw-single-leg-glute-bridge",
   "gw-single-leg-hop",
+  "gw-single-leg-partial-squat",
   "gw-single-leg-sit-to-stand",
   "gw-spanish-squat-hold",
   "gw-thumb-isometric",

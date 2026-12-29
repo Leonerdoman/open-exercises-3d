@@ -1,0 +1,335 @@
+{
+ "id": "gw-single-leg-partial-squat",
+ "name": {
+  "en": "Single-Leg Partial Squat",
+  "es": "Sentadilla parcial a una pierna",
+  "fr": "Squat partiel sur une jambe",
+  "de": "Einbeinige Teilkniebeuge",
+  "it": "Squat parziale su una gamba",
+  "pt": "Agachamento parcial com uma perna"
+ },
+ "steps": {
+  "en": [
+   "Stand on one foot, with the whole foot on the floor and a soft knee.",
+   "Lift the other leg in front, low and almost straight, and reach your arms forward.",
+   "Push your hips back a little and go down, with your trunk leaning slightly forward.",
+   "Stop with your thigh well above level, your knee in line with your foot and your hips level.",
+   "Push through the whole foot to stand up. Do them all, then change legs."
+  ],
+  "es": [
+   "Ponte sobre un pie, con todo el pie en el suelo y la rodilla suelta.",
+   "Levanta la otra pierna delante, baja y casi recta, y lleva los brazos al frente.",
+   "Lleva la cadera un poco atrás y baja, con el tronco algo inclinado hacia delante.",
+   "Para con el muslo bien por encima de la horizontal, la rodilla en línea con el pie y la cadera nivelada.",
+   "Sube empujando con todo el pie. Haz todas y cambia de pierna."
+  ],
+  "fr": [
+   "Tiens-toi sur un pied, le pied entier au sol et le genou souple.",
+   "Lève l'autre jambe devant toi, basse et presque tendue, et porte les bras vers l'avant.",
+   "Recule un peu les hanches et descends, le buste légèrement penché en avant.",
+   "Arrête-toi avec la cuisse bien au-dessus de l'horizontale, le genou dans l'axe du pied et le bassin à niveau.",
+   "Remonte en poussant avec tout le pied. Fais toutes les répétitions, puis change de jambe."
+  ],
+  "de": [
+   "Stelle dich auf einen Fuß, der ganze Fuß am Boden, das Knie locker.",
+   "Hebe das andere Bein nach vorn, tief und fast gestreckt, und strecke die Arme nach vorn.",
+   "Schiebe die Hüfte etwas nach hinten und gehe nach unten, den Oberkörper leicht nach vorn geneigt.",
+   "Halte an, wenn der Oberschenkel deutlich über der Waagerechten ist, das Knie über dem Fuß und das Becken gerade.",
+   "Drücke dich mit dem ganzen Fuß nach oben. Mache alle Wiederholungen, dann wechsle das Bein."
+  ],
+  "it": [
+   "Mettiti su un piede, con tutto il piede a terra e il ginocchio morbido.",
+   "Solleva l'altra gamba davanti a te, bassa e quasi tesa, e porta le braccia in avanti.",
+   "Porta i fianchi un po' indietro e scendi, con il busto leggermente inclinato in avanti.",
+   "Fermati con la coscia ben sopra l'orizzontale, il ginocchio in linea con il piede e il bacino in piano.",
+   "Risali spingendo con tutto il piede. Fai tutte le ripetizioni, poi cambia gamba."
+  ],
+  "pt": [
+   "Fique sobre um pé, com o pé inteiro no chão e o joelho solto.",
+   "Levante a outra perna à frente, baixa e quase estendida, e leve os braços para a frente.",
+   "Leve o quadril um pouco para trás e desça, com o tronco levemente inclinado para a frente.",
+   "Pare com a coxa bem acima da horizontal, o joelho alinhado com o pé e a pelve nivelada.",
+   "Suba empurrando com o pé inteiro. Faça todas as repetições e troque de perna."
+  ]
+ },
+ "description": {
+  "en": "Lowering on one leg, with no support, until the knee bends about 60 degrees, the other leg straight in front and off the floor.",
+  "es": "Bajar sobre una sola pierna, sin apoyo, hasta doblar la rodilla unos 60 grados, con la otra pierna recta delante y sin tocar el suelo."
+ },
+ "guide": {
+  "es": {
+   "setup": "Busca un suelo firme y deja una pared o una silla al alcance de la mano, sin apoyarte.",
+   "feel": "En la parte de delante del muslo y en el glúteo de la pierna de apoyo.",
+   "mistakes": [
+    "Dejar que la rodilla vaya hacia dentro",
+    "Dejar caer la cadera del lado de la pierna libre",
+    "Levantar el talón del suelo"
+   ],
+   "safety": "Hazlo cerca de una pared por si pierdes el equilibrio. Si la rodilla se va hacia dentro, baja menos."
+  },
+  "en": {
+   "setup": "Find firm ground and keep a wall or a chair within reach, without leaning on it.",
+   "feel": "In the front of your thigh and in the glute of the standing leg.",
+   "mistakes": [
+    "Letting your knee fall in",
+    "Letting the hip of the free leg drop",
+    "Lifting your heel off the floor"
+   ],
+   "safety": "Do it near a wall in case you lose your balance. If your knee falls in, go less deep."
+  }
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "calves",
+   "adductors",
+   "abs",
+   "hamstrings"
+  ],
+  "groups": {
+   "abs": 0.2,
+   "adductors": 0.3,
+   "calves": 0.4,
+   "glutes": 0.7,
+   "hamstrings": 0.2,
+   "quads": 1
+  },
+  "shares": {
+   "vastus_intermedius": 1,
+   "vastus_lateralis": 1,
+   "vastus_medialis": 1,
+   "glute_med": 0.7,
+   "glute_max": 0.6,
+   "glute_min": 0.5,
+   "rectus_femoris": 0.5,
+   "fibularis": 0.4,
+   "foot": 0.4,
+   "tibialis_anterior": 0.4,
+   "adductor_magnus": 0.3,
+   "iliopsoas": 0.3,
+   "soleus": 0.3,
+   "biceps_femoris": 0.2,
+   "gastrocnemius": 0.2,
+   "rectus_lower": 0.2,
+   "rectus_upper": 0.2,
+   "semimembranosus": 0.2,
+   "semitendinosus": 0.2
+  },
+  "source_tag": {
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ]
+  }
+ },
+ "equipment": [
+  "bodyweight"
+ ],
+ "machine": null,
+ "region": [
+  "legs"
+ ],
+ "movement": {
+  "kind": "compound",
+  "pattern": "single-leg squat"
+ },
+ "one_side": true,
+ "hold": false,
+ "similar": [
+  "gw-single-leg-sit-to-stand",
+  "wger-456"
+ ],
+ "alternatives": [
+  "gw-single-leg-sit-to-stand",
+  "gw-low-step-up",
+  "wger-456"
+ ],
+ "images": {
+  "width": 491,
+  "height": 614,
+  "thumb": "images/gw-single-leg-partial-squat/thumb.webp",
+  "card": "images/gw-single-leg-partial-squat/card.webp",
+  "start": "images/gw-single-leg-partial-squat/start.webp",
+  "end": "images/gw-single-leg-partial-squat/end.webp",
+  "between": [
+   "images/gw-single-leg-partial-squat/between-1.webp",
+   "images/gw-single-leg-partial-squat/between-2.webp",
+   "images/gw-single-leg-partial-squat/between-3.webp",
+   "images/gw-single-leg-partial-squat/between-4.webp",
+   "images/gw-single-leg-partial-squat/between-5.webp"
+  ],
+  "animation": "images/gw-single-leg-partial-squat/animation.webp",
+  "credit": {
+   "author": "gym-week, adapted from Z-Anatomy (Gauthier Kervyn) and BodyParts3D, © The Database Center for Life Science",
+   "license": "CC-BY-SA-4.0",
+   "source": "gym-week",
+   "based_on": [
+    {
+     "source": "Z-Anatomy",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    },
+    {
+     "source": "BodyParts3D",
+     "license": "CC-BY-4.0",
+     "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    }
+   ]
+  }
+ },
+ "origin": {
+  "source": "gym-week",
+  "id": "gw-single-leg-partial-squat",
+  "url": "https://github.com/yupipi93/open-exercises-3d/blob/main/SOURCES.md#gym-week",
+  "author": "gym-week",
+  "license": "CC-BY-SA-4.0"
+ },
+ "provenance": {
+  "name": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "steps": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "fr": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "de": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "it": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   },
+   "pt": {
+    "status": "machine",
+    "method": "translation",
+    "from": "en",
+    "source": "open-exercises-3d",
+    "author": "open-exercises-3d (AI-assisted)",
+    "license": "CC-BY-SA-4.0",
+    "based_on": {
+     "source": "gym-week",
+     "author": "gym-week",
+     "license": "CC-BY-SA-4.0"
+    }
+   }
+  },
+  "description": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  },
+  "guide": {
+   "en": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   },
+   "es": {
+    "status": "project",
+    "source": "gym-week",
+    "author": "gym-week",
+    "license": "CC-BY-SA-4.0"
+   }
+  }
+ }
+}

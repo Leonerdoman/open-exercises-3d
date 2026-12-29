@@ -3,6 +3,15 @@
 Versions follow [semantic versioning](https://semver.org). An id is never used twice and never changes its meaning.
 A field that disappears or changes its type is a new major version.
 
+## 1.2.0 (2026-12-29)
+
+- New exercise `gw-single-leg-partial-squat` (Single-Leg Partial Squat): on one leg with no support, down to about 60 degrees at the
+  knee, the other leg low and almost straight in front. Pictures, animation, muscles, names and steps in English, Spanish, French, German,
+  Italian and Portuguese (English and Spanish `project`, the other four `machine`), and a guide in Spanish and English.
+- `gw-open-book` is drawn from higher, behind the head: the open arm is seen on the floor at the end, and the arrow follows the hand all the
+  way. Same file names, new pictures and animation.
+- 549 exercises, 547 with pictures, 514 animations. Nothing else changed.
+
 ## 1.1.0 (2026-12-29)
 
 - 26 new exercises written for gym-week, with ids `gw-<name>`: walking, jogging, bounds, balance, floor work, hand and wrist work, and a few
