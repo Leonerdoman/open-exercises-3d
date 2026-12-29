@@ -1,0 +1,1020 @@
+{
+  "name": "Rutina semanal de Leonardo (Programa Athlean X)",
+  "read_on": "2026-12-29",
+  "about": "Ejercicios, series y repeticiones leídos de los rótulos y las imágenes de resumen de cada pestaña de su hoja de Google. Las imágenes de los videos no se copian.",
+  "rest_note": "Descansa 1-3 minutos después de las series de trabajo y 90 segundos o menos en el calentamiento (nota de las pestañas de espalda).",
+  "abs_and_cardio": "Cada sesión termina con abdomen (ver abs-videos.json) y cardio.",
+  "week": [
+    {
+      "day": "lunes",
+      "off": false,
+      "blocks": [
+        "pecho-1",
+        "triceps-1"
+      ]
+    },
+    {
+      "day": "martes",
+      "off": false,
+      "blocks": [
+        "espalda-1",
+        "biceps-1"
+      ]
+    },
+    {
+      "day": "miercoles",
+      "off": false,
+      "blocks": [
+        "piernas-1",
+        "hombros-1"
+      ]
+    },
+    {
+      "day": "jueves",
+      "off": true,
+      "blocks": []
+    },
+    {
+      "day": "viernes",
+      "off": false,
+      "blocks": [
+        "pecho-2",
+        "triceps-2"
+      ]
+    },
+    {
+      "day": "sabado",
+      "off": false,
+      "blocks": [
+        "espalda-2",
+        "biceps-2"
+      ]
+    },
+    {
+      "day": "domingo",
+      "off": false,
+      "blocks": [
+        "piernas-2",
+        "hombros-2"
+      ]
+    }
+  ],
+  "blocks": {
+    "pecho-1": {
+      "title": "Pecho 1",
+      "items": [
+        {
+          "name_en": "Banded external rotation",
+          "name_es": "Rotación externa con banda",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "everkinetic-149",
+            "name_es": "Rotación interna en polea",
+            "has_animation": true,
+            "note": "El repo solo tiene la rotación interna en polea; la externa es el giro contrario."
+          }
+        },
+        {
+          "name_en": "Incline DB bench press",
+          "name_es": "Press de banca inclinado con mancuernas",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "5-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-537",
+            "name_es": "Press inclinado con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Crossovers",
+          "name_es": "Crossovers",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-234",
+            "name_es": "Cruce de poleas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "DB floor flys",
+          "name_es": "Aperturas en el suelo con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "8-10",
+          "technique": "+ solo excéntricas",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-238",
+            "name_es": "Aperturas con Mancuernas",
+            "has_animation": true,
+            "note": "El repo la tiene en banco."
+          }
+        },
+        {
+          "name_en": "Deficit 1.5 rep pushup ladder",
+          "name_es": "Escalera de flexiones en déficit 1.5 rep",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1551",
+            "name_es": "Push-Up",
+            "has_animation": true,
+            "note": "Flexión normal; sin déficit ni 1.5 rep."
+          }
+        },
+        {
+          "name_en": "Bodyweight dips",
+          "name_es": "Fondos con peso corporal",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-194",
+            "name_es": "Fondos en Paralelas",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 5,
+        "doubtful": 1,
+        "no_match": 0
+      }
+    },
+    "pecho-2": {
+      "title": "Pecho 2",
+      "items": [
+        {
+          "name_en": "Band pull aparts",
+          "name_es": "Separación con banda",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "wger-828",
+            "name_es": "Aperturas Inversas",
+            "has_animation": true,
+            "note": "El repo tiene aperturas inversas con mancuernas, no con banda."
+          }
+        },
+        {
+          "name_en": "DB bench press",
+          "name_es": "Press de banca con mancuernas",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "5-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-75",
+            "name_es": "Press de banca con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "High-to-low crossovers",
+          "name_es": "Crossovers de arriba hacia abajo",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-234",
+            "name_es": "Cruce de poleas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Incline cable press",
+          "name_es": "Press inclinado en polea",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "8-10",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-537",
+            "name_es": "Press inclinado con mancuernas",
+            "has_animation": true,
+            "note": "Mismo ángulo, con mancuernas en vez de polea."
+          }
+        },
+        {
+          "name_en": "1.5 rep dip ladder",
+          "name_es": "Escalera de fondos 1.5 rep",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-194",
+            "name_es": "Fondos en Paralelas",
+            "has_animation": true,
+            "note": "Fondo normal; sin el 1.5 rep."
+          }
+        },
+        {
+          "name_en": "Prison yard pushups",
+          "name_es": "Flexiones prison yard",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1551",
+            "name_es": "Push-Up",
+            "has_animation": true,
+            "note": "Flexión normal."
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 5,
+        "doubtful": 1,
+        "no_match": 0
+      }
+    },
+    "triceps-1": {
+      "title": "Tríceps 1",
+      "items": [
+        {
+          "name_en": "Tricep pushdowns",
+          "name_es": "Empuje de tríceps en polea",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-805",
+            "name_es": "Empuje de tríceps en cable",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Lying DB extensions",
+          "name_es": "Extensión de tríceps tumbado con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "8-10",
+          "technique": "+ solo excéntricas",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-929",
+            "name_es": "Extensión de tríceps tumbado con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "DB/cable tricep kickbacks",
+          "name_es": "Patada de tríceps con mancuerna o polea",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-655",
+            "name_es": "Contragolpe de tríceps con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Cobra pushups",
+          "name_es": "Flexiones cobra",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "peso corporal",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "everkinetic-937",
+            "name_es": "Flexiones cerradas para tríceps",
+            "has_animation": true,
+            "note": "El repo no la tiene; lo más cercano es la flexión cerrada para tríceps."
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 4,
+        "matched": 3,
+        "doubtful": 1,
+        "no_match": 0
+      }
+    },
+    "triceps-2": {
+      "title": "Tríceps 2",
+      "items": [
+        {
+          "name_en": "PJR pullovers",
+          "name_es": "Pullover PJR",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No está en el repo. Lo más cercano: extensión de tríceps tumbado sobre el rostro (everkinetic-930)."
+          }
+        },
+        {
+          "name_en": "Cable tricep pushaways",
+          "name_es": "Pushaways de tríceps en polea",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No está en el repo."
+          }
+        },
+        {
+          "name_en": "\"X\" pushdowns",
+          "name_es": "Pushdowns en \"X\"",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-803",
+            "name_es": "Extensión de Tríceps a una Mano en Polea",
+            "has_animation": true,
+            "note": "Extensión a una mano en polea; el repo no tiene el cruce en X."
+          }
+        },
+        {
+          "name_en": "Bench dips",
+          "name_es": "Fondos en banco",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "peso corporal",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-910",
+            "name_es": "Fondos en banco",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 4,
+        "matched": 2,
+        "doubtful": 0,
+        "no_match": 2
+      }
+    },
+    "espalda-1": {
+      "title": "Espalda 1",
+      "items": [
+        {
+          "name_en": "Scap pulldown primer",
+          "name_es": "Jalón de escápulas",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No está en el repo."
+          }
+        },
+        {
+          "name_en": "Seated cable rows (wide)",
+          "name_es": "Remo con cable sentado, codos amplios",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-394",
+            "name_es": "Remo sentado",
+            "has_animation": true,
+            "note": "Remo sentado en polea; agarre distinto."
+          }
+        },
+        {
+          "name_en": "Lat pulldowns (narrow)",
+          "name_es": "Jalón para dorsales, agarre estrecho",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-158",
+            "name_es": "Jalón al Pecho con Agarre Cerrado",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Straight arm pushdowns",
+          "name_es": "Jalón con brazos rectos",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "8-10",
+          "technique": "+ solo excéntricas",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1726",
+            "name_es": "Jalón con brazos rectos (polea)",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "1.5 rep pullover ladder",
+          "name_es": "Pullover 1.5 rep escalonado con mancuerna",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-161",
+            "name_es": "Pullover con Mancuerna",
+            "has_animation": true,
+            "note": "Pullover normal; sin el 1.5 rep."
+          }
+        },
+        {
+          "name_en": "Bodyweight / banded pullups",
+          "name_es": "Dominadas con peso corporal o banda",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-475",
+            "name_es": "Dominadas",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 5,
+        "doubtful": 0,
+        "no_match": 1
+      }
+    },
+    "espalda-2": {
+      "title": "Espalda 2",
+      "items": [
+        {
+          "name_en": "Face pulls",
+          "name_es": "Jalón a la cara",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "gw-cable-face-pull",
+            "name_es": "Face pull en polea con cuerda",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Barbell rows (opt. chest supported)",
+          "name_es": "Remo con barra (opción con apoyo en el pecho)",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-83",
+            "name_es": "Remo Inclinado con Barra (agarre prono)",
+            "has_animation": true,
+            "note": "Con apoyo en el pecho: wger-1283."
+          }
+        },
+        {
+          "name_en": "Lat pulldowns (wide)",
+          "name_es": "Jalón para dorsales, agarre amplio",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "gw-neutral-pulldown-upright",
+            "name_es": "Jalón al pecho con agarre neutro",
+            "has_animation": true,
+            "note": "El repo no tiene el jalón con agarre amplio; este es con agarre neutro."
+          }
+        },
+        {
+          "name_en": "DB high pulls",
+          "name_es": "Jalón alto con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "8-10",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-79",
+            "name_es": "Jalón Alto Inclinado con Mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "1.5 rep high cable row ladder",
+          "name_es": "Remo alto con cable 1.5 rep escalonado",
+          "role": "trabajo",
+          "sets": "1 por brazo",
+          "reps": "al fallo",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1637",
+            "name_es": "Remo a un brazo",
+            "has_animation": true,
+            "note": "Remo a un brazo en polea; sin el 1.5 rep."
+          }
+        },
+        {
+          "name_en": "Inverted rows",
+          "name_es": "Remo invertido",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1198",
+            "name_es": "Remo invertido",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 6,
+        "doubtful": 0,
+        "no_match": 0
+      }
+    },
+    "biceps-1": {
+      "title": "Bíceps 1 (pestaña Brazos 1)",
+      "items": [
+        {
+          "name_en": "(sin rótulo, parece curl con barra EZ)",
+          "name_es": "Curl con barra Z (sin rótulo en la hoja)",
+          "role": "trabajo",
+          "sets": "?",
+          "reps": "?",
+          "match": {
+            "quality": "dudosa",
+            "exercise_id": "everkinetic-976",
+            "name_es": "Curl con barra Z",
+            "has_animation": true,
+            "note": "La primera imagen de la pestaña no tiene nombre ni series."
+          }
+        },
+        {
+          "name_en": "DB cross body curls",
+          "name_es": "Curl cruzado con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-971",
+            "name_es": "Curl martillo cruzado con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Cable stretch drag curls",
+          "name_es": "Curl arrastrado con estiramiento en polea",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-972",
+            "name_es": "Curl arrastrado con barra",
+            "has_animation": true,
+            "note": "El repo lo tiene con barra."
+          }
+        },
+        {
+          "name_en": "Mentzer pulldowns",
+          "name_es": "Jalón Mentzer",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "10",
+          "technique": "serie trampa (trap set)",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1959",
+            "name_es": "Jalón Mentzer",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 4,
+        "matched": 3,
+        "doubtful": 1,
+        "no_match": 0
+      }
+    },
+    "biceps-2": {
+      "title": "Bíceps 2 (pestaña Brazos 2)",
+      "items": [
+        {
+          "name_en": "Chinups => eccentric chin hang",
+          "name_es": "Dominadas supinas y luego colgado excéntrico",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-152",
+            "name_es": "Dominadas con Agarre Supino",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "DB spider curls",
+          "name_es": "Curl araña con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-995",
+            "name_es": "Curl araña con barra",
+            "has_animation": true,
+            "note": "El repo lo tiene con barra."
+          }
+        },
+        {
+          "name_en": "Standing DB curls",
+          "name_es": "Curl de pie con mancuernas",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "10",
+          "technique": "serie trampa (trap set)",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-92",
+            "name_es": "Curl de bíceps con mancuerna",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "DB incline curls",
+          "name_es": "Curl inclinado con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-204",
+            "name_es": "Curl Inclinado con Mancuernas",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 4,
+        "matched": 4,
+        "doubtful": 0,
+        "no_match": 0
+      }
+    },
+    "piernas-1": {
+      "title": "Piernas 1",
+      "items": [
+        {
+          "name_en": "Reverse hypers",
+          "name_es": "Hipers en reversa",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-301",
+            "name_es": "Extensiones lumbares a 45°",
+            "has_animation": true,
+            "note": "El repo tiene la hiperextensión normal, no la inversa."
+          }
+        },
+        {
+          "name_en": "Deadlifts (opt. hex bar)",
+          "name_es": "Peso muerto (opción barra hexagonal)",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "5",
+          "technique": "al 80%",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-184",
+            "name_es": "Peso Muerto Convencional",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Barbell front squats",
+          "name_es": "Sentadilla frontal con barra",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "peso de 8-10 RM",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-257",
+            "name_es": "Sentadilla Frontal",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Alternating DB reverse lunges",
+          "name_es": "Zancadas en reversa alternadas con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10 por pierna",
+          "technique": "peso de 10 RM",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1651",
+            "name_es": "Zancada hacia atrás con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "Seated hamstring curls / SFB curls",
+          "name_es": "Curl de corvas sentado / curl en puente resbaladizo",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "12-15 o al fallo",
+          "technique": "+ solo excéntricas 2:1",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-366",
+            "name_es": "Curl femoral sentado",
+            "has_animation": true,
+            "note": "Para la opción en puente con deslizadores, lo más cercano es el puente de glúteos (wger-265)."
+          }
+        },
+        {
+          "name_en": "Standing calf raises",
+          "name_es": "Elevación de pantorrillas de pie",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-1034",
+            "name_es": "Gemelos de pie en máquina",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 6,
+        "doubtful": 0,
+        "no_match": 0
+      }
+    },
+    "piernas-2": {
+      "title": "Piernas 2",
+      "items": [
+        {
+          "name_en": "Banded overhead squats",
+          "name_es": "Sentadilla con banda sobre la cabeza",
+          "role": "calentamiento",
+          "sets": "1-2",
+          "reps": "10-15",
+          "technique": "submáxima",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "everkinetic-901",
+            "name_es": "Sentadilla overhead con barra",
+            "has_animation": true,
+            "note": "El repo la tiene con barra."
+          }
+        },
+        {
+          "name_en": "Barbell squats (opt. to a box)",
+          "name_es": "Sentadilla con barra (opción hacia caja)",
+          "role": "trabajo",
+          "sets": "3",
+          "reps": "7",
+          "technique": "al 70%",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "everkinetic-485",
+            "name_es": "Sentadilla con barra",
+            "has_animation": true,
+            "note": "Hacia caja: everkinetic-884."
+          }
+        },
+        {
+          "name_en": "Barbell hip thrusts",
+          "name_es": "Impulso de cadera con barra",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "peso de 8-10 RM",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-1642",
+            "name_es": "Empuje de cadera con mancuerna",
+            "has_animation": true,
+            "note": "El repo lo tiene con mancuerna o en máquina."
+          }
+        },
+        {
+          "name_en": "DB spanish squats",
+          "name_es": "Sentadilla española con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10",
+          "technique": "peso de 10 RM",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "gw-spanish-squat-hold",
+            "name_es": "Sentadilla española isométrica",
+            "has_animation": false,
+            "note": "El repo la tiene isométrica, con banda y sin animación."
+          }
+        },
+        {
+          "name_en": "Glute ham raises (opt. assisted)",
+          "name_es": "GHR (opción asistido)",
+          "role": "trabajo",
+          "sets": "1",
+          "reps": "al fallo",
+          "technique": "+ excéntricas",
+          "match": {
+            "quality": "sin",
+            "exercise_id": null,
+            "note": "No está en el repo. Lo más cercano: curl femoral (wger-364)."
+          }
+        },
+        {
+          "name_en": "Seated calf raises",
+          "name_es": "Elevación de pantorrillas sentado",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1620",
+            "name_es": "Elevación de gemelos sentado con mancuerna",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 6,
+        "matched": 5,
+        "doubtful": 0,
+        "no_match": 1
+      }
+    },
+    "hombros-1": {
+      "title": "Hombros 1",
+      "items": [
+        {
+          "name_en": "DB single arm OHP / barbell OHP",
+          "name_es": "Press de hombro a un brazo con mancuerna / press con barra",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1956",
+            "name_es": "Press de hombro con mancuerna a un brazo",
+            "has_animation": true,
+            "note": "Con barra: wger-566."
+          }
+        },
+        {
+          "name_en": "DB lateral raises (single arm -> both arms)",
+          "name_es": "Elevaciones laterales con mancuernas (un brazo y luego ambos)",
+          "role": "trabajo",
+          "sets": "3-4",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-348",
+            "name_es": "Elevación lateral con mancuernas",
+            "has_animation": true
+          }
+        },
+        {
+          "name_en": "DB rear delt rows",
+          "name_es": "Remo de deltoides posterior con mancuernas",
+          "role": "trabajo",
+          "sets": "2",
+          "reps": "10-12",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "wger-1227",
+            "name_es": "Remo para deltoides posterior con mancuernas",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 3,
+        "matched": 3,
+        "doubtful": 0,
+        "no_match": 0
+      }
+    },
+    "hombros-2": {
+      "title": "Hombros 2",
+      "items": [
+        {
+          "name_en": "DB cheat laterals",
+          "name_es": "Elevaciones laterales con impulso",
+          "role": "trabajo",
+          "sets": "3-4 por brazo",
+          "reps": "6-8",
+          "technique": "fallo en forma",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-348",
+            "name_es": "Elevación lateral con mancuernas",
+            "has_animation": true,
+            "note": "Elevación lateral normal, sin impulso."
+          }
+        },
+        {
+          "name_en": "Incline DB front raises",
+          "name_es": "Elevaciones frontales inclinado con mancuernas",
+          "role": "trabajo",
+          "sets": "2-3",
+          "reps": "10-12",
+          "technique": "+ parciales",
+          "match": {
+            "quality": "parecida",
+            "exercise_id": "wger-256",
+            "name_es": "Elevaciones frontales",
+            "has_animation": true,
+            "note": "El repo la tiene de pie."
+          }
+        },
+        {
+          "name_en": "Face pulls",
+          "name_es": "Jalón a la cara",
+          "role": "trabajo",
+          "sets": "2",
+          "reps": "10-12",
+          "match": {
+            "quality": "exacta",
+            "exercise_id": "gw-cable-face-pull",
+            "name_es": "Face pull en polea con cuerda",
+            "has_animation": true
+          }
+        }
+      ],
+      "summary": {
+        "exercises": 3,
+        "matched": 3,
+        "doubtful": 0,
+        "no_match": 0
+      }
+    }
+  }
+}
